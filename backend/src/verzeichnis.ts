@@ -106,6 +106,9 @@ const MAX_DISTANZ_REF_KM = 0.05;
 const MAX_DISTANZ_UNGEFAEHR_KM = 4;
 /** Gleicher Verband auf beiden Seiten erkannt: Verbandsliste und OSM setzen den Punkt oft unterschiedlich. */
 const MAX_DISTANZ_GLEICHER_VERBAND_KM = 0.3;
+/** Gleicher Verband und derselbe Name (z. B. «FEG Kloten»): dieselbe Gemeinde, auch wenn die Adresse der Verbandsliste etwas daneben liegt. */
+const MAX_DISTANZ_GLEICHER_NAME_KM = 1;
+const gleicherName = (a: string, b: string) => a.trim().toLowerCase().replace(/\s+/g, ' ') === b.trim().toLowerCase().replace(/\s+/g, ' ');
 /** Doppelt erfasste OSM-Punkte (Gebäudeteile, zweiter Punkt) neben einer zugeordneten Gemeinde. */
 const OSM_DUBLETTE_KM = 0.08;
 
@@ -138,7 +141,7 @@ function passt(g: Gemeinde, v: Gemeinde, d: number): boolean {
     const a = namensteile(g.name, g.adresse.ort ?? v.adresse.ort), b = namensteile(v.name, v.adresse.ort);
     if (![...a].some((w) => b.has(w))) return false;
   }
-  if (vg === v.verbandSlug && !v.lageUngefaehr) return d <= MAX_DISTANZ_GLEICHER_VERBAND_KM;
+  if (vg === v.verbandSlug && !v.lageUngefaehr) return d <= (gleicherName(g.name, v.name) ? MAX_DISTANZ_GLEICHER_NAME_KM : MAX_DISTANZ_GLEICHER_VERBAND_KM);
   if (v.lageUngefaehr) {
     // Nur Ortsmitte bekannt: gleicher Verband im selben Ort reicht.
     return d <= MAX_DISTANZ_UNGEFAEHR_KM && g.konfession === 'frei' && vg === v.verbandSlug;

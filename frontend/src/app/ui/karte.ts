@@ -30,17 +30,20 @@ export class Karte implements OnDestroy {
   private map?: L.Map;
   private ebene = L.layerGroup();
   private standortEbene = L.layerGroup();
+  private suchortEbene = L.layerGroup();
   private pins = new Map<string, L.Marker>();
 
   constructor() {
     afterNextRender(() => {
-      const map = this.map = L.map(this.el().nativeElement, { zoomControl: false, minZoom: 6, zoomSnap: 0.25, maxBounds: SCHWEIZ.pad(0.4) });
+      const map = this.map = L.map(this.el().nativeElement, { zoomControl: false, minZoom: 6, zoomSnap: 0.25, maxBounds: SCHWEIZ.pad(0.4), bounceAtZoomLimits: false });
+      map.attributionControl.setPrefix(false);
       L.control.zoom({ position: 'topright' }).addTo(map);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
       }).addTo(map);
       this.ebene.addTo(map);
+      this.suchortEbene.addTo(map);
       this.standortEbene.addTo(map);
       const ansicht = lade<{ lat: number; lon: number; zoom: number } | null>('kf-ansicht', null);
       if (ansicht) map.setView([ansicht.lat, ansicht.lon], ansicht.zoom);
@@ -54,21 +57,33 @@ export class Karte implements OnDestroy {
 
     effect(() => { this.store.gefiltert(); this.verbaende.liste(); this.store.auswahl(); untracked(() => this.zeichnen()); });
     effect(() => { const h = this.store.hover(), a = this.store.auswahl(); untracked(() => this.markiere(h, a)); });
-    effect(() => { const f = this.store.fokus(); if (f) untracked(() => this.fokussiere(f.lat, f.lon, f.zoom)); });
+    effect(() => { const f = this.store.fokus(); if (f) untracked(() => (f.grenzen ? this.zeigeUmgebung(f.lat, f.lon, f.grenzen, f.zoom ?? 15.5) : this.fokussiere(f.lat, f.lon, f.zoom))); });
+    effect(() => {
+      const o = this.store.suchort();
+      this.suchortEbene.clearLayers();
+      if (o) L.marker([o.lat, o.lon], {
+        icon: L.divIcon({ html: '<span class="suchpunkt"></span>', className: 'kf-pin', iconSize: [18, 18], iconAnchor: [9, 9] }),
+        title: o.label, alt: o.label, interactive: false, keyboard: false, zIndexOffset: 2500,
+      }).addTo(this.suchortEbene);
+    });
     effect(() => {
       const s = this.store.standort();
       this.standortEbene.clearLayers();
       if (s) {
-        L.circleMarker([s.lat, s.lon], { radius: 16, stroke: false, fillColor: '#2563EB', fillOpacity: 0.18, interactive: false }).addTo(this.standortEbene);
-        L.circleMarker([s.lat, s.lon], { radius: 7, color: '#ffffff', weight: 3, fillColor: '#2563EB', fillOpacity: 1 }).bindTooltip('Dein Standort').addTo(this.standortEbene);
+        // Ungenauigkeit als Kreis (nur wenn sie etwas aussagt), darauf der blaue Punkt
+        if (s.genauM && s.genauM > 30 && s.genauM < 3000) L.circle([s.lat, s.lon], { radius: s.genauM, stroke: false, fillColor: '#2563EB', fillOpacity: 0.1, interactive: false }).addTo(this.standortEbene);
+        L.marker([s.lat, s.lon], {
+          icon: L.divIcon({ html: '<span class="ich"></span>', className: 'kf-pin', iconSize: [22, 22], iconAnchor: [11, 11] }),
+          title: 'Dein Standort', alt: 'Dein Standort', interactive: false, keyboard: false, zIndexOffset: 3000,
+        }).addTo(this.standortEbene);
       }
     });
   }
 
   /** Die ganze Schweiz im sichtbaren Teil (Smartphone: zwischen schwebender Suche und Sheet). */
   ganzeSchweiz() {
-    const mobil = matchMedia('(max-width: 899px)').matches;
-    this.map?.fitBounds(SCHWEIZ, { paddingTopLeft: [8, mobil ? 120 : 16], paddingBottomRight: [8, (mobil ? this.store.verdeckt().unten : 0) + 16] });
+    const v = this.store.verdeckt();
+    this.map?.fitBounds(SCHWEIZ, { paddingTopLeft: [8, v.oben + 16], paddingBottomRight: [8, v.unten + 16] });
   }
 
   private bewegt() {
@@ -141,8 +156,8 @@ export class Karte implements OnDestroy {
       : L.divIcon({ html: logoMarkerHtml(v), className: 'kf-pin', iconSize: [52, 32], iconAnchor: [26, 39] });
     const m = L.marker([g.lat, g.lon], { icon, title: g.name, alt: g.name, keyboard: true, riseOnHover: true })
       .on('click', () => this.router.navigate(['/gemeinde', g.id]))
-      .on('mouseover', () => this.store.hover.set(g.id))
-      .on('mouseout', () => this.store.hover.set(null))
+      .on('mouseover', () => this.store.zeigeHover(g.id))
+      .on('mouseout', () => this.store.zeigeHover(null))
       .addTo(this.ebene);
     this.pins.set(g.id, m);
   }
@@ -169,7 +184,7 @@ export class Karte implements OnDestroy {
         const b = L.latLngBounds(gruppe.map((g) => [g.lat, g.lon] as [number, number]));
         // Alle am gleichen Ort: direkt so weit hineinzoomen, dass die Logos erscheinen
         if (b.getNorthEast().distanceTo(b.getSouthWest()) < 30) map.setView(b.getCenter(), OHNE_CLUSTER_ZOOM + 1);
-        else map.fitBounds(b, { padding: [60, 60], paddingBottomRight: [60, 60 + this.store.verdeckt().unten], maxZoom: OHNE_CLUSTER_ZOOM + 1 });
+        else map.fitBounds(b, { paddingTopLeft: [50, 50 + this.store.verdeckt().oben], paddingBottomRight: [50, 50 + this.store.verdeckt().unten], maxZoom: OHNE_CLUSTER_ZOOM + 1 });
       })
       .addTo(this.ebene);
   }
@@ -188,14 +203,28 @@ export class Karte implements OnDestroy {
     const map = this.map;
     if (!map) { queueMicrotask(() => this.fokussiere(lat, lon, zoom)); return; }
     const z = zoom ?? map.getZoom();
-    const unten = this.store.verdeckt().unten;
+    const { oben, unten } = this.store.verdeckt();
     const groesse = map.getSize();
     if (z === map.getZoom()) {
       const p = map.latLngToContainerPoint([lat, lon]);
-      if (p.x > 40 && p.x < groesse.x - 40 && p.y > 90 && p.y < groesse.y - unten - 50) return;
+      if (p.x > 40 && p.x < groesse.x - 40 && p.y > oben + 50 && p.y < groesse.y - unten - 30) return;
     }
-    const ziel = map.unproject(map.project([lat, lon], z).add([0, unten / 2]), z);
+    const ziel = map.unproject(map.project([lat, lon], z).add([0, (unten - oben) / 2]), z);
     map.flyTo(ziel, z, { duration: 0.6 });
+  }
+
+  /**
+   * Eigener Standort in der Mitte des sichtbaren Teils, so weit herausgezoomt, dass die nächsten Freikirchen
+   * rundherum Platz haben (jeder Punkt wird am Standort gespiegelt, damit der Standort die Mitte bleibt).
+   */
+  private zeigeUmgebung(lat: number, lon: number, punkte: [number, number][], maxZoom: number) {
+    const map = this.map;
+    if (!map) { queueMicrotask(() => this.zeigeUmgebung(lat, lon, punkte, maxZoom)); return; }
+    if (!punkte.length) { this.fokussiere(lat, lon, 12); return; }
+    const b = L.latLngBounds([[lat, lon]]);
+    for (const [pLat, pLon] of punkte) { b.extend([pLat, pLon]); b.extend([2 * lat - pLat, 2 * lon - pLon]); }
+    const { oben, unten } = this.store.verdeckt();
+    map.flyToBounds(b, { paddingTopLeft: [36, oben + 44], paddingBottomRight: [36, unten + 28], maxZoom, duration: 0.8 });
   }
 
   ngOnDestroy() { this.map?.remove(); }

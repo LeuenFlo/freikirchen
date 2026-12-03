@@ -4,6 +4,7 @@ import { STATISCH } from '../core/api';
 import { DETAIL_ZOOM, KartenStore, sprachenVon } from '../core/karte-store';
 import { VerbandStore } from '../core/stores';
 import { datumLabel, distanz, kurz, naechster, tageBis } from '../core/zeit';
+import { ICON } from '../ui/icons';
 import type { Gemeinde, Gottesdienst } from '../core/models';
 import { spracheName } from '../ui/filter';
 import { VerbandLogo } from '../ui/verband-logo';
@@ -19,9 +20,17 @@ const MAX_ZEILEN = 80;
   <div class="panel-kopf">
     <h1 class="panel-titel" tabindex="-1">
       @if (s.laedt()) { Freikirchen werden geladen … }
+      @else if (s.bezug()?.art === 'suchort') { Freikirchen rund um {{ ortName() }} }
+      @else if (s.standortImBild()) { Freikirchen in deiner Nähe }
       @else { {{ liste().length }} {{ liste().length === 1 ? 'Freikirche' : 'Freikirchen' }} {{ ganzeSchweiz() ? 'in der Schweiz' : 'im Kartenausschnitt' }} }
     </h1>
-    <p class="panel-unter">{{ untertitel() }}</p>
+    @if (einstieg()) {
+      <button type="button" class="btn primary naehe" [disabled]="s.ortet()" (click)="s.ortung()">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.locate"></path></svg>{{ s.ortet() ? 'Standort wird ermittelt …' : 'In meiner Nähe suchen' }}
+      </button>
+    } @else {
+      <p class="panel-unter">{{ untertitel() }}</p>
+    }
   </div>
 
   @if (s.fehler(); as f) {
@@ -42,9 +51,10 @@ const MAX_ZEILEN = 80;
       <ul class="rows">
         @for (g of sichtbar(); track g.id) {
           <li><a class="row" [routerLink]="['/gemeinde', g.id]" [class.hover]="s.hover() === g.id"
-                 (mouseenter)="s.hover.set(g.id)" (mouseleave)="s.hover.set(null)" (focus)="s.hover.set(g.id)" (blur)="s.hover.set(null)">
+                 (mouseenter)="s.zeigeHover(g.id)" (mouseleave)="s.zeigeHover(null)" (focus)="s.zeigeHover(g.id)" (blur)="s.zeigeHover(null)">
             <kf-logo [slug]="g.verbandSlug" />
             <span class="rm"><span class="rt">{{ g.name }}</span><span class="rs">{{ zeile(g) }}</span></span>
+            @if (mitDistanz() && g.distanzKm != null) { <span class="weit">{{ dist(g.distanzKm) }}</span> }
           </a></li>
         }
       </ul>
@@ -56,9 +66,9 @@ const MAX_ZEILEN = 80;
         <h2 class="day-h">{{ gr.label }}</h2>
         <ul class="rows">
           @for (e of gr.eintraege; track e.g.id + e.d.zeit) {
-            <li><a class="row" [routerLink]="['/gemeinde', e.g.id]" (mouseenter)="s.hover.set(e.g.id)" (mouseleave)="s.hover.set(null)">
+            <li><a class="row" [routerLink]="['/gemeinde', e.g.id]" (mouseenter)="s.zeigeHover(e.g.id)" (mouseleave)="s.zeigeHover(null)">
               <span class="time">{{ e.d.zeit }}</span>
-              <span class="rm"><span class="rt">{{ e.g.name }}</span><span class="rs">{{ e.d.hinweis ? e.d.hinweis + ', ' : '' }}{{ e.g.verband ?? 'Freikirche' }}{{ e.g.adresse.ort ? ', ' + e.g.adresse.ort : '' }}</span></span>
+              <span class="rm"><span class="rt">{{ e.g.name }}</span><span class="rs">{{ e.d.hinweis ? e.d.hinweis + ' · ' : '' }}{{ e.g.adresse.ort ?? e.g.verband ?? 'Freikirche' }}{{ mitDistanz() && e.g.distanzKm != null ? ' · ' + dist(e.g.distanzKm) : '' }}</span></span>
               <kf-logo [slug]="e.g.verbandSlug" />
             </a></li>
           }
@@ -76,17 +86,26 @@ const MAX_ZEILEN = 80;
 export class Uebersicht {
   protected s = inject(KartenStore);
   protected v = inject(VerbandStore);
+  protected icon = ICON;
+  protected dist = distanz;
   protected ansicht = signal<Ansicht>('gemeinden');
 
   protected liste = this.s.imAusschnitt;
   protected sichtbar = computed(() => this.liste().slice(0, MAX_ZEILEN));
   protected ganzeSchweiz = computed(() => (this.s.ausschnitt()?.zoom ?? 0) <= 8.5);
   protected ohneZeiten = computed(() => this.liste().filter((g) => !g.gottesdienste.length).length);
+  /** Distanzen zeigen, wenn sie sich auf den eigenen Standort oder den gesuchten Ort beziehen (nicht auf die Kartenmitte). */
+  protected mitDistanz = computed(() => { const a = this.s.bezug()?.art; return a === 'standort' || a === 'suchort'; });
+  /** «Zürich (ZH)» → «Zürich», «8400 Winterthur» → «Winterthur» */
+  protected ortName = computed(() => (this.s.suchort()?.label ?? '').replace(/\s*\([A-Z]{2}\)$/, '').replace(/^\d{4}\s+/, ''));
+  /** Noch kein Standort und die Karte zeigt (fast) das ganze Land: zuerst die Ortung anbieten. */
+  protected einstieg = computed(() => !this.s.laedt() && !this.s.standort() && (this.s.ausschnitt()?.zoom ?? 0) < 10.5);
   protected untertitel = computed(() => {
-    const z = this.s.ausschnitt()?.zoom ?? 0;
-    if (this.s.standort()) return 'Sortiert nach Distanz zu deinem Standort.';
-    if (STATISCH && z < DETAIL_ZOOM) return 'Tippe auf eine Gemeinde oder zoome hinein.';
-    if (z < DETAIL_ZOOM) return 'Tippe auf eine Gemeinde oder zoome hinein – dann erscheinen auch unabhängige Gemeinden aus OpenStreetMap.';
+    const z = this.s.ausschnitt()?.zoom ?? 0, n = this.liste().length;
+    if (this.s.laedt()) return '';
+    if (this.s.bezug()?.art === 'suchort' || this.s.standortImBild()) return `${n} im Kartenausschnitt, die nächste zuerst.`;
+    if (this.s.standort()) return 'Sortiert nach Entfernung von deinem Standort.';
+    if (!STATISCH && z < DETAIL_ZOOM) return 'Zoome hinein – dann erscheinen auch unabhängige Gemeinden aus OpenStreetMap.';
     return 'Sortiert nach Nähe zur Kartenmitte.';
   });
 
@@ -102,13 +121,15 @@ export class Uebersicht {
   });
 
   protected zeile(g: Gemeinde) {
+    // Kurz halten (schmale Bildschirme): Der Verband steht meist schon im Namen und im Logo.
     const n = naechster(g.gottesdienste);
-    const teile = [g.verband ?? 'Freikirche'];
-    if (g.adresse.ort) teile.push(g.adresse.ort);
+    const kurzname = this.v.finde(g.verbandSlug)?.kurzname ?? g.verband;
+    const teile: string[] = [];
+    if (kurzname && !g.name.toLowerCase().includes(kurzname.toLowerCase())) teile.push(kurzname);
+    if (g.adresse.ort && !g.name.includes(g.adresse.ort)) teile.push(g.adresse.ort);
     if (n) teile.push(kurz(n));
     const sp = sprachenVon(g).filter((x) => x !== 'de');
     if (sp.length) teile.push(sp.map(spracheName).join('/'));
-    if (this.s.standort() && g.distanzKm != null) teile.push(distanz(g.distanzKm));
-    return teile.join(' · ');
+    return teile.join(' · ') || g.adresse.strasse || g.adresse.ort || kurzname || 'Freikirche';
   }
 }

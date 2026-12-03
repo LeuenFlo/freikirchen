@@ -10,4 +10,6 @@ export const ICON = {
   msg: 'M4 5h16v11H8l-4 4z',
   globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3c2.5 3 2.5 15 0 18 M12 3c-2.5 3-2.5 15 0 18',
   locate: 'M3 11l18-8-8 18-2-8z',
+  route: 'M9 20l-5-2V5l5 2 6-2 5 2v13l-5-2-6 2z M9 7v13 M15 5v13',
+  share: 'M12 15V3.5 M8 7l4-4 4 4 M6 11H5v9h14v-9h-1',
 };

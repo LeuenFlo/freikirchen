@@ -16,8 +16,9 @@ import { VerbandLogo } from '../ui/verband-logo';
   template: `
   <div class="profil-kopf">
     <a class="ibtn zurueck" routerLink="/" aria-label="Zurück zur Liste" title="Zurück zur Liste">
-      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg><span>Liste</span>
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg>
     </a>
+    <h1 class="profil-name" tabindex="-1">{{ g()?.name ?? (fehler() ? 'Nicht gefunden' : '') }}</h1>
     @if (g(); as g) {
       <button type="button" class="ibtn save" [attr.aria-pressed]="m.ist(g.id)" [attr.aria-label]="m.ist(g.id) ? 'Nicht mehr merken' : 'Merken'" [title]="m.ist(g.id) ? 'Gemerkt' : 'Merken'" (click)="merken(g)">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.mark"></path></svg>
@@ -26,18 +27,22 @@ import { VerbandLogo } from '../ui/verband-logo';
   </div>
   @if (g(); as g) {
   <section class="profil">
-    <p class="kind"><kf-logo [slug]="g.verbandSlug" />{{ vb()?.name ?? g.verband ?? 'Freikirche' }}</p>
-    <h1 class="profil-name" tabindex="-1">{{ g.name }}</h1>
-    <p class="profil-ort">{{ adresse() || g.adresse.ort || '' }}{{ km() != null ? ' · ' + dist(km()) + ' von dir' : '' }}</p>
+    <div class="profil-wo">
+      <kf-logo [slug]="g.verbandSlug" />
+      <p><span class="vb">{{ vb()?.kurzname ?? g.verband ?? 'Freikirche' }}</span>
+        @if (adresse() || g.adresse.ort) { <span>{{ adresse() || g.adresse.ort }}</span> }
+        @if (km() != null) { <span class="nah">{{ dist(km()) }} von dir · {{ wegText(km()) }}</span> }</p>
+    </div>
     @if (g.quelle === 'testdaten') { <span class="badge-test">Testdaten</span> }
 
     <div class="aktionen">
       @if (g.ansprechperson?.nimmtNachrichten) {
-        <button type="button" class="btn primary sm" (click)="kontakt().oeffnen()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.msg"></path></svg>Vorbeikommen</button>
+        <button type="button" class="akt haupt" (click)="kontakt().oeffnen()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.msg"></path></svg>Schreiben</button>
       }
-      <a class="btn sm" [class.primary]="!g.ansprechperson?.nimmtNachrichten" [class.ghost]="g.ansprechperson?.nimmtNachrichten" [href]="route()" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.locate"></path></svg>Route</a>
-      @if (g.kontakt.telefon) { <a class="btn ghost sm" [href]="'tel:' + tel(g.kontakt.telefon)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.phone"></path></svg>Anrufen</a> }
-      @if (g.kontakt.website) { <a class="btn ghost sm" [href]="g.kontakt.website" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.globe"></path></svg>Website</a> }
+      <a class="akt" [class.haupt]="!g.ansprechperson?.nimmtNachrichten" [href]="route()" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.route"></path></svg>Route</a>
+      @if (g.kontakt.telefon) { <a class="akt" [href]="'tel:' + tel(g.kontakt.telefon)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.phone"></path></svg>Anrufen</a> }
+      @if (g.kontakt.website) { <a class="akt" [href]="g.kontakt.website" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.globe"></path></svg>Website</a> }
+      <button type="button" class="akt" (click)="teilen(g)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.share"></path></svg>Teilen</button>
     </div>
     @if (g.beschreibung) { <p class="desc">{{ g.beschreibung }}</p> }
 
@@ -79,7 +84,6 @@ import { VerbandLogo } from '../ui/verband-logo';
       @if (adresse()) { <div><dt>Adresse</dt><dd>{{ adresse() }}@if (g.lageUngefaehr) {<br><span class="muted">Auf der Karte nur ungefähr (Ortsmitte) eingetragen.</span>}</dd></div> }
       @if (sprachen()) { <div><dt>Sprache</dt><dd>{{ sprachen() }}</dd></div> }
       @if (vb(); as v) { <div><dt>Verband</dt><dd>{{ v.name }}<br><a [href]="v.website" target="_blank" rel="noopener">Website des Verbands</a></dd></div> }
-      @if (km() != null) { <div><dt>Weg</dt><dd>{{ dist(km()) }} von deinem Standort, {{ wegText(km()) }}</dd></div> }
       @if (g.rollstuhl) { <div><dt>Zugang</dt><dd>{{ g.rollstuhl === 'ja' ? 'Rollstuhlgängig' : g.rollstuhl === 'teilweise' ? 'Teilweise rollstuhlgängig' : 'Nicht rollstuhlgängig' }}</dd></div> }
     </dl>
 
@@ -91,7 +95,7 @@ import { VerbandLogo } from '../ui/verband-logo';
   </section>
   <kf-kontakt-sheet [gemeinde]="g" />
   } @else if (fehler()) {
-    <section class="profil"><h1 class="profil-name" tabindex="-1">Nicht gefunden</h1><div class="alert" role="alert">{{ fehler() }}</div></section>
+    <section class="profil"><div class="alert" role="alert">{{ fehler() }}</div></section>
   } @else {
     <section class="profil"><p class="muted" role="status">Gemeinde wird geladen …</p></section>
   }`,
@@ -121,7 +125,18 @@ export class GemeindeSeite implements OnDestroy {
   protected weitere = computed(() => (this.g()?.gottesdienste ?? []).filter((x) => x !== this.naechsterGd()));
   protected km = computed(() => { const g = this.g(), o = this.karte.standort(); return g && o ? distanzKm(o.lat, o.lon, g.lat, g.lon) : undefined; });
   protected adresse = computed(() => { const a = this.g()?.adresse; return a ? [a.strasse, [a.plz, a.ort].filter(Boolean).join(' ')].filter(Boolean).join(', ') : ''; });
-  protected route = computed(() => { const g = this.g(); return g ? `https://www.openstreetmap.org/directions?route=%3B${g.lat}%2C${g.lon}` : '#'; });
+  /** Route in der Karten-App des Geräts: Apple Karten (iPhone/iPad), sonst die gewählte Karten-App (Android) oder OpenStreetMap. */
+  protected route = computed(() => {
+    const g = this.g();
+    if (!g) return '#';
+    // Nur die Ortsmitte bekannt: lieber die Adresse übergeben als einen ungefähren Punkt
+    const ziel = g.lageUngefaehr && this.adresse() ? this.adresse() : `${g.lat},${g.lon}`;
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return `https://maps.apple.com/?daddr=${encodeURIComponent(ziel)}`;
+    if (/Android/.test(ua)) return `geo:${g.lat},${g.lon}?q=${encodeURIComponent(g.lageUngefaehr && this.adresse() ? this.adresse() : `${g.lat},${g.lon}(${g.name})`)}`;
+    const von = this.karte.standort();
+    return `https://www.openstreetmap.org/directions?route=${von ? `${von.lat}%2C${von.lon}` : ''}%3B${g.lat}%2C${g.lon}`;
+  });
 
   constructor() {
     effect(() => {
@@ -161,5 +176,13 @@ export class GemeindeSeite implements OnDestroy {
   protected wegText = weg;
   protected ini = initialen;
   protected tel(t: string) { return t.replace(/[^\d+]/g, ''); }
+  /** Teilen-Dialog des Geräts (iPhone: Nachrichten, WhatsApp, …); ohne diesen wird der Link kopiert. */
+  protected async teilen(g: Gemeinde) {
+    const daten = { title: g.name, text: `${g.name} – Freikirche finden`, url: location.href };
+    try {
+      if (navigator.share) await navigator.share(daten);
+      else { await navigator.clipboard.writeText(daten.url); this.toast.zeige('Link kopiert.'); }
+    } catch { /* abgebrochen */ }
+  }
   protected merken(g: Gemeinde) { this.toast.zeige(this.m.umschalten(g) ? `Gemerkt: ${g.name}` : `Nicht mehr gemerkt: ${g.name}`); }
 }

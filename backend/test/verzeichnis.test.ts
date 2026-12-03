@@ -64,3 +64,15 @@ test('Gleicher Verband: Zuordnung auch bei 250 m Abstand; doppelter OSM-Punkt da
   assert.deepEqual(r.map((g) => g.id), ['node-a']);
   assert.equal(r[0].verzeichnisId, 'fk-emk-5');
 });
+
+test('Gleicher Verband und gleicher Name: dieselbe Gemeinde auch bei 450 m Abstand (FEG Kloten)', () => {
+  const vzFeg: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'feg', name: 'FEG Schweiz', kurzname: 'FEG', website: 'https://feg.example', farbe: '#000', anzahl: 1 }] };
+  const basis = [osm({ id: 'node-feg', name: 'FEG Kloten', lat: 47.4502875, lon: 8.5814106, kontakt: { website: 'https://feg-kloten.ch/' } })];
+  const kloten = verzeichnisZuGemeinde(eintrag({ id: 'fk-feg-1', verband: 'feg', name: 'FEG Kloten', lat: 47.446327, lon: 8.58014 }), vzFeg);
+  const r = mitVerzeichnis(basis, [kloten]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].verzeichnisId, 'fk-feg-1');
+  // Anderer Name im selben Verband bleibt bei 450 m ein eigener Eintrag (zwei Gemeinden desselben Verbands in einer Stadt)
+  const andere = verzeichnisZuGemeinde(eintrag({ id: 'fk-feg-2', verband: 'feg', name: 'FEG Kloten Nord', lat: 47.446327, lon: 8.58014 }), vzFeg);
+  assert.equal(mitVerzeichnis(basis, [andere]).length, 2);
+});

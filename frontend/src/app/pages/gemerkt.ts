@@ -8,9 +8,8 @@ import { ICON } from '../ui/icons';
   selector: 'kf-gemerkt',
   imports: [RouterLink, VerbandLogo],
   template: `
-  <div class="profil-kopf"><a class="ibtn zurueck" routerLink="/" aria-label="Zurück zur Liste"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg><span>Liste</span></a></div>
+  <div class="profil-kopf"><a class="ibtn zurueck" routerLink="/" aria-label="Zurück zur Liste"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg></a><h1 class="profil-name" tabindex="-1">Gemerkt</h1></div>
   <section class="profil">
-    <h1 class="profil-name" tabindex="-1">Gemerkt</h1>
     @if (m.eintraege().length) {
       <ul class="rows">
         @for (e of m.eintraege(); track e.id) {

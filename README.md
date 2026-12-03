@@ -1,6 +1,6 @@
-# Kirche finden – Prototyp
+# Freikirche finden – Prototyp
 
-Eine Web-App, die christliche Gemeinden und Gottesdienste in der Nähe zeigt – reformiert, katholisch, freikirchlich, orthodox und weitere. Ablauf: **Konfession wählen → Gemeinden, Gottesdienste oder Karte → Gemeinde mit Ansprechperson.**
+Eine Web-App, die Freikirchen der Schweiz und ihre Gottesdienste auf einer Karte zeigt. Ablauf: **Karte öffnen → «In meiner Nähe» oder Ort suchen → die nächsten Gemeinden mit Distanz → Gemeindeprofil mit Route.** Gebaut für das Smartphone (iPhone zuerst), funktioniert ebenso auf dem Desktop.
 
 - **Frontend:** Angular 22 (Standalone-Komponenten, Signals, ohne zone.js), Leaflet-Karte
 - **Backend:** Node.js 22 mit Fastify und TypeScript
@@ -28,14 +28,16 @@ Bitte in `backend/src/config.ts` oder per Umgebungsvariable `USER_AGENT` eine ei
 
 ## Was die App kann
 
-- Startseite mit Konfessionen und der Anzahl Gemeinden im Umkreis
-- Ort per Standort oder Suche (Ort, PLZ, Adresse) und Umkreis 2, 5, 10 oder 25 km
-- Übersicht als Liste, als Gottesdienstplan nach Datum oder als Karte
-- Filter nach Verband bei Freikirchen
-- Gemeindeprofil mit nächstem Gottesdienst, Ansprechperson oder Kontakt der Gemeinde, Adresse, Route und Zugänglichkeit
+- Karte aller Freikirchen der Schweiz mit den Logos der Verbände; herausgezoomt zu Gruppen zusammengefasst
+- **Eigener Standort als Ausgangspunkt:** Knopf «In meiner Nähe» und Ortungs-Knopf auf der Karte. Die Karte zeigt den Standort mit den nächsten Gemeinden rundherum, die Liste ist nach Distanz sortiert. Ist der Standort im Browser schon freigegeben, startet die App direkt dort. Der Standort bleibt auf dem Gerät.
+- Suche nach Ort, PLZ, Adresse oder Kirche; ein gewählter Ort ist Ausgangspunkt wie der eigene Standort
+- Filter nach Verband, Sprache und «mit Gottesdienstzeiten»; Liste oder Gottesdienstplan nach Datum
+- Smartphone: Suche und Filter schweben über der Karte, Liste und Profil liegen in einem Sheet mit drei Stufen, das sich an der ganzen Fläche ziehen lässt. Desktop und Querformat: Panel neben der Karte.
+- Gemeindeprofil mit nächstem Gottesdienst, Kontakt, Adresse und Zugänglichkeit; Route in der Karten-App des Geräts, Anrufen, Website, Teilen
 - Kontaktanfrage an die Ansprechperson, nur mit ausdrücklicher Einwilligung (im Prototyp wird nichts versendet)
 - Merkliste, nur im Browser gespeichert
-- Hell- und Dunkelmodus, Tastaturbedienung, reduzierte Bewegung wird respektiert
+- Lässt sich auf dem iPhone «Zum Home-Bildschirm» hinzufügen (eigenes Icon, startet ohne Browserleisten)
+- Nur helles Design (passend zur Karte und zu den Logos), Tastaturbedienung, reduzierte Bewegung wird respektiert
 
 ## Woher die Daten kommen
 
@@ -62,8 +64,8 @@ Persönliche Ansprechpersonen gibt es in OpenStreetMap nicht. Im Prototyp ergän
 ```
 frontend/src/app/
   core/      Datenmodell, API-Zugriff, Zustand (Signals), Zeit- und Distanzfunktionen
-  pages/     Start, Liste, Gemeinde, Gemerkt
-  ui/        Ortswahl, Kontaktformular, Karte
+  pages/     Karten-Seite (Gerüst mit Sheet), Übersicht, Gemeinde, Gemerkt
+  ui/        Karte, Suche, Filter, Verbandslogo, Kontaktformular
 backend/src/
   quellen.ts         Overpass (mit Ausweichserver) und geo.admin.ch, mit Zwischenspeicher (6 Std.)
   religionslandkarte.ts  Religionslandkarte BE laden und mit OSM zusammenführen

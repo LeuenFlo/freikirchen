@@ -46,6 +46,7 @@ test('Romandie: reformierte Kirchen mit denomination=evangelical', () => {
   assert.equal(t('Église Saint-Jacques'), 'ref');
   assert.equal(t('Église de Saint-Jean-Cour'), 'ref');
   assert.equal(t('Église du Prieuré'), 'ref');
+  assert.equal(t('Zwinglihaus'), 'ref');
   assert.equal(t('Église évangélique de Villard'), 'frei');
   assert.equal(t('FEG Winterthur'), 'frei');
 });

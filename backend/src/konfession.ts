@@ -37,11 +37,13 @@ export function konfessionAusTags(tags: Record<string, string>): Konfession | nu
 /**
  * In der Romandie sind reformierte Kirchen (EERV/EREN, «Église évangélique réformée») in OSM oft nur als
  * denomination=evangelical erfasst. Historische Kirchen mit Heiligen- oder Gebäudenamen sind keine Freikirchen.
+ * Dasselbe gilt für Gebäude, die nach Zwingli heissen (reformierte Kirchgemeindehäuser, z. B. Zwinglihaus Zürich).
  */
 function sicherReformiert(name: string): boolean {
   return /^temple\b/i.test(name)
     || /^[ée]glise (de |du |de la )?(saint|sainte|st\.?[- ]|ste\.?[- ])/i.test(name)
-    || /prieur[ée]|abbatiale|cath[ée]drale|coll[ée]giale/i.test(name);
+    || /prieur[ée]|abbatiale|cath[ée]drale|coll[ée]giale/i.test(name)
+    || /zwingli/i.test(name);
 }
 
 export function konfessionAusName(name: string): Konfession | null {
