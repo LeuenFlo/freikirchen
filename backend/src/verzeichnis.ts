@@ -5,7 +5,7 @@ import type { Gemeinde, Verband } from './types';
 
 /**
  * Freikirchen-Verzeichnis: Standorte, die von den Websites der Freikirchen-Verbände zusammengetragen wurden
- * (Mitglieder von Freikirchen.ch und weitere). Erzeugt mit `npm run verzeichnis` (scripts/baue-verzeichnis.ts).
+ * (Mitglieder von Freikirchen.ch, Unionen des Réseau évangélique suisse und weitere). Erzeugt mit `npm run verzeichnis` (scripts/baue-verzeichnis.ts).
  */
 export interface VerzeichnisEintrag {
   id: string;               // "fk-<verband>-<hash>"
@@ -45,22 +45,39 @@ export function verzeichnisStand(): string { return vz.stand; }
 const VERBAND_MUSTER: [RegExp, string][] = [
   [/\bfeg\b|freie evangelische gemeinde/i, 'feg'],
   [/viva kirche|chrischona/i, 'viva'],
-  [/\bemk\b|methodist/i, 'emk'],
+  [/\bemk\b|m[ée]thodist|metodist/i, 'emk'],
   [/heilsarmee|salvation army|armée du salut|esercito della salvezza/i, 'heilsarmee'],
   [/bewegungplus/i, 'bewegungplus'],
   [/vineyard/i, 'vineyard'],
   [/\bicf\b/i, 'icf'],
   [/\bfmg\b|freie missionsgemeinde/i, 'vfmg'],
+  // Reihenfolge: «Alttäufer» sind Mennoniten, «Neutäufer»/«néobaptiste» die ETG – beides vor den allgemeineren Mustern.
+  [/mennonit|alttäufer/i, 'mennoniten'],
+  [/täufergemeinde|neutäufer|n[ée]obaptist|\betg\b/i, 'etg'],
   [/baptist/i, 'baptisten'],
-  [/täufergemeinde|\betg\b/i, 'etg'],
-  [/mennonit/i, 'mennoniten'],
   [/advent/i, 'adventisten'],
   [/gemeinde für christus|\bgfc\b/i, 'gfc'],
   [/\begw\b|evangelisches gemeinschaftswerk/i, 'egw'],
   [/pfingstmission|pfingstgemeinde|\bspm\b|\bpfimi/i, 'spm'],
   [/\bgvc\b/i, 'gvc'],
   [/\bbeg\b/i, 'beg'],
+  [/action biblique/i, 'actionbiblique'],
+  [/[ée]glise [ée]vang[ée]lique de r[ée]veil|\beer\b|chiesa evangelica di risveglio/i, 'ueer'],
+  [/mouvement ?plus/i, 'mouvementplus'],
+  [/hillsong/i, 'hillsong'],
+  [/\bc3\b/i, 'c3'],
+  [/foursquare/i, 'foursquare'],
+  [/\beelg\b/i, 'eelg'],
 ];
+
+/**
+ * Sammellisten: Dachverbände mit Einzelmitgliedern (RES, SEA) und kantonale Verbände (FCELT, AVEE). Ihr Slug sagt nichts
+ * über die Bewegung einer Gemeinde – eine EMK-Gemeinde kann z. B. als Mitglied des RES im Verzeichnis stehen.
+ */
+const SAMMELLISTE = new Set(['res', 'sea', 'fcelt', 'avee']);
+/** Verbände, die am Namen nicht zu unterscheiden sind (Baptisten der Deutschschweiz und der Romandie). */
+const FAMILIE: Record<string, string> = { aeeblf: 'baptisten' };
+const familie = (slug: string | undefined) => (slug ? FAMILIE[slug] ?? slug : undefined);
 
 export function verbandSlugAusName(...texte: (string | undefined)[]): string | undefined {
   const t = texte.filter(Boolean).join(' ');
@@ -135,16 +152,21 @@ const domain = (u?: string) => { try { return new URL(u!).hostname.replace(/^www
  * erfasst ist (z. B. eine unabhängige Gemeinde im selben Gebäude): dann sind es zwei Gemeinden.
  */
 function passt(g: Gemeinde, v: Gemeinde, d: number): boolean {
-  const vg = erkannterVerband(g);
-  if (vg && vg !== v.verbandSlug) return false;
+  const vg = familie(erkannterVerband(g)), vv = familie(v.verbandSlug);
+  if (vg && vg !== vv) {
+    // Sammelliste: nur dieselbe Gemeinde, wenn sie am selben Ort steht und einen Namensteil teilt.
+    if (!SAMMELLISTE.has(v.verbandSlug ?? '') || v.lageUngefaehr || d > MAX_DISTANZ_KM) return false;
+    const a = namensteile(g.name, g.adresse.ort ?? v.adresse.ort), b = namensteile(v.name, v.adresse.ort);
+    return [...a].some((w) => b.has(w));
+  }
   if (!vg && g.kontakt.website && v.kontakt.website && domain(g.kontakt.website) !== domain(v.kontakt.website)) {
     const a = namensteile(g.name, g.adresse.ort ?? v.adresse.ort), b = namensteile(v.name, v.adresse.ort);
     if (![...a].some((w) => b.has(w))) return false;
   }
-  if (vg === v.verbandSlug && !v.lageUngefaehr) return d <= (gleicherName(g.name, v.name) ? MAX_DISTANZ_GLEICHER_NAME_KM : MAX_DISTANZ_GLEICHER_VERBAND_KM);
+  if (vg === vv && !v.lageUngefaehr) return d <= (gleicherName(g.name, v.name) ? MAX_DISTANZ_GLEICHER_NAME_KM : MAX_DISTANZ_GLEICHER_VERBAND_KM);
   if (v.lageUngefaehr) {
     // Nur Ortsmitte bekannt: gleicher Verband im selben Ort reicht.
-    return d <= MAX_DISTANZ_UNGEFAEHR_KM && g.konfession === 'frei' && vg === v.verbandSlug;
+    return d <= MAX_DISTANZ_UNGEFAEHR_KM && g.konfession === 'frei' && vg === vv;
   }
   if (g.konfession === 'frei' || g.konfession === 'unbekannt') return d <= MAX_DISTANZ_KM;
   // OSM erfasst Freikirchen oft nur als "protestant" (→ ref)
@@ -166,16 +188,18 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
       if (vergeben.has(i) || g.quelle === 'verzeichnis') return;
       const d = distanzKm(g.lat, g.lon, v.lat, v.lon);
       if (!passt(g, v, d)) return;
-      const wert = d + (erkannterVerband(g) === v.verbandSlug ? 0 : 10);
+      const wert = d + (familie(erkannterVerband(g)) === familie(v.verbandSlug) ? 0 : 10);
       if (wert < besteWert) { beste = i; besteWert = wert; }
     });
     if (beste < 0) { ergebnis.push(v); continue; }
     vergeben.add(beste);
     const g = ergebnis[beste];
+    // Steht die Gemeinde nur in einer Sammelliste, bleibt ein am Namen erkannter Verband (z. B. EMK) bestehen.
+    const eigener = SAMMELLISTE.has(v.verbandSlug ?? '') ? vz.verbaende.find((x) => x.slug === erkannterVerband(g)) : undefined;
     g.name = v.name;
     g.konfession = 'frei';
-    g.verband = v.verband;
-    g.verbandSlug = v.verbandSlug;
+    g.verband = eigener?.kurzname ?? v.verband;
+    g.verbandSlug = eigener?.slug ?? v.verbandSlug;
     if (!g.adresse.strasse && v.adresse.strasse) g.adresse = { ...v.adresse };
     // Die Verbandsliste ist bei der Website verlässlicher als OSM (dort oft veraltet oder vertauscht)
     g.kontakt.website = v.kontakt.website ?? g.kontakt.website;
@@ -190,8 +214,15 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
   // Weitere OSM-Punkte desselben Verbands direkt daneben sind dieselbe Gemeinde (z. B. «Kindergarten» FEG Sulgen).
   // Nur OSM: Die Religionslandkarte führt Gemeinden im selben Gebäude bewusst einzeln (z. B. Sprachgruppen).
   const zugeordnet = ergebnis.filter((g) => g.verzeichnisId);
+  // Ist am OSM-Punkt kein Verband erkennbar (z. B. FREE-Gemeinden), gilt ein gemeinsamer Namensteil als Beleg.
+  const gleicheGemeinde = (g: Gemeinde, z: Gemeinde) => {
+    const vg = familie(erkannterVerband(g));
+    if (vg) return vg === familie(z.verbandSlug);
+    const a = namensteile(g.name, g.adresse.ort ?? z.adresse.ort), b = namensteile(z.name, z.adresse.ort);
+    return [...a].some((w) => b.has(w));
+  };
   const ergebnisOhneDubletten = ergebnis.filter((g) => g.verzeichnisId || g.quelle !== 'openstreetmap' || g.selbstgepflegt || !zugeordnet.some((z) =>
-    erkannterVerband(g) === z.verbandSlug && distanzKm(g.lat, g.lon, z.lat, z.lon) <= OSM_DUBLETTE_KM));
+    distanzKm(g.lat, g.lon, z.lat, z.lon) <= OSM_DUBLETTE_KM && gleicheGemeinde(g, z)));
   ergebnis.length = 0;
   ergebnis.push(...ergebnisOhneDubletten);
   // Gemeinden ohne Verzeichniseintrag: Verband am Namen erkennen, damit Logo und Bezeichnung einheitlich sind.

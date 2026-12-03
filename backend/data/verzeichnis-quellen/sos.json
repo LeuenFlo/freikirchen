@@ -1,0 +1,42 @@
+{
+ "verband": {
+  "slug": "sos",
+  "name": "Églises SOS (SOS Church)",
+  "kurzname": "Églises SOS",
+  "website": "https://www.sosbienne.ch",
+  "logoDatei": "logos/sos.svg",
+  "logoQuelle": "https://cdn.prod.website-files.com/63ef4930add38b77e1a0adbd/6475ddb39540aa29c70eb352_Logo_SOS_icon-White.svg",
+  "farbe": "#35302E",
+  "standortListeUrl": "https://www.sosbienne.ch/",
+  "bemerkung": "Kein Verbandsportal; die Fusszeile von sosbienne.ch ('Autres églises SOS') und sosfribourg.ch nennen die Schwestergemeinden. In der Schweiz: Bienne und Fribourg. Lyon, Strasbourg (F), Stockholm, Malmö (S) sowie Bibelschulen und SOS Adventure weggelassen. Fribourg: Koordinaten aus den eingebetteten Kartendaten der Seite 'Venir à l'église'; Gottesdienst am 2., 3. und 4. Sonntag 15 Uhr (5. Sonntag Sonderanlässe), Ort ist die Salle polyvalente Sainte-Agnès (keine Postadresse). Logo ist die weisse Variante (für dunklen Hintergrund); Farbe #35302E vom dunklen SOS-Symbol der Website.",
+  "logoHell": true
+ },
+ "gemeinden": [
+  {
+   "name": "Église SOS Bienne",
+   "strasse": "Faubourg du Jura 44",
+   "plz": "2502",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "website": "https://www.sosbienne.ch",
+   "email": "info@sosbienne.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.sosbienne.ch/"
+  },
+  {
+   "name": "Eglise SOS Fribourg",
+   "strasse": "Route des Bonnesfontaines 11",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "lat": 46.8122687,
+   "lon": 7.1459676,
+   "website": "https://sosfribourg.ch",
+   "email": "info@sosfribourg.ch",
+   "gottesdienste": "So[2,3,4] 15:00",
+   "sprache": "fr",
+   "quelleUrl": "https://sosfribourg.ch/venir"
+  }
+ ]
+}

@@ -50,3 +50,24 @@ test('Romandie: reformierte Kirchen mit denomination=evangelical', () => {
   assert.equal(t('Église évangélique de Villard'), 'frei');
   assert.equal(t('FEG Winterthur'), 'frei');
 });
+
+test('Deutschschweiz: Landeskirchen mit denomination=evangelical sind keine Freikirchen', () => {
+  const t = (name: string, website?: string) => konfessionAusTags({ religion: 'christian', denomination: 'evangelical', name, ...(website ? { website } : {}) });
+  assert.equal(t('Reformierte Kirche'), 'ref');
+  assert.equal(t('Evangelische Kirche Bussnang'), 'ref');
+  assert.equal(t('Evang. Kirche Eichberg'), 'ref');
+  assert.equal(t('Evangelische Kirchgemeinde Davos Platz'), 'ref');
+  assert.equal(t('Baselgia reformada Sagogn'), 'ref');
+  assert.equal(t('Katholische Kirche Sarn'), 'kath');
+  assert.equal(t('Stadtkirche', 'https://stadtkirche.ref-aarau.ch'), 'ref');
+  assert.equal(t('St. Leonhardskirche'), 'unbekannt');
+  assert.equal(t('Kapelle Sonnegg'), 'unbekannt');
+  assert.equal(t('Église de Penthaz'), 'unbekannt');
+  // Freikirchen bleiben Freikirchen – auch mit «Kapelle» oder «Evangelische Gemeinde» im Namen
+  assert.equal(t('FEG Kapelle'), 'frei');
+  assert.equal(t('Evangelische Gemeinde Muri'), 'frei');
+  assert.equal(t('Evangelische Freikirche Action Biblique Bern'), 'frei');
+  assert.equal(t('Christliche Gemeinde Winti Ost'), 'frei');
+  assert.equal(t('Église Évangélique de la Chapelle'), 'frei');
+  assert.equal(konfessionAusTags({ religion: 'christian', denomination: 'pentecostal', name: 'Kapelle' }), 'frei');
+});

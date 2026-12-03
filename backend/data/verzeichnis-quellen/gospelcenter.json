@@ -1,0 +1,58 @@
+{
+ "verband": {
+  "slug": "gospelcenter",
+  "name": "Gospel Center (Bewegung Gospel Wave)",
+  "kurzname": "Gospel Center",
+  "website": "https://gospel-center.org",
+  "farbe": "#E4572E",
+  "standortListeUrl": "https://gospel-center.org/",
+  "bemerkung": "Die Bewegung nennt 10 Schweizer Gemeinden. Sechs davon (Oron, Lausanne, Montreux, La Béroche, La Côte, Fribourg) sind Mitglied der FREE und stehen in free.json; hier nur die übrigen vier (Jura, Yverdon, Bienne, Vallée de Joux). Standorte in Frankreich und Werke (Gospel Farm, Gospel Center TV usw.) weggelassen. Angaben von den Websites der Gemeinden. Kein Logo übernommen. Das deutschsprachige «Gospel Center Brugg» gehört nicht zur Bewegung."
+ },
+ "gemeinden": [
+  {
+   "name": "Gospel Center Jura",
+   "strasse": "Rue St-Georges 5",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "website": "https://gc-jura.org/",
+   "email": "info@gc-jura.org",
+   "gottesdienste": "So 18:00",
+   "sprache": "fr",
+   "quelleUrl": "https://gc-jura.org/"
+  },
+  {
+   "name": "Gospel Center Yverdon",
+   "strasse": "Avenue des Découvertes 1",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "https://gc-yverdon.org/",
+   "email": "info@gc-yverdon.org",
+   "gottesdienste": "So 17:30",
+   "sprache": "fr",
+   "quelleUrl": "https://gc-yverdon.org/contact/"
+  },
+  {
+   "name": "Gospel Center Bienne",
+   "strasse": "Solothurnstrasse 1",
+   "plz": "2504",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "website": "https://gc-bienne.org/",
+   "gottesdienste": "So 16:30",
+   "sprache": "fr",
+   "quelleUrl": "https://gc-bienne.org/"
+  },
+  {
+   "name": "Gospel Center Vallée de Joux",
+   "strasse": "Route Neuve 3",
+   "plz": "1347",
+   "ort": "Le Sentier",
+   "kanton": "VD",
+   "website": "https://gc-valleedejoux.org/",
+   "sprache": "fr",
+   "quelleUrl": "https://gc-valleedejoux.org/"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "verband": {
+  "slug": "fecpe",
+  "name": "FECPE – Fédération d'Églises et Communautés du Plein Évangile",
+  "kurzname": "FECPE",
+  "website": "https://www.fecpe.ch",
+  "logoDatei": "logos/fecpe.png",
+  "logoQuelle": "https://static.wixstatic.com/media/124797_13ee3282891a4337b9baff84a448f527~mv2.png",
+  "farbe": "#000000",
+  "standortListeUrl": "https://www.fecpe.ch/eglises",
+  "bemerkung": "Seite «Les églises» nennt 6 Kirchen (alle Berner Jura/Neuenburg/Jura), alle übernommen; weggelassen: Œuvre missionnaire Bethel (Werk) und 4 Einzelpersonen («Autres ministères»), sowie alle Namen/E-Mails der Verantwortlichen. Website, Gottesdienstzeit und Kontakt von den Gemeindeseiten ergänzt, wo vorhanden. Le Phare: Verband nennt «Avenue Daniel-Jean Richard 2b», die eigene Kontaktseite (geändert 17.09.2026) «Rue du Pasquier 9» – letztere übernommen. Nouvelle Saison: Verband nennt «route du Crêt 8, 2000 Neuchâtel»; diese Strasse kennt geo.admin.ch in Neuchâtel nicht (nur Crêt-Taconnet / Crêt-du-Chêne), keine eigene Website gefunden – daher nur PLZ/Ort, damit kein falscher Punkt entsteht. La Torrée: verlinkte Domain latorree.ch existiert nicht mehr, regelmässiger Gottesdienst nicht überprüfbar. Malleray: Verband schreibt «Rue Gourbache 12, 2735 Valbirse» (amtlich La Gourbache 12, 2735 Malleray). Die Überschriften «Les lundis 16h30» usw. auf der Verbandsseite sind Vorlagenreste, keine Gottesdienstzeiten. Logo ist schwarz."
+ },
+ "gemeinden": [
+  {
+   "name": "Église le Roc",
+   "strasse": "Rue Jacques-David 12",
+   "plz": "2610",
+   "ort": "St-Imier",
+   "kanton": "BE",
+   "website": "https://egliseroc.wordpress.com/",
+   "sprache": "fr",
+   "quelleUrl": "https://egliseroc.wordpress.com/about/"
+  },
+  {
+   "name": "Église Nouvelle Saison",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "sprache": "fr",
+   "quelleUrl": "https://www.fecpe.ch/eglises"
+  },
+  {
+   "name": "Église mouvement",
+   "strasse": "Le Crêt 2",
+   "plz": "2534",
+   "ort": "Orvin",
+   "kanton": "BE",
+   "website": "https://www.eglisemvmnt.ch/",
+   "email": "contact@eglisemvmnt.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.eglisemvmnt.ch/contact"
+  },
+  {
+   "name": "Église du plein évangile Malleray-Bévilard",
+   "strasse": "Rue Gourbache 12",
+   "plz": "2735",
+   "ort": "Valbirse",
+   "kanton": "BE",
+   "website": "https://egliseduplein-evangile.weebly.com/",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://egliseduplein-evangile.weebly.com/programme.html"
+  },
+  {
+   "name": "Église le Phare",
+   "strasse": "Rue du Pasquier 9",
+   "plz": "2114",
+   "ort": "Fleurier",
+   "kanton": "NE",
+   "website": "https://lephare.ch/",
+   "email": "info@lephare.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://lephare.ch/contact/"
+  },
+  {
+   "name": "Église la Torrée",
+   "strasse": "Au Jourez 11",
+   "plz": "2336",
+   "ort": "Les Bois",
+   "kanton": "JU",
+   "sprache": "fr",
+   "quelleUrl": "https://www.fecpe.ch/eglises"
+  }
+ ]
+}

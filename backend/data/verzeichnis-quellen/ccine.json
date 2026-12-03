@@ -1,0 +1,120 @@
+{
+ "verband": {
+  "slug": "ccine",
+  "name": "CCINE – Chiese Cristiane Italiane nel Nord Europa",
+  "kurzname": "CCINE",
+  "website": "https://ccine.org",
+  "logoDatei": "logos/ccine.png",
+  "logoQuelle": "https://ccine.org/_img/logo-color-384.webp",
+  "farbe": "#1F4E8C",
+  "standortListeUrl": "https://ccine.org/it/chiese/",
+  "bemerkung": "Italienischsprachige Pfingstgemeinden. Die Verbandsliste nennt 12 Gemeinden in der Schweiz mit Adresse und Wochenprogramm, aber ohne Gemeindenamen und ohne PLZ. Vier haben eine eigene Website bzw. einen Eintrag bei der Evangelischen Allianz (Basel, Biel, Winterthur, Gisikon) – dort Name, PLZ und Website von dort; die übrigen heissen hier «Chiesa Cristiana Italiana – <Ort>». Gottesdienstzeit = «Culto» der Verbandsliste. Schaffhausen weggelassen («Stazione di Evangelizzazione», Treffen in Häusern). Basel ohne Zeit (Liste nennt nur Bibelstudium und Sonntagsschule). Koordinaten der Liste sind Google-Maps-Links und wurden nicht übernommen. Namen der Pastoren weggelassen."
+ },
+ "gemeinden": [
+  {
+   "name": "Chiesa Cristiana Italiana – Aarau",
+   "strasse": "Weihermattstrasse 86",
+   "ort": "Aarau",
+   "gottesdienste": "So 10:30",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "AG"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – Arbedo",
+   "strasse": "Via del Carmagnola 28",
+   "ort": "Arbedo",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "TI"
+  },
+  {
+   "name": "Chiesa Evangelica Pentecostale Italiana (CEPI)",
+   "strasse": "Socinstrasse 13",
+   "plz": "4051",
+   "ort": "Basel",
+   "kanton": "BS",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/"
+  },
+  {
+   "name": "Chiesa Cristiana Evangelica Biel/Bienne",
+   "strasse": "Jakob-Stämpfli-Strasse 6",
+   "plz": "2502",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "website": "https://cce-bienne.ch/",
+   "gottesdienste": "So[1,2] 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://cce-bienne.ch/kontakt/wo-wir-sind"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – Caslano",
+   "strasse": "Via Rompada 40",
+   "ort": "Caslano",
+   "gottesdienste": "Sa 18:30",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "TI"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – Genève (Châtelaine)",
+   "strasse": "Avenue de Châtelaine 86",
+   "ort": "Châtelaine",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "GE"
+  },
+  {
+   "name": "Chiesa evangelica MEI Zugo Lucerna",
+   "strasse": "Reussstrasse 2",
+   "plz": "6038",
+   "ort": "Gisikon",
+   "kanton": "LU",
+   "website": "https://mei-zugolucerna.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://mei-zugolucerna.ch/"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – Mendrisio",
+   "strasse": "Via Praella 11",
+   "ort": "Mendrisio",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "TI"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – St. Gallen",
+   "strasse": "Schoretshuebstrasse 21",
+   "ort": "St. Gallen",
+   "gottesdienste": "So 18:00",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "SG"
+  },
+  {
+   "name": "Chiesa Evangelica Pentecostale Italiana Winterthur",
+   "strasse": "Hinterdorfstrasse 58",
+   "plz": "8405",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "website": "https://www.cepi-winterthur.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://www.cepi-winterthur.ch/"
+  },
+  {
+   "name": "Chiesa Cristiana Italiana – Zürich",
+   "strasse": "Hirzenbachstrasse 102",
+   "ort": "Zürich",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "quelleUrl": "https://ccine.org/it/chiese/",
+   "kanton": "ZH"
+  }
+ ]
+}

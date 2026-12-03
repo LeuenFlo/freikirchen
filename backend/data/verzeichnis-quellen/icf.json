@@ -8,18 +8,18 @@
   "logoQuelle": "https://icf.church/wp-content/themes/icf/assets/logo.svg",
   "farbe": "#111111",
   "standortListeUrl": "https://icf.church/en/locations/",
-  "bemerkung": "Standortliste der Verbandsseite (icf.church/en/locations) wird per JavaScript/Suchdienst geladen; deren Backend-API wurde bewusst nicht direkt abgefragt. Liste daher aus ICF-Regionalseiten (icf.church/<ort>/de/) und relinfo.ch/Websuche zusammengestellt, vermutlich nahezu, aber nicht garantiert vollständig (z. B. Micro Churches, Startups, ICF Zürcher Oberland, Neuenburg/Freiburg-Murten evtl. fehlend). Adressen nur wo auf Standortseite gefunden; ICF Mittelland (Oftringen), Oberwallis (Brig), Ticino (Pazzallo) nur Ort laut relinfo.ch. Zürich: Besucheradresse Dübendorf (Büro/Movement: Zürichstrasse 131). Standort Freiburg i.Br. (DE) ausgelassen. Logo einfarbig (currentColor), Farbe schwarz/dunkel."
+  "bemerkung": "Stand 2026-12-03, 26 Standorte (24 ICF-Kirchen, 2 Startups: Fribourg, Oberwallis). Die Standortsuche auf icf.church/en/locations lädt ihre Daten per JavaScript aus einem Suchdienst (Algolia); dieser wurde nicht direkt abgefragt. Erfasst über normale Seitenabrufe der Standort-Unterseiten icf.church/<ort>/ (Startseite, «Besuchen», «Kontakt», «Impressum», eingebettete schema.org-Adresse). Vollständigkeit: alle 25 bisherigen Standorte bestätigt, neu ICF Zürcher Oberland (Wetzikon); rund 60 weitere naheliegende Unterseiten (neuchatel, murten, emmental, solothurn, aarau, thurgau …) existieren nicht (404). Nicht gegen die Gesamtliste des Suchdiensts geprüft, daher nicht garantiert vollständig. Adresse = Celebration-Ort gemäss Standortseite; Ausnahmen/Zweifel: Thun (Burgsaal, Burgstrasse 8) sowie die Koordinaten von Thun, Bern, Interlaken und Bulle stammen aus der Standort-Navigation «Standorte in deiner Nähe» von icf.church (einmal abgerufen; Büro Thun: Moosweg 10, Gwatt); Biel = Postadresse (Celebration im selben Gebäude); Oberwallis = Adresse aus den eingebetteten Organisationsdaten (Celebration am 1. und 3. Sonntag); Genève = auf der Startseite für die Celebration genannte Adresse (Uptown Geneva, Salle Concorde); Fribourg nur Ort (Celebration am 1. und 3. Sonntag, Ort wird nur dynamisch angezeigt); Lausanne: Quelle schreibt «1020 Lausanne» (PLZ 1020 = Renens). Zürich: Celebration in THE HALL, Dübendorf (Büro: Zürichstrasse 131). Gottesdienstzeiten nur, wo sie als fester Text auf der Seite stehen (14 von 26); die übrigen zeigt ICF nur dynamisch («Kommende Celebrations»). Bern: nur Sunday Night 18:00 als Text, Morgenzeit fehlt – weggelassen. Thun: jeden Sonntag ausser dem ersten im Monat. Nicht erfasst: ICF Micro Churches (Hausgruppen mit Stream, z. B. Ilanz, Beinwil am See), Standorte in Deutschland (Freiburg i. Br., Lörrach). Logo einfarbig (currentColor), Farbe schwarz/dunkel."
  },
  "gemeinden": [
   {
    "name": "ICF Altdorf",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Giessenstrasse 46",
+   "plz": "6460",
    "ort": "Altdorf",
    "kanton": "UR",
    "website": "https://icf.church/altdorf/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/altdorf/de/impressum/"
   },
   {
    "name": "ICF Basel",
@@ -28,8 +28,9 @@
    "ort": "Basel",
    "kanton": "BS",
    "website": "https://icf.church/basel/de/",
+   "gottesdienste": "So 10:30; So 18:00",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/basel/de/sunday-morning/"
   },
   {
    "name": "ICF Baselland",
@@ -38,18 +39,19 @@
    "ort": "Sissach",
    "kanton": "BL",
    "website": "https://icf.church/baselland/de/",
+   "gottesdienste": "So 10:10",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/baselland/de/besuchen/"
   },
   {
    "name": "ICF Bern",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Fabrikstrasse 12",
+   "plz": "3012",
    "ort": "Bern",
    "kanton": "BE",
    "website": "https://icf.church/bern/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/bern/de/about/"
   },
   {
    "name": "ICF Biel",
@@ -59,7 +61,7 @@
    "kanton": "BE",
    "website": "https://icf.church/biel/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/biel/de/kontakt/"
   },
   {
    "name": "ICF Brugg",
@@ -68,8 +70,9 @@
    "ort": "Brugg",
    "kanton": "AG",
    "website": "https://icf.church/brugg/de/",
+   "gottesdienste": "So 10:30; So 19:00",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/brugg/de/besuchen/"
   },
   {
    "name": "ICF Buchs",
@@ -78,18 +81,20 @@
    "ort": "Buchs",
    "kanton": "SG",
    "website": "https://icf.church/buchs/de/",
+   "gottesdienste": "So 10:00",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/buchs/de/besuchen/"
   },
   {
    "name": "ICF Bulle",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Rue de Gruyères 70",
+   "plz": "1630",
    "ort": "Bulle",
    "kanton": "FR",
-   "website": "https://icf.church/bulle/",
+   "website": "https://icf.church/bulle/fr/",
+   "gottesdienste": "So 17:00",
    "sprache": "fr",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/bulle/fr/visiter/"
   },
   {
    "name": "ICF Chur",
@@ -99,37 +104,35 @@
    "kanton": "GR",
    "website": "https://icf.church/chur/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/chur/de/besuchen/"
   },
   {
    "name": "ICF Startup Fribourg",
-   "strasse": "",
-   "plz": "",
    "ort": "Fribourg",
    "kanton": "FR",
    "website": "https://icf.church/fribourg/de/",
-   "sprache": "fr,de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "sprache": "de,fr",
+   "quelleUrl": "https://icf.church/fribourg/de/besuchen/"
   },
   {
    "name": "ICF Genève",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Rue de la Servette 2",
+   "plz": "1202",
    "ort": "Genève",
    "kanton": "GE",
-   "website": "https://icf.church/geneve/",
+   "website": "https://icf.church/geneve/fr/",
    "sprache": "fr",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/geneve/fr/"
   },
   {
    "name": "ICF Interlaken",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Kammistrasse 11",
+   "plz": "3800",
    "ort": "Interlaken",
    "kanton": "BE",
    "website": "https://icf.church/interlaken/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/interlaken/de/impressum/"
   },
   {
    "name": "ICF Langenthal",
@@ -139,17 +142,18 @@
    "kanton": "BE",
    "website": "https://icf.church/langenthal/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/langenthal/de/kontakt/"
   },
   {
    "name": "ICF Lausanne",
-   "strasse": "",
-   "plz": "",
-   "ort": "Lausanne",
+   "strasse": "Rue de Lausanne 60",
+   "plz": "1020",
+   "ort": "Renens",
    "kanton": "VD",
-   "website": "https://icf.church/lausanne/",
+   "website": "https://icf.church/lausanne/fr/",
+   "gottesdienste": "So 10:30",
    "sprache": "fr",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/lausanne/fr/visiter/"
   },
   {
    "name": "ICF Luzern",
@@ -158,28 +162,31 @@
    "ort": "Kriens",
    "kanton": "LU",
    "website": "https://icf.church/luzern/de/",
+   "gottesdienste": "So 10:30; So 19:00",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/luzern/de/besuchen/"
   },
   {
    "name": "ICF Mittelland",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Zürichstrasse 52",
+   "plz": "4665",
    "ort": "Oftringen",
    "kanton": "AG",
    "website": "https://icf.church/mittelland/de/",
+   "telefon": "+41 62 752 48 50",
+   "gottesdienste": "So 10:30",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/mittelland/de/besuchen/"
   },
   {
    "name": "ICF Startup Oberwallis",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Saflistrasse 6",
+   "plz": "3900",
    "ort": "Brig",
    "kanton": "VS",
    "website": "https://icf.church/oberwallis/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/oberwallis/de/"
   },
   {
    "name": "ICF Rapperswil",
@@ -188,18 +195,20 @@
    "ort": "Rapperswil",
    "kanton": "SG",
    "website": "https://icf.church/rapperswil/de/",
+   "gottesdienste": "So 10:00",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/rapperswil/de/besuchen/"
   },
   {
    "name": "ICF Schaffhausen",
-   "strasse": "Bruns-Strasse 20",
+   "strasse": "Victor von Bruns-Strasse 20",
    "plz": "8212",
    "ort": "Neuhausen am Rheinfall",
    "kanton": "SH",
    "website": "https://icf.church/schaffhausen/de/",
+   "gottesdienste": "So 10:30",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/schaffhausen/de/besuchen/"
   },
   {
    "name": "ICF St. Gallen",
@@ -209,27 +218,30 @@
    "kanton": "SG",
    "website": "https://icf.church/stgallen/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/stgallen/de/besuchen/"
   },
   {
    "name": "ICF Thun",
-   "strasse": "Moosweg 10",
-   "plz": "3645",
-   "ort": "Gwatt (Thun)",
+   "strasse": "Burgstrasse 8",
+   "plz": "3600",
+   "ort": "Thun",
    "kanton": "BE",
    "website": "https://icf.church/thun/de/",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/thun/de/besuchen/"
   },
   {
    "name": "ICF Ticino",
-   "strasse": "",
-   "plz": "",
-   "ort": "Pazzallo",
+   "strasse": "Via Grumo 7",
+   "plz": "6929",
+   "ort": "Gravesano",
    "kanton": "TI",
-   "website": "https://icf.church/ticino/",
+   "lat": 46.04339,
+   "lon": 8.92443,
+   "website": "https://icf.church/ticino/it/",
+   "gottesdienste": "So 10:30",
    "sprache": "it",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/ticino/it/visita/"
   },
   {
    "name": "ICF Winterthur",
@@ -238,8 +250,20 @@
    "ort": "Winterthur",
    "kanton": "ZH",
    "website": "https://icf.church/winterthur/de/",
+   "gottesdienste": "So 10:30",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/winterthur/de/besuchen/"
+  },
+  {
+   "name": "ICF Zürcher Oberland",
+   "strasse": "Zürcherstrasse 71",
+   "plz": "8620",
+   "ort": "Wetzikon",
+   "kanton": "ZH",
+   "website": "https://icf.church/zuercheroberland/de/",
+   "gottesdienste": "So 10:15",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/zuercheroberland/de/besuchen/"
   },
   {
    "name": "ICF Zürich",
@@ -248,8 +272,9 @@
    "ort": "Dübendorf",
    "kanton": "ZH",
    "website": "https://icf.church/zuerich/de/",
+   "telefon": "+41 43 366 76 76",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/zuerich/de/besuchen/"
   },
   {
    "name": "ICF Zug",
@@ -258,8 +283,9 @@
    "ort": "Baar",
    "kanton": "ZG",
    "website": "https://icf.church/zug/de/",
+   "gottesdienste": "So 10:30",
    "sprache": "de",
-   "quelleUrl": "https://icf.church/en/locations/"
+   "quelleUrl": "https://icf.church/zug/de/besuchen/"
   }
  ]
 }

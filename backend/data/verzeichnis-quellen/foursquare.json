@@ -1,0 +1,119 @@
+{
+ "verband": {
+  "slug": "foursquare",
+  "name": "Foursquare Suisse",
+  "kurzname": "Foursquare",
+  "website": "https://www.foursquare-suisse.ch/",
+  "logoDatei": "logos/foursquare.png",
+  "logoQuelle": "https://www.foursquare-suisse.ch/wp-content/uploads/FQ-Suisse-Logo.png",
+  "farbe": "#A00000",
+  "standortListeUrl": "https://www.foursquare-suisse.ch/#gemeinden",
+  "bemerkung": "Stand 2026-12-03. Alle 11 Gemeinden der Liste «Gemeinden – Hier findest du uns» auf foursquare-suisse.ch (Schweizer Zweig der International Church of the Foursquare Gospel; Beobachter bei Freikirchen.ch). Adressen wie in der Liste. Bei drei Gemeinden ohne eigene Website (Casa de luz, Tankstelle, Jésus-Christ est la solution) nennt die Liste nur eine private E-Mail-Adresse; dort könnte die Adresse eine Privatadresse sein – deshalb nur PLZ/Ort erfasst (Liste: Dor[f]strasse 12 Reitnau, Wysserain 10g Grossaffoltern, Baselstrasse 95 Münchenstein). Namen der Leiterpaare und private E-Mails weggelassen. Gottesdienstzeiten weggelassen: die Gemeinde-Websites nennen keine einheitliche Wochenzeit (Delta Bern: wechselnd Sa 17:00/So 16:30; EGB Basel: So 10:30 oder Sa 18:00 im Wechsel; Träffpunkt Thun: monatlicher Familiengottesdienst 10:00). Sprache nur, wo die Gemeinde-Website deutsch ist. mosaic-murten-morat.ch war nur im Browser erreichbar (403 für curl). Logo mehrfarbig; Farbe = Rot des Kreuzes."
+ },
+ "gemeinden": [
+  {
+   "name": "Atlas Suhr Valley",
+   "strasse": "Hauptstrasse 5",
+   "plz": "5057",
+   "ort": "Reitnau",
+   "kanton": "AG",
+   "website": "https://www.atlas-suhr-valley.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Delta Bern",
+   "strasse": "Luisenstrasse 45",
+   "plz": "3005",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "https://www.delta-bern.ch/",
+   "email": "info@delta-bern.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Eckstein Birseck",
+   "strasse": "Tramstrasse 58",
+   "plz": "4142",
+   "ort": "Münchenstein",
+   "kanton": "BL",
+   "website": "https://ecksteinbirseck.org/",
+   "email": "eckstein@ecksteinbirseck.org",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Evangelische Gemeinde Basel",
+   "strasse": "Vogesenstrasse 85",
+   "plz": "4056",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://egb-basel.ch/",
+   "email": "info@egb-basel.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Casa de luz",
+   "plz": "5057",
+   "ort": "Reitnau",
+   "kanton": "AG",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Quelle Staffelbach",
+   "strasse": "Mühleweg 19",
+   "plz": "5053",
+   "ort": "Staffelbach",
+   "kanton": "AG",
+   "website": "https://www.quelle-staffelbach.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Mosaic Murten/Morat",
+   "strasse": "Ryf 66",
+   "plz": "3280",
+   "ort": "Murten",
+   "kanton": "FR",
+   "website": "https://www.mosaic-murten-morat.ch/",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Xlighthouse",
+   "strasse": "Weidweg 1a",
+   "plz": "5018",
+   "ort": "Erlinsbach",
+   "kanton": "AG",
+   "website": "http://xlighthouse.org/wp/",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Tankstelle",
+   "plz": "3257",
+   "ort": "Grossaffoltern",
+   "kanton": "BE",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Träffpunkt Thun",
+   "strasse": "Schoren 2",
+   "plz": "3645",
+   "ort": "Gwatt",
+   "kanton": "BE",
+   "website": "https://traeffpunkt.ch/",
+   "email": "mail@traeffpunkt.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  },
+  {
+   "name": "Jésus-Christ est la solution",
+   "plz": "4142",
+   "ort": "Münchenstein",
+   "kanton": "BL",
+   "quelleUrl": "https://www.foursquare-suisse.ch/"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "verband": {
+  "slug": "aeeblf",
+  "name": "Association évangélique d’Églises baptistes de langue française (AEEBLF)",
+  "kurzname": "Baptistes romands",
+  "website": "https://associationbaptiste.org",
+  "logoDatei": "logos/aeeblf.png",
+  "logoQuelle": "https://associationbaptiste.org/images/logo.png",
+  "farbe": "#3AABDA",
+  "standortListeUrl": "https://associationbaptiste.org/eglises",
+  "bemerkung": "Annuaire der AEEBLF (eingebettete Daten /app/ajax/eglises.json.php): 78 Einträge in Frankreich, Belgien und der Schweiz, davon 5 mit pays «suisse» – nur diese übernommen. Koordinaten, Adresse und Gottesdienstzeit aus dem Annuaire, ergänzt/abgeglichen mit den Gemeinde-Websites (Bienne: Strassenname «Rue Général-Dufour» und Telefon; Moutier, Tramelan: E-Mail). Tramelan: Annuaire nennt So 10 h, Gemeinde-Website 9h30 → Gottesdienstzeit weggelassen. Pastoren-Namen, -Mobilnummern und -E-Mails weggelassen. Keine Überschneidung mit baptisten.json (Bund Schweizer Baptistengemeinden)."
+ },
+ "gemeinden": [
+  {
+   "name": "Église évangélique baptiste de Bienne",
+   "strasse": "Rue Général-Dufour 34",
+   "plz": "2502",
+   "ort": "Bienne",
+   "kanton": "BE",
+   "lat": 47.1408,
+   "lon": 7.24995,
+   "website": "https://eebb.ch",
+   "telefon": "+41 32 341 20 70",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://associationbaptiste.org/eglises"
+  },
+  {
+   "name": "Église évangélique baptiste de Court – La Chapelle",
+   "strasse": "Rue du Temple 13",
+   "plz": "2738",
+   "ort": "Court",
+   "kanton": "BE",
+   "lat": 47.2394,
+   "lon": 7.33563,
+   "website": "https://eebc.ch",
+   "email": "info@eebc.ch",
+   "telefon": "+41 32 497 90 76",
+   "gottesdienste": "So 09:30",
+   "sprache": "fr",
+   "quelleUrl": "https://associationbaptiste.org/eglises"
+  },
+  {
+   "name": "Église évangélique baptiste de Genève",
+   "strasse": "Rue Cherbuliez 7",
+   "plz": "1207",
+   "ort": "Genève",
+   "kanton": "GE",
+   "lat": 46.2036,
+   "lon": 6.1589,
+   "website": "https://www.eebg.ch",
+   "email": "eeb-ge@bluewin.ch",
+   "telefon": "+41 22 786 82 11",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://associationbaptiste.org/eglises"
+  },
+  {
+   "name": "Église évangélique baptiste de Moutier",
+   "strasse": "Rue Centrale 60",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "JU",
+   "lat": 47.2797,
+   "lon": 7.37281,
+   "website": "https://eebm.ch",
+   "email": "eebm@bluewin.ch",
+   "telefon": "+41 32 493 59 40",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://associationbaptiste.org/eglises"
+  },
+  {
+   "name": "Église évangélique baptiste de Tramelan (EEBT)",
+   "strasse": "Rue Albert-Gobat 9",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "kanton": "BE",
+   "lat": 47.2237,
+   "lon": 7.10059,
+   "website": "https://oratoiretramelan.ch",
+   "email": "info@oratoiretramelan.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://associationbaptiste.org/eglises"
+  }
+ ]
+}

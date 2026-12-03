@@ -121,18 +121,50 @@ async function main() {
     });
   }
 
-  // Dubletten über Verbände hinweg: Kantonale Dachverbände (FCELT) führen Gemeinden, die auch bei ihrem
-  // Bundesverband stehen. Dann gilt der Bundesverband. Gleiche ID (doppelt erfasst) wird ebenfalls entfernt.
-  const KANTONAL = new Set(['fcelt']);
+  // Dubletten über Verbände hinweg. Rang 0 = Verband/Bewegung, Rang 1 = kantonaler Dachverband (FCELT, AVEE: führt
+  // Gemeinden, die auch bei ihrem Bundesverband stehen), Rang 2 = Dachverband mit Einzelmitgliedern (RES, SEA).
+  // Steht dieselbe Gemeinde in zwei Listen, gilt der Eintrag mit dem tieferen Rang. Gleiche ID (doppelt erfasst)
+  // wird ebenfalls entfernt. Bei gleichem Rang wird nichts entfernt, nur gemeldet.
+  const RANG: Record<string, number> = { fcelt: 1, avee: 1, res: 2, sea: 3 };
+  const rang = (slug: string) => RANG[slug] ?? 0;
+  const host = (u?: string) => { try { return new URL(u!).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; } };
+  // Hosts, die viele Gemeinden teilen (soziale Medien, Baukästen, Verbandsseiten), sagen nichts über Gleichheit.
+  const SAMMELHOST = /(^|\.)(facebook|instagram|youtube|linktr|google|churchcenter|wixsite|webself|wordpress|jimdofree|jimdosite|weebly|site123)\./;
+  const verbandsHosts = new Set(verbaende.map((v) => host(v.website)).filter(Boolean));
+  const eigenerHost = (g: VerzeichnisEintrag) => { const h = host(g.website); return h && !SAMMELHOST.test(h + '.') && !verbandsHosts.has(h) ? h : ''; };
+  const ALLGEMEIN = new Set(['kirche', 'freikirche', 'gemeinde', 'evangelische', 'evangelisch', 'christliche', 'church', 'eglise', 'chiesa', 'evangelica',
+    'evangelique', 'cristiana', 'chretienne', 'zentrum', 'centre', 'centro', 'gemeinschaft', 'communaute', 'paroisse', 'poste', 'libre', 'reveil']);
+  const teile = (g: VerzeichnisEintrag) => { const o = new Set(normName(g.ort ?? '').split(' ')); return normName(g.name).split(' ').filter((w) => w.length >= 4 && !ALLGEMEIN.has(w) && !o.has(w)); };
+  // Kürzel wie «CEP» stehen für die Anfangsbuchstaben eines ausgeschriebenen Namens («Comunità Evangelica Pentecostale»).
+  const kuerzelPasst = (a: VerzeichnisEintrag, b: VerzeichnisEintrag) => {
+    const initialen = normName(b.name).split(' ').map((w) => w[0]).join('');
+    return normName(a.name).split(' ').some((w) => w.length >= 2 && w.length <= 5 && initialen.includes(w));
+  };
+  // Dieselbe Gemeinde: gleicher Name, gleiche eigene Website oder gleiches Gebäude mit gemeinsamem Namensteil.
+  // Die Lage allein genügt nie – im selben Gebäude sind oft zwei Gemeinden zu Gast.
+  const gleicheGemeinde = (a: VerzeichnisEintrag, b: VerzeichnisEintrag): boolean => {
+    const d = distanzKm(a.lat, a.lon, b.lat, b.lon);
+    if (d > 20) return false;
+    if (normName(a.name) === normName(b.name)) return true;
+    const ha = eigenerHost(a);
+    if (ha && ha === eigenerHost(b)) return true;
+    if (!(a.lageGenau && b.lageGenau && d < 0.1)) return false;
+    return teile(a).some((w) => teile(b).includes(w)) || kuerzelPasst(a, b) || kuerzelPasst(b, a);
+  };
   const weg = new Set<number>();
   const ids = new Set<string>();
   gemeinden.forEach((a, i) => {
     if (ids.has(a.id)) { weg.add(i); return; }
     ids.add(a.id);
-    if (!KANTONAL.has(a.verband)) return;
-    const andere = gemeinden.find((b) => !KANTONAL.has(b.verband) &&
-      (normName(b.name) === normName(a.name) || (a.lageGenau && b.lageGenau && distanzKm(a.lat, a.lon, b.lat, b.lon) < 0.1)));
-    if (andere) { weg.add(i); probleme.push(`fcelt: ${a.name} = ${andere.name} (${andere.verband}) – beim Bundesverband geführt`); }
+    const ra = rang(a.verband);
+    if (!ra) return;
+    const andere = gemeinden.find((b) => rang(b.verband) < ra && gleicheGemeinde(a, b));
+    if (andere) { weg.add(i); probleme.push(`${a.verband}: ${a.name} = ${andere.name} (${andere.verband}) – dort geführt`); }
+  });
+  gemeinden.forEach((a, i) => {
+    if (weg.has(i)) return;
+    const b = gemeinden.find((x, j) => j > i && !weg.has(j) && x.verband !== a.verband && rang(x.verband) === rang(a.verband) && gleicheGemeinde(a, x));
+    if (b) probleme.push(`evtl. doppelt: ${a.name} (${a.verband}) / ${b.name} (${b.verband})`);
   });
   const final = gemeinden.filter((_, i) => !weg.has(i));
   for (const v of verbaende) v.anzahl = final.filter((g) => g.verband === v.slug).length;

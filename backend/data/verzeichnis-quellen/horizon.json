@@ -1,0 +1,38 @@
+{
+ "verband": {
+  "slug": "horizon",
+  "name": "Églises Horizon",
+  "kurzname": "Églises Horizon",
+  "website": "https://www.eglisehorizon.ch",
+  "logoDatei": "logos/horizon.png",
+  "logoQuelle": "https://static.wixstatic.com/media/8327b3_a657a08464fe484b91f593a6aad18b93~mv2.png",
+  "farbe": "#0B2A4A",
+  "standortListeUrl": "https://www.eglisehorizon.ch/venir-nous-visiter",
+  "bemerkung": "Eine Gemeinde mit zwei Standorten ('Une église, deux lieux'): Bienne und Yverdon-les-Bains. Gottesdienst nur jedes zweite Wochenende ('Culte 1x sur deux', 'selon le calendrier': Bienne Samstag 16 Uhr, Yverdon Sonntag 10 Uhr) – im Format nicht eindeutig darstellbar, darum kein Feld gottesdienste; Daten stehen in der Agenda der Website. Logo ist die weisse Variante (für dunklen Hintergrund), auf 320 px verkleinert und Rand beschnitten; Farbe #0B2A4A aus dem Farbschema der Website. E-Mail ist die Gemeindeadresse; Mobilnummer weggelassen. Bienne: gleiche Adresse wie die Evangelische Mission Biel (SPM) – andere Gemeinde im selben Gebäude.",
+  "logoHell": true
+ },
+ "gemeinden": [
+  {
+   "name": "Église Horizon Bienne",
+   "strasse": "Rue Alexander-Schöni 28",
+   "plz": "2503",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "website": "https://www.eglisehorizon.ch",
+   "email": "horizonfedame@gmail.com",
+   "sprache": "fr",
+   "quelleUrl": "https://www.eglisehorizon.ch/venir-nous-visiter"
+  },
+  {
+   "name": "Église Horizon Yverdon",
+   "strasse": "Avenue Haldimand 87C",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "https://www.eglisehorizon.ch",
+   "email": "horizonfedame@gmail.com",
+   "sprache": "fr",
+   "quelleUrl": "https://www.eglisehorizon.ch/venir-nous-visiter"
+  }
+ ]
+}

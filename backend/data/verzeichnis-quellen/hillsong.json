@@ -1,0 +1,46 @@
+{
+ "verband": {
+  "slug": "hillsong",
+  "name": "Hillsong Church Switzerland",
+  "kurzname": "Hillsong",
+  "website": "https://hillsong.com/switzerland/",
+  "logoDatei": "logos/hillsong.png",
+  "logoQuelle": "https://cdn.hillsong.com/wp-content/themes/hillsong/images/logo-outline-small.png",
+  "farbe": "#111111",
+  "standortListeUrl": "https://hillsong.com/switzerland/",
+  "bemerkung": "Stand 2026-12-03. Die Seite hillsong.com/switzerland nennt unter «Locations» drei Standorte: Zurich, Genève und Lausanne Connect (Lausanne wird über Hillsong France geführt). Adressen und Zeiten von den Campus-Seiten. Genève: Die Campus-Seite nennt «tous les dimanches au Geneva Marriott Hotel, Chemin du Ruisseau 1, 1216 Cointrin»; das Réseau évangélique de Genève führt Hillsong Genève dagegen an der Rue de la Madeleine 10 (Théâtre de la Madeleine) – Ort wechselt offenbar, vor Übernahme prüfen. Lausanne Connect: Gottesdienst nur jeden zweiten Sonntag um 10:30 (deshalb ohne Gottesdienstzeit), die Quelle nennt keine PLZ. Logo schwarz auf transparent."
+ },
+ "gemeinden": [
+  {
+   "name": "Hillsong Zürich",
+   "strasse": "Hohlstrasse 535",
+   "plz": "8048",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://hillsong.com/switzerland/zurich/",
+   "gottesdienste": "So 10:30",
+   "sprache": "de,en",
+   "quelleUrl": "https://hillsong.com/switzerland/zurich/"
+  },
+  {
+   "name": "Hillsong Genève",
+   "strasse": "Chemin du Ruisseau 1",
+   "plz": "1216",
+   "ort": "Cointrin",
+   "kanton": "GE",
+   "website": "https://hillsong.com/switzerland/geneve/",
+   "gottesdienste": "So 10:30",
+   "sprache": "fr",
+   "quelleUrl": "https://hillsong.com/switzerland/geneve/"
+  },
+  {
+   "name": "Hillsong Lausanne Connect",
+   "strasse": "Rue Pré-du-Marché 15",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://hillsong.com/france/fr/lausanne-connect/",
+   "sprache": "fr",
+   "quelleUrl": "https://hillsong.com/france/fr/lausanne-connect/"
+  }
+ ]
+}

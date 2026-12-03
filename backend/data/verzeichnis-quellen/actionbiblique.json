@@ -1,0 +1,201 @@
+{
+ "verband": {
+  "slug": "actionbiblique",
+  "name": "Action Biblique Suisse",
+  "kurzname": "Action Biblique",
+  "website": "https://actionbiblique.ch",
+  "logoDatei": "logos/actionbiblique.png",
+  "logoQuelle": "https://actionbiblique.ch/wp-content/uploads/2024/03/ABSuisse-logo.png",
+  "farbe": "#E72F2A",
+  "standortListeUrl": "https://actionbiblique.ch/fr/nos-eglises/",
+  "bemerkung": "Seite «Nos Églises en Suisse» (fr/de identisch): 16 Gemeinden mit Adresse (3 Deutschschweizer Gemeinden, davon AB Bern mit 3 Standorten, und 11 in der Romandie; keine im Tessin). Die Karte nennt zusätzlich Lager-/Ferienorte (Pradella, Isenfluh, Arzier) – keine Gemeinden, weggelassen. Namen, Gottesdienstzeiten und Gemeinde-Kontakte von den Gemeinde-Websites; persönliche E-Mails/Mobilnummern der Verantwortlichen weggelassen. Ohne Gottesdienstzeit: Basel und St-Imier (nichts auf der Website), Bern (So 10 Uhr, aber «nicht immer an allen Standorten»). Renens/Lancy: Schreibweise der Adresse gemäss Gemeinde-Website (Rue du Lac 33B; Route du Grand-Lancy 92). Keine Koordinaten in der Quelle (Karte ist eine Grafik)."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch Freikirchliche Gemeinde Action Biblique Basel",
+   "strasse": "Leimenstrasse 8a",
+   "plz": "4051",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.ab-basel.ch",
+   "email": "efg-ab.basel@mail.ch",
+   "sprache": "de",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique Zürich – Evangelische Gemeinde",
+   "strasse": "Zurlindenstrasse 52",
+   "plz": "8003",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://www.ab-zuerich.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique Gümligen",
+   "strasse": "Worbstrasse 328",
+   "plz": "3073",
+   "ort": "Gümligen",
+   "kanton": "BE",
+   "website": "https://www.ab-bern.ch",
+   "telefon": "+41 31 515 62 64",
+   "sprache": "de",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique Kiesen",
+   "strasse": "Bahnhofstrasse 34",
+   "plz": "3629",
+   "ort": "Kiesen",
+   "kanton": "BE",
+   "website": "https://www.ab-bern.ch",
+   "telefon": "+41 31 515 62 64",
+   "sprache": "de",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique Burgdorf",
+   "strasse": "Kirchbergstrasse 105",
+   "plz": "3400",
+   "ort": "Burgdorf",
+   "kanton": "BE",
+   "website": "https://www.ab-bern.ch",
+   "telefon": "+41 31 515 62 64",
+   "sprache": "de",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "AB Lancy – Église évangélique Action Biblique",
+   "strasse": "Route du Grand-Lancy 92",
+   "plz": "1212",
+   "ort": "Lancy",
+   "kanton": "GE",
+   "website": "https://www.ab-lancy.ch",
+   "email": "contact@ab-lancy.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique des Montagnes neuchâteloises",
+   "strasse": "Rue des Envers 25",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://www.ab-mn.ch",
+   "email": "info@ab-mn.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Église évangélique Action Biblique Moutier",
+   "strasse": "Rue des Oeuches 11a",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "JU",
+   "website": "https://abmoutier.org",
+   "email": "envie2parler@gmail.com",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Église Renens Action Biblique",
+   "strasse": "Rue du Lac 33B",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "website": "https://ab-renens.ch",
+   "email": "contact@ab-renens.ch",
+   "telefon": "+41 21 634 62 15",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "AB Genève – Église évangélique de la Servette",
+   "strasse": "Rue de la Servette 21",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://ab-servette.net",
+   "email": "contact@ab-servette.net",
+   "telefon": "+41 22 734 85 91",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Communauté Évangélique de St-Maurice",
+   "strasse": "Chemin de la Tuilerie 1",
+   "plz": "1890",
+   "ort": "Saint-Maurice",
+   "kanton": "VS",
+   "website": "https://www.coevsm.com",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Église évangélique Action Biblique de Meinier",
+   "strasse": "Route de Bellebouche 45",
+   "plz": "1252",
+   "ort": "Meinier",
+   "kanton": "GE",
+   "website": "http://www.ab-meinier.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Église Évangélique Monthey (Action Biblique)",
+   "strasse": "Route de Collombey 33A",
+   "plz": "1870",
+   "ort": "Monthey",
+   "kanton": "VS",
+   "website": "https://eglise-evangelique-monthey.ch",
+   "email": "info@eglise-evangelique-monthey.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique Neuchâtel",
+   "strasse": "Rue de l'Évole 8a",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://ab-neuchatel.ch",
+   "email": "ab.neuchatel@gmail.com",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Église Évangélique Action Biblique Vevey-Riviera",
+   "strasse": "Route de Fenil 40",
+   "plz": "1806",
+   "ort": "St-Légier-La Chiésaz",
+   "kanton": "VD",
+   "website": "https://vevey-riviera.eglise-ab.ch",
+   "email": "vevey-riviera@eglise-ab.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  },
+  {
+   "name": "Action Biblique St-Imier",
+   "strasse": "Rue Paul-Charmillot 72",
+   "plz": "2610",
+   "ort": "Saint-Imier",
+   "kanton": "BE",
+   "website": "https://www.ab-stimier.ch",
+   "email": "eglise@ab-stimier.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://actionbiblique.ch/fr/nos-eglises/"
+  }
+ ]
+}

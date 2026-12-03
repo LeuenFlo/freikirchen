@@ -36,14 +36,15 @@ export function ladeReligionslandkarte(datei: string | undefined): number {
 /** Kategorie der Religionslandkarte → Konfession. Nicht-trinitarische Gemeinschaften → null (wie bei OSM). */
 export function konfessionAusKategorie(kategorie: string, name: string): Konfession | null {
   const k = kategorie.toLowerCase().trim();
+  const n = name.toLowerCase();
+  // Gilt für jede Kategorie: Der Kanton führt z. B. eine Gemeinde der Kirche Jesu Christi HLT als «freikirchlich».
+  if (/christliche wissenschaft|heiligen der letzten tage|saints des derniers jours|zeugen jehovas|témoins de jéhovah|königreichssaal/.test(n)) return null;
   if (k === 'evangelisch-reformiert') return 'ref';
   if (k === 'römisch-katholisch') return 'kath';
   if (k === 'freikirchlich' || k === 'mennonitisch' || k === 'evangelische migrationskirche') return 'frei';
   if (k.includes('orthodox')) return 'orth';
   if (k === 'christkatholisch' || k === 'lutherisch' || k === 'anglikanisch') return 'weitere';
   // "christlich, weitere": anhand des Namens unterscheiden
-  const n = name.toLowerCase();
-  if (/christliche wissenschaft|heiligen der letzten tage|zeugen jehovas|königreichssaal/.test(n)) return null;
   if (/neuapostol|néo-apostol/.test(n)) return 'weitere';
   if (/advent/.test(n)) return 'frei';
   return konfessionAusName(name) ?? 'weitere';

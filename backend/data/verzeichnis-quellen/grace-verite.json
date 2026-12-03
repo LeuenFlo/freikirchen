@@ -1,0 +1,39 @@
+{
+ "verband": {
+  "slug": "grace-verite",
+  "name": "Alliance des églises de la grâce et vérité (AEGV)",
+  "kurzname": "Grâce et Vérité",
+  "website": "https://www.assemblee-chretienne-lasource.ch",
+  "logoDatei": "logos/grace-verite.png",
+  "logoQuelle": "https://www.assemblee-chretienne-lasource.ch/images/logoASC.png",
+  "farbe": "#008890",
+  "standortListeUrl": "https://www.assemblee-chretienne-lasource.ch/1003-horaires",
+  "bemerkung": "Die Allianz hat keine eigene Website; das Réseau évangélique suisse verlinkt die Assemblée Chrétienne La Source, die sich als Mitglied der AEGV bezeichnet. Belegbar sind nur deren zwei Gottesdienstorte (Conthey, Avenches); weitere Mitgliedgemeinden der Allianz sind nirgends genannt. Logo ist das der Assemblée Chrétienne La Source (kein Allianz-Logo vorhanden). PLZ Conthey: Website schreibt '1954 Conthey', richtig ist 1964 (amtliches Adressverzeichnis geo.admin.ch: Rue du Petit Pont 45, 1964 Conthey) – korrigiert. Avenches: Website schreibt 'Chemin de la Plaine 8'; geo.admin.ch kennt in Avenches nur 'Impasse de la Plaine 8' – Lage prüfen. Die Kontaktseite bettet noch eine Karte von Yverdon ein (veraltet, ignoriert). Telefonnummern sind persönliche Mobilnummern – weggelassen."
+ },
+ "gemeinden": [
+  {
+   "name": "Assemblée Chrétienne La Source – Conthey",
+   "strasse": "Route du Petit Pont 45",
+   "plz": "1964",
+   "ort": "Conthey",
+   "kanton": "VS",
+   "website": "https://www.assemblee-chretienne-lasource.ch",
+   "email": "info@assemblee-chretienne-lasource.ch",
+   "gottesdienste": "So 16:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.assemblee-chretienne-lasource.ch/1003-horaires"
+  },
+  {
+   "name": "Assemblée Chrétienne La Source – Avenches",
+   "strasse": "Chemin de la Plaine 8",
+   "plz": "1580",
+   "ort": "Avenches",
+   "kanton": "VD",
+   "website": "https://www.assemblee-chretienne-lasource.ch",
+   "email": "info@assemblee-chretienne-lasource.ch",
+   "gottesdienste": "So 10:30",
+   "sprache": "fr",
+   "quelleUrl": "https://www.assemblee-chretienne-lasource.ch/1003-horaires"
+  }
+ ]
+}

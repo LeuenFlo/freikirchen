@@ -1,0 +1,60 @@
+{
+ "verband": {
+  "slug": "avee",
+  "name": "Association vaudoise d'Églises évangéliques (AVEE)",
+  "kurzname": "AVEE",
+  "website": "http://www.avee.ch",
+  "logoDatei": "logos/avee.png",
+  "logoQuelle": "http://www.avee.ch/wp/wp-content/uploads/2013/10/Banner011.jpg",
+  "farbe": "#005830",
+  "standortListeUrl": "http://www.avee.ch/wp/?page_id=11",
+  "bemerkung": "Mitgliederseite der AVEE nennt 5 Gemeinden, ist aber alt (Banner von 2013): 'Fraternité Chrétienne Yverdon' heisst seit 2019 'Eglise Evangélique Connexion' und trifft sich in Montagny-près-Yverdon (eigene Website bestätigt Umbenennung und AVEE-Mitgliedschaft; Adresse aus dem Kartenlink der Kontaktseite, der Linktext dort nennt noch die alte Adresse Rue de la Plaine 82). 'Eglise LIFE, Lausanne' weggelassen: beide angegebenen Domains (lifelausanne.ch, mci12.ch) existieren nicht mehr, nichts belegbar. Die Liste 2026 der Fédération évangélique vaudoise (fev.ch) führt unter AVEE nur noch Connexion, C3 Lausanne, La Promesse und das Gebetsnetzwerk 'Présence & Maisons Locales de Prière' (Werk, keine Gemeinde – weggelassen); die Eglise Evangélique d'Orbe fehlt dort, steht aber weiterhin auf avee.ch. Adressen und Gottesdienstzeiten von den Websites der Gemeinden. Logo: Ausschnitt (Wortmarke) aus dem Kopfbanner der Website, kein eigenes Logo-Bild vorhanden. Persönliche Mobilnummern weggelassen."
+ },
+ "gemeinden": [
+  {
+   "name": "Eglise Evangélique Connexion",
+   "strasse": "En Chamard 79",
+   "plz": "1442",
+   "ort": "Montagny-près-Yverdon",
+   "kanton": "VD",
+   "website": "https://www.egliseconnexion.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.egliseconnexion.ch/vision-et-plus"
+  },
+  {
+   "name": "Église Évangélique d'Orbe",
+   "strasse": "Avenue de Thienne 6",
+   "plz": "1350",
+   "ort": "Orbe",
+   "kanton": "VD",
+   "website": "https://www.eeorbe.ch",
+   "gottesdienste": "So 09:30",
+   "sprache": "fr",
+   "quelleUrl": "https://www.eeorbe.ch/contact"
+  },
+  {
+   "name": "Église Évangélique La Promesse",
+   "strasse": "Z.I. La Palaz A5",
+   "plz": "1530",
+   "ort": "Payerne",
+   "kanton": "VD",
+   "website": "https://egliselapromesse.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://egliselapromesse.ch/contact"
+  },
+  {
+   "name": "C3 Lausanne",
+   "strasse": "Avenue des Bergières 10",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.c3lausanne.ch",
+   "email": "info@c3lausanne.ch",
+   "telefon": "+41 21 729 94 54",
+   "gottesdienste": "So 09:45; So 11:15",
+   "sprache": "fr,en",
+   "quelleUrl": "https://www.c3lausanne.ch/fr/contact.html"
+  }
+ ]
+}

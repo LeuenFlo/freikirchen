@@ -1,0 +1,97 @@
+{
+ "verband": {
+  "slug": "eelg",
+  "name": "Église évangélique libre de Genève",
+  "kurzname": "EELG",
+  "website": "https://portail.egliselibre.ch",
+  "logoDatei": "logos/eelg.png",
+  "logoQuelle": "https://portail.egliselibre.ch/wp-content/uploads/2019/11/cropped-EELG_ROND_RVB.png",
+  "farbe": "#A00A45",
+  "standortListeUrl": "https://portail.egliselibre.ch/",
+  "bemerkung": "Startseite nennt «7 paroisses» und verlinkt sie (keine Adressliste); Adressen, Kontakte und Gottesdienstzeiten von den Websites der Paroisses. Die Kontaktseite des Portals nennt teils ältere Adressen (Buis: Rue Amat 3; Versoix: Route de Suisse 9A, Mies) – übernommen wurde jeweils die Angabe der Paroisse-Website. Carouge: keine allgemeine Gottesdienstzeit auf der Website (nur Einzeltermin «Culte à 10h»). Sel de la Terre (portugiesischsprachig, im Gebäude der Paroisse de Carouge): Website im Wartungsmodus, Angaben aus deren öffentlicher WordPress-Schnittstelle (Stand 2023), Gottesdienstzeit dort widersprüchlich (10 h / 16 h) → weggelassen; Eintrag unsicher. Keine Koordinaten in den Quellen."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse de l’Oratoire",
+   "strasse": "Rue Tabazan 7",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://oratoire.egliselibre.ch/",
+   "email": "oratoire@eelg.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://oratoire.egliselibre.ch/"
+  },
+  {
+   "name": "Paroisse de la Rive-Droite",
+   "strasse": "Rue Pécolat 4",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://rivedroite.churchcenter.com/home",
+   "email": "rivedroite@egliselibre.ch",
+   "telefon": "+41 22 732 27 85",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://rivedroite.churchcenter.com/home"
+  },
+  {
+   "name": "espace lumen (Paroisse des Buis)",
+   "strasse": "Rue Jean-Charles Amat 1",
+   "plz": "1202",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://espacelumen.ch/",
+   "email": "info@espacelumen.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://espacelumen.ch/contact/"
+  },
+  {
+   "name": "Paroisse de Carouge",
+   "strasse": "Rue du Centenaire 8",
+   "plz": "1227",
+   "ort": "Carouge",
+   "kanton": "GE",
+   "website": "https://carouge.egliselibre.ch/",
+   "telefon": "+41 22 343 43 63",
+   "sprache": "fr",
+   "quelleUrl": "https://carouge.egliselibre.ch/"
+  },
+  {
+   "name": "Paroisse d’Onex",
+   "strasse": "Route de Chancy 124",
+   "plz": "1213",
+   "ort": "Onex",
+   "kanton": "GE",
+   "website": "https://onex.egliselibre.ch/",
+   "email": "onex@eelg.ch",
+   "gottesdienste": "So 17:00",
+   "sprache": "fr",
+   "quelleUrl": "https://onex.egliselibre.ch/contact-2/"
+  },
+  {
+   "name": "Paroisse de Versoix",
+   "strasse": "Route de Sauverny 9",
+   "plz": "1290",
+   "ort": "Versoix",
+   "kanton": "GE",
+   "website": "https://versoix.egliselibre.ch/",
+   "email": "versoix@eelg.ch",
+   "gottesdienste": "So 17:00",
+   "sprache": "fr",
+   "quelleUrl": "https://versoix.egliselibre.ch/"
+  },
+  {
+   "name": "Paroisse Sel de la Terre",
+   "strasse": "Rue du Centenaire 8",
+   "plz": "1227",
+   "ort": "Carouge",
+   "kanton": "GE",
+   "website": "https://seldelaterre.egliselibre.ch/",
+   "sprache": "pt",
+   "quelleUrl": "https://seldelaterre.egliselibre.ch/"
+  }
+ ]
+}

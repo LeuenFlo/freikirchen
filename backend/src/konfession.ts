@@ -29,9 +29,38 @@ export function konfessionAusTags(tags: Record<string, string>): Konfession | nu
     if (WEITERE.has(d)) return 'weitere';
     if (d.includes('orthodox') || d === 'armenian_apostolic' || d === 'assyrian' || d === 'church_of_the_east') return 'orth';
     if (d.includes('catholic')) return 'kath';
-    if (FREI.has(d)) return d === 'evangelical' && sicherReformiert(tags['name'] ?? '') ? 'ref' : 'frei';
+    if (FREI.has(d)) {
+      if (!UNGENAU.has(d)) return 'frei';
+      const name = tags['name'] ?? '';
+      if (sicherReformiert(name)) return 'ref';
+      return landeskircheStattFrei(name, tags['website'] ?? tags['contact:website'] ?? tags['url'] ?? '') ?? 'frei';
+    }
   }
   return konfessionAusName(tags['name'] ?? '') ?? 'unbekannt';
+}
+
+/** Tags, die in OSM oft auch an Kirchen der Landeskirchen hängen («evangelisch» ≠ evangelical). */
+const UNGENAU = new Set(['evangelical', 'nondenominational']);
+
+/**
+ * denomination=evangelical steht in der Deutschschweiz oft an reformierten Kirchen («Evangelische Kirche Bussnang»),
+ * vereinzelt an katholischen und an Kapellen. Sagt der Name oder die Website klar etwas anderes, gilt das –
+ * ausser der Name nennt selbst eine Freikirche (z. B. «FEG Kapelle»). Gebäudenamen ohne Hinweis → unbekannt.
+ */
+function landeskircheStattFrei(name: string, website: string): Konfession | null {
+  const ausName = konfessionAusName(name);
+  if (ausName === 'frei') return null;
+  if (ausName) return ausName;
+  if (/reformada|riformat|kirchgemeinde|pfarrkirche|^evang(\.|elische)\s+kirche\b/i.test(name)) return 'ref';
+  let host = '';
+  try { host = new URL(website).hostname; } catch { /* keine oder ungültige Website */ }
+  if (/(^|[.-])ref[.-]|refkirche|reformiert/i.test(host)) return 'ref';
+  if (/^(alte |neue )?(stadt|berg|dorf|marien|elisabethen|kreuz)kirche\b/i.test(name)
+    || /\bst\.?\s?[a-zäöü]+[- ]?kirche\b|\bkirche st\.?\s|^st\.?\s/i.test(name)
+    || /kapelle\b|chapp?eli\b/i.test(name)
+    || /^ökumenisch/i.test(name)
+    || /^[ÉEée]glise de [A-ZÉ][\p{L}'-]+$/u.test(name)) return 'unbekannt';
+  return null;
 }
 
 /**
@@ -52,14 +81,14 @@ export function konfessionAusName(name: string): Konfession | null {
   if (/reformiert|evang\.?-ref|\bref\.\s|réformé/.test(n)) return 'ref';
   if (/orthodox/.test(n)) return 'orth';
   if (/katholisch|\bkath\.\s|catholique|cattolic/.test(n)) return 'kath';
-  if (/freikirche|chrischona|viva kirche|\bfeg\b|\bfmg\b|\bemk\b|methodist|heilsarmee|pfingst|baptist|vineyard|\bicf\b|bewegungplus|evangelische gemeinde|mennonit/.test(n)) return 'frei';
+  if (/freikirche|chrischona|viva kirche|\bfeg\b|\bfmg\b|\bemk\b|m[ée]thodist|heilsarmee|armée du salut|pfingst|baptist|vineyard|\bicf\b|bewegungplus|evangelische gemeinde|mennonit/.test(n)) return 'frei';
   return null;
 }
 
 const VERBAND_AUS_NAME: [RegExp, string][] = [
   [/\bfeg\b|freie evangelische gemeinde/i, 'FEG Schweiz'],
   [/viva kirche|chrischona/i, 'Viva Kirche Schweiz'],
-  [/\bemk\b|methodist/i, 'EMK Schweiz'],
+  [/\bemk\b|m[ée]thodist|metodist/i, 'EMK Schweiz'],
   [/heilsarmee|salvation army/i, 'Heilsarmee'],
   [/bewegungplus/i, 'BewegungPlus'],
   [/vineyard/i, 'Vineyard'],

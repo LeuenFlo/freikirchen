@@ -1,0 +1,50 @@
+{
+ "verband": {
+  "slug": "c3",
+  "name": "C3 Church (C3 Church Global)",
+  "kurzname": "C3 Church",
+  "website": "https://c3churchglobal.com",
+  "farbe": "#F5C76B",
+  "standortListeUrl": "https://c3churchglobal.com/find-a-church",
+  "bemerkung": "Die weltweite Standortsuche von C3 ist nur per JavaScript lesbar und wurde nicht ausgelesen; erfasst sind die Schweizer Gemeinden, die über ihre eigenen Websites belegt sind (C3 Zürich mit zwei Standorten, C3 Lausanne). Weitere Schweizer Standorte sind nicht ausgeschlossen. C3 Lausanne ist zugleich Mitglied der AVEE. Kein Logo übernommen (das Signet von c3zurich.ch ist ortsbezogen)."
+ },
+ "gemeinden": [
+  {
+   "name": "C3 Zurich West",
+   "strasse": "Pfingstweidstrasse 101",
+   "plz": "8005",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://c3zurich.ch/",
+   "email": "info@c3zurich.ch",
+   "gottesdienste": "So 10:15",
+   "sprache": "en",
+   "quelleUrl": "https://c3zurich.ch/sunday-services/"
+  },
+  {
+   "name": "C3 Zurich South",
+   "strasse": "Lessingstrasse 5",
+   "plz": "8002",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://c3zurich.ch/",
+   "email": "info@c3zurich.ch",
+   "gottesdienste": "So 10:30",
+   "sprache": "en",
+   "quelleUrl": "https://c3zurich.ch/sunday-services/"
+  },
+  {
+   "name": "C3 Lausanne",
+   "strasse": "Avenue des Bergières 10",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.c3lausanne.ch",
+   "email": "info@c3lausanne.ch",
+   "telefon": "+41 21 729 94 54",
+   "gottesdienste": "So 09:45; So 11:15",
+   "sprache": "fr,en",
+   "quelleUrl": "https://www.c3lausanne.ch/fr/contact.html"
+  }
+ ]
+}

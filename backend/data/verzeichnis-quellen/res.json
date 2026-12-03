@@ -1,0 +1,1626 @@
+{
+ "verband": {
+  "slug": "res",
+  "name": "Réseau évangélique suisse (RES) – Mitgliedkirchen ohne erfassten Verband",
+  "kurzname": "RES",
+  "website": "https://evangelique.ch",
+  "logoDatei": "logos/res.png",
+  "logoQuelle": "https://evangelique.ch/wp-content/uploads/2021/05/favicon-RES.png",
+  "farbe": "#5B7BBE",
+  "standortListeUrl": "https://evangelique.ch/eglises/",
+  "bemerkung": "Sammelliste: Kirchen aus dem Kirchenverzeichnis des RES (evangelique.ch/eglises, 185 Einträge; «**» = Nichtmitglieder weggelassen) und aus den Mitgliederlisten seiner kantonalen Sektionen REG (Genf), FEV (Waadt), FEN (Neuenburg) und REVs (Wallis), soweit sie in keiner Verbandsliste stehen. REJ (Jura) und REF (Freiburg) veröffentlichen keine Mitgliederliste. Gemeinden, die auch in einer Verbandsdatei stehen, entfallen beim Build (gleicher Name, gleiche Website oder gleiches Gebäude mit gemeinsamem Namensteil) bzw. wurden von Hand als Dublette ausgeschlossen. Adressen aus den Listen bzw. von den Websites der Gemeinden; Koordinaten der RES-Karte nicht übernommen (Geokodierung über geo.admin.ch). Links auf Facebook-Seiten nicht als Website übernommen. Keine Personendaten."
+ },
+ "gemeinden": [
+  {
+   "name": "Assemblée Chrétienne de Bienne",
+   "strasse": "Mattenstrasse 151",
+   "ort": "Bienne",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Assemblée Chrétienne Tavannes",
+   "strasse": "La Combe 10",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "website": "https://www.cet.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Assemblée de Dieu de Genève-Montbrillant",
+   "strasse": "Rue des Gares 16",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "http://www.add-geneve.com/",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Assemblée évangélique des Trois-Rois",
+   "strasse": "Chemin des Trois-Rois 5",
+   "plz": "1005",
+   "ort": "Lausanne",
+   "website": "https://actr.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Assemblée Missionnaire Delémont",
+   "strasse": "Rue Saint-Maurice 30G",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "website": "http://www.amdelemont.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Assemblée Missionnaire Reconvilier",
+   "strasse": "Grand-Rue 98",
+   "plz": "2732",
+   "ort": "Reconvilier",
+   "website": "https://www.am-reconvilier.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Audacious Church Geneva",
+   "strasse": "Rue Voltaire 27",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://audaciouschurch.com/geneva/",
+   "gottesdienste": "So 10:30",
+   "sprache": "en",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Bethel Church / Chiesa Evangelica di Risveglio di Lugano",
+   "strasse": "Via Dufour 13",
+   "plz": "6900",
+   "ort": "Lugano",
+   "website": "http://www.bethelchurch.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "C3 Lausanne",
+   "strasse": "Avenue des Bergières 12",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.c3lausanne.ch/",
+   "gottesdienste": "So 09:45; So 11:15",
+   "sprache": "fr,en",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Centre Chrétien EKKLESIA",
+   "strasse": "Chemin du Croset 9",
+   "plz": "1024",
+   "ort": "Ecublens",
+   "kanton": "VD",
+   "website": "http://www.centre-chretien-ekklesia-61.webself.net",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Centre chrétien M.I.E.L.",
+   "strasse": "Chemin du Chêne 7C",
+   "plz": "1020",
+   "ort": "Renens",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Centre de Vie",
+   "strasse": "Rue des Mille-Boilles 4",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://centredevie.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Centre Evangélique de la Jaluse (CEJ)",
+   "strasse": "Rue de la Jaluse 1",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://www.lecej.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Centre évangélique la Restauration",
+   "strasse": "Chemin du Pont-de-Ville 24",
+   "plz": "1224",
+   "ort": "Chêne-Bougeries",
+   "kanton": "GE",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de Clarens",
+   "strasse": "Rue William Thomi 1",
+   "plz": "1815",
+   "ort": "Clarens",
+   "kanton": "VD",
+   "website": "https://chapelledeclarens.org",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Chiesa Cristiana Evangelica",
+   "strasse": "Rue de l'Allée 11",
+   "plz": "2503",
+   "ort": "Bienne",
+   "website": "http://www.cce-bienne.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Chiesa Evangelica di Risveglio Muralto",
+   "strasse": "Via Municipio 1",
+   "plz": "6600",
+   "ort": "Muralto",
+   "kanton": "TI",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Christ Charismatic International Ministry",
+   "strasse": "Rue de Monthoux 3",
+   "plz": "1201",
+   "ort": "Genève",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Church for the Nations (CFTN)",
+   "strasse": "Rue du Grand-Bay 17",
+   "plz": "1220",
+   "ort": "Les Avanchets",
+   "kanton": "GE",
+   "website": "https://cftn-geneva.org/",
+   "email": "cftn@cftn-geneva.org",
+   "gottesdienste": "So 10:30; So 18:30",
+   "sprache": "en,fr,es",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "CityLife Riviera",
+   "strasse": "Rue Jean-Jacques Rousseau 6",
+   "plz": "1800",
+   "ort": "Vevey",
+   "website": "https://citylife.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Communauté anabaptiste (mennonite) La Chaux-d’Abel",
+   "plz": "2333",
+   "ort": "La Ferrière",
+   "kanton": "BE",
+   "website": "http://chaux-dabel.ch/language/fr",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Doxa International Church",
+   "strasse": "Chemin De-Sales 3",
+   "plz": "1214",
+   "ort": "Vernier",
+   "kanton": "GE",
+   "website": "https://doxaicg.com",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "EELG – Paroisse de Carouge",
+   "strasse": "Rue du Centenaire 8",
+   "plz": "1227",
+   "ort": "Carouge",
+   "kanton": "GE",
+   "website": "https://carouge.egliselibre.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "EELG – Paroisse d'Onex",
+   "strasse": "Route de Chancy 124",
+   "plz": "1213",
+   "ort": "Onex",
+   "kanton": "GE",
+   "website": "https://onex.egliselibre.ch/",
+   "email": "onex@egliselibre.ch",
+   "gottesdienste": "So 17:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "EELG – Paroisse de l'Oratoire",
+   "strasse": "Rue Tabazan 7",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://oratoire.egliselibre.ch/",
+   "email": "oratoire@eelg.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "EELG – Paroisse de la Rive-Droite",
+   "strasse": "Rue Pécolat 4",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://rivedroite.churchcenter.com/home",
+   "email": "rivedroite@egliselibre.ch",
+   "telefon": "+41 22 732 27 85",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "EELG – Paroisse de Versoix",
+   "strasse": "Route de Sauverny 9",
+   "plz": "1290",
+   "ort": "Versoix",
+   "kanton": "GE",
+   "website": "https://versoix.egliselibre.ch/",
+   "email": "versoix@eelg.ch",
+   "gottesdienste": "So 17:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise 3D (anc.Bethanie)",
+   "strasse": "Chemin des Champs Courbes 21",
+   "plz": "1024",
+   "ort": "Ecublens",
+   "kanton": "VD",
+   "website": "http://www.eglise3d.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Centre Salem de Lausanne",
+   "strasse": "Rue de Genève 24",
+   "plz": "1003",
+   "ort": "Lausanne",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Église Chrétienne Chinoise de Lausanne",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise chrétienne du Chablais",
+   "strasse": "Chemin de Marjolin 83",
+   "plz": "1860",
+   "ort": "Aigle",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise de Jésus-Christ le Bon Samaritain",
+   "strasse": "Chemin de la Gravière 11",
+   "plz": "1225",
+   "ort": "Chêne-Bourg",
+   "kanton": "GE",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise des Pianos Bienne",
+   "strasse": "Rue des Pianos 47",
+   "plz": "2503",
+   "ort": "Bienne",
+   "kanton": "BE",
+   "website": "http://www.eemb.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique des Uttins",
+   "strasse": "Rue des Uttins 16",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "http://www.eglise-uttins-yverdon.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise du Centre Lausanne",
+   "strasse": "Place Chauderon 16",
+   "plz": "1003",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://egliseducentre.ch/home",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Centre Evangélique Le Phare",
+   "strasse": "Rue du Pasquier 9",
+   "plz": "2114",
+   "ort": "Fleurier",
+   "kanton": "NE",
+   "website": "https://lephare.ch/",
+   "email": "info@lephare.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise évangélique des Boveresses",
+   "strasse": "Avenue des Boveresses 58",
+   "plz": "1010",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "http://www.ebov.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Meinier (Action Biblique de la rive gauche)",
+   "strasse": "Route de Bellebouche 45",
+   "plz": "1252",
+   "ort": "Meinier",
+   "kanton": "GE",
+   "website": "http://www.ab-meinier.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique roumaine",
+   "strasse": "Carrefour du Bouchet 4",
+   "plz": "1209",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://eerg.ch/",
+   "email": "info@eerg.ch",
+   "telefon": "+41 22 733 18 33",
+   "gottesdienste": "Sa 18:00",
+   "sprache": "ro",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique Arc-en-Ciel",
+   "strasse": "Chemin du Vernay 34",
+   "plz": "1196",
+   "ort": "Gland",
+   "kanton": "VD",
+   "website": "http://www.aec.church/fr/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique Baptiste de Bienne",
+   "strasse": "Rue Général-Dufour 34",
+   "plz": "2502",
+   "ort": "Bienne",
+   "website": "http://www.eebb.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique baptiste de Court",
+   "strasse": "Rue du Temple 13",
+   "plz": "2738",
+   "ort": "Court",
+   "website": "http://eebc.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Baptiste de Genève",
+   "strasse": "Rue Cherbuliez 7",
+   "plz": "1207",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://www.eebg.ch/",
+   "email": "eeb-ge@bluewin.ch",
+   "telefon": "+41 22 786 82 11",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise Evangélique Baptiste de Moutier",
+   "strasse": "Rue Centrale 60",
+   "plz": "2740",
+   "ort": "Moutier",
+   "website": "http://eebm.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Baptiste de Tramelan",
+   "strasse": "Rue Albert-Gobat 9",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "website": "http://www.oratoiretramelan.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Béthel",
+   "strasse": "Chemin du Pré Neuf 3",
+   "ort": "Yverdon-les-Bains",
+   "website": "http://ebyv.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique Châble-Croix",
+   "strasse": "Chemin de Marjolin",
+   "plz": "1860",
+   "ort": "Aigle",
+   "kanton": "VD",
+   "website": "http://www.chable-croix.net",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Chemin de vie",
+   "strasse": "Avenue du Crochetan 2",
+   "plz": "1870",
+   "ort": "Monthey",
+   "kanton": "VS",
+   "website": "https://chemindeviemonthey.ch/",
+   "email": "info@chemindeviemonthey.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Eglise évangélique Clos-Riant",
+   "strasse": "Chemin de Clos-Riant 3",
+   "plz": "1660",
+   "ort": "Château-d'Oex",
+   "kanton": "VD",
+   "website": "http://closriant.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique Connexion",
+   "strasse": "En Chamard 79",
+   "plz": "1442",
+   "ort": "Montagny-près-Yverdon",
+   "kanton": "VD",
+   "website": "https://www.egliseconnexion.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique CroixSens",
+   "strasse": "Rue des Casernes 60",
+   "plz": "1950",
+   "ort": "Sion",
+   "kanton": "VS",
+   "website": "https://www.eglisecroixsens.ch/",
+   "email": "info@croixsens.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Eglise Evangélique d’Attalens",
+   "strasse": "Chemin des Artisans 17",
+   "plz": "1616",
+   "ort": "Attalens",
+   "kanton": "FR",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique d'Echallens",
+   "strasse": "Place de l'Hôtel-de-Ville 8",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "website": "http://e3-echallens.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique d’Estavayer",
+   "strasse": "Route du Port 7",
+   "plz": "1470",
+   "ort": "Estavayer-le-Lac",
+   "website": "https://www.eglise-evangelique-estavayer.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise evangélique d’Orbe",
+   "strasse": "Avenue de Thienne 6",
+   "plz": "1350",
+   "ort": "Orbe",
+   "kanton": "VD",
+   "website": "https://www.eeorbe.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique de Bulle",
+   "strasse": "Route du Verdel 8",
+   "plz": "1630",
+   "ort": "Bulle",
+   "website": "https://eebulle.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique de Chavannes-près-Renens",
+   "strasse": "Avenue du Tir-Fédéral 2",
+   "plz": "1022",
+   "ort": "Chavannes-près-Renens",
+   "website": "https://www.chapellechavannes-renens.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique de Cossonay",
+   "strasse": "Grand Rue 16",
+   "plz": "1304",
+   "ort": "Cossonay-Ville",
+   "kanton": "VD",
+   "website": "https://eecoss.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Gimel",
+   "strasse": "Impasse de l'Oche 4",
+   "plz": "1188",
+   "ort": "Gimel",
+   "kanton": "VD",
+   "website": "https://egliseevangeliquedegimel.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique de La Béroche",
+   "strasse": "Combamare 19",
+   "plz": "2025",
+   "ort": "Gorgier",
+   "kanton": "NE",
+   "website": "https://avgrandeberoche.ch/association/eglise-evangelique-de-la-beroche/",
+   "sprache": "fr",
+   "quelleUrl": "https://lafree.ch/eglises/eglise-evangelique-de-la-beroche/"
+  },
+  {
+   "name": "Eglise évangélique La Chapelle",
+   "strasse": "Route du Risoud 55",
+   "plz": "1348",
+   "ort": "Le Brassus",
+   "kanton": "VD",
+   "website": "https://www.lachapelle-vdj.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de la Grâce",
+   "strasse": "Chemin de la Mousse 10",
+   "plz": "1225",
+   "ort": "Chêne-Bourg",
+   "kanton": "GE",
+   "website": "https://www.eegg.org",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de la Pélisserie",
+   "strasse": "Rue de la Pélisserie 20",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://eglisepelisserie.ch/",
+   "email": "courrier@eglisepelisserie.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise Evangélique de la Rencontre",
+   "strasse": "Rue de l'Agriculture 48",
+   "plz": "1337",
+   "ort": "Vallorbe",
+   "website": "https://larencontre.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique de Lonay",
+   "strasse": "Route de Préverenges 14",
+   "plz": "1027",
+   "ort": "Lonay",
+   "kanton": "VD",
+   "website": "https://www.eglise-evangelique-lonay.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Meyrin",
+   "strasse": "Chemin du Bournoud 3",
+   "plz": "1217",
+   "ort": "Meyrin",
+   "kanton": "GE",
+   "website": "https://eemeyrin.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de Moudon",
+   "strasse": "Avenue de Préville 2",
+   "plz": "1510",
+   "ort": "Moudon",
+   "kanton": "VD",
+   "website": "http://www.eemoudon.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Évangélique de Réveil – Bienne",
+   "strasse": "Faubourg du Jura 9",
+   "plz": "2502",
+   "ort": "Bienne",
+   "website": "http://www.eer-bienne.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique de Réveil La Chaux-de-Fonds",
+   "strasse": "Rue du Nord 116",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://www.eglise-reveil-cdf.ch/",
+   "gottesdienste": "So 09:30",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise évangélique de Réveil (Le Réveil Genève)",
+   "strasse": "Rue du Jura 4",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://eergeneve.ch/",
+   "gottesdienste": "So 09:00; So 10:45",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise Évangélique de Réveil – L’Escale",
+   "strasse": "Rue des Prés-du-Lac 30A",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "https://www.eery.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique Lausanne-Riponne",
+   "strasse": "Place de la Riponne 7",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "http://www.eerlausanne.com",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Réveil Le Sentier",
+   "strasse": "Grand'Rue 50",
+   "plz": "1347",
+   "ort": "Le Sentier",
+   "kanton": "VD",
+   "website": "https://www.eerlesentier.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Réveil – Rive Gauche",
+   "strasse": "Rue de Genève 77",
+   "plz": "1225",
+   "ort": "Chêne-Bourg",
+   "kanton": "GE",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique Lazare",
+   "strasse": "Chemin du Vallon 24",
+   "plz": "1030",
+   "ort": "Bussigny",
+   "kanton": "VD",
+   "website": "https://www.lazare.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique de Réveil de Meyrin",
+   "strasse": "Chemin du Bournoud 3",
+   "plz": "1217",
+   "ort": "Meyrin",
+   "kanton": "GE",
+   "website": "http://eerm.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de Réveil Nyon",
+   "strasse": "Route de Genolier 17",
+   "plz": "1266",
+   "ort": "Duillier",
+   "kanton": "VD",
+   "website": "http://www.eernyon.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique de Réveil de Vevey",
+   "strasse": "Avenue des Crosets 40",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "website": "http://www.eervevey.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Source de Vie (Eglise évangélique de Réveil de Martigny)",
+   "strasse": "Rue de la Moya 1",
+   "plz": "1920",
+   "ort": "Martigny",
+   "kanton": "VS",
+   "website": "https://eermartigny.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Eglise évangélique de Réveil, Fribourg",
+   "strasse": "Route de Moncor 2A",
+   "plz": "1752",
+   "ort": "Villars-sur-Glâne",
+   "website": "https://www.eerfribourg.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique de Romont",
+   "strasse": "Av. Gérard Clerc 6",
+   "plz": "1680",
+   "ort": "Romont",
+   "kanton": "FR",
+   "website": "https://eeromont.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Viva Sierre",
+   "strasse": "Avenue du Rothorn 22",
+   "plz": "3960",
+   "ort": "Sierre",
+   "kanton": "VS",
+   "website": "https://www.egliseviva-sierre.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Eglise évangélique de Villard",
+   "strasse": "Chemin des Fleurettes 35",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.eglisevillard.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique des Ecluses",
+   "strasse": "Rue Jakob-Stämpfli 3",
+   "plz": "2502",
+   "ort": "Bienne",
+   "website": "https://www.eee.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique du Figuier",
+   "strasse": "Grand-Rue 116",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "website": "https://www.eglisedufiguier.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique FREE de Tavannes",
+   "strasse": "Chemin de l'Arsenal 9",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "website": "https://www.freetavannes.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Impact-Chablais",
+   "strasse": "Rue Centrale 3",
+   "plz": "1880",
+   "ort": "Bex",
+   "kanton": "VD",
+   "website": "https://www.impact-chablais.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Eglise Evangélique L’Abri",
+   "strasse": "Chemin des Prés-Guëtins 8",
+   "plz": "2520",
+   "ort": "La Neuveville",
+   "website": "http://www.labri.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique de l'Espérance",
+   "strasse": "Chemin du Clos 20",
+   "plz": "1212",
+   "ort": "Grand-Lancy",
+   "kanton": "GE",
+   "website": "https://egliselesperance.ch/",
+   "email": "info@egliselesperance.ch",
+   "telefon": "+41 22 794 05 84",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique L'Oasis",
+   "strasse": "Les Uttins 3",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "website": "https://www.egliseoasis.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique La Colline",
+   "strasse": "Chemin de la Bossonaz 12",
+   "plz": "1023",
+   "ort": "Crissier",
+   "website": "https://www.colline.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique La Croisée",
+   "strasse": "Ruelle de Borjaux 5",
+   "plz": "1807",
+   "ort": "Blonay",
+   "kanton": "VD",
+   "website": "http://www.la-croisee.net",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique La Fraternelle",
+   "strasse": "Rue Juste Olivier 6",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "website": "http://www.lafraternelle.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique La Passerelle",
+   "strasse": "Avenue de Gilamont 34",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "website": "https://lapasserelle.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique la Perrausa",
+   "strasse": "Route de la Perrausa 4",
+   "plz": "1609",
+   "ort": "Saint-Martin",
+   "website": "http://www.egliselaperrausa.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique La Promesse",
+   "strasse": "Z.I. La Palaz A5",
+   "plz": "1530",
+   "ort": "Payerne",
+   "kanton": "VD",
+   "website": "https://egliselapromesse.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique Le Cap",
+   "strasse": "Place du Centenaire 3",
+   "plz": "1860",
+   "ort": "Aigle",
+   "kanton": "VD",
+   "website": "http://eelecap.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique des Amandiers",
+   "strasse": "Route du Vignoble 27",
+   "plz": "1175",
+   "ort": "Lavigny",
+   "kanton": "VD",
+   "website": "https://amandiers.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique Les Marronniers",
+   "strasse": "Rue des Petites-Buttes 10",
+   "plz": "1180",
+   "ort": "Rolle",
+   "kanton": "VD",
+   "website": "http://www.egliselesmarronniers.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise Evangélique Libre La Côte-aux-Fées",
+   "strasse": "Bellevue 6",
+   "plz": "2117",
+   "ort": "La Côte-aux-Fées",
+   "kanton": "NE",
+   "website": "https://eelcaf.ch/",
+   "telefon": "+41 32 865 12 03",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise Évangélique Libre de Reconvilier",
+   "strasse": "Rue du Bruye 3",
+   "plz": "2732",
+   "ort": "Reconvilier",
+   "website": "http://eelr.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique libre Espace Rencontre-eR",
+   "strasse": "Route de Bourguillon 36",
+   "plz": "1722",
+   "ort": "Bourguillon",
+   "website": "https://www.espacerencontre.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Libre La Chaux-de-Fonds",
+   "strasse": "Rue de la Paix 126",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "website": "http://eelcdf.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique libre, Berne",
+   "strasse": "Zeughausgasse 35",
+   "plz": "3011",
+   "ort": "Bern",
+   "website": "https://www.eelb.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Libre La Rochette",
+   "strasse": "Avenue de la Gare 18",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://larochette.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise évangélique mennonite de Courgenay",
+   "strasse": "Le Borbet 38",
+   "plz": "2905",
+   "ort": "Courgenay",
+   "website": "http://www.menno-courgenay.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Mennonite de la Vallée de Delémont",
+   "strasse": "Rue de la Fenatte 2",
+   "plz": "2854",
+   "ort": "Bassecourt",
+   "website": "https://www.eemvd.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Mennonite de Tavannes – EEMT",
+   "strasse": "Route de Pierre Pertuis 30",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "website": "https://www.eemt.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Mennonite du Petit-Val/Moron",
+   "strasse": "Hameau de Moron 2712",
+   "ort": "Saicourt",
+   "website": "http://mennopetitval.com",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique mennonite du Sonnenberg",
+   "strasse": "Rue des Prés 21",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "kanton": "BE",
+   "website": "http://www.menno-sonnenberg.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Missionnaire du Val-de-Ruz",
+   "strasse": "Rue du Collège 31",
+   "plz": "2207",
+   "ort": "Val-de-Ruz",
+   "kanton": "NE",
+   "website": "http://www.eem-val-de-ruz.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Mosaïque",
+   "strasse": "Rue de la Blancherie 17",
+   "plz": "1950",
+   "ort": "Sion",
+   "kanton": "VS",
+   "website": "https://www.sion-eglise-mosaique.ch/",
+   "email": "eglisemosaique@gmail.com",
+   "gottesdienste": "So 08:30; So 10:15",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-vs.ch/%C3%A9glise-oeuvres"
+  },
+  {
+   "name": "Église évangélique néobaptiste de Chaindon (EENC)",
+   "strasse": "Route de Chaindon 38",
+   "plz": "2732",
+   "ort": "Reconvilier",
+   "website": "https://www.eenc.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique de Plainpalais",
+   "strasse": "Rue Marguerite-Dellenbach 7",
+   "plz": "1205",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://www.eglise-ouverte.ch/",
+   "email": "bonjour@eglise-renaissance.ch",
+   "telefon": "+41 22 328 12 12",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique Provence 24",
+   "strasse": "Avenue de Provence 24",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.eep24.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise FREE Franches-Montagnes",
+   "strasse": "Au Village 22",
+   "plz": "2877",
+   "ort": "Le Bémont",
+   "kanton": "JU",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Viva Montreux",
+   "strasse": "Avenue des Alpes 94",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "website": "https://www.egliseouvertemontreux.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise le Cep",
+   "strasse": "Rue des Planchettes 53",
+   "plz": "2900",
+   "ort": "Porrentruy",
+   "website": "http://www.ceporrentruy.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Evangélique Mennonite des Bulles",
+   "strasse": "Les Bulles 17",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://www.lesbulles.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise Missionnaire Christ est Roi",
+   "strasse": "Route de Saint-Julien 173",
+   "plz": "1228",
+   "ort": "Plan-les-Ouates",
+   "kanton": "GE",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise Missionnaire Evangélique (EME)",
+   "strasse": "Rue de la Navigation 15",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://www.emege.ch/",
+   "email": "contact@emege.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise Monte de Sion (Iglesia)",
+   "strasse": "Rue des Gares 18",
+   "plz": "1201",
+   "ort": "Genève",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Mouvement",
+   "strasse": "Le Crêt 2",
+   "plz": "2534",
+   "ort": "Orvin",
+   "website": "https://www.eglisemvmnt.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Move",
+   "strasse": "Chemin des Longines 9",
+   "plz": "2606",
+   "ort": "Corgémont",
+   "kanton": "BE",
+   "website": "https://eglisemove.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise O2Vie",
+   "strasse": "Rte de Montreux 7",
+   "plz": "1618",
+   "ort": "Châtel-Saint-Denis",
+   "kanton": "FR",
+   "website": "https://o2vie-chatel.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Passion",
+   "strasse": "Avenue de Clos-Brochet 10",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://eglisepassion.ch/",
+   "email": "info@eglisepassion.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Eglise SOS Bienne",
+   "strasse": "Faubourg du Jura 44",
+   "plz": "2502",
+   "ort": "Bienne",
+   "kanton": "BE",
+   "website": "https://www.sosbienne.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise SOS Fribourg",
+   "strasse": "Route des Bonnesfontaines 11",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://sosfribourg.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise sur le Roc",
+   "strasse": "Route Sainte-Agnès 8",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "website": "https://www.eglisesurleroc.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise Welcome",
+   "strasse": "Rue du Soleil 16",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://eglisewelcome.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "EELG – Espace Lumen",
+   "strasse": "Rue Amat 1",
+   "plz": "1202",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://espacelumen.ch",
+   "email": "info@espacelumen.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Espace Plénitude",
+   "strasse": "Chemin François-Lehmann 18 A",
+   "plz": "1218",
+   "ort": "Le Grand-Saconnex",
+   "kanton": "GE",
+   "website": "https://espaceplenitude.ch/",
+   "gottesdienste": "Mi 20:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Evangelische Stadtmission La Chaux-de-Fonds (Chrischona Gemeinde)",
+   "strasse": "Rue des Musées 37",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://stadtmission-cdf.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Fraternité Chrétienne Lausanne",
+   "strasse": "Chemin de Rionza 2",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "website": "https://lafree.ch/federation/nos-eglises/malley-eglise-evangelique-de-la-fraternite-chretienne",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Fraternité Chrétienne Moutier",
+   "strasse": "Rue du Moulin 6",
+   "plz": "2740",
+   "ort": "Moutier",
+   "website": "https://lafrat-moutier.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Fraternité Chrétienne Porrentruy",
+   "strasse": "Faubourg de France 32",
+   "plz": "2900",
+   "ort": "Porrentruy",
+   "website": "https://www.frat-porrentruy.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Gospel Center Fribourg",
+   "strasse": "Place de Notre Dame 4",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://gc-fribourg.org/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Gospel Center Jura",
+   "strasse": "Rue St-Georges 5",
+   "plz": "2800",
+   "ort": "Delémont",
+   "website": "http://gc-jura.org",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Gospel Center La Béroche",
+   "strasse": "Le Château 3",
+   "ort": "Vaumarcus",
+   "website": "https://gc-beroche.org/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Gospel Center La Côte",
+   "strasse": "Route des Avouillons 6",
+   "ort": "Gland",
+   "website": "https://gc-lacote.org/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Gospel Center Lausanne",
+   "strasse": "Avenue de Sévelin 6b",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.gc-lausanne.org",
+   "sprache": "fr",
+   "quelleUrl": "https://lafree.ch/eglises/gospel-center-lausanne/"
+  },
+  {
+   "name": "Gospel Center Montreux",
+   "strasse": "Grand-Rue 97",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "website": "https://www.gospelcentermontreux.org/fr",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Gospel Center Oron",
+   "strasse": "Route du Flon 28",
+   "plz": "1610",
+   "ort": "Oron-la-Ville",
+   "kanton": "VD",
+   "website": "http://gc-oron.org",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Hillsong Genève",
+   "strasse": "Rue de la Madeleine 10",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://hillsong.com/switzerland/fr/geneve/",
+   "gottesdienste": "So 10:30",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise HOME Lausanne",
+   "strasse": "Rue de la Borde 14",
+   "plz": "1018",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.eglisehome.com/",
+   "email": "welcome@eglisehome.com",
+   "gottesdienste": "So 10:00; So 17:00",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "ICF Lausanne",
+   "strasse": "Avenue de Provence 24",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "website": "https://www.icf-lausanne.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Iglesia Las Buenas Nuevas",
+   "strasse": "Rue de Saint-Jean 24",
+   "plz": "1203",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://fr-fr.facebook.com/lbn.ginebra/",
+   "sprache": "es",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Igreja Batista da Lagoinha",
+   "strasse": "Chemin du Crépon 59",
+   "plz": "1815",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Eglise évangélique Impact-Avenches",
+   "strasse": "Route de Sous-Ville 3",
+   "plz": "1580",
+   "ort": "Avenches",
+   "kanton": "VD",
+   "website": "https://www.impact-avenches.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Impact Ste-Croix",
+   "strasse": "Rue de France 4",
+   "plz": "1450",
+   "ort": "Ste-Croix",
+   "website": "https://www.impact-stecroix.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Ministero Rehoboth",
+   "strasse": "Via Cantonale 22",
+   "plz": "6802",
+   "ort": "Monteceneri",
+   "kanton": "TI",
+   "website": "http://rehobothrivera.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Mission Chrétienne du Léman",
+   "strasse": "Chemin du Couchant 4",
+   "plz": "1022",
+   "ort": "Chavannes-près-Renens",
+   "kanton": "VD",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Mission Evangélique Carrefour pour Christ",
+   "strasse": "Chemin du Rionzi 54",
+   "plz": "1052",
+   "ort": "Le Mont-sur-Lausanne",
+   "website": "http://carrefourpourchrist.com",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Mission évangélique l’Arche de Dieu (MEAD)",
+   "strasse": "Rue Numa-Droz 144",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "New Life Church La Côte H2O",
+   "strasse": "Avenue de Riond-Bosson 3",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "website": "https://newlifechurch.ch/",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "Stami Lausanne",
+   "strasse": "Route de la Chocolatière 11",
+   "plz": "1026",
+   "ort": "Echandens",
+   "website": "http://www.stami-lausanne.ch",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "STAMI – Pied du Jura",
+   "strasse": "Rue des Artisans 2",
+   "plz": "1148",
+   "ort": "L'Isle",
+   "kanton": "VD",
+   "website": "http://www.stamipieddujura.ch",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise internationale La Tour de Refuge (Tower of Refuge)",
+   "strasse": "Rue de Montbrillant 40",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Westlake Church Lausanne",
+   "strasse": "Rue Catherine Colomb 6",
+   "plz": "1022",
+   "ort": "Chavannes-près-Renens",
+   "kanton": "VD",
+   "website": "https://www.westlakelausanne.com/",
+   "gottesdienste": "So 10:00",
+   "sprache": "en,fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Westlake Church Nyon",
+   "strasse": "Rue Juste Olivier 6",
+   "plz": "1260",
+   "ort": "Nyon",
+   "website": "https://westlakechurch.com",
+   "quelleUrl": "https://evangelique.ch/eglises/"
+  },
+  {
+   "name": "EELG – Paroisse Sel de la Terre",
+   "strasse": "Rue de la Pélisserie 20",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://seldelaterre.egliselibre.ch/",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de Cologny",
+   "strasse": "Route de la Capite 114",
+   "plz": "1253",
+   "ort": "Vandoeuvres",
+   "kanton": "GE",
+   "website": "https://www.eecologny.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Mission évangélique de la Chambre Haute",
+   "strasse": "Chemin du Trèfle-Blanc 14",
+   "plz": "1228",
+   "ort": "Plan-les-Ouates",
+   "kanton": "GE",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique méthodiste (Onex)",
+   "strasse": "Vieux-Chemin d'Onex 54",
+   "plz": "1213",
+   "ort": "Onex",
+   "kanton": "GE",
+   "quelleUrl": "https://www.evangelique-geneve.ch/eglises-membres"
+  },
+  {
+   "name": "Eglise évangélique de la Colline",
+   "strasse": "Chemin de la Bossonnaz 12",
+   "plz": "1023",
+   "ort": "Crissier",
+   "kanton": "VD",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Centre Chrétien de Chavornay",
+   "strasse": "Rue de l'Industrie 3",
+   "plz": "1373",
+   "ort": "Chavornay",
+   "kanton": "VD",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Eglise évangélique La Rencontre",
+   "strasse": "Rue de l'Agriculture",
+   "plz": "1337",
+   "ort": "Vallorbe",
+   "kanton": "VD",
+   "sprache": "fr",
+   "quelleUrl": "https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf"
+  },
+  {
+   "name": "Action Biblique Neuchâtel",
+   "strasse": "Rue de l'Évole 8a",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://ab-neuchatel.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Chapelle de l'Espoir",
+   "strasse": "Rue de l'Evole 59",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://www.chapelle-espoir.com/spip/",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "La Ruche",
+   "strasse": "Chemin des Rochettes 7",
+   "plz": "2016",
+   "ort": "Cortaillod",
+   "kanton": "NE",
+   "website": "https://www.egliselaruche.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Action Biblique Montagnes Neuchâteloises",
+   "strasse": "Rue des Envers 25",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://www.ab-mn.ch/",
+   "gottesdienste": "So 09:45",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  },
+  {
+   "name": "Centre Chrétien le Cap (Eglise le Cap)",
+   "strasse": "Grand'Rue 56",
+   "plz": "2054",
+   "ort": "Chézard-Saint-Martin",
+   "kanton": "NE",
+   "website": "https://egliselecap.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://lafen.ch/#membres"
+  }
+ ]
+}

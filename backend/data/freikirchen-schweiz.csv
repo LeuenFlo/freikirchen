@@ -1,4 +1,20 @@
 ﻿verband;name;strasse;plz;ort;kanton;lat;lon;lageGenau;website;email;telefon;gottesdienste;sprache;quelleUrl;id
+Action Biblique;Evangelisch Freikirchliche Gemeinde Action Biblique Basel;Leimenstrasse 8a;4051;Basel;BS;47.552486;7.579986;true;https://www.ab-basel.ch;efg-ab.basel@mail.ch;;;de;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-b59f8c8e
+Action Biblique;Action Biblique Zürich – Evangelische Gemeinde;Zurlindenstrasse 52;8003;Zürich;ZH;47.369488;8.520918;true;https://www.ab-zuerich.ch;;;Su 09:45;de;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-48c6b2c9
+Action Biblique;Action Biblique Gümligen;Worbstrasse 328;3073;Gümligen;BE;46.932247;7.518837;true;https://www.ab-bern.ch;;+41 31 515 62 64;;de;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-7f656de7
+Action Biblique;Action Biblique Kiesen;Bahnhofstrasse 34;3629;Kiesen;BE;46.81974;7.576359;true;https://www.ab-bern.ch;;+41 31 515 62 64;;de;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-c50d8ee1
+Action Biblique;Action Biblique Burgdorf;Kirchbergstrasse 105;3400;Burgdorf;BE;47.063873;7.611989;true;https://www.ab-bern.ch;;+41 31 515 62 64;;de;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-d171cc6f
+Action Biblique;AB Lancy – Église évangélique Action Biblique;Route du Grand-Lancy 92;1212;Lancy;GE;46.182926;6.119395;true;https://www.ab-lancy.ch;contact@ab-lancy.ch;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-18fecb65
+Action Biblique;Action Biblique des Montagnes neuchâteloises;Rue des Envers 25;2400;Le Locle;NE;47.057743;6.751189;true;https://www.ab-mn.ch;info@ab-mn.ch;;Su 09:45;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-c56739e6
+Action Biblique;Église évangélique Action Biblique Moutier;Rue des Oeuches 11a;2740;Moutier;JU;47.27634;7.37121;true;https://abmoutier.org;envie2parler@gmail.com;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-a76873b9
+Action Biblique;Église Renens Action Biblique;Rue du Lac 33B;1020;Renens;VD;46.527035;6.591731;true;https://ab-renens.ch;contact@ab-renens.ch;+41 21 634 62 15;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-bfb61d45
+Action Biblique;AB Genève – Église évangélique de la Servette;Rue de la Servette 21;1201;Genève;GE;46.209827;6.137771;true;https://ab-servette.net;contact@ab-servette.net;+41 22 734 85 91;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-24390caf
+Action Biblique;Communauté Évangélique de St-Maurice;Chemin de la Tuilerie 1;1890;Saint-Maurice;VS;46.216923;7.004633;true;https://www.coevsm.com;;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-986eb0a6
+Action Biblique;Église évangélique Action Biblique de Meinier;Route de Bellebouche 45;1252;Meinier;GE;46.256176;6.235482;true;http://www.ab-meinier.ch;;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-16bdc8df
+Action Biblique;Église Évangélique Monthey (Action Biblique);Route de Collombey 33A;1870;Monthey;VS;46.261124;6.944599;true;https://eglise-evangelique-monthey.ch;info@eglise-evangelique-monthey.ch;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-3de98905
+Action Biblique;Action Biblique Neuchâtel;Rue de l'Évole 8a;2000;Neuchâtel;NE;46.989853;6.921759;true;https://ab-neuchatel.ch;ab.neuchatel@gmail.com;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-90a9b328
+Action Biblique;Église Évangélique Action Biblique Vevey-Riviera;Route de Fenil 40;1806;St-Légier-La Chiésaz;VD;46.477486;6.868691;true;https://vevey-riviera.eglise-ab.ch;vevey-riviera@eglise-ab.ch;;Su 10:00;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-a43ec0bf
+Action Biblique;Action Biblique St-Imier;Rue Paul-Charmillot 72;2610;Saint-Imier;BE;47.156116;7.003602;true;https://www.ab-stimier.ch;eglise@ab-stimier.ch;;;fr;https://actionbiblique.ch/fr/nos-eglises/;fk-actionbiblique-cc7e8570
 Adventisten;Adventisten Aarau;Tellistr. 68;;Aarau;;47.3975;8.05809;true;https://adventisten-aarau.ch/;aarau@adventisten.ch;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-d680015d
 Adventisten;Adventisten Baar;Falkenweg 10;;Baar;;47.1963;8.52692;true;http://baar.adventgemeinde.ch;baar@adventisten.ch;;Sa 10:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-6ddab77c
 Adventisten;Adventisten Basel Adventhaus;Rümelinbachweg 60;;Basel;;47.5506;7.58244;true;http://basel.adventgemeinde.ch;basel1@adventisten.ch;;Sa 10:40;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-29ee8242
@@ -63,6 +79,14 @@ Adventisten;Eglise Adventiste Genève Conviva;Rue de Genève 77;1225;Chêne-Bour
 Adventisten;Eglise Adventiste Genève / Hispanique;Place du Lignon 34;1219;Vernier;;46.204331;6.096182;true;;;;Sa 10:00;es;https://adventiste.ch/contact/eglises/;fk-adventisten-e452d0b6
 Adventisten;Groupe Adventiste Romont;Chemin du Bois 1;1681;Hennens;;46.682946;6.884492;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-c8916d23
 Adventisten;"Groupe Adventiste Lausanne ""AWAKE""";Chemin de Montelly 8;1007;Lausanne;;46.521248;6.612709;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-74d377c9
+Baptistes romands;Église évangélique baptiste de Bienne;Rue Général-Dufour 34;2502;Bienne;BE;47.1408;7.24995;true;https://eebb.ch;;+41 32 341 20 70;Su 10:00;fr;https://associationbaptiste.org/eglises;fk-aeeblf-d5f9dc41
+Baptistes romands;Église évangélique baptiste de Court – La Chapelle;Rue du Temple 13;2738;Court;BE;47.2394;7.33563;true;https://eebc.ch;info@eebc.ch;+41 32 497 90 76;Su 09:30;fr;https://associationbaptiste.org/eglises;fk-aeeblf-8a95e0cb
+Baptistes romands;Église évangélique baptiste de Genève;Rue Cherbuliez 7;1207;Genève;GE;46.2036;6.1589;true;https://www.eebg.ch;eeb-ge@bluewin.ch;+41 22 786 82 11;Su 09:45;fr;https://associationbaptiste.org/eglises;fk-aeeblf-ade7c747
+Baptistes romands;Église évangélique baptiste de Moutier;Rue Centrale 60;2740;Moutier;JU;47.2797;7.37281;true;https://eebm.ch;eebm@bluewin.ch;+41 32 493 59 40;Su 10:00;fr;https://associationbaptiste.org/eglises;fk-aeeblf-17b84ba0
+Baptistes romands;Église évangélique baptiste de Tramelan (EEBT);Rue Albert-Gobat 9;2720;Tramelan;BE;47.2237;7.10059;true;https://oratoiretramelan.ch;info@oratoiretramelan.ch;;;fr;https://associationbaptiste.org/eglises;fk-aeeblf-39964346
+AVEE;Eglise Evangélique Connexion;En Chamard 79;1442;Montagny-près-Yverdon;VD;46.793018;6.623302;true;https://www.egliseconnexion.ch;;;;fr;https://www.egliseconnexion.ch/vision-et-plus;fk-avee-1ed1fcaa
+AVEE;Église Évangélique d'Orbe;Avenue de Thienne 6;1350;Orbe;VD;46.727051;6.53238;true;https://www.eeorbe.ch;;;Su 09:30;fr;https://www.eeorbe.ch/contact;fk-avee-09e6cb48
+AVEE;Église Évangélique La Promesse;Z.I. La Palaz A5;1530;Payerne;VD;46.825104;6.926037;true;https://egliselapromesse.ch;;;Su 10:00;fr;https://egliselapromesse.ch/contact;fk-avee-ac6414ee
 Baptisten;Baptistengemeinde Baden-Wettingen;Neustrasse 57;5430;Wettingen;AG;47.464794;8.313427;true;https://baptists.baptisten.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-5f3f0d45
 Baptisten;Baptistengemeinde Basel;St. Johanns-Ring 122;4056;Basel;BS;47.562477;7.574885;true;https://www.baptisten-basel.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-5fc6bd2c
 Baptisten;Igreja Brasileira Batista em Basel;St. Johanns-Ring 122;4056;Basel;BS;47.562477;7.574885;true;https://ibbb.ch/;;;;pt;https://baptisten.ch/gemeinden/;fk-baptisten-9baf3f18
@@ -110,6 +134,27 @@ BewegungPlus;BewegungPlus Worb;Paradiesweg 1;3076;Worb;BE;46.926008;7.566169;tru
 BewegungPlus;BewegungPlus Zug;Zugerstrasse 64a;6340;Baar;ZG;47.185035;8.519359;true;http://www.ctz.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-588de7a3
 BewegungPlus;BewegungPlus Zürich;Hirschengraben 52;8001;Zürich;ZH;47.37464;8.546439;true;http://www.equippers.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-a27e74e6
 BewegungPlus;BewegungPlus Zweisimmen;Gewerbestrasse 6;3770;Zweisimmen;BE;46.556982;7.376037;true;http://www.bewegungplus-zweisimmen.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-469f53e0
+C3 Church;C3 Zurich West;Pfingstweidstrasse 101;8005;Zürich;ZH;47.390335;8.508922;true;https://c3zurich.ch/;info@c3zurich.ch;;Su 10:15;en;https://c3zurich.ch/sunday-services/;fk-c3-319aa0a1
+C3 Church;C3 Zurich South;Lessingstrasse 5;8002;Zürich;ZH;47.359478;8.524044;true;https://c3zurich.ch/;info@c3zurich.ch;;Su 10:30;en;https://c3zurich.ch/sunday-services/;fk-c3-60bc19d4
+C3 Church;C3 Lausanne;Avenue des Bergières 10;1004;Lausanne;VD;46.528507;6.622915;true;https://www.c3lausanne.ch;info@c3lausanne.ch;+41 21 729 94 54;"Su 09:45; Su 11:15";fr,en;https://www.c3lausanne.ch/fr/contact.html;fk-c3-8a55d85d
+CCINE;Chiesa Cristiana Italiana – Aarau;Weihermattstrasse 86;;Aarau;AG;47.39698;8.06501;true;;;;Su 10:30;it;https://ccine.org/it/chiese/;fk-ccine-b2952229
+CCINE;Chiesa Cristiana Italiana – Arbedo;Via del Carmagnola 28;;Arbedo;TI;46.210125;9.040112;true;;;;Su 10:00;it;https://ccine.org/it/chiese/;fk-ccine-a0700e94
+CCINE;Chiesa Evangelica Pentecostale Italiana (CEPI);Socinstrasse 13;4051;Basel;BS;47.557617;7.579204;true;;;;;it;https://ccine.org/it/chiese/;fk-ccine-ac027dde
+CCINE;Chiesa Cristiana Evangelica Biel/Bienne;Jakob-Stämpfli-Strasse 6;2502;Biel/Bienne;BE;47.142197;7.256495;true;https://cce-bienne.ch/;;;Su[1,2] 10:00;it;https://cce-bienne.ch/kontakt/wo-wir-sind;fk-ccine-af933efc
+CCINE;Chiesa Cristiana Italiana – Caslano;Via Rompada 40;;Caslano;TI;45.973297;8.872161;true;;;;Sa 18:30;it;https://ccine.org/it/chiese/;fk-ccine-7742d08b
+CCINE;Chiesa Cristiana Italiana – Genève (Châtelaine);Avenue de Châtelaine 86;;Châtelaine;GE;46.211708;6.110689;true;;;;Su 10:00;it;https://ccine.org/it/chiese/;fk-ccine-259102bb
+CCINE;Chiesa evangelica MEI Zugo Lucerna;Reussstrasse 2;6038;Gisikon;LU;47.122551;8.400745;true;https://mei-zugolucerna.ch/;;;Su 10:00;it;https://mei-zugolucerna.ch/;fk-ccine-7aa24dae
+CCINE;Chiesa Cristiana Italiana – Mendrisio;Via Praella 11;;Mendrisio;TI;45.870422;8.984806;true;;;;Su 10:00;it;https://ccine.org/it/chiese/;fk-ccine-86067bb1
+CCINE;Chiesa Cristiana Italiana – St. Gallen;Schoretshuebstrasse 21;;St. Gallen;SG;47.406094;9.29355;true;;;;Su 18:00;it;https://ccine.org/it/chiese/;fk-ccine-3197358e
+CCINE;Chiesa Evangelica Pentecostale Italiana Winterthur;Hinterdorfstrasse 58;8405;Winterthur;ZH;47.48695;8.765176;true;https://www.cepi-winterthur.ch/;;;Su 10:00;it;https://www.cepi-winterthur.ch/;fk-ccine-12e67150
+CCINE;Chiesa Cristiana Italiana – Zürich;Hirzenbachstrasse 102;;Zürich;ZH;47.405876;8.585396;true;;;;Su 10:00;it;https://ccine.org/it/chiese/;fk-ccine-bb81d23f
+EELG;Paroisse de l’Oratoire;Rue Tabazan 7;1204;Genève;GE;46.199184;6.149002;true;https://oratoire.egliselibre.ch/;oratoire@eelg.ch;;Su 10:00;fr;https://oratoire.egliselibre.ch/;fk-eelg-7a813eee
+EELG;Paroisse de la Rive-Droite;Rue Pécolat 4;1201;Genève;GE;46.208324;6.145864;true;https://rivedroite.churchcenter.com/home;rivedroite@egliselibre.ch;+41 22 732 27 85;Su 10:00;fr;https://rivedroite.churchcenter.com/home;fk-eelg-0ff015f8
+EELG;espace lumen (Paroisse des Buis);Rue Jean-Charles Amat 1;1202;Genève;GE;46.214119;6.148733;true;https://espacelumen.ch/;info@espacelumen.ch;;Su 10:00;fr;https://espacelumen.ch/contact/;fk-eelg-45d4113d
+EELG;Paroisse de Carouge;Rue du Centenaire 8;1227;Carouge;GE;46.185543;6.135983;true;https://carouge.egliselibre.ch/;;+41 22 343 43 63;;fr;https://carouge.egliselibre.ch/;fk-eelg-2c5209c2
+EELG;Paroisse d’Onex;Route de Chancy 124;1213;Onex;GE;46.183464;6.099692;true;https://onex.egliselibre.ch/;onex@eelg.ch;;Su 17:00;fr;https://onex.egliselibre.ch/contact-2/;fk-eelg-ea73bd99
+EELG;Paroisse de Versoix;Route de Sauverny 9;1290;Versoix;GE;46.283638;6.164581;true;https://versoix.egliselibre.ch/;versoix@eelg.ch;;Su 17:00;fr;https://versoix.egliselibre.ch/;fk-eelg-cc5bbb18
+EELG;Paroisse Sel de la Terre;Rue du Centenaire 8;1227;Carouge;GE;46.185543;6.135983;true;https://seldelaterre.egliselibre.ch/;;;;pt;https://seldelaterre.egliselibre.ch/;fk-eelg-5040a889
 EGW;EGW Bärau;;;Bärau;BE;46.932995;7.813539;true;http://www.egw-baerau.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c0b5023b
 EGW;EGW Belp;;;Belp;BE;46.892219;7.501369;true;http://www.egw-belp.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-fa5ef818
 EGW;EGW Bern-Zentrum;;;Bern;BE;46.949597;7.444941;true;http://www.egw-bernzentrum.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c94c9d6b
@@ -215,13 +260,8 @@ ETG;ETG Weinberg (Rüti);Weinbergstr. 22;8630;Rüti;ZH;47.262102;8.85899;true;ht
 ETG;ETG Zürich;Freiestr. 83;8032;Zürich;ZH;47.367939;8.55944;true;https://etg-zueri.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-fa4f0287
 ETG;ETG Lachern (Schlieren);Lachernweg 2a;8952;Schlieren;ZH;47.402752;8.449443;true;http://www.kirchelachern.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-4156a341
 ETG;Kirche Neuhof (Pfäffikon);Hittnauerstr. 34;8330;Pfäffikon (ZH);ZH;47.364521;8.793963;true;https://kirche-neuhof.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-befad7e5
-FCELT;CEP Lugano;Via Camara 16;6932;Breganzona;TI;46.015232;8.931947;true;https://ceplugano.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-8c5e1c20
-FCELT;CEP Locarno;Via Vallemaggia 23;6600;Locarno;TI;46.169598;8.787213;true;https://ceplocarno.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-aad563e3
-FCELT;Chiesa Evangelica di Risveglio;Via Municipio 1;6600;Muralto;TI;46.173172;8.806894;true;;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-157ac9e8
 FCELT;Chiesa Evangelica Gesù Vive;Via Asilo 1;6963;Pregassona;TI;46.021069;8.975877;true;;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-82d65f05
 FCELT;Log On Church;Via della Posta 19;6934;Bioggio;TI;46.015011;8.912659;true;https://logon.church/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-78060977
-FCELT;Centro Rehoboth Rivera;Via Cantonale 22;6802;Rivera;TI;46.124844;8.923954;true;https://rehobothrivera.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-4f6c0081
-FCELT;Centro Rehoboth Biasca;Via Lucomagno 5;6710;Biasca;TI;46.360424;8.970403;true;https://rehobothbiasca.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-d0f106e5
 FCGS;Assemblée Chrétienne La Tanne (Centre évangélique Tavannes);La Combe 10;2710;Tavannes;BE;47.216106;7.184917;true;https://www.cet.ch;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-5fa29459
 FCGS;Alliance Pierres Vivantes;Route de Prez 15;1678;Siviriez;FR;46.655979;6.883915;true;http://www.apv.org/;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-445e657d
 FCGS;CEP Caslano (Centro Evangelico Patmos);Via Camparlungo 28;6987;Caslano;TI;45.973011;8.874718;true;https://patmos.ch/;;;;it;https://fcgs-ecls.ch/gemeinden;fk-fcgs-79f6f1db
@@ -238,6 +278,12 @@ FCGS;Freie Christen Oberwallis;;3945;Gampel;VS;46.337112;7.726441;false;;;;;de;h
 FCGS;Kirche Offene Tür Muttenz;Hagnaustrasse 25;4132;Muttenz;BL;47.54044;7.623671;true;https://offene-tuer.ch;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-76ea1197
 FCGS;Neutestamentliche Gemeinde Philadelphia Zollikofen;Bernstrasse 167;3052;Zollikofen;BE;46.99876;7.458992;true;https://www.ngp.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-976c574e
 FCGS;Neutestamentliche Gemeinde Bern (Kehrsatz);Bernstrasse 70;3122;Kehrsatz;BE;46.915363;7.468114;true;http://www.ntg.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-f46f5f5f
+FECPE;Église le Roc;Rue Jacques-David 12;2610;St-Imier;BE;47.151905;7.000408;true;https://egliseroc.wordpress.com/;;;;fr;https://egliseroc.wordpress.com/about/;fk-fecpe-0447944f
+FECPE;Église Nouvelle Saison;;2000;Neuchâtel;NE;47.020973;6.948079;false;;;;;fr;https://www.fecpe.ch/eglises;fk-fecpe-9b1f3974
+FECPE;Église mouvement;Le Crêt 2;2534;Orvin;BE;47.159168;7.215214;true;https://www.eglisemvmnt.ch/;contact@eglisemvmnt.ch;;Su 10:00;fr;https://www.eglisemvmnt.ch/contact;fk-fecpe-21ce00e9
+FECPE;Église du plein évangile Malleray-Bévilard;Rue Gourbache 12;2735;Valbirse;BE;47.239147;7.269635;true;https://egliseduplein-evangile.weebly.com/;;;Su 09:45;fr;https://egliseduplein-evangile.weebly.com/programme.html;fk-fecpe-a439bedf
+FECPE;Église le Phare;Rue du Pasquier 9;2114;Fleurier;NE;46.900646;6.583498;true;https://lephare.ch/;info@lephare.ch;;;fr;https://lephare.ch/contact/;fk-fecpe-29d46ff6
+FECPE;Église la Torrée;Au Jourez 11;2336;Les Bois;JU;47.179939;6.90649;true;;;;;fr;https://www.fecpe.ch/eglises;fk-fecpe-68316c2b
 FEG;FEG Thayngen;Schlatterweg 35;8240;Thayngen;;47.751606;8.707269;true;http://www.feg-thayngen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-32c1952b
 FEG;FEG Wilchingen;Kapellenweg 12;8217;Wilchingen;;47.669235;8.464574;true;http://www.feg-wilchingen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-48b6a980
 FEG;FEG Wäldi;;8564;Wäldi;;47.634819;9.0946;true;http://www.feg-wäldi.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-bb8afc26
@@ -329,6 +375,67 @@ FEG;FEG Thusis;Stutz 5;7430;Thusis;;46.701523;9.439378;true;http://www.feg-thusi
 FEG;FEG Unterseen-Interlaken;Seestrasse 46;3800;Unterseen;;46.683174;7.843292;true;http://www.feg-ui.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-daee94d6
 FEG;Benaja Aeschi;Aeschiriedstrasse 8;3703;Aeschi bei Spiez;;46.650204;7.707971;true;http://www.benaja-aeschi.ch;info@benaja-aeschi.ch;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-8cdf7ac3
 FEG;FEG Visp;Kleegärtenweg 12;3930;Visp;;46.299374;7.87448;true;http://www.feg-visp.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-a0431854
+Foursquare;Atlas Suhr Valley;Hauptstrasse 5;5057;Reitnau;AG;47.251343;8.045216;true;https://www.atlas-suhr-valley.ch/;;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-b36ac9ba
+Foursquare;Delta Bern;Luisenstrasse 45;3005;Bern;BE;46.940739;7.453328;true;https://www.delta-bern.ch/;info@delta-bern.ch;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-034462df
+Foursquare;Eckstein Birseck;Tramstrasse 58;4142;Münchenstein;BL;47.509445;7.617491;true;https://ecksteinbirseck.org/;eckstein@ecksteinbirseck.org;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-f0815a22
+Foursquare;Evangelische Gemeinde Basel;Vogesenstrasse 85;4056;Basel;BS;47.56749;7.576545;true;https://egb-basel.ch/;info@egb-basel.ch;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-dac083f8
+Foursquare;Casa de luz;;5057;Reitnau;AG;47.255432;8.036952;false;;;;;;https://www.foursquare-suisse.ch/;fk-foursquare-3c3388ce
+Foursquare;Quelle Staffelbach;Mühleweg 19;5053;Staffelbach;AG;47.279057;8.047167;true;https://www.quelle-staffelbach.ch/;;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-7e047d23
+Foursquare;Mosaic Murten/Morat;Ryf 66;3280;Murten;FR;46.93063;7.118002;true;https://www.mosaic-murten-morat.ch/;;;;;https://www.foursquare-suisse.ch/;fk-foursquare-d49b83d3
+Foursquare;Xlighthouse;Weidweg 1a;5018;Erlinsbach;AG;47.409592;8.005238;true;http://xlighthouse.org/wp/;;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-ab3005a0
+Foursquare;Tankstelle;;3257;Grossaffoltern;BE;47.069687;7.358858;false;;;;;;https://www.foursquare-suisse.ch/;fk-foursquare-62fa73b2
+Foursquare;Träffpunkt Thun;Schoren 2;3645;Gwatt;BE;46.725891;7.618547;true;https://traeffpunkt.ch/;mail@traeffpunkt.ch;;;de;https://www.foursquare-suisse.ch/;fk-foursquare-f7fc528f
+Foursquare;Jésus-Christ est la solution;;4142;Münchenstein;BL;47.520084;7.61107;false;;;;;;https://www.foursquare-suisse.ch/;fk-foursquare-d628e423
+FREE;Eglise évangélique d'Echallens;Place de l'Hôtel-de-Ville 8;1040;Echallens;VD;46.641944;6.632903;true;https://e3-echallens.ch/;eglisee3echallens@gmail.com;+41 21 882 16 60;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-dechallens/;fk-free-9cd7dd61
+FREE;Eglise évangélique de Moudon;Avenue de Préville 2;1510;Moudon;VD;46.669254;6.802451;true;https://www.eemoudon.ch/vers5/index.php;;+41 21 905 63 57;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-moudon/;fk-free-a8eea78b
+FREE;Eglise évangélique La Perrausa;Route de la Perrausa 4;1609;St-Martin FR;FR;46.576836;6.868825;true;https://www.laperrausa.ch/;info@laperrausa.ch;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-perrausa/;fk-free-d279c66b
+FREE;Gospel Center Oron;Route du Flon 28;1610;Oron-la-Ville;VD;46.570023;6.819939;true;https://gc-oron.org/;info@gc-oron.org;+41 21 907 63 28;"Su 09:15; Su 11:15";fr;https://lafree.ch/eglises/gospel-center-oron/;fk-free-8cf9c815
+FREE;Eglise évangélique Clos-Riant;Chemin de Clos-Riant 3;1660;Château-d'Oex;VD;46.47269;7.124608;true;https://closriant.ch/;eglise.closriant@gmail.com;+41 26 924 46 19;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-clos-riant/;fk-free-cd91c59b
+FREE;Eglise évangélique de Châble-Croix;Chemin de Marjolin 71;1860;Aigle;VD;46.308481;6.970744;true;https://www.chable-croix.net/;contact@chable-croix.net;+41 24 466 67 07;"Su 09:00; Su 11:00";fr;https://lafree.ch/eglises/eglise-evangelique-de-chable-croix/;fk-free-533dbcd0
+FREE;Eglise évangélique La Chapelle;Rue William Thomi 1;1815;Clarens;VD;46.441624;6.89338;true;https://chapelledeclarens.org/;secretariat@chapelledeclarens.org;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-chapelle/;fk-free-771d891c
+FREE;Eglise évangélique La Croisée;Ruelle Borjaux 5;1807;Blonay;VD;46.46356;6.895888;true;https://la-croisee.net/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-croisee/;fk-free-1d2ffa07
+FREE;Eglise évangélique La Passerelle;Avenue de Gilamont 34;1800;Vevey;VD;46.469061;6.848901;true;https://lapasserelle.ch/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-passerelle/;fk-free-deed0d43
+FREE;Gospel Center Montreux;Avenue Claude-Nobs 97;1820;Montreux;VD;46.438031;6.907102;true;https://www.gospelcentermontreux.org/;info@gc-montreux.org;;Su 10:30;en,fr;https://lafree.ch/eglises/gospel-center-montreux/;fk-free-da11b2f6
+FREE;Eglise évangélique Estavayer-le-Lac;Route du Port 7;1470;Estavayer-le-Lac;FR;46.849932;6.84394;true;https://eglise-evangelique-estavayer.ch/;contact@eglise-evangelique-estavayer.ch;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-estavayer-le-lac/;fk-free-33c1c58b
+FREE;Eglise évangélique libre de Berne;Zeughausgasse 35;3011;Bern;BE;46.948895;7.44488;true;https://eelb.ch/;;;Su 11:15;fr;https://lafree.ch/eglises/eglise-evangelique-libre-de-berne/;fk-free-d5614700
+FREE;Eglise évangélique libre de Fribourg;Route Mon-Repos 3;1700;Fribourg;FR;46.80928;7.174004;true;https://eelf.ch/;eelfribourg@gmail.com;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-libre-de-fribourg/;fk-free-ebdfaaeb
+FREE;Eglise évangélique libre l'Espace Rencontre;Route de Bourguillon 36;1722;Bourguillon;FR;46.800123;7.176174;true;https://espacerencontre.ch/;secretariat@espacerencontre.ch;;Sa 17:30;fr;https://lafree.ch/eglises/eglise-evangelique-libre-lespace-rencontre/;fk-free-10ba4f67
+FREE;Gospel Center Fribourg;Place Notre Dame 4;1700;Fribourg;FR;46.80686;7.162411;true;https://gc-fribourg.org/;info@gc-fribourg.org;;Su[1,2,3] 18:00;fr;https://lafree.ch/eglises/gospel-center-fribourg/;fk-free-2de1a96d
+FREE;Eglise évangélique de Cologny;Route de la Capite 114;1253;Vandœuvres;GE;46.227016;6.195476;true;https://www.eecologny.ch/;;+41 22 752 57 95;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-cologny/;fk-free-334bda87
+FREE;Eglise évangélique de la Pélisserie;Rue de la Pélisserie 20;1204;Genève;GE;46.202147;6.145853;true;https://eglisepelisserie.ch/;courrier@eglisepelisserie.ch;+41 22 311 67 00;Su 09:45;fr;https://lafree.ch/eglises/eglise-evangelique-de-la-pellisserie/;fk-free-f0ddc8f5
+FREE;Eglise évangélique de Meyrin;Chemin de la Tour 11;1217;Meyrin;GE;46.228451;6.0703;true;https://eemeyrin.ch/;;+41 22 785 25 69;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-meyrin/;fk-free-951b7868
+FREE;Église évangélique l'Espérance;Chemin du Clos 20;1212;Grand-Lancy;GE;46.173927;6.115407;true;https://egliselesperance.ch/;info@egliselesperance.ch;+41 22 794 05 84;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-lesperance/;fk-free-2761db5e
+FREE;Centre évangélique Porrentruy;Rue des Planchettes 53;2900;Porrentruy;JU;47.41285;7.07873;true;;;+41 32 466 56 41;;fr;https://lafree.ch/eglises/centre-evangelique-porrentruy/;fk-free-93b80f44
+FREE;Eglise évangélique de Tavannes;Chemin de l'Arsenal 9;2710;Tavannes;BE;47.218176;7.195316;true;https://www.freetavannes.ch/;freetavannes@ik.me;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-tavannes/;fk-free-7d3f64b7
+FREE;Eglise évangélique du Figuier;Grand-Rue 116;2720;Tramelan;BE;47.223607;7.101574;true;https://www.eglisedufiguier.ch/;eglisedufiguier@gmail.com;+41 32 487 32 17;Su 09:30;fr;https://lafree.ch/eglises/eglise-evangelique-du-figuier/;fk-free-e1e68a70
+FREE;Eglise évangélique libre Reconvilier;Rue du Bruye 3;2732;Reconvilier;BE;47.234679;7.219364;true;https://eelr.ch/;conseil@eelr.ch;;Su 09:30;fr;https://lafree.ch/eglises/eglise-evangelique-libre-reconvilier/;fk-free-17746a7f
+FREE;Eglise FREE Franches-Montagnes;Au Village 22;2360;Le Bémont;JU;47.264455;7.014461;true;;;;;fr;https://lafree.ch/eglises/eglise-free-franches-montagnes/;fk-free-a467cac7
+FREE;Église évangélique Arc-en-Ciel;Chemin du Vernay 34;1196;Gland;VD;46.423375;6.27349;true;https://www.aec.church/;;;;fr;https://lafree.ch/eglises/eglise-evangelique-arc-en-ciel/;fk-free-b93a8d6f
+FREE;Eglise évangélique de Ballens;Ruelle de l'Eglise 6;1144;Ballens;VD;46.554717;6.374462;true;https://egliseenchemin.ch/;;;Su[2,4] 17:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-ballens/;fk-free-a748d5ea
+FREE;Eglise évangélique de Cossonay;Chemin du Chalet 3;1304;Cossonay;VD;46.618268;6.505832;true;https://eecoss.ch/;secretariat@eecoss.ch;+41 21 861 04 10;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-cossonay/;fk-free-a75a1639
+FREE;Eglise évangélique de Gimel;Impasse de l'Oche 4;1188;Gimel;VD;46.509656;6.305424;true;https://www.egliseevangeliquedegimel.ch/;;+41 21 828 37 10;Su 09:45;fr;https://lafree.ch/eglises/eglise-evangelique-de-gimel/;fk-free-5b93c2b8
+FREE;Eglise évangélique de Lonay;Route de Préverenges 14;1027;Lonay;VD;46.521688;6.523084;true;https://www.eglise-evangelique-lonay.ch/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-lonay/;fk-free-bf703213
+FREE;Eglise évangélique des Amandiers;Route du Vignoble 27;1175;Lavigny;VD;46.501166;6.402079;true;https://amandiers.ch/;;;;fr;https://lafree.ch/eglises/eglise-evangelique-des-amandiers/;fk-free-fb1ef0df
+FREE;Eglise évangélique l'Oasis;Rue des Uttins 3;1110;Morges;VD;46.50828;6.492286;true;https://www.egliseoasis.ch/;info@egliseoasis.ch;+41 21 801 26 41;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-loasis/;fk-free-b6999c5a
+FREE;Eglise évangélique La Fraternelle;Rue Juste-Olivier 9;1260;Nyon;VD;46.38392;6.237147;true;https://www.lafraternelle.ch/;contact@lafraternelle.ch;+41 22 990 15 12;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-fraternelle/;fk-free-f08535c7
+FREE;Eglise évangélique Les Marronniers;Rue des Petites-Buttes 10;1180;Rolle;VD;46.457862;6.335841;true;https://www.egliselesmarronniers.ch/;;+41 21 825 27 55;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-les-marronniers/;fk-free-2bd0eb94
+FREE;Gospel Center La Côte;Route des Avouillons 6;1196;Gland;VD;46.4156;6.268054;true;https://gc-lacote.org/;info@gc-lacote.org;;Su 10:00;fr;https://lafree.ch/eglises/gospel-center-la-cote/;fk-free-23102e1c
+FREE;Eglise évangélique de Chavannes-près-Renens;Chemin des Glycines 3;1022;Chavannes-près-Renens;VD;46.535561;6.576068;true;https://www.chapellechavannes-renens.ch/;;;Su 10:15;fr;https://lafree.ch/eglises/eglise-evangelique-de-chavannes-pres-renens/;fk-free-57e38a55
+FREE;Eglise Evangélique de Crissier « La Colline »;Chemin de la Bossonnaz 12;1023;Crissier;VD;46.548716;6.588123;true;https://www.colline.ch/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-crissier-la-colline/;fk-free-e01b005f
+FREE;Eglise évangélique de la Fraternité chrétienne;Chemin Rionza 2;1020;Renens;VD;46.524701;6.601149;true;;;;;;https://lafree.ch/eglises/eglise-evangelique-de-la-fraternite-chretienne/;fk-free-a98dff21
+FREE;Eglise évangélique de Villard;Chemin des Fleurettes 35;1007;Lausanne;VD;46.516925;6.620694;true;https://www.eglisevillard.ch/;contact@eglisevillard.ch;+41 21 617 31 31;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-de-villard/;fk-free-473e955f
+FREE;Gospel Center Lausanne;Avenue de Sévelin 6b;1007;Lausanne;VD;46.521621;6.618858;true;https://gc-lausanne.org/;info@gc-lausanne.org;;Su 10:30;fr;https://lafree.ch/eglises/gospel-center-lausanne/;fk-free-be6d72fd
+FREE;Eglise évangélique de Ste-Croix;Rue de France 4;1450;Ste-Croix;VD;46.823529;6.499748;true;;;;;fr;https://lafree.ch/eglises/eglise-evangelique-de-ste-croix/;fk-free-40415cb2
+FREE;Eglise évangélique des Uttins;Rue des Uttins 16;1400;Yverdon-les-Bains;VD;46.785547;6.628829;true;https://www.eglise-uttins-yverdon.ch/;contact@eglise-uttins-yverdon.ch;+41 24 446 14 41;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-des-uttins/;fk-free-e38ecd4d
+FREE;Eglise évangélique La Chapelle;Route du Risoud 55;1348;Le Brassus;VD;46.596185;6.21632;true;https://www.lachapelle-vdj.ch/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-chapelle-2/;fk-free-4bd30975
+FREE;Eglise évangélique La Rencontre;Rue de l'Agriculture 48;1337;Vallorbe;VD;46.709733;6.381303;true;https://larencontre.ch/;info@larencontre.ch;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-la-rencontre/;fk-free-6b60092b
+FREE;Eglise évangélique libre de La Côte-aux-Fées;Bellevue 6;2117;La Côte-aux-Fées;NE;46.868946;6.493367;true;https://eelcaf.ch/;info.eelcaf@gmail.com;+41 32 865 12 03;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-libre-de-la-cote-aux-fees/;fk-free-b4fbaa33
+FREE;Eglise évangélique de la Béroche;Combamare 19;2025;Gorgier;NE;46.899976;6.782914;true;;bureau@ee-beroche.ch;;;fr;https://lafree.ch/eglises/eglise-evangelique-de-la-beroche/;fk-free-a036fefc
+FREE;Eglise évangélique des Ecluses;Rue Jakob-Stämpfli 3;2502;Biel/Bienne;BE;47.142595;7.256326;true;https://www.les-ecluses.ch/;info@eee.ch;+41 32 342 51 56;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-des-ecluses/;fk-free-0d1196e9
+FREE;Eglise évangélique du Locle;Rue Beau-Site 27;2400;Le Locle;NE;47.056063;6.753022;true;;;+41 32 931 15 55;;fr;https://lafree.ch/eglises/eglise-evangelique-du-locle/;fk-free-a2a4f8af
+FREE;Église évangélique l'Abri;Prés-Guëtins 8;2520;La Neuveville;BE;47.065581;7.095141;true;https://labri.ch/;;+41 32 751 36 65;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-labri/;fk-free-2e964546
+FREE;Eglise évangélique libre, la Rochette;Avenue de la Gare 18;2000;Neuchâtel;NE;46.995314;6.933172;true;https://larochette.ch/;;;Su 10:00;fr;https://lafree.ch/eglises/eglise-evangelique-libre-la-rochette/;fk-free-ad5e74a2
+FREE;Gospel Center la Béroche;Le Château 3;2028;Vaumarcus;NE;46.878662;6.754735;true;https://gc-beroche.org/;info@gc-beroche.org;;Su 10:00;fr;https://lafree.ch/eglises/gospel-center-la-beroche/;fk-free-db60ced1
 G-Movement;Airport Church Kloten;Neubrunnenstr. 21;8302;Kloten;ZH;47.445274;8.575686;true;https://airport.church/;;;;;https://www.g-movement.com/about;fk-g-movement-077ee59a
 G-Movement;Glow Church Luzern;;;Luzern;LU;47.054733;8.300895;false;http://www.glowchurch.ch;;;;;https://www.g-movement.com/about;fk-g-movement-e3e9f0c0
 G-Movement;Move Corgémont;;;Corgémont;BE;47.186703;7.139458;false;http://www.move2606.com;;;;fr;https://www.g-movement.com/about;fk-g-movement-d9dc9f85
@@ -402,6 +509,12 @@ GfC;GfC Adelboden;Bonderlenstrasse 2;3715;Adelboden;BE;46.489458;7.56661;true;ht
 GfC;GfC Aarau;Obere Vorstadt 20;5000;Aarau;AG;47.389738;8.046607;true;https://aarau.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-777e3ae3
 GfC;GfC Belp/Münsingen | Standort Belp;Viehweidstrasse 75;3123;Belp;BE;46.888719;7.524165;true;https://belp-muensingen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-328e4f44
 GfC;CpC Ticino;Via Luserte Sud 8;6572;Magadino;TI;46.151174;8.911083;true;https://www.comunita-per-cristo.ch/;;;;it;https://www.gfc.ch/unsere-standorte/;fk-gfc-5c97a7e6
+Gospel Center;Gospel Center Jura;Rue St-Georges 5;2800;Delémont;JU;47.353756;7.34543;true;https://gc-jura.org/;info@gc-jura.org;;Su 18:00;fr;https://gc-jura.org/;fk-gospelcenter-bbe7e97d
+Gospel Center;Gospel Center Yverdon;Avenue des Découvertes 1;1400;Yverdon-les-Bains;VD;46.765972;6.642553;true;https://gc-yverdon.org/;info@gc-yverdon.org;;Su 17:30;fr;https://gc-yverdon.org/contact/;fk-gospelcenter-148926ad
+Gospel Center;Gospel Center Bienne;Solothurnstrasse 1;2504;Biel/Bienne;BE;47.154003;7.267451;true;https://gc-bienne.org/;;;Su 16:30;fr;https://gc-bienne.org/;fk-gospelcenter-cd49fb68
+Gospel Center;Gospel Center Vallée de Joux;Route Neuve 3;1347;Le Sentier;VD;46.606747;6.231269;true;https://gc-valleedejoux.org/;;;;fr;https://gc-valleedejoux.org/;fk-gospelcenter-c8c60141
+Grâce et Vérité;Assemblée Chrétienne La Source – Conthey;Route du Petit Pont 45;1964;Conthey;VS;46.21413;7.30066;true;https://www.assemblee-chretienne-lasource.ch;info@assemblee-chretienne-lasource.ch;;Su 16:00;fr;https://www.assemblee-chretienne-lasource.ch/1003-horaires;fk-grace-verite-59fb2bc2
+Grâce et Vérité;Assemblée Chrétienne La Source – Avenches;Chemin de la Plaine 8;1580;Avenches;VD;46.893406;7.04665;true;https://www.assemblee-chretienne-lasource.ch;info@assemblee-chretienne-lasource.ch;;Su 10:30;fr;https://www.assemblee-chretienne-lasource.ch/1003-horaires;fk-grace-verite-802afab8
 GvC;GvC Winterthur;;;Winterthur;ZH;47.49905;8.720227;false;http://www.gvc-winterthur.ch/;;;;;https://www.gvc.ch/Standorte;fk-gvc-40d22641
 GvC;GvC Bassersdorf;;;Bassersdorf;ZH;47.440125;8.625942;false;;;;;;https://www.gvc.ch/Standorte;fk-gvc-bccfe276
 Heilsarmee;Heilsarmee Morges;Rue Centrale 23;1110;Morges;;46.510374;6.496244;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2270b9e5
@@ -454,31 +567,37 @@ Heilsarmee;Heilsarmee Wädenswil;Auerenstrasse 23;8820;Wädenswil;;47.230264;8.6
 Heilsarmee;Heilsarmee Wattwil;Unterdorfstrasse 21;9630;Wattwil;;47.304488;9.08693;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-8033c302
 Heilsarmee;Heilsarmee Winterthur;St. Georgen-Strasse 55;8400;Winterthur;;47.502362;8.734961;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-3493519a
 Heilsarmee;Heilsarmee Yverdon-les-Bains;Avenue Haldimand 59;1400;Yverdon-les-Bains;;46.779121;6.647821;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-ebaded4c
-ICF;ICF Altdorf;;;Altdorf;UR;46.886906;8.638254;false;https://icf.church/altdorf/de/;;;;de;https://icf.church/en/locations/;fk-icf-4b54cb08
-ICF;ICF Basel;Lehenmattstrasse 353;4052;Basel;BS;47.543903;7.62069;true;https://icf.church/basel/de/;;;;de;https://icf.church/en/locations/;fk-icf-2e310e26
-ICF;ICF Baselland;Netzenstrasse 4;4450;Sissach;BL;47.466682;7.800463;true;https://icf.church/baselland/de/;;;;de;https://icf.church/en/locations/;fk-icf-822cda15
-ICF;ICF Bern;;;Bern;BE;46.954559;7.420685;false;https://icf.church/bern/de/;;;;de;https://icf.church/en/locations/;fk-icf-f2661530
-ICF;ICF Biel;Solothurnstrasse 1;2504;Biel/Bienne;BE;47.154003;7.267451;true;https://icf.church/biel/de/;;;;de;https://icf.church/en/locations/;fk-icf-84caa857
-ICF;ICF Brugg;Hauptstrasse 7;5200;Brugg;AG;47.484356;8.206919;true;https://icf.church/brugg/de/;;;;de;https://icf.church/en/locations/;fk-icf-56ae84bb
-ICF;ICF Buchs;Schingasse 2a;9470;Buchs;SG;47.166496;9.468572;true;https://icf.church/buchs/de/;;;;de;https://icf.church/en/locations/;fk-icf-e1cd9755
-ICF;ICF Bulle;;;Bulle;FR;46.605164;7.066939;false;https://icf.church/bulle/;;;;fr;https://icf.church/en/locations/;fk-icf-e3b3935b
-ICF;ICF Chur;Comercialstrasse 19;7000;Chur;GR;46.847279;9.510141;true;https://icf.church/chur/de/;;;;de;https://icf.church/en/locations/;fk-icf-3163f663
-ICF;ICF Startup Fribourg;;;Fribourg;FR;46.803371;7.161779;false;https://icf.church/fribourg/de/;;;;fr,de;https://icf.church/en/locations/;fk-icf-70ac6610
-ICF;ICF Genève;;;Genève;GE;46.204559;6.142456;false;https://icf.church/geneve/;;;;fr;https://icf.church/en/locations/;fk-icf-24812cb7
-ICF;ICF Interlaken;;;Interlaken;BE;46.684219;7.878633;false;https://icf.church/interlaken/de/;;;;de;https://icf.church/en/locations/;fk-icf-64900ac2
-ICF;ICF Langenthal;Ringstrasse 36;4900;Langenthal;BE;47.211906;7.781137;true;https://icf.church/langenthal/de/;;;;de;https://icf.church/en/locations/;fk-icf-da1913d5
-ICF;ICF Lausanne;;;Lausanne;VD;46.528652;6.638522;false;https://icf.church/lausanne/;;;;fr;https://icf.church/en/locations/;fk-icf-8d824cdc
-ICF;ICF Luzern;Industriestrasse 13;6010;Kriens;LU;47.02364;8.299243;true;https://icf.church/luzern/de/;;;;de;https://icf.church/en/locations/;fk-icf-6252a2c1
-ICF;ICF Mittelland;;;Oftringen;AG;47.314011;7.938396;false;https://icf.church/mittelland/de/;;;;de;https://icf.church/en/locations/;fk-icf-a4db5981
-ICF;ICF Startup Oberwallis;;;Brig;VS;46.288948;7.975067;false;https://icf.church/oberwallis/de/;;;;de;https://icf.church/en/locations/;fk-icf-5a7fd6c3
-ICF;ICF Rapperswil;Neue Jonastrasse 65;8640;Rapperswil;SG;47.228096;8.824513;true;https://icf.church/rapperswil/de/;;;;de;https://icf.church/en/locations/;fk-icf-babf55cc
-ICF;ICF Schaffhausen;Bruns-Strasse 20;8212;Neuhausen am Rheinfall;SH;47.679054;8.62542;true;https://icf.church/schaffhausen/de/;;;;de;https://icf.church/en/locations/;fk-icf-76cf7269
-ICF;ICF St. Gallen;Lämmlisbrunnenstrasse 22;9000;St. Gallen;SG;47.424713;9.38137;true;https://icf.church/stgallen/de/;;;;de;https://icf.church/en/locations/;fk-icf-9c72a860
-ICF;ICF Thun;Moosweg 10;3645;Gwatt (Thun);BE;46.725918;7.614669;true;https://icf.church/thun/de/;;;;de;https://icf.church/en/locations/;fk-icf-2095cbec
-ICF;ICF Ticino;;;Pazzallo;TI;47.554554;7.59027;false;https://icf.church/ticino/;;;;it;https://icf.church/en/locations/;fk-icf-5ba924c0
-ICF;ICF Winterthur;Technikumstrasse 84;8400;Winterthur;ZH;47.498344;8.725632;true;https://icf.church/winterthur/de/;;;;de;https://icf.church/en/locations/;fk-icf-d2722c78
-ICF;ICF Zürich;Hoffnigstrasse 1;8600;Dübendorf;ZH;47.395412;8.597771;true;https://icf.church/zuerich/de/;;;;de;https://icf.church/en/locations/;fk-icf-21588a5e
-ICF;ICF Zug;Langgasse 9;6340;Baar;ZG;47.196941;8.530322;true;https://icf.church/zug/de/;;;;de;https://icf.church/en/locations/;fk-icf-a5442cf0
+Hillsong;Hillsong Zürich;Hohlstrasse 535;8048;Zürich;ZH;47.389736;8.492245;true;https://hillsong.com/switzerland/zurich/;;;Su 10:30;de,en;https://hillsong.com/switzerland/zurich/;fk-hillsong-474fe781
+Hillsong;Hillsong Genève;Chemin du Ruisseau 1;1216;Cointrin;GE;46.221085;6.103268;true;https://hillsong.com/switzerland/geneve/;;;Su 10:30;fr;https://hillsong.com/switzerland/geneve/;fk-hillsong-f33e685c
+Hillsong;Hillsong Lausanne Connect;Rue Pré-du-Marché 15;;Lausanne;VD;46.524014;6.62972;true;https://hillsong.com/france/fr/lausanne-connect/;;;;fr;https://hillsong.com/france/fr/lausanne-connect/;fk-hillsong-4359a03f
+Églises Horizon;Église Horizon Bienne;Rue Alexander-Schöni 28;2503;Biel/Bienne;BE;47.137001;7.249826;true;https://www.eglisehorizon.ch;horizonfedame@gmail.com;;;fr;https://www.eglisehorizon.ch/venir-nous-visiter;fk-horizon-36e0f5a4
+Églises Horizon;Église Horizon Yverdon;Avenue Haldimand 87C;1400;Yverdon-les-Bains;VD;46.77903;6.650338;true;https://www.eglisehorizon.ch;horizonfedame@gmail.com;;;fr;https://www.eglisehorizon.ch/venir-nous-visiter;fk-horizon-ee791b42
+ICF;ICF Altdorf;Giessenstrasse 46;6460;Altdorf;UR;46.886864;8.626506;true;https://icf.church/altdorf/de/;;;;de;https://icf.church/altdorf/de/impressum/;fk-icf-4f719eed
+ICF;ICF Basel;Lehenmattstrasse 353;4052;Basel;BS;47.543903;7.62069;true;https://icf.church/basel/de/;;;"Su 10:30; Su 18:00";de;https://icf.church/basel/de/sunday-morning/;fk-icf-2e310e26
+ICF;ICF Baselland;Netzenstrasse 4;4450;Sissach;BL;47.466682;7.800463;true;https://icf.church/baselland/de/;;;Su 10:10;de;https://icf.church/baselland/de/besuchen/;fk-icf-822cda15
+ICF;ICF Bern;Fabrikstrasse 12;3012;Bern;BE;46.95293;7.423381;true;https://icf.church/bern/de/;;;;de;https://icf.church/bern/de/about/;fk-icf-0723f949
+ICF;ICF Biel;Solothurnstrasse 1;2504;Biel/Bienne;BE;47.154003;7.267451;true;https://icf.church/biel/de/;;;;de;https://icf.church/biel/de/kontakt/;fk-icf-84caa857
+ICF;ICF Brugg;Hauptstrasse 7;5200;Brugg;AG;47.484356;8.206919;true;https://icf.church/brugg/de/;;;"Su 10:30; Su 19:00";de;https://icf.church/brugg/de/besuchen/;fk-icf-56ae84bb
+ICF;ICF Buchs;Schingasse 2a;9470;Buchs;SG;47.166496;9.468572;true;https://icf.church/buchs/de/;;;Su 10:00;de;https://icf.church/buchs/de/besuchen/;fk-icf-e1cd9755
+ICF;ICF Bulle;Rue de Gruyères 70;1630;Bulle;FR;46.614326;7.05849;true;https://icf.church/bulle/fr/;;;Su 17:00;fr;https://icf.church/bulle/fr/visiter/;fk-icf-80576312
+ICF;ICF Chur;Comercialstrasse 19;7000;Chur;GR;46.847279;9.510141;true;https://icf.church/chur/de/;;;;de;https://icf.church/chur/de/besuchen/;fk-icf-3163f663
+ICF;ICF Startup Fribourg;;;Fribourg;FR;46.803371;7.161779;false;https://icf.church/fribourg/de/;;;;de,fr;https://icf.church/fribourg/de/besuchen/;fk-icf-70ac6610
+ICF;ICF Genève;Rue de la Servette 2;1202;Genève;GE;46.211079;6.13659;true;https://icf.church/geneve/fr/;;;;fr;https://icf.church/geneve/fr/;fk-icf-09fd2c51
+ICF;ICF Interlaken;Kammistrasse 11;3800;Interlaken;BE;46.691597;7.874591;true;https://icf.church/interlaken/de/;;;;de;https://icf.church/interlaken/de/impressum/;fk-icf-570943d3
+ICF;ICF Langenthal;Ringstrasse 36;4900;Langenthal;BE;47.211906;7.781137;true;https://icf.church/langenthal/de/;;;;de;https://icf.church/langenthal/de/kontakt/;fk-icf-da1913d5
+ICF;ICF Lausanne;Rue de Lausanne 60;1020;Renens;VD;46.532986;6.591074;true;https://icf.church/lausanne/fr/;;;Su 10:30;fr;https://icf.church/lausanne/fr/visiter/;fk-icf-65f666fe
+ICF;ICF Luzern;Industriestrasse 13;6010;Kriens;LU;47.02364;8.299243;true;https://icf.church/luzern/de/;;;"Su 10:30; Su 19:00";de;https://icf.church/luzern/de/besuchen/;fk-icf-6252a2c1
+ICF;ICF Mittelland;Zürichstrasse 52;4665;Oftringen;AG;47.311382;7.934548;true;https://icf.church/mittelland/de/;;+41 62 752 48 50;Su 10:30;de;https://icf.church/mittelland/de/besuchen/;fk-icf-99457bc1
+ICF;ICF Startup Oberwallis;Saflistrasse 6;3900;Brig;VS;46.318787;7.982725;true;https://icf.church/oberwallis/de/;;;;de;https://icf.church/oberwallis/de/;fk-icf-89f99547
+ICF;ICF Rapperswil;Neue Jonastrasse 65;8640;Rapperswil;SG;47.228096;8.824513;true;https://icf.church/rapperswil/de/;;;Su 10:00;de;https://icf.church/rapperswil/de/besuchen/;fk-icf-babf55cc
+ICF;ICF Schaffhausen;Victor von Bruns-Strasse 20;8212;Neuhausen am Rheinfall;SH;47.679054;8.62542;true;https://icf.church/schaffhausen/de/;;;Su 10:30;de;https://icf.church/schaffhausen/de/besuchen/;fk-icf-c6aabd7f
+ICF;ICF St. Gallen;Lämmlisbrunnenstrasse 22;9000;St. Gallen;SG;47.424713;9.38137;true;https://icf.church/stgallen/de/;;;;de;https://icf.church/stgallen/de/besuchen/;fk-icf-9c72a860
+ICF;ICF Thun;Burgstrasse 8;3600;Thun;BE;46.759853;7.631739;true;https://icf.church/thun/de/;;;;de;https://icf.church/thun/de/besuchen/;fk-icf-b417d01e
+ICF;ICF Ticino;Via Grumo 7;6929;Gravesano;TI;46.04339;8.92443;true;https://icf.church/ticino/it/;;;Su 10:30;it;https://icf.church/ticino/it/visita/;fk-icf-877adae2
+ICF;ICF Winterthur;Technikumstrasse 84;8400;Winterthur;ZH;47.498344;8.725632;true;https://icf.church/winterthur/de/;;;Su 10:30;de;https://icf.church/winterthur/de/besuchen/;fk-icf-d2722c78
+ICF;ICF Zürcher Oberland;Zürcherstrasse 71;8620;Wetzikon;ZH;47.327404;8.781398;true;https://icf.church/zuercheroberland/de/;;;Su 10:15;de;https://icf.church/zuercheroberland/de/besuchen/;fk-icf-c62bf482
+ICF;ICF Zürich;Hoffnigstrasse 1;8600;Dübendorf;ZH;47.395412;8.597771;true;https://icf.church/zuerich/de/;;+41 43 366 76 76;;de;https://icf.church/zuerich/de/besuchen/;fk-icf-21588a5e
+ICF;ICF Zug;Langgasse 9;6340;Baar;ZG;47.196941;8.530322;true;https://icf.church/zug/de/;;;Su 10:30;de;https://icf.church/zug/de/besuchen/;fk-icf-a5442cf0
 Mennoniten;Täufergemeinde Bowil;Aebnit 207A;3533;Bowil;BE;46.896305;7.690553;true;https://www.taeufergemeinde.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-82edf93a
 Mennoniten;Mennonitengemeinde Basel-Holee;Holeestrasse 141;4054;Basel;BS;47.545769;7.566364;true;https://www.mennoniten-basel.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-ad47f610
 Mennoniten;Evangelische Mennoniten-Gemeinde Bern (Träffer);Schosshaldenstrasse 43;3006;Bern;BE;46.947918;7.466605;true;https://www.mennoniten-bern.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-ab10267d
@@ -497,6 +616,135 @@ Mennoniten;Église évangélique mennonite du Sonnenberg (Jeanguisboden);Jeangui
 Mennoniten;Église évangélique mennonite du Sonnenberg (Le Bémont);Les Mottes 94;2362;Le Bémont;JU;47.249893;7.069671;true;https://www.menno-sonnenberg.ch;;;;fr,de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-af5677c9
 Mennoniten;Église Évangélique Mennonite de Tavannes;Route de Pierre-Pertuis 30;2710;Tavannes;BE;47.21711;7.195333;true;https://www.eemt.ch;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-b44e1221
 Mennoniten;Église Évangélique Mennonite de la Vallée de Delémont;Fenatte 2;2854;Bassecourt;JU;47.338772;7.245471;true;;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-1b193f8a
+Mouvement Plus;Eglise évangélique de Bulle;Route du Verdel 8;1630;Bulle;FR;46.624001;7.066816;true;https://eebulle.ch/;;;Su 10:00;fr;https://eebulle.ch/contact/;fk-mouvementplus-486ce5a9
+Mouvement Plus;Eglise O2Vie;Route de Montreux 7;1618;Châtel-Saint-Denis;FR;46.52692;6.901531;true;https://o2vie-chatel.ch/;;;;fr;https://mouvementplus.ch/#networks;fk-mouvementplus-878d84f8
+Mouvement Plus;Eglise sur le roc;Route Sainte-Agnès 8;1700;Fribourg;FR;46.811104;7.150527;true;https://eglisesurleroc.ch/;;;Su[1,2,3,5] 10:00;fr;https://eglisesurleroc.ch/celebrations-et-activites/;fk-mouvementplus-f7dffda6
+Mouvement Plus;Église évangélique de Romont;Avenue Gérard Clerc 6;1680;Romont;FR;46.69495;6.916069;true;https://www.eeromont.ch/;info@eeromont.ch;;Su 10:00;fr;https://www.eeromont.ch/;fk-mouvementplus-e5b2292e
+Mouvement Plus;Eglise de maison La Tour;;1635;La Tour-de-Trême;FR;46.608521;7.062032;false;https://eglisemaisonlatour.ch/;;;;fr;https://eglisemaisonlatour.ch/contact/;fk-mouvementplus-cd89bcc4
+Mouvement Plus;CityLife Campus Riviera;Rue Jean-Jacques Rousseau 6;1800;Vevey;VD;46.461163;6.841114;true;https://www.citylife.ch/;info@citylife.ch;;Su 10:15;fr,en;https://www.citylife.ch/;fk-mouvementplus-4853ccf6
+Mouvement Plus;CityLife Campus Martigny;Rue Marconi 19;1920;Martigny;VS;46.109512;7.084955;true;https://www.citylife.ch/;info@citylife.ch;;Su 17:00;fr,en;https://www.citylife.ch/;fk-mouvementplus-4cab539a
+Mouvement Plus;Église Impact Sainte-Croix;Rue de France 4;1450;Ste-Croix;VD;46.823467;6.499641;true;https://www.impact-stecroix.ch/;info@impact-stecroix.ch;;;fr;https://www.impact-stecroix.ch/celebrations/;fk-mouvementplus-0fdcd4a7
+Mouvement Plus;Eglise Evangélique Provence 24;Av. de Provence 24;1007;Lausanne;VD;46.52361;6.61033;true;https://www.eep24.ch/;;+41 21 625 18 54;Su 10:00;fr;https://www.eep24.ch/plan-acces/;fk-mouvementplus-f55eadbf
+Mouvement Plus;Eglise Evangélique Apostolique Genève;Carrefour du Bouchet 4;1209;Genève;GE;46.216747;6.118134;true;https://www.eea-geneve.ch/;info@eea-geneve.ch;+41 22 733 18 33;Su 10:00;fr;https://www.eea-geneve.ch/;fk-mouvementplus-06b77f40
+Mouvement Plus;Mission Évangélique Carrefour pour Christ;Chemin de Rionzi 54 bis;1052;Le Mont-sur-Lausanne;VD;46.541901;6.629255;true;http://carrefourpourchrist.com/;info@carrefourpourchrist.com;+41 21 320 10 33;Su 10:00;fr;http://carrefourpourchrist.com/contactez-nous/;fk-mouvementplus-49fe6ab6
+Mouvement Plus;Rehoboth Rivera;Via Cantonale 22;6802;Rivera;TI;46.124844;8.923954;true;https://rehobothrivera.ch/;info@rehobothrivera.ch;+41 91 930 63 34;Su 10:30;it;https://rehobothrivera.ch/community/incontri/;fk-mouvementplus-d0333ff4
+Mouvement Plus;Rehoboth Biasca;Via Lucomagno 5;6710;Biasca;TI;46.360424;8.970403;true;https://rehobothbiasca.ch/;info@rehobothbiasca.ch;;Su 10:30;it;https://rehobothbiasca.ch/;fk-mouvementplus-759312ac
+Mouvement Plus;Église évangélique CroixSens;Rue des Casernes 60;1950;Sion;VS;46.22685;7.38301;true;https://www.eglisecroixsens.ch/;info@croixsens.ch;;Su 10:00;fr;https://www.eglisecroixsens.ch/contact;fk-mouvementplus-f43d2b2e
+Mouvement Plus;Église évangélique le cap;Place du Centenaire 3;1860;Aigle;VD;46.319099;6.96998;true;https://eelecap.ch/;;;Su 10:00;fr;https://eelecap.ch/;fk-mouvementplus-161d62b7
+Mouvement Plus;Église Évangélique Impact-Chablais;Rue Centrale 3b;1880;Bex;VD;46.25164;7.01329;true;https://www.impact-chablais.ch/;;;Su 10:00;fr;https://www.impact-chablais.ch/;fk-mouvementplus-a4f00be3
+Mouvement Plus;Chemin de Vie – Monthey;Av. du Crochetan 2;1870;Monthey;VS;46.253136;6.948586;true;https://chemindeviemonthey.ch/;info@chemindeviemonthey.ch;;Su 10:00;fr;https://chemindeviemonthey.ch/;fk-mouvementplus-741e4939
+RES;Assemblée Chrétienne de Bienne;Mattenstrasse 151;;Bienne;;47.137829;7.25837;true;;;;;;https://evangelique.ch/eglises/;fk-res-7d050d3e
+RES;Assemblée de Dieu de Genève-Montbrillant;Rue des Gares 16;1201;Genève;GE;46.212933;6.142172;true;http://www.add-geneve.com/;;;;fr;https://www.evangelique-geneve.ch/eglises-membres;fk-res-8734ef54
+RES;Assemblée évangélique des Trois-Rois;Chemin des Trois-Rois 5;1005;Lausanne;;46.518112;6.639164;true;https://actr.ch;;;;;https://evangelique.ch/eglises/;fk-res-4ef40ecb
+RES;Audacious Church Geneva;Rue Voltaire 27;1201;Genève;GE;46.208164;6.13541;true;https://audaciouschurch.com/geneva/;;;Su 10:30;en;https://www.evangelique-geneve.ch/eglises-membres;fk-res-2d1724d6
+RES;Centre chrétien M.I.E.L.;Chemin du Chêne 7C;1020;Renens;;46.530281;6.591479;true;;;;;;https://evangelique.ch/eglises/;fk-res-985f5c5e
+RES;Centre de Vie;Rue des Mille-Boilles 4;2000;Neuchâtel;NE;46.989204;6.908562;true;https://centredevie.ch/;;;Su 10:00;fr;https://lafen.ch/#membres;fk-res-5ace395b
+RES;Centre Evangélique de la Jaluse (CEJ);Rue de la Jaluse 1;2400;Le Locle;NE;47.051163;6.750363;true;https://www.lecej.ch/;;;Su 10:00;fr;https://lafen.ch/#membres;fk-res-be6b92bb
+RES;Centre évangélique la Restauration;Chemin du Pont-de-Ville 24;1224;Chêne-Bougeries;GE;46.197044;6.191229;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-bbb57f40
+RES;Christ Charismatic International Ministry;Rue de Monthoux 3;1201;Genève;;46.209908;6.150042;true;;;;;;https://evangelique.ch/eglises/;fk-res-73187eb9
+RES;Church for the Nations (CFTN);Rue du Grand-Bay 17;1220;Les Avanchets;GE;46.221153;6.10833;true;https://cftn-geneva.org/;cftn@cftn-geneva.org;;"Su 10:30; Su 18:30";en,fr,es;https://www.evangelique-geneve.ch/eglises-membres;fk-res-3a64bc09
+RES;Doxa International Church;Chemin De-Sales 3;1214;Vernier;GE;46.215256;6.086465;true;https://doxaicg.com;;;;;https://evangelique.ch/eglises/;fk-res-45f8de13
+RES;Eglise 3D (anc.Bethanie);Chemin des Champs Courbes 21;1024;Ecublens;VD;46.516312;6.553325;true;http://www.eglise3d.ch;;;;;https://evangelique.ch/eglises/;fk-res-e816c3d9
+RES;Eglise Centre Salem de Lausanne;Rue de Genève 24;1003;Lausanne;;46.522793;6.626126;true;;;;;;https://evangelique.ch/eglises/;fk-res-168a70fe
+RES;Église Chrétienne Chinoise de Lausanne;;1007;Lausanne;VD;46.526302;6.686538;false;;;;;;https://evangelique.ch/eglises/;fk-res-5a9bd21c
+RES;Eglise chrétienne du Chablais;Chemin de Marjolin 83;1860;Aigle;;46.3083;6.969963;true;;;;;;https://evangelique.ch/eglises/;fk-res-0c1925d9
+RES;Eglise de Jésus-Christ le Bon Samaritain;Chemin de la Gravière 11;1225;Chêne-Bourg;GE;46.197121;6.200208;true;;;;;;https://evangelique.ch/eglises/;fk-res-9c07599f
+RES;Eglise du Centre Lausanne;Place Chauderon 16;1003;Lausanne;VD;46.523914;6.625773;true;https://egliseducentre.ch/home;;;;;https://evangelique.ch/eglises/;fk-res-6d800762
+RES;Eglise évangélique roumaine;Carrefour du Bouchet 4;1209;Genève;GE;46.216747;6.118134;true;https://eerg.ch/;info@eerg.ch;+41 22 733 18 33;Sa 18:00;ro;https://www.evangelique-geneve.ch/eglises-membres;fk-res-9ad79c2f
+RES;Eglise Evangélique Béthel;Chemin du Pré Neuf 3;;Yverdon-les-Bains;;46.789776;6.627129;true;http://ebyv.ch;;;;;https://evangelique.ch/eglises/;fk-res-f14de6e2
+RES;Eglise Evangélique d’Attalens;Chemin des Artisans 17;1616;Attalens;FR;46.513882;6.843033;true;;;;;;https://evangelique.ch/eglises/;fk-res-c4736ac1
+RES;Eglise évangélique de la Grâce;Chemin de la Mousse 10;1225;Chêne-Bourg;GE;46.197281;6.195365;true;https://www.eegg.org;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-f90777fc
+RES;Eglise Evangélique Libre La Chaux-de-Fonds;Rue de la Paix 126;2300;La Chaux-de-Fonds;;47.097496;6.817364;true;http://eelcdf.ch;;;;;https://evangelique.ch/eglises/;fk-res-881a3a73
+RES;Eglise Missionnaire Christ est Roi;Route de Saint-Julien 173;1228;Plan-les-Ouates;GE;46.166367;6.114319;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-bc403918
+RES;Eglise Missionnaire Evangélique (EME);Rue de la Navigation 15;1201;Genève;GE;46.212132;6.147548;true;https://www.emege.ch/;contact@emege.ch;;Su 10:00;fr;https://www.evangelique-geneve.ch/eglises-membres;fk-res-a47064c2
+RES;Eglise Monte de Sion (Iglesia);Rue des Gares 18;1201;Genève;;46.212955;6.141942;true;;;;;;https://evangelique.ch/eglises/;fk-res-eb5db14b
+RES;Eglise Move;Chemin des Longines 9;2606;Corgémont;BE;47.194408;7.130157;true;https://eglisemove.ch/;;;;;https://evangelique.ch/eglises/;fk-res-f78e812d
+RES;Eglise Passion;Avenue de Clos-Brochet 10;2000;Neuchâtel;NE;46.996521;6.940598;true;https://eglisepassion.ch/;info@eglisepassion.ch;;;fr;https://lafen.ch/#membres;fk-res-94e5b6d1
+RES;Eglise Welcome;Rue du Soleil 16;2300;La Chaux-de-Fonds;NE;47.106041;6.832344;true;https://eglisewelcome.ch/;;;;;https://evangelique.ch/eglises/;fk-res-b09c1558
+RES;Espace Plénitude;Chemin François-Lehmann 18 A;1218;Le Grand-Saconnex;GE;46.230366;6.122255;true;https://espaceplenitude.ch/;;;We 20:00;fr;https://www.evangelique-geneve.ch/eglises-membres;fk-res-81da96e7
+RES;Eglise HOME Lausanne;Rue de la Borde 14;1018;Lausanne;VD;46.529301;6.632528;true;https://www.eglisehome.com/;welcome@eglisehome.com;;"Su 10:00; Su 17:00";fr;https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf;fk-res-a687efaa
+RES;Iglesia Las Buenas Nuevas;Rue de Saint-Jean 24;1203;Genève;GE;46.204247;6.127594;true;https://fr-fr.facebook.com/lbn.ginebra/;;;;es;https://www.evangelique-geneve.ch/eglises-membres;fk-res-61ae8d67
+RES;Igreja Batista da Lagoinha;Chemin du Crépon 59;1815;Montreux;VD;46.451992;6.895443;true;;;;;;https://evangelique.ch/eglises/;fk-res-70fbc7be
+RES;Eglise évangélique Impact-Avenches;Route de Sous-Ville 3;1580;Avenches;VD;46.882843;7.039058;true;https://www.impact-avenches.ch/;;;;fr;https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf;fk-res-698d407d
+RES;Mission Chrétienne du Léman;Chemin du Couchant 4;1022;Chavannes-près-Renens;VD;46.531342;6.571621;true;;;;;;https://evangelique.ch/eglises/;fk-res-9b5ae2e4
+RES;Mission évangélique l’Arche de Dieu (MEAD);Rue Numa-Droz 144;2300;La Chaux-de-Fonds;;47.098167;6.817675;true;;;;;;https://evangelique.ch/eglises/;fk-res-b52364e3
+RES;New Life Church La Côte H2O;Avenue de Riond-Bosson 3;1110;Morges;VD;46.505196;6.486231;true;https://newlifechurch.ch/;;;;;https://evangelique.ch/eglises/;fk-res-c38a075b
+RES;Eglise internationale La Tour de Refuge (Tower of Refuge);Rue de Montbrillant 40;1201;Genève;GE;46.214577;6.141918;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-b29d34b5
+RES;Westlake Church Lausanne;Rue Catherine Colomb 6;1022;Chavannes-près-Renens;VD;46.525982;6.584966;true;https://www.westlakelausanne.com/;;;Su 10:00;en,fr;https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf;fk-res-4687e1df
+RES;Westlake Church Nyon;Rue Juste Olivier 6;1260;Nyon;;46.383751;6.236489;true;https://westlakechurch.com;;;;;https://evangelique.ch/eglises/;fk-res-1bebd46e
+RES;Mission évangélique de la Chambre Haute;Chemin du Trèfle-Blanc 14;1228;Plan-les-Ouates;GE;46.171299;6.126362;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-fb497a89
+RES;Eglise évangélique méthodiste (Onex);Vieux-Chemin d'Onex 54;1213;Onex;GE;46.185047;6.105423;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-3cdd2275
+RES;Centre Chrétien de Chavornay;Rue de l'Industrie 3;1373;Chavornay;VD;46.710926;6.564079;true;;;;;fr;https://fev.ch/wp-content/uploads/2026/05/FEV_Membres_et_amis_2026_site.pdf;fk-res-b4e34aa8
+RES;Chapelle de l'Espoir;Rue de l'Evole 59;2000;Neuchâtel;NE;46.988247;6.918881;true;https://www.chapelle-espoir.com/spip/;;;Su 09:45;fr;https://lafen.ch/#membres;fk-res-8d194d5d
+RES;La Ruche;Chemin des Rochettes 7;2016;Cortaillod;NE;46.946266;6.840436;true;https://www.egliselaruche.ch/;;;;fr;https://lafen.ch/#membres;fk-res-382eb7eb
+RES;Centre Chrétien le Cap (Eglise le Cap);Grand'Rue 56;2054;Chézard-Saint-Martin;NE;47.064663;6.92764;true;https://egliselecap.ch/;;;;fr;https://lafen.ch/#membres;fk-res-bdd9a81c
+SEA;Church Alive;Hauptstrasse 167;5012;Wöschnau;SO;47.383514;8.02995;true;https://churchalive.ch/;info@churchalive.ch;062 823 55 10;;de,en,es,it;https://churchalive.ch/gottesdienste/;fk-sea-94fae967
+SEA;Church Alive Zürich;Mutschellenstrasse 188;8038;Zürich;ZH;47.34454;8.529614;true;https://churchalive.ch/;info@churchalive.ch;;;;https://churchalive.ch/neuer-standort-zurich/;fk-sea-4fe5e04b
+SEA;Minoritätsgemeinde Aarau;Bahnhofstrasse 30;5000;Aarau;AG;47.390774;8.047359;true;https://www.mino-aarau.ch/;;;Su 09:30;de;https://www.mino-aarau.ch/angebote/gottesdienste/;fk-sea-974313a8
+SEA;CIC Christ International Church;Mellingerstrasse 26;5400;Baden;AG;47.470974;8.304341;true;https://www.cichurch.org/;contact@cichurch.org;;Su 10:00;de,en;https://www.cichurch.org/;fk-sea-8271f000
+SEA;Forum C – Christliche Gemeinde;Bodeächer 1;5453;Remetschwil;AG;47.407711;8.316797;true;https://www.forum-c.ch/;info@forum-c.ch;056 496 66 44;Su 10:00;de;https://www.forum-c.ch/;fk-sea-bd466392
+SEA;MEB – Mission Evangélique Béthésda;Neustrasse 57;5430;Wettingen;AG;47.464794;8.313427;true;;;;Su 14:00;fr,de;http://www.eabw.ch/;fk-sea-0d08cd49
+SEA;Avodah Church – Lifeway International Worship;Sigmundstrasse 1;4410;Liestal;BL;47.47892;7.743374;true;https://www.avodah.ch/;info@avodah.ch;;Fr 19:00;;https://www.avodah.ch/;fk-sea-83cf30d3
+SEA;Crossroads International Church Basel;Reinacherstrasse 129;4053;Basel;BS;47.535572;7.604734;true;https://crossroadsbasel.ch/;office@crossroadsbasel.ch;;"Su 09:30; Su 11:15";en;https://crossroadsbasel.ch/;fk-sea-2474abbd
+SEA;Evangelische Stadtmission Basel;Vogesenstrasse 28;4056;Basel;BS;47.565742;7.579103;true;https://www.stadtmissionbasel.com/;info@stadtmissionbasel.ch;061 383 03 33;;de;https://www.stadtmissionbasel.com/;fk-sea-9d875673
+SEA;G3 Basel;Sternenfeldstrasse 14;4127;Birsfelden;BL;47.551842;7.633886;true;http://www.g3basel.ch/;info@g3basel.ch;;;de;http://www.g3basel.ch/angebote/gottesdienste.html;fk-sea-aa294dd2
+SEA;GEC Basel – Gemeinde Evangelischer Christen;Socinstrasse 13;4051;Basel;BS;47.557617;7.579204;true;https://www.gec-basel.ch/;;;Su 10:00;de;https://www.gec-basel.ch/angebote/gottesdienste/;fk-sea-b7d84d1a
+SEA;Oikos International Church;Margarethenstrasse 103;4053;Basel;BS;47.544197;7.581897;true;https://oikos-church.ch/;info@oikos-church.ch;;Su 10:00;en;https://oikos-church.ch/en/sundays/;fk-sea-e5313721
+SEA;The Word of God Church Basel;Hagnaustrasse 25;4132;Muttenz;BL;47.54044;7.623671;true;https://wogc.ch/;info@wogc.ch;+41 61 321 98 06;Su 16:00;en;https://wogc.ch/contact;fk-sea-71f24174
+SEA;The Word of God Church Bern;Pavillonweg 13;3012;Bern;BE;46.949337;7.433304;true;https://wogc.ch/;info@wogc.ch;;Su 16:00;en;https://wogc.ch/contact;fk-sea-a8ce8365
+SEA;The Word of God Church Zürich;Wehntalerstrasse 634;8046;Zürich;ZH;47.423134;8.499237;true;https://wogc.ch/;info@wogc.ch;;Su 10:30;en;https://wogc.ch/contact;fk-sea-8e66b151
+SEA;ZOE Life Center;Herrenweg 60;4123;Allschwil;BL;47.544346;7.551735;true;https://www.zoelifecenter.org/;infos@zoebasel.ch;+41 61 601 18 66;Su 10:30;de;https://www.zoelifecenter.org/;fk-sea-789707b4
+SEA;Agape-Gemeinschaft;Säriswilstrasse 4;3045;Meikirch;BE;47.002541;7.350867;true;https://www.agape-gemeinschaft.ch/;;;;de;https://www.agape-gemeinschaft.ch/;fk-sea-cd7ed088
+SEA;Riverlife;Zeughausgasse 35;3011;Bern;BE;46.948917;7.444948;true;https://www.riverlife.ch/;;;Su 17:00;en;https://www.riverlife.ch/services-1;fk-sea-5f937d45
+SEA;Ass.nouvelle Aliance AENA;Schleusenweg 33;2502;Biel/Bienne;BE;47.142006;7.255703;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/ass-nouvelle-aliance-aena/;fk-sea-773b3366
+SEA;Christ Covenant Ministry – CCM;Ernst Schülerstrasse 56;2502;Biel/Bienne;BE;47.140575;7.250761;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/christ-covenant-ministry-ccm/;fk-sea-70a77355
+SEA;Eglise Evangélique Action Lumière;Poststrasse 16;2504;Biel/Bienne;BE;47.145313;7.271696;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/eglise-evangelique-action-lumiere/;fk-sea-53865daf
+SEA;Eglise Evangélique Centre Mamré;Chemin Des Troenes 2;2503;Biel/Bienne;BE;47.132603;7.263895;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/eglise-evangelique-centre-mamre/;fk-sea-902bbe7a
+SEA;Église La Vigne;Route de Soleure 1;2504;Biel/Bienne;BE;47.154003;7.267451;true;;;;;fr;https://allianz-biel.weiter.ch/kirchenpost/eglise-la-vigne/;fk-sea-7d1e6cb9
+SEA;Eglise Pentecôtiste Unie-Mission EPU-M;Uferweg 5;2560;Nidau;BE;47.12896;7.237613;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/eglise-pentecotiste-unie-mission-epu-m/;fk-sea-bcfdbbed
+SEA;Landeskirchliche Gemeinschaft jahu;Portstrasse 28;2503;Biel/Bienne;BE;47.125446;7.258833;true;https://jahu.info/;info@jahu.info;032 544 76 70;Su 10:00;de;https://jahu.info/;fk-sea-b54515b4
+SEA;Ministère Evangélique des Disciples du Christ;Reuchenette 17;2502;Biel/Bienne;BE;47.146484;7.252495;true;;;;;;https://allianz-biel.weiter.ch/kirchenpost/ministere-evangelique-des-disciples-du-christ/;fk-sea-0c781be1
+SEA;New International Church Basel;Waldeckstrasse 100;4127;Birsfelden;BL;47.556526;7.638251;true;https://nic-basel.ch/de/;;+41 61 311 49 35;Su 09:30;de,en;https://nic-basel.ch/de/;fk-sea-06280484
+SEA;New International Church Biel;Jakobstrasse 56;2504;Biel/Bienne;BE;47.146236;7.28456;true;https://nic-biel.ch/;office@nic-biel.ch;+41 32 322 42 62;Su 09:30;en;https://nic-biel.ch/connect/locations/;fk-sea-83db336c
+SEA;Next Church Global;Route de Boujean 39;2502;Biel/Bienne;BE;47.147617;7.255708;true;https://next-church.com;;;;fr;https://allianz-biel.weiter.ch/kirchenpost/next-church-global/;fk-sea-7ddf68c9
+SEA;Freie Gemeinde Brugg (Krinne);Krinne 4;5200;Brugg;AG;47.485943;8.205993;true;https://www.krinne.ch/;info@krinne.ch;056 441 41 04;;de;https://www.krinne.ch/wer-wir-sind;fk-sea-b63f2a63
+SEA;Gospel Center Brugg;Aarauerstrasse 71;5200;Brugg;AG;47.4743;8.200009;true;https://www.gospelcenter.ch/;info@gospelcenter.ch;056 441 12 58;Su 10:00;de;https://www.gospelcenter.ch/;fk-sea-6676b1b2
+SEA;Morija Gemeinde Frauenfeld;Hungerbüelstrasse 26a;8500;Frauenfeld;TG;47.563339;8.872527;true;https://www.morija.net/;office@morija.net;+41 58 255 08 40;;de;https://www.morija.net/kontakt;fk-sea-b67d1683
+SEA;Touch the Love Ministries;Affolterstrasse 1;8552;Felben-Wellhausen;TG;47.576195;8.944413;true;https://www.touchthelove.ch/;info@touchthelove.ch;052 765 22 18;;de;https://www.touchthelove.ch/gottesdienste/;fk-sea-0e22f31b
+SEA;EFG Wiedlisbach – Evangelisch Freikirchliche Gemeinde;Hafnerweg 5;4537;Wiedlisbach;BE;47.250938;7.641881;true;https://www.efg-wiedlisbach.ch/;info@efg-wiedlisbach.ch;032 636 33 44;Su 10:00;de;https://www.efg-wiedlisbach.ch/gottesdienst/;fk-sea-570936db
+SEA;Vereinigung Apostolischer Christen – Gemeinde Kölliken;Schneidergasse 1;5742;Kölliken;AG;47.332275;8.020978;true;https://www.apostolisch.ch/locations/gemeinde-koelliken/;;;;de;https://www.apostolisch.ch/locations/gemeinde-koelliken/;fk-sea-e7ad7466
+SEA;Familiengemeinde Langenthal;Bleienbachstrasse 8;4900;Langenthal;BE;47.205246;7.782798;true;https://familiengemeinde.ch/;info@familiengemeinde.ch;062 923 24 14;;de;https://familiengemeinde.ch/;fk-sea-89c75264
+SEA;simpu;Höheweg 10;3550;Langnau i. E.;BE;46.939587;7.79031;true;https://simpu.churchcenter.com/home;info@simpu.ch;;;de;https://simpu.churchcenter.com/pages/gottesdienste;fk-sea-825eaebf
+SEA;Christliche Gemeinde Anker;Industriestrasse 4;3672;Oberdiessbach;BE;46.842476;7.620677;true;https://www.anker-oberdiessbach.ch/;info@anker-oberdiessbach.ch;;;de;https://www.anker-oberdiessbach.ch/ueberuns;fk-sea-bd42b28e
+SEA;Regiogemeinde Riehen;Lörracherstrasse 50;4125;Riehen;BS;47.590946;7.652759;true;https://www.regiogemeinde.ch/;info@regiogemeinde.ch;;Su 10:00;de;https://www.regiogemeinde.ch/gottesdienst;fk-sea-c2d32771
+SEA;MARTUS Gemeinde;Techcenterstrasse 4;8608;Bubikon;ZH;47.262829;8.834236;true;https://www.martus.ch/;;;;de;https://www.martus.ch/;fk-sea-b750649d
+SEA;Glaubenszentrum Saanenland;Gsteigstrasse 6;3780;Gstaad;BE;46.46999;7.284719;true;https://www.glaubenszentrum-saanenland.ch/;info@glaubenszentrum-saanenland.ch;+41 33 744 15 65;Su 09:45;de;https://www.glaubenszentrum-saanenland.ch/;fk-sea-4655b1fa
+SEA;Imanuel Gemeinde;In Gruben 24;8200;Schaffhausen;SH;47.702271;8.646286;true;https://www.imanuel.ch/;kontakt@imanuel.ch;;Su 10:00;de;https://www.imanuel.ch/gottesdienst-termine;fk-sea-3a0b4bef
+SEA;Kirche am Rheinfall;Poststrasse 8;8212;Neuhausen am Rheinfall;SH;47.683094;8.619942;true;https://www.kirche-am-rheinfall.ch/;;;;;https://www.allianz-sh.ch/mitglieder;fk-sea-863411b3
+SEA;SALEM life Schaffhausen;Schlossstrasse 67;8207;Schaffhausen;SH;47.726501;8.661894;true;http://www.salem-life.ch/;admin@salem-life.ch;;;de;http://www.salem-life.ch/;fk-sea-1983100d
+SEA;Chapel St. Gallen (Calvary Chapel);Schulstrasse 3;9000;St. Gallen;SG;47.418484;9.356744;true;https://calvarychapel.ch/;info@mychapel.ch;;Su 10:00;de,en;https://calvarychapel.ch/info-2;fk-sea-b73e0316
+SEA;CHRIST IN US Church;Andhauserstrasse 52;8572;Berg TG;TG;47.578217;9.175406;true;https://www.christ-in-us.org/;kontakt@christ-in-us.org;;Su 10:30;de;https://www.christ-in-us.org/;fk-sea-ab1b6630
+SEA;Christliche Gemeinde Heimberg;Winterhaldenstrasse 15;3627;Heimberg;BE;46.798347;7.601637;true;https://www.cgheimberg.com/;;033 437 54 74;;de;https://www.cgheimberg.com/;fk-sea-c6bf57b5
+SEA;efg Thun – Evangelisch-Freikirchliche Gemeinde;Burgstrasse 8;3600;Thun;BE;46.759853;7.631739;true;https://www.efg-thun.ch/;office@efg-thun.ch;;Su 10:00;de;https://www.efg-thun.ch/gottesdienst/;fk-sea-89e13eea
+SEA;Gemeinde Seestrasse;Industriestrasse 5;3600;Thun;BE;46.75671;7.614441;true;https://www.seeg.ch/;;033 438 32 30;;de;https://www.seeg.ch/angebote/gottesdienst/;fk-sea-32e948e6
+SEA;jahu Region Thun (Landeskirchliche Gemeinschaft);Waisenhausstrasse 5;3600;Thun;BE;46.754665;7.624993;true;https://jahu.church/;info@jahu.church;;;de;https://jahu.church/gottesdienste/;fk-sea-50d9d04e
+SEA;Freie Kirche Uster;Gerbestrasse 7;8610;Uster;ZH;47.347725;8.715585;true;https://www.fku.ch/;info@fku.ch;044 940 11 50;Su 09:30;de;https://www.fku.ch/gottesdienst;fk-sea-a4bee84f
+SEA;Iglesia Cristiana Cuerpo de Cristo;Neuwiesenstrasse 10;8610;Uster;ZH;47.349548;8.721905;true;https://www.cuerpodecristo.ch;;;;es;https://www.eauster.ch/;fk-sea-b686f38f
+SEA;Festgemeinde Buchs;Äulistrasse 1A;9470;Buchs SG;SG;47.168282;9.469493;true;https://festgemeinde.ch/;info@festgemeinde.ch;;;de;https://festgemeinde.ch/;fk-sea-c458c113
+SEA;GRACE.Church;Wiedenstrasse 48;9470;Buchs SG;SG;47.168209;9.469006;true;https://grace-church.ch/;info@grace-church.ch;;Su 10:10;de;https://grace-church.ch/;fk-sea-dda12ccf
+SEA;International Bible Fellowship (IBF);Rosengasse 7;9470;Buchs SG;SG;47.164349;9.474372;true;https://ibf.church/;;;Su 17:00;en;https://ibf.church/locations/feg-buchs/;fk-sea-57bea88e
+SEA;Christliche Gemeinde an der Töss (CGT);Schlosstalstrasse 210;8408;Winterthur;ZH;47.505325;8.686441;true;https://cgt-winterthur.ch/;;;;de;https://cgt-winterthur.ch/shine/;fk-sea-a72b6602
+SEA;Stadtmission Winterthur;Technikumstrasse 78;8400;Winterthur;ZH;47.498032;8.72653;true;http://www.stadtmission-winterthur.ch/;info@stadtmission-winterthur.ch;;Su 09:30;de;http://www.stadtmission-winterthur.ch/;fk-sea-78be9f65
+SEA;Vereinigung Apostolischer Christen – Gemeinde Zofingen;Grünmattstrasse 3;4665;Oftringen;AG;47.295311;7.9382;true;https://www.apostolisch.ch/locations/gemeinde-zofingen/;;;;de;https://www.apostolisch.ch/locations/gemeinde-zofingen/;fk-sea-44cc6dd0
+SEA;Vereinigung Apostolischer Christen – Gemeinde Zürich;Mattengasse 52;8005;Zürich;ZH;47.38364;8.532323;true;https://www.apostolisch.ch/locations/gemeinde-zuerich/;zuerich@apostolisch.ch;;;de;https://www.apostolisch.ch/locations/gemeinde-zuerich/;fk-sea-254aada0
+SEA;Kinhouse Church;;8048;Zürich;ZH;47.377213;8.527311;false;https://kinhousechurch.com/;;;;en;https://kinhousechurch.com/;fk-sea-fcd78121
+SEA;Quartierchile Züri 3;Zelgstrasse 25;8003;Zürich;ZH;47.36779;8.521761;true;https://www.quartierchile.ch/;info@quartierchile.ch;;Su 10:00;de;https://www.quartierchile.ch/;fk-sea-dd146912
+SEA;Strong Church Zürich;;8050;Zürich;ZH;47.377213;8.527311;false;https://www.strongchurch.ch/;;;Su 10:15;en;https://www.strongchurch.ch/sundayservice;fk-sea-ed9bedce
+SEA;Zoe Gospel Center;Badenerstrasse 808;8048;Zürich;ZH;47.393085;8.474843;true;https://www.zoegospelcenter.ch/;;044 432 92 72;Su 10:00;de;https://www.zoegospelcenter.ch/;fk-sea-dbc16012
+SEA;EGNU – Evangelische Gemeinde Niederurdorf;Birmensdorferstrasse 24;8902;Urdorf;ZH;47.39209;8.417747;true;https://egnu.ch/;info@egnu.ch;;Su 10:00;de;https://egnu.ch/;fk-sea-0461bf87
+SEA;New Testament Church of God International;Industriestrasse 13;6010;Kriens;LU;47.02364;8.299243;true;https://www.ntcg-int.ch/;;+41 41 450 06 84;;en,de;https://www.ntcg-int.ch/ministry-2/worship-services/;fk-sea-fe058340
+Églises SOS;Église SOS Bienne;Faubourg du Jura 44;2502;Biel/Bienne;BE;47.144825;7.251183;true;https://www.sosbienne.ch;info@sosbienne.ch;;Su 10:00;fr;https://www.sosbienne.ch/;fk-sos-95b85859
+Églises SOS;Eglise SOS Fribourg;Route des Bonnesfontaines 11;1700;Fribourg;FR;46.812269;7.145968;true;https://sosfribourg.ch;info@sosfribourg.ch;;Su[2,3,4] 15:00;fr;https://sosfribourg.ch/venir;fk-sos-e6dd2c6d
 SPM;Begegnung im Giessenpark;Thomas-Bornhauser-Strasse 20;8570;Weinfelden;;47.566055;9.113858;true;http://www.big-weinfelden.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-59bb5a3f
 SPM;Bernina Church;;7504;Pontresina;;46.489993;9.904297;true;http://www.bernina.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-04627f03
 SPM;Bodenseekirche Kreuzlingen;Hauptstrasse 7;8280;Kreuzlingen;;47.643942;9.181545;true;http://www.bodenseekirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-fc4a784b
@@ -566,6 +814,25 @@ SPM;Silbern Church;Riedstrasse 3;8953;Dietikon;;47.420131;8.39275;true;http://ww
 SPM;Wynachile Oberkulm;Bettlerweg 4;5727;Oberkulm;;47.296602;8.129307;true;http://www.wynachile.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b5fd07b9
 SPM;Zollhaus Kirche Standort Luzern;Zollhausstr. 5;6015;Luzern;;47.067126;8.280047;true;http://www.zollhaus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e0a99b48
 SPM;Zollhaus Kirche Standort Mythen;Hauptplatz 7;6430;Schwyz;;47.021214;8.654133;true;http://www.zollhaus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e106e31f
+Églises de Réveil;Église Évangélique de Réveil de Bienne;Faubourg du Jura 9;2502;Biel/Bienne;BE;47.143242;7.247048;true;https://eer-bienne.ch/;contact@eer-bienne.ch;+41 32 322 65 67;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-46145702
+Églises de Réveil;Eglise évangélique Lazare;Chemin du Vallon 24;1030;Bussigny;VD;46.543491;6.55345;true;https://www.lazare.ch/;;+41 21 706 21 10;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-9e003ed3
+Églises de Réveil;EER Ecublens (Ekklesia);Chemin du Croset 9;1024;Ecublens;VD;46.534847;6.564199;true;https://centre-chretien-ekklesia-61.webself.net/accueil;;+41 21 808 55 23;Su 09:45;fr;https://ueer.ch/nos-eglises/;fk-ueer-3392053a
+Églises de Réveil;Eglise évangélique de Réveil de Fribourg;Route de Moncor 2A;1752;Villars-sur-Glâne;FR;46.798615;7.126913;true;https://www.eerfribourg.ch/;;;Su 09:45;fr;https://ueer.ch/nos-eglises/;fk-ueer-32a57f4a
+Églises de Réveil;Le Réveil · Genève;Rue du Jura 4;1201;Genève;GE;46.209263;6.137647;true;https://eergeneve.ch/;secretariat@eergeneve.ch;+41 22 344 83 21;"Su 09:00; Su 10:45";fr;https://ueer.ch/nos-eglises/;fk-ueer-4e678175
+Églises de Réveil;Le Réveil · Rive Gauche;Rue de Genève 77;1225;Chêne-Bourg;GE;46.194073;6.198116;true;https://eergeneve.ch/accueil/eer-rivegauche/;;;Su 17:00;fr;https://eergeneve.ch/accueil/eer-rivegauche/;fk-ueer-449d4447
+Églises de Réveil;Eglise Evangélique de Réveil La Chaux-de-Fonds;Rue du Nord 116;2300;La Chaux-de-Fonds;NE;47.104034;6.822407;true;https://www.eglise-reveil-cdf.ch/;;;Su 09:30;fr;https://ueer.ch/nos-eglises/;fk-ueer-41f83c12
+Églises de Réveil;Eglise de réveil des Boveresses;Avenue des Boveresses 58;1010;Lausanne;VD;46.535091;6.669686;true;https://www.ebov.ch/;contact@ebov.ch;+41 21 653 66 60;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-77b3ebdf
+Églises de Réveil;Eglise Evangélique de Réveil Riponne;Place de la Riponne 7;1005;Lausanne;VD;46.523888;6.632197;true;https://www.eerlausanne.com/;eerlausanne.secretariat@gmail.com;+41 77 431 13 48;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-756a3faf
+Églises de Réveil;EER du Sentier;Grande-Rue 50;1347;Le Sentier;VD;46.609264;6.233029;true;https://www.eerlesentier.ch/;eerlesentier@gmail.com;+41 21 845 69 12;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-2dca286c
+Églises de Réveil;Chiesa Evangelica di Risveglio (EER Locarno);Via Municipio 1;6600;Muralto;TI;46.173172;8.806894;true;;;;Su 10:00;it;https://ueer.ch/nos-eglises/;fk-ueer-41bd9ba9
+Églises de Réveil;EER Lugano (Bethel Church);Via Dufour 13;6900;Lugano;TI;46.010002;8.952383;true;;;;;it;https://ueer.ch/nos-eglises/;fk-ueer-0e93aee2
+Églises de Réveil;Eglise évangélique de Réveil Source de Vie de Martigny;Rue de la Moya 1;1920;Martigny;VS;46.104908;7.078392;true;https://eermartigny.ch/;info@eermartigny.ch;;Su 09:30;fr;https://ueer.ch/nos-eglises/;fk-ueer-89bcba3a
+Églises de Réveil;Eglise évangélique de Réveil de Meyrin;Chemin de Bournoud 3;1217;Meyrin;GE;46.228516;6.070384;true;http://eerm.ch/;;;Su 14:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-d9599159
+Églises de Réveil;Église Évangélique de Réveil de Nyon (Le Cèdre);Route de Genolier 17;1266;Duillier;VD;46.414173;6.22603;true;https://www.eernyon.ch/;info@eernyon.ch;+41 22 990 16 65;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-ef0c73de
+Églises de Réveil;EER Pully;Chemin du Coteau 16;1009;Pully;VD;46.511696;6.653953;true;;;;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-86ba7498
+Églises de Réveil;EER Vallorbe;Rue de l'Ancienne-Poste 9;1337;Vallorbe;VD;46.712299;6.376699;true;;;;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-ac4dfba4
+Églises de Réveil;EER Vevey;Avenue des Crosets 40;1800;Vevey;VD;46.471035;6.849536;true;https://eervevey.ch/;secretariat@eervevey.ch;;Su 10:00;fr;https://ueer.ch/nos-eglises/;fk-ueer-04f0e17e
+Églises de Réveil;Eglise Evangélique de Réveil – L'Escale;Rue des Prés-du-Lac 30A;1400;Yverdon-les-Bains;VD;46.791111;6.632411;true;https://www.eery.ch/;info@eery.ch;+41 24 445 53 80;Su 09:45;fr;https://ueer.ch/nos-eglises/;fk-ueer-3c546225
 VFMG;Assemblée Missionnaire de Delémont;Rue St-Maurice 30g;2800;Delémont;;47.352345;7.341537;true;http://amdelemont.ch;am-delemont@bluewin.ch;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/am-delemont/;fk-vfmg-be9aaeaa
 VFMG;AM Reconvilier;Grand-Rue 98;2732;Reconvilier;;47.23563;7.233;true;http://www.am-reconvilier.ch;pasteur@am-reconvilier.ch;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/am-reconvilier/;fk-vfmg-f6de2433
 VFMG;Christliche Gemeinde forum G;Hans Huber-Strasse 38;4500;Solothurn;;47.201065;7.527427;true;http://www.forum-g.ch;;;Su 10:00;de;https://www.vfmg.ch/gemeinde/christliche-gemeinde-forum-g/;fk-vfmg-9e66b095

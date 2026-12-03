@@ -76,3 +76,44 @@ test('Gleicher Verband und gleicher Name: dieselbe Gemeinde auch bei 450 m Absta
   const andere = verzeichnisZuGemeinde(eintrag({ id: 'fk-feg-2', verband: 'feg', name: 'FEG Kloten Nord', lat: 47.446327, lon: 8.58014 }), vzFeg);
   assert.equal(mitVerzeichnis(basis, [andere]).length, 2);
 });
+
+test('Baptisten der Romandie: am Namen erkannter Verband «baptisten» passt zum Verzeichniseintrag der AEEBLF', () => {
+  const vzB: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'aeeblf', name: 'AEEBLF', kurzname: 'Baptistes romands', website: 'https://ab.example', farbe: '#000', anzahl: 1 }] };
+  const basis = [osm({ id: 'node-eebb', name: 'Eglise Evangélique Baptiste de Bienne' })];
+  const r = mitVerzeichnis(basis, [verzeichnisZuGemeinde(eintrag({ id: 'fk-aeeblf-1', verband: 'aeeblf', name: 'Église évangélique baptiste de Bienne' }), vzB)]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].verbandSlug, 'aeeblf');
+});
+
+test('Sammelliste (RES): Gemeinde mit erkanntem Verband wird nur bei gemeinsamem Namensteil zusammengeführt', () => {
+  const vzR: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'res', name: 'Réseau évangélique suisse', kurzname: 'RES', website: 'https://res.example', farbe: '#000', anzahl: 2 }] };
+  const basis = [osm({ id: 'node-emk', name: 'Eglise évangélique méthodiste Onex' })];
+  // dieselbe Gemeinde, im Verzeichnis nur als Mitglied des RES geführt
+  const gleich = verzeichnisZuGemeinde(eintrag({ id: 'fk-res-1', verband: 'res', name: 'Eglise évangélique méthodiste (Onex)' }), vzR);
+  const r = mitVerzeichnis(basis, [gleich]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].verzeichnisId, 'fk-res-1');
+  // Gastgemeinde im selben Gebäude: anderer Name → eigener Eintrag
+  const gast = verzeichnisZuGemeinde(eintrag({ id: 'fk-res-2', verband: 'res', name: 'Iglesia Las Buenas Nuevas' }), vzR);
+  assert.equal(mitVerzeichnis(basis, [gast]).length, 2);
+});
+
+test('Zweiter OSM-Punkt ohne erkennbaren Verband neben einer zugeordneten Gemeinde verschwindet bei gleichem Namensteil', () => {
+  const vzF: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'free', name: 'FREE', kurzname: 'FREE', website: 'https://free.example', farbe: '#000', anzahl: 1 }] };
+  const basis = [
+    osm({ id: 'way-1', name: 'Église Evangélique de la Pélisserie' }),
+    osm({ id: 'node-2', name: 'Eglise de la Pélisserie', lat: 46.68317 + 0.0004 }),   // ~45 m daneben
+    osm({ id: 'node-3', name: 'Iglesia Las Buenas Nuevas', lat: 46.68317 + 0.0005 }), // andere Gemeinde im Quartier
+  ];
+  const r = mitVerzeichnis(basis, [verzeichnisZuGemeinde(eintrag({ id: 'fk-free-1', verband: 'free', name: 'Eglise évangélique de la Pélisserie' }), vzF)]);
+  assert.deepEqual(r.map((g) => g.id).sort(), ['node-3', 'way-1']);
+});
+
+test('Alttäufer gelten als Mennoniten, Neutäufer als ETG', async () => {
+  const { verbandSlugAusName } = await import('../src/verzeichnis');
+  assert.equal(verbandSlugAusName('Alttäufergemeinde Emmental Bowil'), 'mennoniten');
+  assert.equal(verbandSlugAusName('Eglise Evangélique Néobaptiste de Chaindon'), 'etg');
+  assert.equal(verbandSlugAusName('Evangelische Täufergemeinde Bern'), 'etg');
+  assert.equal(verbandSlugAusName('Baptistengemeinde Basel'), 'baptisten');
+  assert.equal(verbandSlugAusName('Eglise évangélique méthodiste Onex'), 'emk');
+});
