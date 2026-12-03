@@ -25,6 +25,8 @@ Backend only (`cd backend`):
 - Rebuild the Freikirchen directory: `npm run verzeichnis` (reads `data/verzeichnis-quellen/<verband>.json`, geocodes missing coordinates via geo.admin.ch with a cache in `geocache.json`, writes `data/freikirchen-schweiz.json` + `.csv` for Excel). Sources per Verband: `data/verzeichnis-quellen/QUELLEN.md`; manual fixes to raw data must be logged in `KORREKTUREN.md`
 - Refresh Kanton Bern data: `npm run import:be` (downloads the GeoPackage, needs Node 22.13+ for `node:sqlite` and `unzip`; writes `data/religionslandkarte-be.json`)
 
+Static hosting (GitHub Pages, no backend): `.github/workflows/pages.yml` runs `npm --prefix backend run statisch -- ../frontend/public` (whole-Switzerland pipeline incl. one Overpass query → `public/daten/gemeinden.json` + `verbaende.json`, gitignored; `OSM_DATEI=<overpass.json>` reuses a saved response) and `ng build --configuration production,pages --base-href /<repo>/`. The `pages` configuration defines `STATISCHE_DATEN` → `STATISCH` in `core/api.ts`: data from those files, place search directly against geo.admin.ch, no cell loading, contact requests disabled. Keep URLs in the frontend relative (no leading `/`) so the sub-path works.
+
 Frontend (`cd frontend`): `npm run build`; Prettier config in `.prettierrc` (printWidth 100, single quotes). There are no frontend tests.
 
 ## Architecture

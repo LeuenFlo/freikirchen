@@ -10,7 +10,8 @@
     "test": "node --import tsx --test test/*.test.ts",
     "typecheck": "tsc --noEmit",
     "import:be": "tsx scripts/import-religionslandkarte.ts",
-    "verzeichnis": "tsx scripts/baue-verzeichnis.ts"
+    "verzeichnis": "tsx scripts/baue-verzeichnis.ts",
+    "statisch": "tsx scripts/baue-statisch.ts"
   },
   "dependencies": {
     "fastify": "^5.6.0"

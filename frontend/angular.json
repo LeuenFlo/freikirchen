@@ -78,6 +78,11 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "pages": {
+              "define": {
+                "STATISCHE_DATEN": "true"
+              }
             }
           },
           "defaultConfiguration": "production"

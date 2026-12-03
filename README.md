@@ -86,3 +86,15 @@ Schnittstelle:
 - **Karten-Kacheln:** Die Karte nutzt die Kacheln von openstreetmap.org. Für einen echten Betrieb mit vielen Nutzenden braucht es einen eigenen oder kommerziellen Kachel-Anbieter.
 - **Datenschutz:** Kontaktanfragen verraten religiöse Interessen und sind nach Art. 5 lit. c DSG besonders schützenswert. Das Backend speichert sie nicht und schreibt keine Personenangaben ins Log. Vor einem echten Versand braucht es eine Datenschutzprüfung.
 - **Overpass:** Der öffentliche Server ist für Spitzenlast nicht gedacht. Der eingebaute Zwischenspeicher reduziert Anfragen. Für den Betrieb lohnt sich ein eigener Datenimport (z. B. nächtlich) in eine Datenbank.
+
+## Veröffentlichen auf GitHub Pages
+
+Die Seite läuft dort ohne Backend: Beim Build werden alle Freikirchen der Schweiz vorberechnet
+(Verzeichnis + OpenStreetMap + Religionslandkarte Bern), die Ortssuche fragt geo.admin.ch direkt.
+
+1. Einmalig: Repository → *Settings → Pages → Source: «GitHub Actions»*.
+2. Jeder Push auf `main` baut und veröffentlicht die Seite (Workflow `.github/workflows/pages.yml`),
+   zusätzlich jeden Montag, um die OSM-Daten aufzufrischen. Manuell: *Actions → GitHub Pages → Run workflow*.
+
+Lokal nachbauen: `npm --prefix backend run statisch -- ../frontend/public` und danach in `frontend`
+`npx ng build --configuration production,pages --base-href /freikirchen/`.

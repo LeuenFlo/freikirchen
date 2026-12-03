@@ -1,7 +1,7 @@
 import { Injectable, computed, effect, inject, signal } from '@angular/core';
 import { toObservable } from '@angular/core/rxjs-interop';
 import { EMPTY, catchError, debounceTime, filter, finalize, from, map, mergeMap, of } from 'rxjs';
-import { Api, fehlertext } from './api';
+import { Api, STATISCH, fehlertext } from './api';
 import { lade, speichere } from './speicher';
 import { distanzKm } from './zeit';
 import type { Gemeinde } from './models';
@@ -86,7 +86,8 @@ export class KartenStore {
     effect(() => speichere('kf-filter', this.filter()));
     toObservable(this.ausschnitt).pipe(
       debounceTime(450),
-      filter((a): a is Ausschnitt => !!a && a.zoom >= DETAIL_ZOOM),
+      // Statischer Modus: alle Gemeinden sind schon vorberechnet, es gibt nichts nachzuladen
+      filter((a): a is Ausschnitt => !STATISCH && !!a && a.zoom >= DETAIL_ZOOM),
       map((a) => this.zellenFuer(a).filter((z) => !this.zellen().has(z.key) && !this.zellenInArbeit.has(z.key))),
       filter((z) => z.length > 0 && z.length <= MAX_ZELLEN),
       // Nicht abbrechen, wenn die Karte weiterbewegt wird: die Zellen werden ohnehin gebraucht und gecacht.

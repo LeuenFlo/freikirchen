@@ -6,3 +6,5 @@ dist/
 .env
 .env.*
 .claude/settings.local.json
+# beim Build für GitHub Pages erzeugt (npm --prefix backend run statisch)
+frontend/public/daten/

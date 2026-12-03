@@ -1,5 +1,6 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { STATISCH } from '../core/api';
 import { DETAIL_ZOOM, KartenStore, sprachenVon } from '../core/karte-store';
 import { VerbandStore } from '../core/stores';
 import { datumLabel, distanz, kurz, naechster, tageBis } from '../core/zeit';
@@ -79,11 +80,12 @@ export class Uebersicht {
 
   protected liste = this.s.imAusschnitt;
   protected sichtbar = computed(() => this.liste().slice(0, MAX_ZEILEN));
-  protected ganzeSchweiz = computed(() => (this.s.ausschnitt()?.zoom ?? 0) <= 8);
+  protected ganzeSchweiz = computed(() => (this.s.ausschnitt()?.zoom ?? 0) <= 8.5);
   protected ohneZeiten = computed(() => this.liste().filter((g) => !g.gottesdienste.length).length);
   protected untertitel = computed(() => {
     const z = this.s.ausschnitt()?.zoom ?? 0;
     if (this.s.standort()) return 'Sortiert nach Distanz zu deinem Standort.';
+    if (STATISCH && z < DETAIL_ZOOM) return 'Tippe auf eine Gemeinde oder zoome hinein.';
     if (z < DETAIL_ZOOM) return 'Tippe auf eine Gemeinde oder zoome hinein – dann erscheinen auch unabhängige Gemeinden aus OpenStreetMap.';
     return 'Sortiert nach Nähe zur Kartenmitte.';
   });
