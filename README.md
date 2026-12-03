@@ -1,0 +1,88 @@
+# Kirche finden – Prototyp
+
+Eine Web-App, die christliche Gemeinden und Gottesdienste in der Nähe zeigt – reformiert, katholisch, freikirchlich, orthodox und weitere. Ablauf: **Konfession wählen → Gemeinden, Gottesdienste oder Karte → Gemeinde mit Ansprechperson.**
+
+- **Frontend:** Angular 22 (Standalone-Komponenten, Signals, ohne zone.js), Leaflet-Karte
+- **Backend:** Node.js 22 mit Fastify und TypeScript
+- **Echte Daten:** Kirchen aus [OpenStreetMap](https://www.openstreetmap.org) über die Overpass-API, im Kanton Bern ergänzt durch die [Religionslandkarte](https://opendata.swiss/de/dataset/religionslandkarte) des Kantons, Ortssuche über den Suchdienst von [geo.admin.ch](https://api3.geo.admin.ch)
+
+## Starten
+
+Voraussetzung: Node.js 22 oder neuer.
+
+```bash
+npm run install:alle      # einmalig
+npm run backend           # Terminal 1: Backend auf http://127.0.0.1:3000 (echte Daten)
+npm run frontend          # Terminal 2: App auf http://localhost:4200
+```
+
+Ohne Internet oder zum Ausprobieren: `npm run backend:testdaten` statt `npm run backend`. Dann liefert das Backend erfundene Beispieldaten (mit «Testdaten» gekennzeichnet).
+
+Tests des Backends: `npm test`
+
+Overpass: Das Backend fragt zuerst den Schweizer Server `overpass.osm.ch` (Swiss OSM Association) an und weicht bei Fehlern auf `overpass-api.de` aus. Andere Server lassen sich mit `OVERPASS_URL` setzen, mehrere durch Komma getrennt.
+
+Religionslandkarte Kanton Bern neu laden (braucht Node 22.13+ und `unzip`): `npm --prefix backend run import:be`. Das schreibt `backend/data/religionslandkarte-be.json`.
+
+Bitte in `backend/src/config.ts` oder per Umgebungsvariable `USER_AGENT` eine eigene Kontaktadresse eintragen. Das verlangen die Nutzungsregeln der Overpass-API.
+
+## Was die App kann
+
+- Startseite mit Konfessionen und der Anzahl Gemeinden im Umkreis
+- Ort per Standort oder Suche (Ort, PLZ, Adresse) und Umkreis 2, 5, 10 oder 25 km
+- Übersicht als Liste, als Gottesdienstplan nach Datum oder als Karte
+- Filter nach Verband bei Freikirchen
+- Gemeindeprofil mit nächstem Gottesdienst, Ansprechperson oder Kontakt der Gemeinde, Adresse, Route und Zugänglichkeit
+- Kontaktanfrage an die Ansprechperson, nur mit ausdrücklicher Einwilligung (im Prototyp wird nichts versendet)
+- Merkliste, nur im Browser gespeichert
+- Hell- und Dunkelmodus, Tastaturbedienung, reduzierte Bewegung wird respektiert
+
+## Woher die Daten kommen
+
+| Angabe | Quelle |
+| --- | --- |
+| Name, Lage, Konfession (`denomination`), Adresse, Gottesdienstzeiten (`service_times`), Telefon, Website, Rollstuhlzugang | OpenStreetMap |
+| Verband (z. B. FEG, Viva Kirche) | OSM-Tag `operator` oder aus dem Namen abgeleitet |
+| Kanton Bern: Gemeindename, Konfession, Adresse, Website, offizieller Kontakt; Gemeinden, die in OSM fehlen | [Religionslandkarte](https://opendata.swiss/de/dataset/religionslandkarte), Amt für Geoinformation des Kantons Bern (freie Nutzung, Quellenangabe Pflicht) |
+| Ansprechperson, Beschreibung, gepflegte Gottesdienstzeiten | Selbstpflege durch die Gemeinden (`backend/data/selbstpflege.json`) |
+| Ortssuche | geo.admin.ch (swisstopo) |
+
+Die Datenqualität in OpenStreetMap ist je nach Ort sehr unterschiedlich. Oft fehlen Gottesdienstzeiten, und Freikirchen in Mietlokalen sind manchmal gar nicht erfasst. Jede Gemeinde in der App verlinkt deshalb auf ihren OSM-Eintrag, damit Fehler direkt dort korrigiert werden können.
+
+### Aufnahmeregeln
+
+Gemäss Konzept zeigt die App nur trinitarisch-christliche Gemeinschaften. Die Zuordnung steht in `backend/src/konfession.ts`. Ausgeschlossen werden dort z. B. `jehovahs_witness` und `latter_day_saints`. Kirchen ohne Konfessionsangabe erscheinen unter «Alle Kirchen» als «Ohne Angabe».
+
+### Selbstpflege durch Gemeinden
+
+Persönliche Ansprechpersonen gibt es in OpenStreetMap nicht. Im Prototyp ergänzt man sie in `backend/data/selbstpflege.json`, verknüpft über die OSM-ID (z. B. `node-123456789`). Ein Beispiel steht in `selbstpflege.beispiel.json`. Später gehört das in eine Datenbank mit Login für Gemeinden.
+
+## Architektur
+
+```
+frontend/src/app/
+  core/      Datenmodell, API-Zugriff, Zustand (Signals), Zeit- und Distanzfunktionen
+  pages/     Start, Liste, Gemeinde, Gemerkt
+  ui/        Ortswahl, Kontaktformular, Karte
+backend/src/
+  quellen.ts         Overpass (mit Ausweichserver) und geo.admin.ch, mit Zwischenspeicher (6 Std.)
+  religionslandkarte.ts  Religionslandkarte BE laden und mit OSM zusammenführen
+  normalisieren.ts   OSM-Elemente → Gemeinde, Dubletten entfernen
+  konfession.ts      Konfession und Verband aus OSM-Tags
+  gottesdienste.ts   service_times lesen, z. B. "Sa 18:00; Su[1,3] 09:30"
+  app.ts             REST-Schnittstelle
+```
+
+Schnittstelle:
+
+- `GET /api/gemeinden?lat=&lon=&radiusKm=` – Gemeinden im Umkreis, sortiert nach Distanz, mit Anzahl pro Konfession
+- `GET /api/gemeinden/:id` – eine Gemeinde, z. B. `node-123` oder `be-<uuid>` (nur Religionslandkarte)
+- `GET /api/orte?q=` – Ortssuche in der Schweiz
+- `POST /api/kontaktanfragen` – Nachricht an die Ansprechperson (Einwilligung nötig)
+
+## Rechtliches und Grenzen des Prototyps
+
+- **Lizenz der Daten:** OpenStreetMap-Daten stehen unter der ODbL. Die Quellenangabe ist in der App sichtbar. Wer die Daten anreichert und veröffentlicht, muss die Anreicherung ebenfalls unter ODbL teilen. Darum liegen die Selbstpflege-Angaben getrennt.
+- **Karten-Kacheln:** Die Karte nutzt die Kacheln von openstreetmap.org. Für einen echten Betrieb mit vielen Nutzenden braucht es einen eigenen oder kommerziellen Kachel-Anbieter.
+- **Datenschutz:** Kontaktanfragen verraten religiöse Interessen und sind nach Art. 5 lit. c DSG besonders schützenswert. Das Backend speichert sie nicht und schreibt keine Personenangaben ins Log. Vor einem echten Versand braucht es eine Datenschutzprüfung.
+- **Overpass:** Der öffentliche Server ist für Spitzenlast nicht gedacht. Der eingebaute Zwischenspeicher reduziert Anfragen. Für den Betrieb lohnt sich ein eigener Datenimport (z. B. nächtlich) in eine Datenbank.

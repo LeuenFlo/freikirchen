@@ -1,0 +1,9 @@
+{
+  "node-1002": {
+    "beschreibung": "Viele Familien und junge Erwachsene. Moderne Musik, danach Kaffee. (Testdaten)",
+    "ansprechperson": { "name": "Miriam Keller", "rolle": "Pastorin (Testdaten)", "nachricht": "Schreib mir vor deinem ersten Besuch – ich hole dich gerne am Eingang ab.", "telefon": "+41 00 000 00 11", "nimmtNachrichten": true }
+  },
+  "way-2001": {
+    "ansprechperson": { "name": "Pfarreisekretariat", "rolle": "Montag bis Freitag, 9–11 Uhr (Testdaten)", "telefon": "+41 00 000 00 01", "nimmtNachrichten": false }
+  }
+}

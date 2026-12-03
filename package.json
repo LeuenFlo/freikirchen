@@ -1,0 +1,11 @@
+{
+  "name": "kirche-finden",
+  "private": true,
+  "scripts": {
+    "install:alle": "npm --prefix backend install && npm --prefix frontend install",
+    "backend": "npm --prefix backend run dev",
+    "backend:testdaten": "npm --prefix backend run start:testdaten",
+    "frontend": "npm --prefix frontend start",
+    "test": "npm --prefix backend test"
+  }
+}

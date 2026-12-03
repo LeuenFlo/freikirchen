@@ -1,0 +1,23 @@
+{
+  "name": "kirche-finden-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "start:testdaten": "DATA_SOURCE=fixture tsx src/server.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "import:be": "tsx scripts/import-religionslandkarte.ts",
+    "verzeichnis": "tsx scripts/baue-verzeichnis.ts"
+  },
+  "dependencies": {
+    "fastify": "^5.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  }
+}

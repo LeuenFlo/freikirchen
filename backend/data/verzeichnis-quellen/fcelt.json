@@ -1,0 +1,153 @@
+{
+ "verband": {
+  "slug": "fcelt",
+  "name": "FCELT – Federazione delle Chiese Evangeliche Libere del Ticino",
+  "kurzname": "FCELT",
+  "website": "https://www.fcelt.ch",
+  "logoDatei": "logos/fcelt.png",
+  "logoQuelle": "https://www.fcelt.ch/wp-content/uploads/2023/01/fcelt_logo_header.png",
+  "farbe": "#7FB5AB",
+  "standortListeUrl": "https://www.fcelt.ch/membri/",
+  "bemerkung": "Liste «Chiese membro» vollständig übernommen (14 Einträge, ohne Pastorennamen). Logo breit (3197x300) mit Schriftzug, Dreiecksymbol pastellfarben."
+ },
+ "gemeinden": [
+  {
+   "name": "Bethel Church",
+   "strasse": "Via Dufour 13",
+   "plz": "6900",
+   "ort": "Lugano",
+   "kanton": "TI",
+   "website": "https://www.bethelchurch.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "CEP Arbedo",
+   "strasse": "Via Orbello 29",
+   "plz": "6517",
+   "ort": "Arbedo",
+   "kanton": "TI",
+   "website": "https://ceparbedo.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "CEP Lugano",
+   "strasse": "Via Camara 16",
+   "plz": "6932",
+   "ort": "Breganzona",
+   "kanton": "TI",
+   "website": "https://ceplugano.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "CEP Locarno",
+   "strasse": "Via Vallemaggia 23",
+   "plz": "6600",
+   "ort": "Locarno",
+   "kanton": "TI",
+   "website": "https://ceplocarno.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Evangelica di Risveglio",
+   "strasse": "Via Municipio 1",
+   "plz": "6600",
+   "ort": "Muralto",
+   "kanton": "TI",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Evangelica Gesù Vive",
+   "strasse": "Via Asilo 1",
+   "plz": "6963",
+   "ort": "Pregassona",
+   "kanton": "TI",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Viva Giubiasco",
+   "strasse": "Via Dr. Falleroni 5",
+   "plz": "6512",
+   "ort": "Giubiasco",
+   "kanton": "TI",
+   "website": "https://chiesaviva-giubiasco.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Viva Locarno",
+   "strasse": "Via G. Cattori 11",
+   "plz": "6600",
+   "ort": "Locarno",
+   "kanton": "TI",
+   "website": "https://www.chiesaviva-locarno.ch",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Viva Lugano",
+   "strasse": "Via Boscioro 20",
+   "plz": "6962",
+   "ort": "Viganello",
+   "kanton": "TI",
+   "website": "https://chiesaviva-lugano.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Chiesa Viva Mendrisio",
+   "strasse": "Via al Gas 8",
+   "plz": "6850",
+   "ort": "Mendrisio",
+   "kanton": "TI",
+   "website": "https://chiesaviva-mendrisio.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Log On Church",
+   "strasse": "Via della Posta 19",
+   "plz": "6934",
+   "ort": "Bioggio",
+   "kanton": "TI",
+   "website": "https://logon.church/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Centro Rehoboth Rivera",
+   "strasse": "Via Cantonale 22",
+   "plz": "6802",
+   "ort": "Rivera",
+   "kanton": "TI",
+   "website": "https://rehobothrivera.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Centro Rehoboth Biasca",
+   "strasse": "Via Lucomagno 5",
+   "plz": "6710",
+   "ort": "Biasca",
+   "kanton": "TI",
+   "website": "https://rehobothbiasca.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  },
+  {
+   "name": "Patmos",
+   "strasse": "Via Camparlungo 28",
+   "plz": "6987",
+   "ort": "Caslano",
+   "kanton": "TI",
+   "website": "https://patmos.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://www.fcelt.ch/membri/"
+  }
+ ]
+}

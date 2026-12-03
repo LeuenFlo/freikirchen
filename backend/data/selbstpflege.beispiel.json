@@ -1,0 +1,13 @@
+{
+  "node-123456789": {
+    "beschreibung": "Kurzbeschreibung, max. 300 Zeichen.",
+    "ansprechperson": {
+      "name": "Vorname Nachname",
+      "rolle": "Pastorin",
+      "nachricht": "Ein persönlicher Satz für Neue.",
+      "telefon": "+41 ...",
+      "nimmtNachrichten": true
+    },
+    "gottesdienste": [ { "tag": "So", "zeit": "10:00", "hinweis": "mit Kinderprogramm" } ]
+  }
+}

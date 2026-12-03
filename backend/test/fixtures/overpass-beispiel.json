@@ -1,0 +1,20 @@
+{
+  "version": 0.6,
+  "generator": "Testdaten im Format der Overpass-API (keine echten Gemeinden)",
+  "elements": [
+    {"type":"node","id":1001,"lat":47.5005,"lon":8.7290,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"reformed","name":"Reformierte Kirche Testdorf (Testdaten)","service_times":"Su 10:00","addr:street":"Kirchplatz","addr:housenumber":"1","addr:postcode":"8400","addr:city":"Testdorf","wheelchair":"yes","website":"https://example.org"}},
+    {"type":"way","id":2002,"center":{"lat":47.50052,"lon":8.72903},"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"reformed","name":"Reformierte Kirche Testdorf (Testdaten)","building":"church"}},
+    {"type":"way","id":2001,"center":{"lat":47.4980,"lon":8.7180},"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"roman_catholic","name":"Pfarrei St. Beispiel (Testdaten)","service_times":"Sa 18:00; Su 09:30,11:30","phone":"+41 00 000 00 01","addr:street":"Beispielgasse","addr:housenumber":"4","addr:postcode":"8400","addr:city":"Testdorf"}},
+    {"type":"node","id":1002,"lat":47.5030,"lon":8.7350,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"evangelical","name":"FEG Testdorf (Testdaten)","service_times":"Su 10:00","addr:street":"Talstrasse","addr:housenumber":"12","addr:postcode":"8400","addr:city":"Testdorf","wheelchair":"limited"}},
+    {"type":"node","id":1003,"lat":47.4960,"lon":8.7280,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"evangelical","name":"Viva Kirche Testdorf (Testdaten)","service_times":"Su 17:00"}},
+    {"type":"node","id":1010,"lat":47.4990,"lon":8.7260,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"salvation_army","name":"Heilsarmee Testdorf (Testdaten)","service_times":"Su 10:00"}},
+    {"type":"node","id":1004,"lat":47.4940,"lon":8.7150,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"serbian_orthodox","name":"Serbisch-orthodoxe Gemeinde (Testdaten)","service_times":"Su[1,3] 09:00"}},
+    {"type":"node","id":1005,"lat":47.5020,"lon":8.7200,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"old_catholic","name":"Christkatholische Kirche (Testdaten)"}},
+    {"type":"node","id":1006,"lat":47.5050,"lon":8.7100,"tags":{"amenity":"place_of_worship","religion":"christian","name":"Kapelle ohne Angabe (Testdaten)"}},
+    {"type":"node","id":1012,"lat":47.5150,"lon":8.7300,"tags":{"amenity":"place_of_worship","religion":"christian","name":"Evangelisch-reformierte Kirche Nord (Testdaten)","service_times":"Su 09:45"}},
+    {"type":"node","id":1007,"lat":47.4970,"lon":8.7320,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"jehovahs_witness","name":"Königreichssaal (Testdaten)"}},
+    {"type":"node","id":1008,"lat":47.4975,"lon":8.7210,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"roman_catholic"}},
+    {"type":"node","id":1009,"lat":47.4985,"lon":8.7230,"tags":{"amenity":"place_of_worship","religion":"christian","place_of_worship":"wayside_shrine","name":"Wegkreuz (Testdaten)"}},
+    {"type":"node","id":1011,"lat":47.6000,"lon":8.9000,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"reformed","name":"Weit entfernte Kirche (Testdaten)","service_times":"Su 10:00"}}
+  ]
+}

@@ -1,0 +1,123 @@
+{
+ "verband": {
+  "slug": "g-movement",
+  "name": "G-Movement",
+  "kurzname": "G-Movement",
+  "website": "https://www.g-movement.com",
+  "logoDatei": "logos/g-movement.png",
+  "logoQuelle": "https://static.wixstatic.com/media/b92b2e_8fa6c07a643d492ba19ddd00d184b69b~mv2.png",
+  "farbe": "#BF8510",
+  "standortListeUrl": "https://www.g-movement.com/about",
+  "bemerkung": "Netzwerk eigenständiger Kirchen; Seite nennt 12 Kirchen. Adressen nur teilweise von den Kirchenwebsites. Zuordnung Namen/Links aus Seitenreihenfolge; bei CONNECT Lyss und Connect Zollikofen keine eigene Website zugeordnet (suedkurve-lyss.ch ist eine Stiftung, nicht verwendet). Ortsangaben von Move (Corgémont) und Köniz laut Seitentext."
+ },
+ "gemeinden": [
+  {
+   "name": "Airport Church Kloten",
+   "strasse": "Neubrunnenstr. 21",
+   "plz": "8302",
+   "ort": "Kloten",
+   "kanton": "ZH",
+   "website": "https://airport.church/",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Glow Church Luzern",
+   "strasse": "",
+   "plz": "",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "website": "http://www.glowchurch.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Move Corgémont",
+   "strasse": "",
+   "plz": "",
+   "ort": "Corgémont",
+   "kanton": "BE",
+   "website": "http://www.move2606.com",
+   "sprache": "fr",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "CONNECT Lyss",
+   "strasse": "",
+   "plz": "",
+   "ort": "Lyss",
+   "kanton": "BE",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "GPmC Thun",
+   "strasse": "",
+   "plz": "",
+   "ort": "Thun",
+   "kanton": "BE",
+   "website": "http://www.gpmc.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "newlife Bern",
+   "strasse": "Fabrikstrasse 2a",
+   "plz": "3012",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "http://www.newlifebern.ch",
+   "email": "office@newlifebern.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Connect Zollikofen",
+   "strasse": "",
+   "plz": "",
+   "ort": "Zollikofen",
+   "kanton": "BE",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Living Church Baden",
+   "strasse": "",
+   "plz": "",
+   "ort": "Baden",
+   "kanton": "AG",
+   "website": "http://www.livingchurch.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "nordufer Zürichsee",
+   "strasse": "Etzelstrasse 4",
+   "plz": "8712",
+   "ort": "Stäfa",
+   "kanton": "ZH",
+   "website": "http://www.nordufer.ch",
+   "email": "info@nordufer.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Dynamo Köniz Bern",
+   "strasse": "",
+   "plz": "",
+   "ort": "Köniz",
+   "kanton": "BE",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "Möser Church Saanenmöser",
+   "strasse": "Dorfstrasse 74",
+   "plz": "3792",
+   "ort": "Saanen",
+   "kanton": "BE",
+   "website": "http://www.moeserchurch.ch",
+   "quelleUrl": "https://www.g-movement.com/about"
+  },
+  {
+   "name": "HUUS-CHELE Willisau (Willision)",
+   "strasse": "",
+   "plz": "",
+   "ort": "Willisau",
+   "kanton": "LU",
+   "website": "https://www.willision.ch/",
+   "quelleUrl": "https://www.g-movement.com/about"
+  }
+ ]
+}

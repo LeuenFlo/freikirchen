@@ -1,0 +1,165 @@
+import { Component, OnDestroy, computed, effect, inject, input, signal, untracked, viewChild } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
+import { KartenStore } from '../core/karte-store';
+import { Api, fehlertext } from '../core/api';
+import { MerklisteStore, Toast, VerbandStore } from '../core/stores';
+import { initialen } from '../core/konfession';
+import { datumLabel, distanz, distanzKm, naechster, tageBis, tagName, weg } from '../core/zeit';
+import type { Gemeinde } from '../core/models';
+import { KontaktSheet } from '../ui/kontakt-sheet';
+import { ICON } from '../ui/icons';
+import { VerbandLogo } from '../ui/verband-logo';
+
+@Component({
+  selector: 'kf-gemeinde',
+  imports: [RouterLink, KontaktSheet, VerbandLogo],
+  template: `
+  <div class="profil-kopf">
+    <a class="ibtn zurueck" routerLink="/" aria-label="Zurück zur Liste" title="Zurück zur Liste">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg><span>Liste</span>
+    </a>
+    @if (g(); as g) {
+      <button type="button" class="ibtn save" [attr.aria-pressed]="m.ist(g.id)" [attr.aria-label]="m.ist(g.id) ? 'Nicht mehr merken' : 'Merken'" [title]="m.ist(g.id) ? 'Gemerkt' : 'Merken'" (click)="merken(g)">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.mark"></path></svg>
+      </button>
+    }
+  </div>
+  @if (g(); as g) {
+  <section class="profil">
+    <p class="kind"><kf-logo [slug]="g.verbandSlug" />{{ vb()?.name ?? g.verband ?? 'Freikirche' }}</p>
+    <h1 class="profil-name" tabindex="-1">{{ g.name }}</h1>
+    <p class="profil-ort">{{ adresse() || g.adresse.ort || '' }}{{ km() != null ? ' · ' + dist(km()) + ' von dir' : '' }}</p>
+    @if (g.quelle === 'testdaten') { <span class="badge-test">Testdaten</span> }
+
+    <div class="aktionen">
+      @if (g.ansprechperson?.nimmtNachrichten) {
+        <button type="button" class="btn primary sm" (click)="kontakt().oeffnen()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.msg"></path></svg>Vorbeikommen</button>
+      }
+      <a class="btn sm" [class.primary]="!g.ansprechperson?.nimmtNachrichten" [class.ghost]="g.ansprechperson?.nimmtNachrichten" [href]="route()" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.locate"></path></svg>Route</a>
+      @if (g.kontakt.telefon) { <a class="btn ghost sm" [href]="'tel:' + tel(g.kontakt.telefon)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.phone"></path></svg>Anrufen</a> }
+      @if (g.kontakt.website) { <a class="btn ghost sm" [href]="g.kontakt.website" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.globe"></path></svg>Website</a> }
+    </div>
+    @if (g.beschreibung) { <p class="desc">{{ g.beschreibung }}</p> }
+
+    @if (naechsterGd(); as n) {
+      <div class="next">
+        <span class="l">Nächster Gottesdienst</span>
+        <span class="d">{{ tagLabel(n) }}</span>
+        <span class="t">{{ n.zeit }}</span>
+        @if (n.hinweis) { <span class="n">{{ n.hinweis }}</span> }
+        @if (weitere().length) {
+          <ul class="also">@for (o of weitere(); track o.tag + o.zeit) { <li><b>{{ tagName(o.tag) }} {{ o.zeit }}</b>{{ o.hinweis ? ' ' + o.hinweis : '' }}</li> }</ul>
+        }
+      </div>
+    } @else {
+      <div class="next">
+        <span class="l">Gottesdienste</span>
+        <span class="d">Noch keine Zeiten erfasst.</span>
+        @if (g.gottesdiensteRoh) { <span class="n">Angabe in OpenStreetMap: {{ g.gottesdiensteRoh }}</span> }
+        <span class="n">Frag am besten direkt bei der Gemeinde nach.</span>
+      </div>
+    }
+
+    @if (g.ansprechperson; as p) {
+      <section class="person" aria-labelledby="h-p">
+        <h2 id="h-p">Deine Ansprechperson</h2>
+        <div class="who"><span class="av" aria-hidden="true">{{ ini(p.name) }}</span><div><div class="name">{{ p.name }}</div><div class="role">{{ p.rolle }}</div></div></div>
+        @if (p.nachricht) { <q>{{ p.nachricht }}</q> }
+        <div class="btnrow">
+          @if (p.nimmtNachrichten) { <button type="button" class="btn primary sm" (click)="kontakt().oeffnen()">Schreiben</button> }
+          @if (p.telefon) { <a class="btn ghost sm" [href]="'tel:' + tel(p.telefon)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.phone"></path></svg>Anrufen</a> }
+        </div>
+        <span class="note">Von der Gemeinde selbst eingetragen und mit Einverständnis veröffentlicht.</span>
+      </section>
+    }
+
+    <dl class="facts">
+      @if (g.kontakt.telefon) { <div><dt>Telefon</dt><dd><a [href]="'tel:' + tel(g.kontakt.telefon)">{{ g.kontakt.telefon }}</a></dd></div> }
+      @if (g.kontakt.email) { <div><dt>E-Mail</dt><dd><a [href]="'mailto:' + g.kontakt.email">{{ g.kontakt.email }}</a></dd></div> }
+      @if (adresse()) { <div><dt>Adresse</dt><dd>{{ adresse() }}@if (g.lageUngefaehr) {<br><span class="muted">Auf der Karte nur ungefähr (Ortsmitte) eingetragen.</span>}</dd></div> }
+      @if (sprachen()) { <div><dt>Sprache</dt><dd>{{ sprachen() }}</dd></div> }
+      @if (vb(); as v) { <div><dt>Verband</dt><dd>{{ v.name }}<br><a [href]="v.website" target="_blank" rel="noopener">Website des Verbands</a></dd></div> }
+      @if (km() != null) { <div><dt>Weg</dt><dd>{{ dist(km()) }} von deinem Standort, {{ wegText(km()) }}</dd></div> }
+      @if (g.rollstuhl) { <div><dt>Zugang</dt><dd>{{ g.rollstuhl === 'ja' ? 'Rollstuhlgängig' : g.rollstuhl === 'teilweise' ? 'Teilweise rollstuhlgängig' : 'Nicht rollstuhlgängig' }}</dd></div> }
+    </dl>
+
+    <p class="trust"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.shield"></path></svg>
+      <span>@if (g.verzeichnis; as vz) { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). }
+      @if (g.quelle === 'religionslandkarte-be') { Daten: <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a> (Amt für Geoinformation){{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
+      @else if (g.quelle !== 'verzeichnis') { Daten © OpenStreetMap-Mitwirkende (ODbL){{ g.ergaenztDurch ? ', ergänzt durch die Religionslandkarte Kanton Bern' : '' }}{{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
+      @if (g.osmUrl) { <a [href]="g.osmUrl" target="_blank" rel="noopener">Eintrag auf OpenStreetMap ansehen oder verbessern</a> }</span></p>
+  </section>
+  <kf-kontakt-sheet [gemeinde]="g" />
+  } @else if (fehler()) {
+    <section class="profil"><h1 class="profil-name" tabindex="-1">Nicht gefunden</h1><div class="alert" role="alert">{{ fehler() }}</div></section>
+  } @else {
+    <section class="profil"><p class="muted" role="status">Gemeinde wird geladen …</p></section>
+  }`,
+})
+export class GemeindeSeite implements OnDestroy {
+  readonly id = input.required<string>();
+  private karte = inject(KartenStore);
+  private router = inject(Router);
+  protected m = inject(MerklisteStore);
+  private api = inject(Api);
+  private toast = inject(Toast);
+  private verbaende = inject(VerbandStore);
+  protected icon = ICON;
+  protected kontakt = viewChild.required(KontaktSheet);
+  private geladen = signal<Gemeinde | null>(null);
+  /** Aus dem Kartenzustand (wird beim Nachladen mit OSM-Daten aktuell gehalten), sonst einzeln geladen. */
+  protected g = computed(() => this.karte.finde(this.id()) ?? this.geladen());
+  protected fehler = signal<string | null>(null);
+
+  protected vb = computed(() => this.verbaende.finde(this.g()?.verbandSlug));
+  protected sprachen = computed(() => {
+    const sp = (this.g()?.sprache ?? '').split(',').map((x) => x.trim()).filter(Boolean);
+    const namen: Record<string, string> = { de: 'Deutsch', fr: 'Französisch', it: 'Italienisch', en: 'Englisch', es: 'Spanisch', pt: 'Portugiesisch' };
+    return sp.length && !(sp.length === 1 && sp[0] === 'de') ? sp.map((x) => namen[x] ?? x).join(', ') : '';
+  });
+  protected naechsterGd = computed(() => naechster(this.g()?.gottesdienste ?? []));
+  protected weitere = computed(() => (this.g()?.gottesdienste ?? []).filter((x) => x !== this.naechsterGd()));
+  protected km = computed(() => { const g = this.g(), o = this.karte.standort(); return g && o ? distanzKm(o.lat, o.lon, g.lat, g.lon) : undefined; });
+  protected adresse = computed(() => { const a = this.g()?.adresse; return a ? [a.strasse, [a.plz, a.ort].filter(Boolean).join(' ')].filter(Boolean).join(', ') : ''; });
+  protected route = computed(() => { const g = this.g(); return g ? `https://www.openstreetmap.org/directions?route=%3B${g.lat}%2C${g.lon}` : '#'; });
+
+  constructor() {
+    effect(() => {
+      this.id();
+      untracked(() => {
+        this.fehler.set(null);
+        this.geladen.set(null);
+      });
+    });
+    // Nicht im Kartenzustand (z. B. OSM-Gemeinde per Direktlink): nach dem Laden des Verzeichnisses einzeln nachfragen
+    effect(() => {
+      if (this.karte.laedt() || this.g() || this.fehler()) return;
+      const id = this.id();
+      untracked(() => this.api.gemeinde(id).subscribe({ next: (g) => this.geladen.set(g), error: (e) => this.fehler.set(fehlertext(e)) }));
+    });
+    // Auf der Karte hervorheben und ins Bild holen (einmal pro Gemeinde)
+    let fokussiert: string | null = null;
+    effect(() => {
+      const g = this.g();
+      if (!g) return;
+      untracked(() => {
+        this.karte.auswahl.set(g.id);
+        if (fokussiert === this.id()) return;
+        fokussiert = this.id();
+        const zoom = this.karte.ausschnitt()?.zoom ?? 0;
+        this.karte.zeige(g.lat, g.lon, zoom < 13 ? 15 : undefined);
+      });
+    });
+  }
+
+  ngOnDestroy() { this.karte.auswahl.set(null); }
+  protected schliessen() { this.router.navigate(['/']); }
+
+  protected tagLabel(n: { tag: Parameters<typeof tageBis>[0]['tag']; zeit: string }) { return datumLabel(tageBis(n)); }
+  protected tagName = tagName;
+  protected dist = distanz;
+  protected wegText = weg;
+  protected ini = initialen;
+  protected tel(t: string) { return t.replace(/[^\d+]/g, ''); }
+  protected merken(g: Gemeinde) { this.toast.zeige(this.m.umschalten(g) ? `Gemerkt: ${g.name}` : `Nicht mehr gemerkt: ${g.name}`); }
+}

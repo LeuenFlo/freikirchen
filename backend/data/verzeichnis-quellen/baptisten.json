@@ -1,0 +1,136 @@
+{
+ "verband": {
+  "slug": "baptisten",
+  "name": "Bund Schweizer Baptistengemeinden",
+  "kurzname": "Baptisten",
+  "website": "https://baptisten.ch",
+  "logoDatei": "logos/baptisten.svg",
+  "logoQuelle": "https://baptisten.ch/wp-content/uploads/2023/05/Logo.svg",
+  "farbe": "#299DF4",
+  "standortListeUrl": "https://baptisten.ch/gemeinden/",
+  "bemerkung": "Liste mit 12 Gemeinden (inkl. fremdsprachige). Telefonnummern/E-Mails der Pfarrpersonen bewusst weggelassen. Keine Koordinaten."
+ },
+ "gemeinden": [
+  {
+   "name": "Baptistengemeinde Baden-Wettingen",
+   "strasse": "Neustrasse 57",
+   "plz": "5430",
+   "ort": "Wettingen",
+   "kanton": "AG",
+   "website": "https://baptists.baptisten.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Baptistengemeinde Basel",
+   "strasse": "St. Johanns-Ring 122",
+   "plz": "4056",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.baptisten-basel.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Igreja Brasileira Batista em Basel",
+   "strasse": "St. Johanns-Ring 122",
+   "plz": "4056",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://ibbb.ch/",
+   "sprache": "pt",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Baptistengemeinde Bülach",
+   "strasse": "Schaffhauserstr. 10",
+   "plz": "8180",
+   "ort": "Bülach",
+   "kanton": "ZH",
+   "website": "https://baptistenbuelach.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Chiesa Battista Lugano",
+   "strasse": "Via Dufour 13",
+   "plz": "6900",
+   "ort": "Lugano",
+   "kanton": "TI",
+   "website": "https://chiesabattistalugano.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "International Baptist Church of Zürich",
+   "strasse": "Gheistrasse 33",
+   "plz": "8803",
+   "ort": "Rüschlikon",
+   "kanton": "ZH",
+   "website": "https://ibcz.ch",
+   "sprache": "en",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Refugio Iglesia Bautista de Schaffhausen",
+   "strasse": "Kesselstrasse 14",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "website": "https://refugioiglesia.ch",
+   "sprache": "es",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Baptistengemeinde Schaffhausen",
+   "strasse": "Hintersteig 25",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "website": "https://schaffhausen.baptisten.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/",
+   "email": "gl.schaffhausen@baptisten.ch"
+  },
+  {
+   "name": "Kirche Bild St. Gallen",
+   "strasse": "Piccardstrasse 18",
+   "plz": "9015",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "website": "https://kirchebild.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Baptistengemeinde Thalwil",
+   "strasse": "Archstrasse 4",
+   "plz": "8800",
+   "ort": "Thalwil",
+   "kanton": "ZH",
+   "website": "https://thalwil.baptisten.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Baptistengemeinde Zürich",
+   "strasse": "Steinwiesstrasse 34",
+   "plz": "8032",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://baptisten-zuerich.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  },
+  {
+   "name": "Igreja Batista de Zürich",
+   "strasse": "Steinwiesstrasse 34",
+   "plz": "8032",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://www.batistadezurich.ch/",
+   "sprache": "pt",
+   "quelleUrl": "https://baptisten.ch/gemeinden/"
+  }
+ ]
+}

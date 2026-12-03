@@ -1,0 +1,195 @@
+{
+ "verband": {
+  "slug": "mennoniten",
+  "name": "Konferenz der Mennoniten der Schweiz",
+  "kurzname": "Mennoniten",
+  "website": "https://www.menno.ch",
+  "logoDatei": "logos/mennoniten.png",
+  "logoQuelle": "https://www.menno.ch/wp-content/uploads/2020/04/logo.png",
+  "farbe": "#009D60",
+  "standortListeUrl": "https://www.menno.ch/a-propos/les-communautes/",
+  "bemerkung": "13 Gemeinden, 18 Treffpunkte (Mehrfachstandorte einzeln). PLZ aus Ortskenntnis ergänzt, nicht auf der Quelle (bei Dörfern ohne eigene Gewissheit pruefen: Bowil 3533, Basel-Holee 4054, Bern-Schosshalde 3006, Brügg 2555, Courgenay 2950, Zollbrück 3436, La Chaux-d'Abel 2336, Moron/Ecorcheresses 2732, Muttenz 4132, Le Bémont 2362, Tavannes 2710, Bassecourt 2854). Logo ist die weisse Variante (fuer dunklen Hintergrund) – Farbe #009D60 aus Website-CSS. Keine Website der Gemeinde Delémont-Tal angegeben.",
+  "logoHell": true
+ },
+ "gemeinden": [
+  {
+   "name": "Täufergemeinde Bowil",
+   "strasse": "Aebnit 207A",
+   "plz": "3533",
+   "ort": "Bowil",
+   "kanton": "BE",
+   "website": "https://www.taeufergemeinde.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Mennonitengemeinde Basel-Holee",
+   "strasse": "Holeestrasse 141",
+   "plz": "4054",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.mennoniten-basel.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Evangelische Mennoniten-Gemeinde Bern (Träffer)",
+   "strasse": "Schosshaldenstrasse 43",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "https://www.mennoniten-bern.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Mennonitengemeinde Brügg",
+   "strasse": "Poststrasse 3",
+   "plz": "2555",
+   "ort": "Brügg BE",
+   "kanton": "BE",
+   "website": "https://www.bruegg-menno.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite de Courgenay",
+   "strasse": "Le Borbet 38",
+   "plz": "2950",
+   "ort": "Courgenay",
+   "kanton": "JU",
+   "website": "https://www.menno-courgenay.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Alttäufergemeinde Emmental (Langnau)",
+   "strasse": "Kehrstrasse 12",
+   "plz": "3550",
+   "ort": "Langnau im Emmental",
+   "kanton": "BE",
+   "website": "https://www.atg-emmental.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Alttäufergemeinde Emmental (Zollbrück, Bomatt)",
+   "strasse": "Bomatt",
+   "plz": "3436",
+   "ort": "Zollbrück",
+   "kanton": "BE",
+   "website": "https://www.atg-emmental.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Communauté Anabaptiste (Mennonite) La Chaux-d'Abel",
+   "strasse": "Chapelle",
+   "plz": "2336",
+   "ort": "La Chaux-d'Abel",
+   "kanton": "BE",
+   "website": "https://www.chaux-dabel.ch",
+   "sprache": "de,fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite Les Bulles",
+   "strasse": "Les Bulles 17",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://www.lesbulles.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite du Petit-Val (Moron)",
+   "strasse": "Hameau de Moron",
+   "plz": "2732",
+   "ort": "Petit-Val",
+   "kanton": "BE",
+   "website": "https://www.mennopetitval.com",
+   "sprache": "de,fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite du Petit-Val (Moutier)",
+   "strasse": "Rue Neuve 33",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "BE",
+   "website": "https://www.mennopetitval.com",
+   "sprache": "de,fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite du Petit-Val (Les Ecorcheresses)",
+   "strasse": "Le Perceux 25",
+   "plz": "2732",
+   "ort": "Les Ecorcheresses",
+   "kanton": "BE",
+   "website": "https://www.mennopetitval.com",
+   "sprache": "de,fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Evangelische Mennonitengemeinde Schänzli",
+   "strasse": "Pestalozzistrasse 4",
+   "plz": "4132",
+   "ort": "Muttenz",
+   "kanton": "BL",
+   "website": "https://www.menno-schaenzli.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église évangélique mennonite du Sonnenberg (Tramelan)",
+   "strasse": "Rue des Prés 21",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "kanton": "BE",
+   "website": "https://www.menno-sonnenberg.ch",
+   "sprache": "fr,de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église évangélique mennonite du Sonnenberg (Jeanguisboden)",
+   "strasse": "Jeanguisboden",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "kanton": "BE",
+   "website": "https://www.menno-sonnenberg.ch",
+   "sprache": "fr,de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église évangélique mennonite du Sonnenberg (Le Bémont)",
+   "strasse": "Les Mottes 94",
+   "plz": "2362",
+   "ort": "Le Bémont",
+   "kanton": "JU",
+   "website": "https://www.menno-sonnenberg.ch",
+   "sprache": "fr,de",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite de Tavannes",
+   "strasse": "Route de Pierre-Pertuis 30",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "website": "https://www.eemt.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  },
+  {
+   "name": "Église Évangélique Mennonite de la Vallée de Delémont",
+   "strasse": "Fenatte 2",
+   "plz": "2854",
+   "ort": "Bassecourt",
+   "kanton": "JU",
+   "sprache": "fr",
+   "quelleUrl": "https://www.menno.ch/a-propos/les-communautes/"
+  }
+ ]
+}

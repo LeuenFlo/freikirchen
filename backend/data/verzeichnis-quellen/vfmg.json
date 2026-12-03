@@ -1,0 +1,325 @@
+{
+ "verband": {
+  "slug": "vfmg",
+  "name": "Vereinigung Freier Missionsgemeinden (VFMG)",
+  "kurzname": "VFMG",
+  "website": "https://www.vfmg.ch",
+  "logoDatei": "logos/vfmg.png",
+  "logoQuelle": "https://www.vfmg.ch/wp-content/uploads/2023/10/FMG_4f_mit.png",
+  "farbe": "#B1111B",
+  "standortListeUrl": "https://www.vfmg.ch/unsere-gemeinden/",
+  "bemerkung": "Alle 29 Gemeinden der Verbandsseite mit Detailseiten (Adresse, GD-Zeiten). Test-Eintrag, Sekretariat und Wydenhof (Seniorenheim) ausgelassen. Gottesdienstzeiten: So[n] = n-ter Sonntag im Monat. Personenbezogene E-Mails weggelassen. Kanton nicht erfasst."
+ },
+ "gemeinden": [
+  {
+   "name": "Assemblée Missionnaire de Delémont",
+   "strasse": "Rue St-Maurice 30g",
+   "plz": "2800",
+   "ort": "Delémont",
+   "website": "http://amdelemont.ch",
+   "email": "am-delemont@bluewin.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/am-delemont/"
+  },
+  {
+   "name": "AM Reconvilier",
+   "strasse": "Grand-Rue 98",
+   "plz": "2732",
+   "ort": "Reconvilier",
+   "website": "http://www.am-reconvilier.ch",
+   "email": "pasteur@am-reconvilier.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/am-reconvilier/"
+  },
+  {
+   "name": "Christliche Gemeinde forum G",
+   "strasse": "Hans Huber-Strasse 38",
+   "plz": "4500",
+   "ort": "Solothurn",
+   "website": "http://www.forum-g.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/christliche-gemeinde-forum-g/"
+  },
+  {
+   "name": "EEM-Bienne",
+   "strasse": "Rue des Pianos 47 (1er étage)",
+   "plz": "2503",
+   "ort": "Biel/Bienne",
+   "website": "http://eemb.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/eem-bienne/"
+  },
+  {
+   "name": "EEM Val-de-Ruz",
+   "strasse": "Rue des Grandes-Planches 24",
+   "plz": "2206",
+   "ort": "Geneveys-Coffrane",
+   "website": "http://www.eem-val-de-ruz.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/eem-val-de-ruz/"
+  },
+  {
+   "name": "Evang. Freikirche FMG Celerina",
+   "strasse": "Via Nouva 9",
+   "plz": "7505",
+   "ort": "Celerina",
+   "website": "http://www.freikirche-celerina.ch",
+   "email": "info@freikirche-celerina.ch",
+   "gottesdienste": "So[1] 17:00; So[2,3,4,5] 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/evang-freikirche-fmg-celerina/"
+  },
+  {
+   "name": "FMG Adelboden",
+   "strasse": "Liimerweg 4",
+   "plz": "3715",
+   "ort": "Adelboden",
+   "website": "http://www.fmg-adelboden.ch",
+   "email": "info@fmg-adelboden.ch",
+   "gottesdienste": "So[1,3,4,5] 10:00; So[2] 11:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-adelboden/"
+  },
+  {
+   "name": "FMG Bern",
+   "strasse": "Talweg 2",
+   "plz": "3013",
+   "ort": "Bern",
+   "website": "http://www.fmg-bern.ch",
+   "email": "info@fmg-bern.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-bern/"
+  },
+  {
+   "name": "Begegnungskirche Biel",
+   "strasse": "Pianostrasse 47",
+   "plz": "2503",
+   "ort": "Biel/Bienne",
+   "website": "http://begegnungskirche.ch",
+   "email": "office@begegnungskirche.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-biel/"
+  },
+  {
+   "name": "FMG Dinhard",
+   "strasse": "Im Obmann 2",
+   "plz": "8478",
+   "ort": "Thalheim",
+   "website": "http://fmg-dinhard.ch",
+   "email": "info@fmg-dinhard.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-dinhard/"
+  },
+  {
+   "name": "FMG Grosshöchstetten",
+   "strasse": "Mühlebachweg 13",
+   "plz": "3506",
+   "ort": "Grosshöchstetten",
+   "website": "http://www.fmg-grosshoechstetten.ch",
+   "email": "info@fmg-grosshoechstetten.ch",
+   "gottesdienste": "So[1,2,4] 09:30; So[5] 19:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-grosshoechstetten/"
+  },
+  {
+   "name": "FMG Hunzenschwil",
+   "strasse": "Schafisheimerstrasse 4",
+   "plz": "5502",
+   "ort": "Hunzenschwil",
+   "website": "http://fmgh.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-hunzenschwil/"
+  },
+  {
+   "name": "FMG Kollbrunn",
+   "strasse": "Untere Bahnhofstrasse 6",
+   "plz": "8483",
+   "ort": "Kollbrunn",
+   "website": "http://www.fmg-kollbrunn.ch",
+   "email": "info@fmg-kollbrunn.ch",
+   "gottesdienste": "So 09:30",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-kollbrunn/"
+  },
+  {
+   "name": "FMG Laufental-Thierstein",
+   "strasse": "Bodenackerstrasse 21",
+   "plz": "4226",
+   "ort": "Breitenbach",
+   "website": "http://fmglt.ch",
+   "email": "info@fmglt.ch",
+   "gottesdienste": "So[1,3,4,5] 10:00; So[2] 19:30",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-laufental-thierstein/"
+  },
+  {
+   "name": "SELA",
+   "strasse": "Liestalerstrasse 2",
+   "plz": "4415",
+   "ort": "Lausen",
+   "website": "http://www.sela-lausen.ch",
+   "email": "info@fmg-lausen.ch",
+   "gottesdienste": "So[1,2,3] 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-lausen/"
+  },
+  {
+   "name": "FOCUS LYSS",
+   "strasse": "Oberer Aareweg 32",
+   "plz": "3250",
+   "ort": "Lyss",
+   "website": "http://www.focuslyss.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-lyss/"
+  },
+  {
+   "name": "Begegnungszentrum",
+   "strasse": "Sägegasse 11",
+   "plz": "3110",
+   "ort": "Münsingen",
+   "website": "http://www.bez-muensingen.ch",
+   "email": "office@bez-muensingen.ch",
+   "gottesdienste": "So[1,2,3,4] 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-muensingen/"
+  },
+  {
+   "name": "FMG Oberwil",
+   "strasse": "Weissenstalden 169",
+   "plz": "3765",
+   "ort": "Oberwil i. S.",
+   "website": "http://www.fmg-oberwil.ch",
+   "gottesdienste": "So 09:50",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-oberwil/"
+  },
+  {
+   "name": "FMG Oetwil am See",
+   "strasse": "Felsengrund 1",
+   "plz": "8618",
+   "ort": "Oetwil am See",
+   "website": "http://www.kirche-felsengrund.ch",
+   "email": "info@kirche-felsengrund.ch",
+   "gottesdienste": "So[1,2,3,4] 09:45; So[5] 18:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-oetwil-am-see/"
+  },
+  {
+   "name": "FMG Region Langenthal",
+   "strasse": "Badstrasse 10",
+   "plz": "4932",
+   "ort": "Gutenburg",
+   "website": "http://www.fmgl.ch",
+   "email": "kontakt@fmgl.ch",
+   "gottesdienste": "So[1,4,5] 09:45; So[2] 18:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-region-langenthal/"
+  },
+  {
+   "name": "FMG Region Zofingen",
+   "strasse": "Wiggerweg 4",
+   "plz": "4802",
+   "ort": "Strengelbach",
+   "website": "https://www.fmgz.ch/",
+   "email": "info@fmgz.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-region-zofingen/"
+  },
+  {
+   "name": "FMG Uster",
+   "strasse": "Freiestrasse 33",
+   "plz": "8610",
+   "ort": "Uster",
+   "website": "http://www.fmg-uster.ch",
+   "email": "fmgu@fmg-uster.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-uster-2/"
+  },
+  {
+   "name": "FMG Wynigen",
+   "strasse": "Kappelenstrasse 19",
+   "plz": "3472",
+   "ort": "Wynigen",
+   "website": "http://www.fmg-wynigen.ch",
+   "gottesdienste": "So[1,2,4] 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-wynigen/"
+  },
+  {
+   "name": "Freie Kirche Wipkingen",
+   "strasse": "Habsburgstrasse 17",
+   "plz": "8037",
+   "ort": "Zürich",
+   "website": "http://kirchewipkingen.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/fmg-zuerich/"
+  },
+  {
+   "name": "FMG Oberburg-Burgdorf",
+   "strasse": "Schwandgasse 7",
+   "plz": "3414",
+   "ort": "Oberburg",
+   "website": "http://www.fmg-oberburg.ch",
+   "email": "info@fmg-oberburg.ch",
+   "gottesdienste": "So[1,2,3,4] 09:30",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/freie-missionsgemeinde-fmg/"
+  },
+  {
+   "name": "Kirche B-Nord",
+   "strasse": "Bernstrasse 124",
+   "plz": "3613",
+   "ort": "Steffisburg",
+   "website": "http://b-nord.ch",
+   "email": "kontakt@b-nord.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/kirche-b-nord/"
+  },
+  {
+   "name": "Raspada Libra Engiadina Bassa",
+   "strasse": "Stradun 400",
+   "plz": "7550",
+   "ort": "Scuol",
+   "website": "http://www.raspadalibra.ch",
+   "gottesdienste": "So 09:45",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/raspada-libra-engiadina-bassa/"
+  },
+  {
+   "name": "Treffpunkt Christliche Gemeinde",
+   "strasse": "Saluferstrasse 41",
+   "plz": "7000",
+   "ort": "Chur",
+   "website": "http://www.treffpunkt-chur.ch",
+   "email": "info@treffpunkt-chur.ch",
+   "gottesdienste": "So[1,2,3,4] 10:00; So[5] 19:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/treffpunkt-christliche-gemeinde/"
+  },
+  {
+   "name": "Zentrum Rybrügg",
+   "strasse": "Rybrüggstrasse 5",
+   "plz": "3714",
+   "ort": "Frutigen",
+   "website": "http://www.rybruegg.ch",
+   "email": "info@rybruegg.ch",
+   "gottesdienste": "So[1,3,4] 10:00; So[2] 17:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.vfmg.ch/gemeinde/zentrum-rybruegg/"
+  }
+ ]
+}

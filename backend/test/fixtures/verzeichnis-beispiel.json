@@ -1,0 +1,13 @@
+{
+ "stand": "2026-01-01",
+ "verbaende": [
+  { "slug": "feg", "name": "FEG Schweiz (Testdaten)", "kurzname": "FEG", "website": "https://example.org/feg", "farbe": "#E30613", "anzahl": 1 },
+  { "slug": "viva", "name": "Viva Kirche Schweiz (Testdaten)", "kurzname": "Viva Kirche", "website": "https://example.org/viva", "farbe": "#04AEAE", "anzahl": 1 },
+  { "slug": "bewegungplus", "name": "BewegungPlus (Testdaten)", "kurzname": "BewegungPlus", "website": "https://example.org/bp", "farbe": "#323232", "anzahl": 1 }
+ ],
+ "gemeinden": [
+  { "id": "fk-feg-test0001", "verband": "feg", "name": "FEG Testdorf Zentrum (Testdaten)", "lat": 47.50305, "lon": 8.73505, "lageGenau": true, "strasse": "Testweg 1", "plz": "8400", "ort": "Testdorf", "website": "https://example.org/feg-testdorf", "quelleUrl": "https://example.org/feg/standorte" },
+  { "id": "fk-viva-test0002", "verband": "viva", "name": "Viva Kirche Testdorf (Testdaten)", "lat": 47.4997, "lon": 8.7241, "lageGenau": false, "plz": "8400", "ort": "Testdorf", "gottesdienste": "Su 10:00" },
+  { "id": "fk-bewegungplus-test0003", "verband": "bewegungplus", "name": "BewegungPlus Testdorf (Testdaten)", "lat": 47.501, "lon": 8.74, "lageGenau": true, "strasse": "Beispielstrasse 5", "plz": "8400", "ort": "Testdorf", "gottesdienste": "Su 09:30", "sprache": "de,en" }
+ ]
+}

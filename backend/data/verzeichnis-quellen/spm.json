@@ -1,0 +1,699 @@
+{
+ "verband": {
+  "slug": "spm",
+  "name": "Schweizerische Pfingstmission (SPM)",
+  "kurzname": "SPM",
+  "website": "https://www.pfingstmission.ch",
+  "logoDatei": "logos/spm.png",
+  "logoQuelle": "https://www.pfingstmission.ch/wp-content/themes/pfingstmission/assets/images/logo.png",
+  "farbe": "#1F78B4",
+  "standortListeUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/",
+  "bemerkung": "Karte der Verbandsseite (69 Standorte; Gemeinde in Vandans AT ausgelassen). Koordinaten stammen aus der Karte; bei Family Church Gossau und Pfimi Prättigau waren sie offensichtlich falsch (ausserhalb CH) und wurden weggelassen. Keine Gottesdienstzeiten auf der Verbandsseite. Kanton nicht erfasst."
+ },
+ "gemeinden": [
+  {
+   "name": "Begegnung im Giessenpark",
+   "strasse": "Thomas-Bornhauser-Strasse 20",
+   "plz": "8570",
+   "ort": "Weinfelden",
+   "lat": 47.5660545,
+   "lon": 9.1138575,
+   "website": "http://www.big-weinfelden.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Bernina Church",
+   "strasse": "",
+   "plz": "7504",
+   "ort": "Pontresina",
+   "lat": 46.489993,
+   "lon": 9.9042965,
+   "website": "http://www.bernina.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Bodenseekirche Kreuzlingen",
+   "strasse": "Hauptstrasse 7",
+   "plz": "8280",
+   "ort": "Kreuzlingen",
+   "lat": 47.6439419,
+   "lon": 9.1815454,
+   "website": "http://www.bodenseekirche.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Buchegg Church",
+   "strasse": "Hofwiesenstr. 143",
+   "plz": "8057",
+   "ort": "Zürich",
+   "lat": 47.39974215,
+   "lon": 8.5329003245382,
+   "website": "http://www.buchegg.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "CGM Christliche Gemeinde Männedorf",
+   "strasse": "Bahnhofstr. 24",
+   "plz": "8708",
+   "ort": "Männedorf",
+   "lat": 47.2524195,
+   "lon": 8.6942739,
+   "website": "http://www.cgm-maennedorf.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Begegnungszentrum Aesch",
+   "strasse": "Nordring 2",
+   "plz": "4147",
+   "ort": "Aesch BL",
+   "lat": 47.4794007,
+   "lon": 7.5905456095375,
+   "website": "http://www.cbz.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Bern",
+   "strasse": "Fabrikstr. 12",
+   "plz": "3012",
+   "ort": "Bern",
+   "lat": 46.9527321,
+   "lon": 7.423106,
+   "website": "http://www.czbern.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Brig",
+   "strasse": "Gliserallee 37",
+   "plz": "3902",
+   "ort": "Glis",
+   "lat": 46.3149329,
+   "lon": 7.9859942,
+   "website": "http://www.czbrig.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Posthof Arbon",
+   "strasse": "Turmgasse 2",
+   "plz": "9320",
+   "ort": "Arbon",
+   "lat": 47.5148923,
+   "lon": 9.4346559,
+   "website": "http://www.czp.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Rheinfelden",
+   "strasse": "Flossländeweg 12",
+   "plz": "4310",
+   "ort": "Rheinfelden",
+   "lat": 47.5599528,
+   "lon": 7.8062159,
+   "website": "http://www.czr.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Rorschach",
+   "strasse": "Eisenbahnstr. 5",
+   "plz": "9400",
+   "ort": "Rorschach",
+   "lat": 47.4768364,
+   "lon": 9.497898,
+   "website": "http://www.czr-rorschach.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Christliches Zentrum Thalwil",
+   "strasse": "Schützenstrasse 3",
+   "plz": "8800",
+   "ort": "Thalwil",
+   "lat": 47.284937,
+   "lon": 8.5630969,
+   "website": "http://www.thalwil.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Comunità Evangelica Pentecostale Arbedo",
+   "strasse": "Via Orbello 29",
+   "plz": "6517",
+   "ort": "Arbedo",
+   "lat": 46.21863,
+   "lon": 9.04695,
+   "website": "http://www.ceparbedo.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Comunità Evangelica Pentecostale Locarno",
+   "strasse": "Via Vallemaggia 23",
+   "plz": "6600",
+   "ort": "Locarno",
+   "lat": 46.1698028,
+   "lon": 8.7900081,
+   "website": "http://www.ceplocarno.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Comunità Evangelica Pentecostale Lugano",
+   "strasse": "Via Camara 16",
+   "plz": "6932",
+   "ort": "Breganzona",
+   "lat": 46.0110023,
+   "lon": 8.9303637,
+   "website": "http://www.ceplugano.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "CONNECT Zofingen",
+   "strasse": "Im Rank 4",
+   "plz": "4800",
+   "ort": "Zofingen",
+   "lat": 47.2930543,
+   "lon": 7.93985765,
+   "website": "http://www.connect-zofingen.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Evangelische Mission Biel",
+   "strasse": "Alexander-Schöni-Str. 28",
+   "plz": "2503",
+   "ort": "Biel",
+   "lat": 47.1369699,
+   "lon": 7.2498574539216,
+   "website": "http://www.emb-online.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Family Church Gossau",
+   "strasse": "",
+   "plz": "9200",
+   "ort": "Gossau",
+   "website": "http://www.familychurch.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Chur",
+   "strasse": "Wiesentalstr. 7",
+   "plz": "7000",
+   "ort": "Chur",
+   "lat": 46.85689315,
+   "lon": 9.5304125802064,
+   "website": "http://www.fcg-chur.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Flawil",
+   "strasse": "Waldau 1",
+   "plz": "9230",
+   "ort": "Flawil",
+   "lat": 47.4140968,
+   "lon": 9.1942518821429,
+   "website": "http://www.fcgf.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Lenzburg",
+   "strasse": "Hauptstr. 12",
+   "plz": "5603",
+   "ort": "Staufen",
+   "lat": 47.3864037,
+   "lon": 8.1688949307373,
+   "website": "http://www.fcg-lenzburg.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Olten",
+   "strasse": "Leberngasse 4",
+   "plz": "4600",
+   "ort": "Olten",
+   "lat": 47.3495018,
+   "lon": 7.9003075334269,
+   "website": "http://www.gottseidank.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde SPM Langenthal",
+   "strasse": "Güterstrasse 6",
+   "plz": "4900",
+   "ort": "Langenthal",
+   "lat": 47.2156009,
+   "lon": 7.7804997337589,
+   "website": "http://www.pfimi-langenthal.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde SPM Oensingen",
+   "strasse": "Gummertliweg 7",
+   "plz": "4702",
+   "ort": "Oensingen",
+   "lat": 47.29205095,
+   "lon": 7.7335821210834,
+   "website": "http://www.fcg-oensingen.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Toggenburg",
+   "strasse": "Hofstr. 21",
+   "plz": "9642",
+   "ort": "Ebnat-Kappel",
+   "lat": 47.2617088,
+   "lon": 9.1287092,
+   "website": "http://www.fcgt.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Wetzikon",
+   "strasse": "Guyer-Zeller-Str. 2",
+   "plz": "8620",
+   "ort": "Wetzikon",
+   "lat": 47.31489255,
+   "lon": 8.7942689318337,
+   "website": "http://www.fcgw.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Freie Christengemeinde Winterthur",
+   "strasse": "Schaffhauserstrasse 133a",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "lat": 47.5146127,
+   "lon": 8.7206553932172,
+   "website": "http://www.fcg-winti.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Gemeindezentrum Bethel Baden-Wettingen",
+   "strasse": "Seminarstr. 37",
+   "plz": "5430",
+   "ort": "Wettingen",
+   "lat": 47.4610087,
+   "lon": 8.3153993,
+   "website": "http://www.gzb.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "glattal.church",
+   "strasse": "Wiesenstrasse 5",
+   "plz": "8603",
+   "ort": "Schwerzenbach",
+   "lat": 47.3869723,
+   "lon": 8.6569833447039,
+   "website": "http://www.glattal.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Heartbeat Church St. Margrethen",
+   "strasse": "Industriestr. 8",
+   "plz": "9430",
+   "ort": "St. Margrethen",
+   "lat": 47.451796,
+   "lon": 9.6393924,
+   "website": "http://www.heartbeat.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Kaleo Kirche Münchwilen",
+   "strasse": "Neuwies 5",
+   "plz": "9542",
+   "ort": "Münchwilen",
+   "lat": 47.47599485,
+   "lon": 9.00036795,
+   "website": "http://www.kaleo-kirche.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Kaleo Kirche Romanshorn",
+   "strasse": "Bahnhofstrasse 40a",
+   "plz": "8590",
+   "ort": "Romanshorn",
+   "lat": 47.5651709,
+   "lon": 9.3660401,
+   "website": "http://www.kaleo-kirche.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Kaleo Kirche Schönenberg",
+   "strasse": "Weitenaustr. 6a",
+   "plz": "9215",
+   "ort": "Schönenberg an der Thur",
+   "lat": 47.5232892,
+   "lon": 9.1944969,
+   "website": "http://www.kaleo-kirche.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Kaleo Kirche Tägerwilen",
+   "strasse": "Hauptstrasse 137 C",
+   "plz": "8274",
+   "ort": "Tägerwilen",
+   "lat": 47.6578313,
+   "lon": 9.127064,
+   "website": "http://www.kaleo-kirche.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Life Church Schaffhausen",
+   "strasse": "Schweizersbildstrasse 41",
+   "plz": "8207",
+   "ort": "Schaffhausen",
+   "lat": 47.7185792,
+   "lon": 8.6504819,
+   "website": "http://www.life-church.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "lifechurch Wil",
+   "strasse": "Sonnmattstrasse 7",
+   "plz": "9532",
+   "ort": "Rickenbach b. Wil",
+   "lat": 47.4528955,
+   "lon": 9.0467746,
+   "website": "http://www.lifechurchwil.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Momentum Church Aarau",
+   "strasse": "Delfterstr. 14",
+   "plz": "5000",
+   "ort": "Aarau",
+   "lat": 47.3975622,
+   "lon": 8.0625813,
+   "website": "http://www.momentum-church.com",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Momentum Church Standort Reinach",
+   "strasse": "Hauptstrasse 32",
+   "plz": "5734",
+   "ort": "Reinach",
+   "lat": 47.250412,
+   "lon": 8.1832819,
+   "website": "http://reinach.momentum-church.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Neubrunnen.Church",
+   "strasse": "Neubrunnenstr. 21",
+   "plz": "8302",
+   "ort": "Kloten",
+   "lat": 47.445315,
+   "lon": 8.5758203,
+   "website": "http://www.neubrunnen.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Oberdorfkirche Wädenswil",
+   "strasse": "Auerenstr. 10",
+   "plz": "8820",
+   "ort": "Wädenswil",
+   "lat": 47.22949215,
+   "lon": 8.6667945178845,
+   "website": "http://www.auerehuus.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Oikos Kirche Schötz",
+   "strasse": "Hofmattstrasse 13",
+   "plz": "6247",
+   "ort": "Schötz",
+   "lat": 47.168527,
+   "lon": 7.9874510683293,
+   "website": "http://www.oikos-schoetz.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Persisch sprechende christliche Gemeinde Schweiz",
+   "strasse": "Steinfeldstrasse 6",
+   "plz": "8153",
+   "ort": "Rümlang",
+   "lat": 47.453918,
+   "lon": 8.5263679739405,
+   "website": "http://www.pcgswiss.com",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi Bern",
+   "strasse": "Holenackerstr. 32",
+   "plz": "3027",
+   "ort": "Bern",
+   "lat": 46.9501187,
+   "lon": 7.381791,
+   "website": "http://www.pfimibern.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi Burgdorf",
+   "strasse": "Dammstr. 30b",
+   "plz": "3400",
+   "ort": "Burgdorf",
+   "lat": 47.0621711,
+   "lon": 7.6246801906775,
+   "website": "http://www.pfimi-burgdorf.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi Grünenmatt",
+   "strasse": "Lützelflühstrasse 2",
+   "plz": "3452",
+   "ort": "Grünenmatt",
+   "lat": 47.0078474,
+   "lon": 7.7223455,
+   "website": "http://www.pfimi-gruenenmatt.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi Herzogenbuchsee",
+   "strasse": "Lagerstrasse 41",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "lat": 47.1919745,
+   "lon": 7.7024521,
+   "website": "http://www.pfimibuchsi.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi Prättigau",
+   "strasse": "",
+   "plz": "7235",
+   "ort": "Fideris",
+   "website": "http://www.pfimi-praettigau.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfimi-Kirche Waldau",
+   "strasse": "Zürcher Strasse 68b",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "lat": 47.41817975,
+   "lon": 9.3499277508526,
+   "website": "http://www.pfimi-sg.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Adelboden",
+   "strasse": "Kreuzgasse 7",
+   "plz": "3715",
+   "ort": "Adelboden",
+   "lat": 46.4817711,
+   "lon": 7.5585463770671,
+   "website": "http://www.pfimi-adelboden.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Affoltern a.A.",
+   "strasse": "Alte Obfelderstr. 55",
+   "plz": "8910",
+   "ort": "Affoltern am Albis",
+   "lat": 47.2735319,
+   "lon": 8.4410290213328,
+   "website": "http://www.pfimiaffoltern.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Bargen/Aarberg",
+   "strasse": "Murtenstr. 27",
+   "plz": "3282",
+   "ort": "Bargen",
+   "lat": 47.03944675,
+   "lon": 7.2653176391746,
+   "website": "http://www.pfimi-bargen.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Brugg",
+   "strasse": "Aegertenstrasse 7",
+   "plz": "5200",
+   "ort": "Brugg",
+   "lat": 47.493184,
+   "lon": 8.2235389,
+   "website": "http://www.pfimibrugg.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Buchs",
+   "strasse": "Kappelistr. 31",
+   "plz": "9470",
+   "ort": "Buchs",
+   "lat": 47.1639617,
+   "lon": 9.4765115,
+   "website": "http://www.pfimi-buchs.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Davos",
+   "strasse": "Promenade 105",
+   "plz": "7270",
+   "ort": "Davos Platz",
+   "lat": 46.8016213,
+   "lon": 9.8326111,
+   "website": "http://www.pfimi-davos.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Frauenfeld",
+   "strasse": "Schaffhauserstrasse 6",
+   "plz": "8500",
+   "ort": "Frauenfeld",
+   "lat": 47.5611502,
+   "lon": 8.8891118,
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Frutigen",
+   "strasse": "Zeughausstr. 6",
+   "plz": "3714",
+   "ort": "Frutigen",
+   "lat": 46.5840966,
+   "lon": 7.6456046,
+   "website": "http://www.pfimi-frutigen.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Glarus",
+   "strasse": "Burgstr. 47",
+   "plz": "8750",
+   "ort": "Glarus",
+   "lat": 47.04164835,
+   "lon": 9.067739240876,
+   "website": "http://www.pfimi-glarus.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Heiden",
+   "strasse": "Asylstr. 26",
+   "plz": "9410",
+   "ort": "Heiden",
+   "lat": 47.4423663,
+   "lon": 9.5330486,
+   "website": "http://www.pfimi-heiden.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Herisau",
+   "strasse": "Rosenaustr. 1",
+   "plz": "9100",
+   "ort": "Herisau",
+   "lat": 47.3869415,
+   "lon": 9.2829843,
+   "website": "http://www.pfimiherisau.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Interlaken",
+   "strasse": "Eichzun 4C",
+   "plz": "3800",
+   "ort": "Unterseen",
+   "lat": 46.67918295,
+   "lon": 7.8267473000836,
+   "website": "http://www.pfimi-interlaken.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Rüti",
+   "strasse": "Tobelstr. 20",
+   "plz": "8632",
+   "ort": "Rüti",
+   "lat": 47.2655979,
+   "lon": 8.8542142,
+   "website": "http://www.pfimi-rueti.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Thun",
+   "strasse": "Frutigenstr. 45",
+   "plz": "3600",
+   "ort": "Thun",
+   "lat": 46.74866605,
+   "lon": 7.6265153138772,
+   "website": "http://www.pfimi-thun.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Uster",
+   "strasse": "Gerichtsstr. 8",
+   "plz": "8610",
+   "ort": "Uster",
+   "lat": 47.3504451,
+   "lon": 8.7159771,
+   "website": "http://www.spm-uster.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Pfingstgemeinde Winterthur",
+   "strasse": "Hinterdorfstr. 58",
+   "plz": "8405",
+   "ort": "Winterthur",
+   "lat": 47.4869675,
+   "lon": 8.765367,
+   "website": "http://www.pfimi-winti.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Rigi Kirche Rotkreuz",
+   "strasse": "Lettenstrasse 7",
+   "plz": "6343",
+   "ort": "Rotkreuz",
+   "lat": 47.14685625,
+   "lon": 8.4315713575159,
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Silbern Church",
+   "strasse": "Riedstrasse 3",
+   "plz": "8953",
+   "ort": "Dietikon",
+   "lat": 47.4201308,
+   "lon": 8.3927497,
+   "website": "http://www.silbern.church",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Wynachile Oberkulm",
+   "strasse": "Bettlerweg 4",
+   "plz": "5727",
+   "ort": "Oberkulm",
+   "lat": 47.2966024,
+   "lon": 8.1293069,
+   "website": "http://www.wynachile.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Zollhaus Kirche Standort Luzern",
+   "strasse": "Zollhausstr. 5",
+   "plz": "6015",
+   "ort": "Luzern",
+   "lat": 47.06712575,
+   "lon": 8.2800469425,
+   "website": "http://www.zollhaus.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  },
+  {
+   "name": "Zollhaus Kirche Standort Mythen",
+   "strasse": "Hauptplatz 7",
+   "plz": "6430",
+   "ort": "Schwyz",
+   "lat": 47.02121395,
+   "lon": 8.6541331997695,
+   "website": "http://www.zollhaus.ch",
+   "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
+  }
+ ]
+}

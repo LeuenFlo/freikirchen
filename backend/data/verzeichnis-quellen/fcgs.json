@@ -1,0 +1,173 @@
+{
+ "verband": {
+  "slug": "fcgs",
+  "name": "Freie Charismatische Gemeinden Schweiz (FCGS)",
+  "kurzname": "FCGS",
+  "website": "https://fcgs-ecls.ch",
+  "logoDatei": "logos/fcgs.png",
+  "logoQuelle": "https://fcgs-ecls.ch/application/files/3315/7190/4997/logo_fcgs.png",
+  "farbe": "#B5121B",
+  "standortListeUrl": "https://fcgs-ecls.ch/gemeinden",
+  "bemerkung": "16 Gemeinden gemäss Verbandsseite, alle erfasst. Adressen von Gemeinde-Websites bzw. Websuche (Reinach: inforel.ch; Porrentruy: search.ch/Gemeinde-Datenschutzseite; Oberwallis: nur Ort Gampel laut Walliser Vereinsliste, PLZ 3945 ergänzt, keine Strasse). CEP Caslano = Centro Evangelico Patmos (auch bei FCELT gelistet)."
+ },
+ "gemeinden": [
+  {
+   "name": "Assemblée Chrétienne La Tanne (Centre évangélique Tavannes)",
+   "strasse": "La Combe 10",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "website": "https://www.cet.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Alliance Pierres Vivantes",
+   "strasse": "Route de Prez 15",
+   "plz": "1678",
+   "ort": "Siviriez",
+   "kanton": "FR",
+   "website": "http://www.apv.org/",
+   "sprache": "fr",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "CEP Caslano (Centro Evangelico Patmos)",
+   "strasse": "Via Camparlungo 28",
+   "plz": "6987",
+   "ort": "Caslano",
+   "kanton": "TI",
+   "website": "https://patmos.ch/",
+   "sprache": "it",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Christliche Gemeinde Safenwil",
+   "strasse": "Striegelstrasse 41",
+   "plz": "5745",
+   "ort": "Safenwil",
+   "kanton": "AG",
+   "website": "https://www.cgsafenwil.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Christliche Gemeinschaft Thun",
+   "strasse": "Uttigenstrasse 62",
+   "plz": "3661",
+   "ort": "Uetendorf",
+   "kanton": "BE",
+   "website": "http://www.cgt-uetendorf.ch",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Christliche Gemeinde Ursenbach",
+   "strasse": "Aeschi 81a",
+   "plz": "4937",
+   "ort": "Ursenbach",
+   "kanton": "BE",
+   "website": "https://cg-ursenbach.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Christliche Gemeinde Zentrum Kreuz Biglen",
+   "strasse": "Rohrstrasse 44",
+   "plz": "3507",
+   "ort": "Biglen",
+   "kanton": "BE",
+   "website": "https://www.zentrumkreuz.ch",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Christliches Zentrum Thalgut",
+   "strasse": "Sägebachweg 1",
+   "plz": "3114",
+   "ort": "Wichtrach",
+   "kanton": "BE",
+   "website": "http://www.czt.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Evangelium für alle Nationen Reinach",
+   "strasse": "Kägenhofweg 2",
+   "plz": "4153",
+   "ort": "Reinach",
+   "kanton": "BL",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Fraternité Chrétienne Moutier",
+   "strasse": "Rue du Moulin 6",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "BE",
+   "website": "http://www.lafrat-moutier.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Fraternité Chrétienne Porrentruy",
+   "strasse": "Faubourg de France 32",
+   "plz": "2900",
+   "ort": "Porrentruy",
+   "kanton": "JU",
+   "website": "https://www.frat-porrentruy.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Freikirchliche Gemeinde Entlebuch",
+   "strasse": "Dorf 11",
+   "plz": "6162",
+   "ort": "Entlebuch",
+   "kanton": "LU",
+   "website": "http://www.freikirche-entlebuch.ch",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Freie Christen Oberwallis",
+   "strasse": "",
+   "plz": "3945",
+   "ort": "Gampel",
+   "kanton": "VS",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Kirche Offene Tür Muttenz",
+   "strasse": "Hagnaustrasse 25",
+   "plz": "4132",
+   "ort": "Muttenz",
+   "kanton": "BL",
+   "website": "https://offene-tuer.ch",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Neutestamentliche Gemeinde Philadelphia Zollikofen",
+   "strasse": "Bernstrasse 167",
+   "plz": "3052",
+   "ort": "Zollikofen",
+   "kanton": "BE",
+   "website": "https://www.ngp.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  },
+  {
+   "name": "Neutestamentliche Gemeinde Bern (Kehrsatz)",
+   "strasse": "Bernstrasse 70",
+   "plz": "3122",
+   "ort": "Kehrsatz",
+   "kanton": "BE",
+   "website": "http://www.ntg.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://fcgs-ecls.ch/gemeinden"
+  }
+ ]
+}

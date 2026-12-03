@@ -1,0 +1,42 @@
+{
+ "verband": {
+  "slug": "gvc",
+  "name": "GvC Bewegung",
+  "kurzname": "GvC",
+  "website": "https://www.gvc.ch",
+  "logoDatei": "logos/gvc.png",
+  "logoQuelle": "https://www.gvc.ch/local/133544458145759232/565914344139784192/apple-touch-icon.png",
+  "farbe": "#111111",
+  "standortListeUrl": "https://www.gvc.ch/Standorte",
+  "bemerkung": "Verbandsseite nennt 3 Standorte (Kantone ZH und SG laut Text). Keine Adressen auf den Seiten auffindbar (Seiten JS-basiert); Logo nur als 128px Touch-Icon (Hauptlogo ist weiss/transparent)."
+ },
+ "gemeinden": [
+  {
+   "name": "GvC Winterthur",
+   "strasse": "",
+   "plz": "",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "website": "http://www.gvc-winterthur.ch/",
+   "quelleUrl": "https://www.gvc.ch/Standorte"
+  },
+  {
+   "name": "GvC Bassersdorf",
+   "strasse": "",
+   "plz": "",
+   "ort": "Bassersdorf",
+   "kanton": "ZH",
+   "quelleUrl": "https://www.gvc.ch/Standorte"
+  },
+  {
+   "name": "GvC Züri Oberland",
+   "strasse": "",
+   "plz": "",
+   "ort": "",
+   "kanton": "ZH",
+   "website": "http://www.gvc-zo.ch/",
+   "gottesdienste": "So 10:30",
+   "quelleUrl": "https://www.gvc-zo.ch/"
+  }
+ ]
+}

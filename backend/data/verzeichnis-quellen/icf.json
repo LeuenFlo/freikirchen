@@ -1,0 +1,265 @@
+{
+ "verband": {
+  "slug": "icf",
+  "name": "ICF Movement (International Christian Fellowship)",
+  "kurzname": "ICF",
+  "website": "https://icf.church",
+  "logoDatei": "logos/icf.svg",
+  "logoQuelle": "https://icf.church/wp-content/themes/icf/assets/logo.svg",
+  "farbe": "#111111",
+  "standortListeUrl": "https://icf.church/en/locations/",
+  "bemerkung": "Standortliste der Verbandsseite (icf.church/en/locations) wird per JavaScript/Suchdienst geladen; deren Backend-API wurde bewusst nicht direkt abgefragt. Liste daher aus ICF-Regionalseiten (icf.church/<ort>/de/) und relinfo.ch/Websuche zusammengestellt, vermutlich nahezu, aber nicht garantiert vollständig (z. B. Micro Churches, Startups, ICF Zürcher Oberland, Neuenburg/Freiburg-Murten evtl. fehlend). Adressen nur wo auf Standortseite gefunden; ICF Mittelland (Oftringen), Oberwallis (Brig), Ticino (Pazzallo) nur Ort laut relinfo.ch. Zürich: Besucheradresse Dübendorf (Büro/Movement: Zürichstrasse 131). Standort Freiburg i.Br. (DE) ausgelassen. Logo einfarbig (currentColor), Farbe schwarz/dunkel."
+ },
+ "gemeinden": [
+  {
+   "name": "ICF Altdorf",
+   "strasse": "",
+   "plz": "",
+   "ort": "Altdorf",
+   "kanton": "UR",
+   "website": "https://icf.church/altdorf/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Basel",
+   "strasse": "Lehenmattstrasse 353",
+   "plz": "4052",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://icf.church/basel/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Baselland",
+   "strasse": "Netzenstrasse 4",
+   "plz": "4450",
+   "ort": "Sissach",
+   "kanton": "BL",
+   "website": "https://icf.church/baselland/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Bern",
+   "strasse": "",
+   "plz": "",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "https://icf.church/bern/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Biel",
+   "strasse": "Solothurnstrasse 1",
+   "plz": "2504",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "website": "https://icf.church/biel/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Brugg",
+   "strasse": "Hauptstrasse 7",
+   "plz": "5200",
+   "ort": "Brugg",
+   "kanton": "AG",
+   "website": "https://icf.church/brugg/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Buchs",
+   "strasse": "Schingasse 2a",
+   "plz": "9470",
+   "ort": "Buchs",
+   "kanton": "SG",
+   "website": "https://icf.church/buchs/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Bulle",
+   "strasse": "",
+   "plz": "",
+   "ort": "Bulle",
+   "kanton": "FR",
+   "website": "https://icf.church/bulle/",
+   "sprache": "fr",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Chur",
+   "strasse": "Comercialstrasse 19",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "website": "https://icf.church/chur/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Startup Fribourg",
+   "strasse": "",
+   "plz": "",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://icf.church/fribourg/de/",
+   "sprache": "fr,de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Genève",
+   "strasse": "",
+   "plz": "",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://icf.church/geneve/",
+   "sprache": "fr",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Interlaken",
+   "strasse": "",
+   "plz": "",
+   "ort": "Interlaken",
+   "kanton": "BE",
+   "website": "https://icf.church/interlaken/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Langenthal",
+   "strasse": "Ringstrasse 36",
+   "plz": "4900",
+   "ort": "Langenthal",
+   "kanton": "BE",
+   "website": "https://icf.church/langenthal/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Lausanne",
+   "strasse": "",
+   "plz": "",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://icf.church/lausanne/",
+   "sprache": "fr",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Luzern",
+   "strasse": "Industriestrasse 13",
+   "plz": "6010",
+   "ort": "Kriens",
+   "kanton": "LU",
+   "website": "https://icf.church/luzern/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Mittelland",
+   "strasse": "",
+   "plz": "",
+   "ort": "Oftringen",
+   "kanton": "AG",
+   "website": "https://icf.church/mittelland/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Startup Oberwallis",
+   "strasse": "",
+   "plz": "",
+   "ort": "Brig",
+   "kanton": "VS",
+   "website": "https://icf.church/oberwallis/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Rapperswil",
+   "strasse": "Neue Jonastrasse 65",
+   "plz": "8640",
+   "ort": "Rapperswil",
+   "kanton": "SG",
+   "website": "https://icf.church/rapperswil/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Schaffhausen",
+   "strasse": "Bruns-Strasse 20",
+   "plz": "8212",
+   "ort": "Neuhausen am Rheinfall",
+   "kanton": "SH",
+   "website": "https://icf.church/schaffhausen/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF St. Gallen",
+   "strasse": "Lämmlisbrunnenstrasse 22",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "website": "https://icf.church/stgallen/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Thun",
+   "strasse": "Moosweg 10",
+   "plz": "3645",
+   "ort": "Gwatt (Thun)",
+   "kanton": "BE",
+   "website": "https://icf.church/thun/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Ticino",
+   "strasse": "",
+   "plz": "",
+   "ort": "Pazzallo",
+   "kanton": "TI",
+   "website": "https://icf.church/ticino/",
+   "sprache": "it",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Winterthur",
+   "strasse": "Technikumstrasse 84",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "website": "https://icf.church/winterthur/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Zürich",
+   "strasse": "Hoffnigstrasse 1",
+   "plz": "8600",
+   "ort": "Dübendorf",
+   "kanton": "ZH",
+   "website": "https://icf.church/zuerich/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  },
+  {
+   "name": "ICF Zug",
+   "strasse": "Langgasse 9",
+   "plz": "6340",
+   "ort": "Baar",
+   "kanton": "ZG",
+   "website": "https://icf.church/zug/de/",
+   "sprache": "de",
+   "quelleUrl": "https://icf.church/en/locations/"
+  }
+ ]
+}

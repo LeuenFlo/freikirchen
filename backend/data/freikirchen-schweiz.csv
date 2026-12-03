@@ -1,0 +1,711 @@
+﻿verband;name;strasse;plz;ort;kanton;lat;lon;lageGenau;website;email;telefon;gottesdienste;sprache;quelleUrl;id
+Adventisten;Adventisten Aarau;Tellistr. 68;;Aarau;;47.3975;8.05809;true;https://adventisten-aarau.ch/;aarau@adventisten.ch;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-d680015d
+Adventisten;Adventisten Baar;Falkenweg 10;;Baar;;47.1963;8.52692;true;http://baar.adventgemeinde.ch;baar@adventisten.ch;;Sa 10:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-6ddab77c
+Adventisten;Adventisten Basel Adventhaus;Rümelinbachweg 60;;Basel;;47.5506;7.58244;true;http://basel.adventgemeinde.ch;basel1@adventisten.ch;;Sa 10:40;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-29ee8242
+Adventisten;Adventisten Basel Gruppe Le QLT;Furkastrasse 12;;Basel;;47.5471;7.5625;true;http://leqlt.adventgemeinde.ch;basel2@adventisten.ch;;Sa 10:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-531665a5
+Adventisten;Adventisten Bern;Thunstrasse 69;;Bern;;46.941;7.46082;true;http://bern.adventgemeinde.ch;bern@adventgemeinde.ch;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-36e8bb2c
+Adventisten;Adventisten Bern Gruppe Latino;Thunstrasse 69;;Bern;;46.941;7.46082;true;;;;Sa 10:45;es;https://termine.adventisten.ch/api/churches/;fk-adventisten-d0a89020
+Adventisten;Adventisten Biel;Schleusenweg 33;;Biel;;47.1421;7.25593;true;http://biel.adventgemeinde.ch;biel@adventisten.ch;;Sa 10:40;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-4230c2a3
+Adventisten;Adventisten Brunnen;Centralmühle, Wylenstr. 6;;Brunnen;;47.0014;8.6102;true;http://brunnen.adventgemeinde.ch;brunnen@adventisten.ch;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-b18715a0
+Adventisten;Adventisten Buchs;DHL Gebäude, Heldaustr. 66;;Buchs SG;;47.1634;9.4788;true;http://buchs.adventgemeinde.ch;buchs@adventisten.ch;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-320e1985
+Adventisten;Adventisten Burgdorf;Lyssachstr. 12;;Burgdorf;;47.0588;7.62421;true;http://burgdorf.adventgemeinde.ch;burgdorf@adventisten.ch;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-2445e9a6
+Adventisten;Adventisten Bürglen;Schützenstrasse 8;;Bürglen;;47.5497;9.15221;true;http://buerglen.adventgemeinde.ch/;;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-22bec924
+Adventisten;Adventisten Heiden;Weidstrasse 27;;Heiden;;47.4446;9.52782;true;http://heiden.adventgemeinde.ch;;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-a4b86344
+Adventisten;Adventisten Heimberg;Bernstrasse 135;;Heimberg/Steffisburg;;46.779;7.61197;true;http://heimberg.adventgemeinde.ch/;;;Sa 10:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-5189c24f
+Adventisten;Adventisten Hunzenschwil;3x3 Halle, Stationsweg 6;;Hunzenschwil;;47.3879;8.12717;true;http://hunzenschwil.adventisten.ch/;hunzenschwil@adventgemeinde.ch;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-f7cf2657
+Adventisten;Adventisten Krattigen, Oertlimatt;Leissigenstrasse 17A;;Krattigen;;46.659;7.74236;true;http://krattigen.adventgemeinde.ch/;;;Sa 10:20;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-c309a352
+Adventisten;Adventisten Landquart;Schulstr. 76;;Landquart;;46.9581;9.56239;true;http://landquart.adventgemeinde.ch/;chur@adventisten.ch;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-e5c313c0
+Adventisten;Adventisten Langnau i. Emmental;Bäreggfeld 830;;Bärau;;46.9311;7.81468;true;https://langnau.adventisten.ch/;;;Sa 10:55;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-09a899d5
+Adventisten;Adventisten Lotzwil;Huttwilstr. 58;;Lotzwil;;47.188;7.79312;true;https://lotzwil.adventisten.ch/;;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-298448a1
+Adventisten;Adventisten Luzern;Wesemlinrain 7;;Luzern;;47.0607;8.31019;true;https://adventgemeinde-luzern.ch;;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-6117d3f9
+Adventisten;Adventisten Mellingen;Wallisstr.12;;Mellingen;;47.4165;8.2688;true;http://mellingen.adventgemeinde.ch/;baden@adventisten.ch;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-bb77414d
+Adventisten;Adventisten Murten;Altavilla 49;;Murten;;46.9328;7.15259;true;http://murten.adventgemeinde.ch;;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-b5941baf
+Adventisten;Adventisten Reigoldswil;Unterbiel 31;;Reigoldswil;;47.4;7.6902;true;http://reigoldswil.adventgemeinde.ch;;;Sa 10:35;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-eea18e7a
+Adventisten;Adventisten Reinach;Gigerstrasse 2a;;Reinach;;47.2565;8.17941;true;http://reinach.adventgemeinde.ch;reinach@adventisten.ch;;Sa 10:40;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-210ef090
+Adventisten;Adventisten Romanshorn;Neuhofstrasse 71;;Romanshorn;;47.561;9.37574;true;http://romanshorn.adventgemeinde.ch/;;;Sa 10:25;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-dd5c0d4b
+Adventisten;Adventisten Schaffhausen;Stüdliackerstr. 18;;Schaffhausen;;47.7224;8.66635;true;http://schaffhausen.adventgemeinde.ch/;;;Sa 10:40;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-b50c66e7
+Adventisten;Adventisten St. Gallen;Rosenbergstrasse 58;;St. Gallen;;47.4236;9.3678;true;http://stgallen.adventgemeinde.ch;;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-bc7abe83
+Adventisten;Adventisten St. Gallen Gruppe Ebnat-Kappel;Schwand 2588;;Ebnat-Kappel;;47.2674;9.15527;true;https://ebnat-kappel.adventisten.ch/;;;Sa 09:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-253b0862
+Adventisten;Adventisten Thun;Schadaustr. 26;;Thun;;46.7472;7.62742;true;http://thun.adventgemeinde.ch/;;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-2d089a0c
+Adventisten;Adventisten Wädenswil;Zugerstrasse 54;;Wädenswil;;47.2314;8.6635;true;http://waedenswil.adventgemeinde.ch/;;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-006b7857
+Adventisten;Adventisten Wetzikon;Morgenhaldenweg 6;;Wetzikon;;47.3181;8.78964;true;http://wetzikon.adventgemeinde.ch;;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-a239aceb
+Adventisten;Adventisten Wil;Hubstr. 66;;Wil SG;;47.4616;9.03491;true;http://wil.adventgemeinde.ch/;;;Sa 11:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-293e6002
+Adventisten;Adventisten Winterthur;Wartstrasse 16;;Winterthur;;47.5011;8.72187;true;http://winterthur.adventgemeinde.ch;;;Sa 11:00;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-7db60f0b
+Adventisten;Adventisten ZH I Cramerstrasse;Cramerstrasse 11;;Zürich;;47.3734;8.52608;true;http://zuerich.adventisten.ch/;info@crami.ch;;Sa 10:30;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-0935190c
+Adventisten;Adventisten ZH II Wolfswinkel;Wolfswinkel 36;;Zürich;;47.4257;8.50988;true;https://wolfswinkel.adventisten.ch/;info@zentrum-wolfswinkel.ch;;Sa 10:45;de;https://termine.adventisten.ch/api/churches/;fk-adventisten-5ceabc2b
+Adventisten;Adventisten ZH III  Lat. Gemeinde;Gubelstrasse 23;8050;Zürich;;47.408;8.54449;true;http://latein-zuerich.adventgemeinde.ch/;;;Sa 10:45;es;https://termine.adventisten.ch/api/churches/;fk-adventisten-55d60434
+Adventisten;Adventisten ZH IV Angol. Gemeinde;Turnerstrasse 47;8006;Zürich;;47.3874;8.54209;true;;;;Sa 09:30;en;https://termine.adventisten.ch/api/churches/;fk-adventisten-e1306565
+Adventisten;Adventisten ZH V Spanische Gemeinde;Brahmsstrasse 100;8003;Zürich;;47.3734;8.52608;true;;;;Sa 09:30;es;https://termine.adventisten.ch/api/churches/;fk-adventisten-ff668a8c
+Adventisten;Eglise Adventiste Lausanne;Avenue de l'Eglise-Anglaise 8;1006;Lausanne;;46.514014;6.630834;true;https://lausanne.adventiste.ch;;;Sa 11:10;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-59601126
+Adventisten;Eglise Adventiste Arbedo;Via Orbello 29;6517;Arbedo;;46.219008;9.046752;true;;;;Sa 11:00;it;https://adventiste.ch/contact/eglises/;fk-adventisten-2b4656d3
+Adventisten;"Eglise Adventiste Cadempino ""Open Door""";Via Industria 1;6814;Cadempino;;46.034942;8.930653;true;;;;Sa 11:30;it;https://adventiste.ch/contact/eglises/;fk-adventisten-25449cf8
+Adventisten;Eglise Adventiste Chaux-de-Fonds, La;Rue Jacob-Brandt 10;2300;La Chaux-de-Fonds;;47.098932;6.828382;true;https://lachauxdefonds.adventiste.ch;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-9c8d79cb
+Adventisten;Eglise Adventiste Clarens;Route de Jaman 14;1815;Clarens;;46.442037;6.895152;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-6cf51dc2
+Adventisten;Eglise Adventiste Delémont;Route de Rossemaison 79;2800;Delémont;;47.358572;7.34561;true;;;;Sa 11:00;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-8e14b345
+Adventisten;Eglise Adventiste Fribourg;Rue Louis-Chollet 4;1700;Fribourg;;46.80921;7.155928;true;https://fribourg.adventiste.ch/;;;Sa 10:00;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-9d6e9819
+Adventisten;Eglise Adventiste Genève;Rue Louise-de-Frotté 68;1205;Genève;;46.195844;6.148986;true;https://www.adventistes-geneve.ch/;;;Sa 11:00;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-a0e290f1
+Adventisten;Eglise Adventiste Genève / Anglophone;Rue de Monthoux 3;1201;Genève;;46.209927;6.149913;true;;;;Sa 10:30;en;https://adventiste.ch/contact/eglises/;fk-adventisten-a5b6acf7
+Adventisten;Eglise Adventiste Genève / Lusophone;Route de Chancy 124;1213;Onex;;46.183606;6.099601;true;;;;Sa 10:30;pt;https://adventiste.ch/contact/eglises/;fk-adventisten-ac72ab75
+Adventisten;"Eglise Adventiste Genève ""VIVO""";Rue Louise-de-Frotté 68;1205;Genève;;46.195844;6.148986;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-50aa771c
+Adventisten;Eglise Adventiste Gland;La Lignière 12;1196;Gland;;46.426685;6.288276;true;https://adventistegland.ch/;;;Sa 09:30;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-2b581624
+Adventisten;Eglise Adventiste Lausanne / Hispanique;Avenue de l'Eglise-Anglaise 8;1006;Lausanne;;46.514014;6.630834;true;;;;Sa 11:00;es;https://adventiste.ch/contact/eglises/;fk-adventisten-6b4f5a99
+Adventisten;Eglise Adventiste Lausanne / Lusophone;Avenue de Rumine 26;1005;Lausanne;;46.516684;6.640473;true;;;;Sa 11:10;pt;https://adventiste.ch/contact/eglises/;fk-adventisten-4f0cc1c7
+Adventisten;Eglise Adventiste Losone;Via Truscio 2;6616;Losone;;46.165667;8.768337;true;;;;Sa 10:15;it;https://adventiste.ch/contact/eglises/;fk-adventisten-b860a8dd
+Adventisten;Eglise Adventiste Lugano-Massagno;Via Cabione 18;6900;Massagno;;46.012818;8.940789;true;;;;Sa 10:45;it;https://adventiste.ch/contact/eglises/;fk-adventisten-2b01898b
+Adventisten;Eglise Adventiste Meyrin;Chemin du Bournoud 3;1217;Meyrin;;46.228441;6.070342;true;;;;Sa 10:00;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-154ba56b
+Adventisten;Eglise Adventiste Neuchâtel / Luso-Hispanique;Gabriel-Lory 1;2000;Neuchâtel;;46.986372;6.906584;true;;;;Sa 10:45;pt,es;https://adventiste.ch/contact/eglises/;fk-adventisten-25911d9f
+Adventisten;Eglise Adventiste Neuchâtel;Faubourg de l'Hôpital 39;2000;Neuchâtel;;46.994542;6.935411;true;;;;Sa 11:00;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-b52e4abc
+Adventisten;Eglise Adventiste Renens;Avenue du 14 avril 26;1020;Renens;;46.537322;6.584907;true;;;;Sa 10:40;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-4a7467fa
+Adventisten;Eglise Adventiste Sion;Rue de la Drague 41/10;1950;Sion;;46.220142;7.354243;true;;;;Sa 10:45;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-fc5190c2
+Adventisten;Eglise Adventiste Yverdon;Avenue des Bains 8;1400;Yverdon-les-Bains;;46.775003;6.648118;true;;;;Sa 10:45;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-c0cf39e9
+Adventisten;Groupe Adventiste Lausanne / Anglophone;Avenue du Temple 18;1020;Renens;;46.536861;6.590451;true;;;;Sa 11:00;en;https://adventiste.ch/contact/eglises/;fk-adventisten-467c376c
+Adventisten;Eglise Adventiste Genève Conviva;Rue de Genève 77;1225;Chêne-Bourg;;46.194141;6.198206;true;;;;Sa 11:15;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-64bc5006
+Adventisten;Eglise Adventiste Genève / Hispanique;Place du Lignon 34;1219;Vernier;;46.204331;6.096182;true;;;;Sa 10:00;es;https://adventiste.ch/contact/eglises/;fk-adventisten-e452d0b6
+Adventisten;Groupe Adventiste Romont;Chemin du Bois 1;1681;Hennens;;46.682946;6.884492;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-c8916d23
+Adventisten;"Groupe Adventiste Lausanne ""AWAKE""";Chemin de Montelly 8;1007;Lausanne;;46.521248;6.612709;true;;;;;fr;https://adventiste.ch/contact/eglises/;fk-adventisten-74d377c9
+Baptisten;Baptistengemeinde Baden-Wettingen;Neustrasse 57;5430;Wettingen;AG;47.464794;8.313427;true;https://baptists.baptisten.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-5f3f0d45
+Baptisten;Baptistengemeinde Basel;St. Johanns-Ring 122;4056;Basel;BS;47.562477;7.574885;true;https://www.baptisten-basel.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-5fc6bd2c
+Baptisten;Igreja Brasileira Batista em Basel;St. Johanns-Ring 122;4056;Basel;BS;47.562477;7.574885;true;https://ibbb.ch/;;;;pt;https://baptisten.ch/gemeinden/;fk-baptisten-9baf3f18
+Baptisten;Baptistengemeinde Bülach;Schaffhauserstr. 10;8180;Bülach;ZH;47.517242;8.54277;true;https://baptistenbuelach.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-c777c7ae
+Baptisten;Chiesa Battista Lugano;Via Dufour 13;6900;Lugano;TI;46.010002;8.952383;true;https://chiesabattistalugano.ch/;;;;it;https://baptisten.ch/gemeinden/;fk-baptisten-7d4a8e59
+Baptisten;International Baptist Church of Zürich;Gheistrasse 33;8803;Rüschlikon;ZH;47.312977;8.546732;true;https://ibcz.ch;;;;en;https://baptisten.ch/gemeinden/;fk-baptisten-876b719d
+Baptisten;Refugio Iglesia Bautista de Schaffhausen;Kesselstrasse 14;8200;Schaffhausen;SH;47.700966;8.648134;true;https://refugioiglesia.ch;;;;es;https://baptisten.ch/gemeinden/;fk-baptisten-16be1235
+Baptisten;Baptistengemeinde Schaffhausen;Hintersteig 25;8200;Schaffhausen;SH;47.698715;8.630195;true;https://schaffhausen.baptisten.ch/;gl.schaffhausen@baptisten.ch;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-745f63a9
+Baptisten;Kirche Bild St. Gallen;Piccardstrasse 18;9015;St. Gallen;SG;47.410713;9.311983;true;https://kirchebild.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-11c369dc
+Baptisten;Baptistengemeinde Thalwil;Archstrasse 4;8800;Thalwil;ZH;47.295776;8.561177;true;https://thalwil.baptisten.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-f0e33188
+Baptisten;Baptistengemeinde Zürich;Steinwiesstrasse 34;8032;Zürich;ZH;47.370327;8.553501;true;https://baptisten-zuerich.ch/;;;;de;https://baptisten.ch/gemeinden/;fk-baptisten-62c3f3ae
+Baptisten;Igreja Batista de Zürich;Steinwiesstrasse 34;8032;Zürich;ZH;47.370327;8.553501;true;https://www.batistadezurich.ch/;;;;pt;https://baptisten.ch/gemeinden/;fk-baptisten-1b89f507
+BEG;Hasli Chile – Evangelische Kirche;Spitzstrasse 10;8155;Niederhasli;ZH;47.480812;8.487404;true;http://www.haslichile.ch/;info@haslichile.ch;+41 44 851 25 36;;de;https://beg-newlife.ch/mitglieder-copy/;fk-beg-3bacde20
+BEG;Evangelische Gemeinde Bremgarten AG;Gartenstrasse 1;5620;Bremgarten AG;AG;47.349514;8.345384;true;http://www.egbremgarten.ch/;office@egbremgarten.ch;+41 56 631 10 10;;de;https://beg-newlife.ch/mitglieder-copy/;fk-beg-1bb31999
+BEG;Evangelische Gemeinde Muri AG;Aarauerstrasse 26;5630;Muri AG;AG;47.278145;8.33764;true;http://www.egmuri.ch/;info@egmuri.ch;+41 56 664 17 61;;de;https://beg-newlife.ch/mitglieder-copy/;fk-beg-74c1824e
+BEG;Fabrikchilä;Kantonsstrasse 15;8863;Buttikon;SZ;47.175526;8.946921;true;http://www.fabrikchilä.ch;info@fabrikpost.ch;+41 55 511 88 15;;de;https://beg-newlife.ch/mitglieder-copy/;fk-beg-546541e3
+BEG;Evangelische Gemeinde Wohlen AG;Zentralstrasse 17;5610;Wohlen AG;AG;47.349331;8.27711;true;http://www.egwohlen.ch/;info@egwohlen.ch;+41 77 435 30 33;;de;https://beg-newlife.ch/mitglieder-copy/;fk-beg-783121b7
+BewegungPlus;BewegungPlus Aarau West;Industriestrasse 26, 2. Stock;5036;Oberentfelden;AG;47.355871;8.056563;true;https://www.bewegungplus-aarauwest.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-95eb3f6b
+BewegungPlus;BewegungPlus Aarburg;Paradieslistrasse 6;4663;Aarburg;AG;47.316779;7.89795;true;https://www.czh.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-e0a6c664
+BewegungPlus;BewegungPlus Basel;Winkelriedplatz 6;4053;Basel;BS;47.543085;7.588333;true;http://www.bewegungplus-basel.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-185014c3
+BewegungPlus;Quelle Belp;Hühnerhubelstrasse 66;3123;Belp;BE;46.905153;7.49617;true;https://www.vereinquelle.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-af52d31b
+BewegungPlus;BewegungPlus Bern;Pavillonweg 13;3012;Bern;BE;46.949278;7.433303;true;http://www.bewegungplus-bern.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-36662023
+BewegungPlus;BewegungPlus Biel;Poststrasse 16;2504;Biel;BE;47.145349;7.271842;true;http://www.bewegungplus-biel.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-ea3dbf9e
+BewegungPlus;BewegungPlus Burgdorf;Lyssachstrasse 33;3400;Burgdorf;BE;47.059621;7.619713;true;http://www.bewegungplus-burgdorf.ch/nc/de/home.html;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-f79eb720
+BewegungPlus;BewegungPlus Dietikon;Bremgartnerstrasse 3;8953;Dietikon;ZH;47.404065;8.402557;true;http://www.bewegungplus-dietikon.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-7a4621dd
+BewegungPlus;BewegungPlus Frutigen;Künzistegstrasse 56;3714;Frutigen;BE;46.584754;7.644386;true;http://www.bewegungplus-frutigen.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-da504ff2
+BewegungPlus;Christliches Begegnungszentrum Gstaad;Turbachstrasse 58;3780;Gstaad;BE;46.470598;7.29736;true;http://www.cbzgstaad.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-2c0c15f1
+BewegungPlus;BewegungPlus Grenchen;Mühlestrasse 9;2540;Grenchen;SO;47.197312;7.39366;true;http://www.bewegungplus-grenchen.ch/nc/de/home.html;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-53bb53fd
+BewegungPlus;BewegungPlus Hindelbank;Mühlemattweg 14;3324;Hindelbank;BE;47.048066;7.541313;true;https://www.bewegungplus-hindelbank.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-b90d91b2
+BewegungPlus;BewegungPlus Interlaken;Waldeggstrasse 5;3800;Interlaken;BE;46.683172;7.857376;true;http://www.bewegungplus-interlaken.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-de06fef3
+BewegungPlus;BewegungPlus Konolfingen;Burgdorfstrasse 10;3510;Konolfingen;BE;46.881766;7.622053;true;http://www.bewegungplus-konolfingen.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-ffe714e1
+BewegungPlus;BewegungPlus Langnau;Bernstrasse 35;3550;Langnau;BE;46.939535;7.77965;true;http://www.bewegungplus-langnau.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-39b70c30
+BewegungPlus;BewegungPlus Liestal;Rosenstrasse 21b;4410;Liestal;BL;47.484656;7.740525;true;http://www.bewegungplus-liestal.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-eebb5b98
+BewegungPlus;BewegungPlus Luzern;Haldenstrasse 31;6006;Luzern;LU;47.055245;8.316478;true;http://www.markuskirche.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-c2e592e4
+BewegungPlus;BewegungPlus Matzingen;Frauenfelderstrasse 95;9548;Matzingen;TG;47.527071;8.921338;true;http://www.webimatzingen.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-1cfae9eb
+BewegungPlus;BewegungPlus Reinach;Römerstrasse 75;4153;Reinach;BL;47.491015;7.596192;true;http://www.cbb-reinach.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-fa20c343
+BewegungPlus;BewegungPlus Sissach;Bahnhofstrasse 19;4450;Sissach;BL;47.462757;7.813659;true;http://www.bewegungplus-sissach.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-5a02c022
+BewegungPlus;BewegungPlus Solothurn;Oberer Winkel 2;4500;Solothurn;SO;47.204865;7.53549;true;http://bewegungplus-solothurn.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-2953aeca
+BewegungPlus;Christliches Lebenszentrum Spiez;Faulenbachweg 92;3700;Spiez;BE;46.683734;7.667588;true;http://www.clzspiez.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-406df78b
+BewegungPlus;BewegungPlus Nidwalden;Rotzbergstrasse 1;6362;Stansstad;NW;46.973985;8.338391;true;https://www.ct-nidwalden.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-e8bca32a
+BewegungPlus;BewegungPlus Thun;Grabenstrasse 8a;3600;Thun;BE;46.761451;7.626687;true;http://www.bewegungplus-thun.ch;;+41 33 222 11 32;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-e4b21c31
+BewegungPlus;BewegungPlus Wädenswil;Holzmoosrütistrasse 48;8820;Wädenswil;ZH;47.236816;8.649236;true;https://www.equippers.ch/waedenswil;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-b0e6bec9
+BewegungPlus;BewegungPlus Winterthur;Heinrich Bosshard-Strasse 2;8405;Winterthur;ZH;47.486338;8.755018;true;http://www.archewinti.ch/nc/de/home.html;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-b66930de
+BewegungPlus;BewegungPlus Worb;Paradiesweg 1;3076;Worb;BE;46.926008;7.566169;true;http://www.bewegungplus-worb.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-236e8eaf
+BewegungPlus;BewegungPlus Zug;Zugerstrasse 64a;6340;Baar;ZG;47.185035;8.519359;true;http://www.ctz.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-588de7a3
+BewegungPlus;BewegungPlus Zürich;Hirschengraben 52;8001;Zürich;ZH;47.37464;8.546439;true;http://www.equippers.ch/;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-a27e74e6
+BewegungPlus;BewegungPlus Zweisimmen;Gewerbestrasse 6;3770;Zweisimmen;BE;46.556982;7.376037;true;http://www.bewegungplus-zweisimmen.ch;;;;de;https://www.bewegungplus.ch/standorte;fk-bewegungplus-469f53e0
+EGW;EGW Bärau;;;Bärau;BE;46.932995;7.813539;true;http://www.egw-baerau.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c0b5023b
+EGW;EGW Belp;;;Belp;BE;46.892219;7.501369;true;http://www.egw-belp.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-fa5ef818
+EGW;EGW Bern-Zentrum;;;Bern;BE;46.949597;7.444941;true;http://www.egw-bernzentrum.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c94c9d6b
+EGW;EGW Biel;;;Biel;BE;47.139931;7.251161;true;http://www.egw-biel.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-01ab024d
+EGW;EGW Brienz;;;Brienz;BE;46.754998;8.031163;true;http://www.egw-brienz.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e4e893e5
+EGW;EGW Burgdorf;;;Burgdorf;BE;47.05559;7.625225;true;http://www.egw-burgdorf.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-9407a85f
+EGW;EGW Eggiwil;;;Eggiwil;BE;46.878407;7.800713;true;http://www.egw-eggiwil.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-60aa78b7
+EGW;EGW Grindelwald;;;Grindelwald;BE;46.628025;8.024922;true;http://www.egw-grindelwald.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-bab3436c
+EGW;EGW Gstaad;;;Gstaad;BE;46.478672;7.28235;true;http://www.egw-gstaad.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7573d01f
+EGW;EGW Hasle-Rüegsau;;;Hasle-Rüegsau;BE;47.015898;7.661306;true;http://www.egw-hr.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-2545c297
+EGW;EGW Herzogenbuchsee;;;Herzogenbuchsee;BE;47.185124;7.708228;true;http://www.egw-herzogenbuchsee.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e91d9b5d
+EGW;EGW Gondiswil;;;Gondiswil;BE;47.14613;7.87192;true;https://www.egw-gondiswil.ch/;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-bd304711
+EGW;EGW Kerzers;;;Kerzers;FR;46.97485;7.20151;true;http://www.egw-kerzers.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-481cec59
+EGW;EGW Konolfingen;;;Konolfingen;BE;46.878792;7.61833;true;http://www.egw-konolfingen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7a235ff7
+EGW;EGW Langenthal;;;Langenthal;BE;47.210476;7.786803;true;http://www.egw-langenthal.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-12e73642
+EGW;EGW Luzern;;;Luzern;LU;47.054235;8.298417;true;http://www.stadtmission-luzern.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c7fda881
+EGW;EGW Matten;;;Matten;BE;46.497433;7.423231;true;;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-a20165f4
+EGW;EGW Münchenbuchsee;;;Münchenbuchsee;BE;47.011414;7.461645;true;http://www.egw-muenchenbuchsee.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-751db7dc
+EGW;EGW Ostermundigen;;;Ostermundigen;BE;46.954488;7.487414;true;http://www.egw-ostermundigen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-d560ee94
+EGW;EGW Pieterlen;;;Pieterlen;BE;47.175271;7.334761;true;http://www.egw-pieterlen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-b8f5c4af
+EGW;EGW Bern-Riedbach;;;Bern;BE;46.942203;7.330605;true;http://www.egw-riedbach.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-91b17944
+EGW;EGW Ruswil;;;Ruswil;LU;47.084424;8.127141;true;https://www.egw-ruswil.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c66d9503
+EGW;EGW Urtenen-Schönbühl;;;Urtenen-Schönbühl;BE;47.023163;7.499599;true;http://www.egw-schoenbuehl.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-2fd5e86c
+EGW;EGW Schwarzenburg;;;Schwarzenburg;BE;46.821363;7.340724;true;http://www.egw-schwarzenburg.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-b3a054a8
+EGW;EGW Spiez;;;Spiez;BE;46.687467;7.674752;true;http://www.egwspiez.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-ba1c6f24
+EGW;EGW Steffisburg;;;Steffisburg;BE;46.784655;7.630131;true;http://www.egw-steffisburg.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-0ef28949
+EGW;EGW Sumiswald;;;Sumiswald;BE;47.027772;7.742129;true;http://www.egw-sumiswald.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-59c39349
+EGW;EGW Uetendorf;;;Uetendorf;BE;46.775277;7.570354;true;http://www.egw-uetendorf.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7ee2f4b7
+EGW;EGW Unterlangenegg;;;Unterlangenegg;BE;46.798899;7.685581;true;http://www.egw-unterlangenegg.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-8142647b
+EGW;EGW Weier;;;Weier;BE;47.062471;7.745168;true;http://www.traeffpunkt-weier.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e58fa4df
+EGW;EGW Wangen a. A.;;;Wangen an der Aare;BE;47.23179;7.657507;true;http://www.egw-wangen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c6b389ea
+EGW;EGW Wattenwil;;;Wattenwil;BE;46.765674;7.503907;true;http://www.egw-wattenwil.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-310cf530
+EGW;EGW Worb;;;Worb;BE;46.928927;7.560144;true;http://www.egw-worb.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-d45752d7
+EGW;EGW Schüpfheim (Freikirche Schüpfheim);;;Schüpfheim;LU;46.949496;8.013226;true;https://www.freikirche-schuepfheim.ch/;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-f0594879
+EGW;EGW Kleindietwil;;;Kleindietwil;BE;47.144139;7.792174;true;http://www.egw-kleindietwil.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-cbdad183
+EMK;EMK Aarau;Effingerweg 2;5000;Aarau;AG;47.389599;8.05239;true;https://emk-aarau.ch/;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-e9d2159f
+EMK;EMK Aarberg (gms seeland);Walperswilstrasse 1;3270;Aarberg;BE;47.043884;7.270011;true;https://gms-seeland.ch/;info@gms-seeland.ch;0323721022;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-aeb44f98
+EMK;EMK Basel Bethesda;Gellertstrasse 144;4052;Basel;BS;47.547864;7.616978;true;https://emk-baselost.ch/;;061 315 21 30;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-a9f17a92
+EMK;EMK Basel-Allschwilerplatz;Eichenstrasse 1;4054;Basel;BS;47.55687;7.570599;true;https://basel-allschwilerplatz.emk-schweiz.ch/;;061 301 88 82;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-7207c890
+EMK;EMK Belp (Kirche am Bahnhof);Galactinastrasse 1;3123;Belp;BE;46.888583;7.499035;true;https://belp.emk-schweiz.ch/;;031 819 53 91;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-f5501635
+EMK;EMK Bern;Nägeligasse 4;3011;Bern;BE;46.949647;7.445352;true;https://bern.emk-schweiz.ch;sekretariat@emk-bern.ch;031 932 20 80;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-43ec072e
+EMK;EMK Biel (gms seeland);Karl-Neuhaus-Strasse 28;2502;Biel;BE;47.137097;7.243885;true;https://gms-seeland.ch/;info@gms-seeland.ch;032 372 10 22;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-0c7f4caa
+EMK;EMK Birsfelden-Neubad;Kirchstrasse 10;4127;Birsfelden;BL;47.55503;7.62147;true;https://emk-baselost.ch/;birsfelden@emk-schweiz.ch;061 311 35 86;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-3a78eccd
+EMK;EMK Breitenegg;Breitenegg 307a;3474;Rüedisbach;BE;47.128704;7.694458;true;https://breitenegg.emk-schweiz.ch;;034 422 25 68;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-0520cb90
+EMK;EMK Bäretswil;Gupfstrasse 21;8344;Bäretswil;ZH;47.335208;8.854398;true;http://www.emkb.ch;baeretswil@emk-schweiz.ch;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-05f7369d
+EMK;EMK Bülach;Nordstrasse 1;8180;Bülach;ZH;47.520306;8.536383;true;https://buelach-oberglatt.emk-schweiz.ch;sekretariat@emkbuelach.ch;044 860 71 03;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-5b4b3c47
+EMK;EMK Chur (Friedenskirche);St. Margrethenstrasse 1;7000;Chur;GR;46.84715;9.529137;true;https://emk-chur.ch/;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-029aa28a
+EMK;EMK Davos (Pauluskirche);Bahnhofstrasse 9;7270;Davos Platz;GR;46.790887;9.818943;true;https://davos.emk-schweiz.ch;;+41 44 287 30 98;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-fdbb11cb
+EMK;EMK Dübendorf;Adlerstrasse 12;8600;Dübendorf;ZH;47.398046;8.616425;true;http://emk-duebendorf.ch;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-82026f09
+EMK;EMK Adliswil;Grundstrasse 12;8134;Adliswil;ZH;47.311561;8.529531;true;https://adliswil.emk-schweiz.ch;sekretariat@emk-adliswil.ch;044 710 62 51;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-db2c438c
+EMK;EMK Embrachertal;Hungerbühlstrasse 2;8424;Embrach;ZH;47.505574;8.593914;true;https://emk-embrachertal.ch;pfarrer@emk-embrachertal.ch;044 865 81 67;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-4cbb05f6
+EMK;EMK Rothrist;Rössliweg 1;4852;Rothrist;AG;47.305854;7.898956;true;https://rothrist.emk-schweiz.ch/;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-92269091
+EMK;EMK Flaach;Botzen 16;8416;Flaach;ZH;47.580942;8.615556;true;https://emk-wyland.ch/;info@emk-wyland.ch;052 318 15 26;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-63c53662
+EMK;EMK Frauenfeld;Altweg 15;8500;Frauenfeld;TG;47.554873;8.892771;true;;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-d5120669
+EMK;EMK Gelterkinden;Turnhallenstrasse 11;4460;Gelterkinden;BL;47.46347;7.853443;true;https://gelterkinden.emk-schweiz.ch;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-c3f49699
+EMK;EMK Glarus;Ennetbühlerstrasse 8;8750;Glarus;GL;47.041718;9.069319;true;https://glarus.emk-schweiz.ch/;;055 640 18 72;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-334f8996
+EMK;EMK Glattbrugg;Giebeleichstrasse 72;8152;Glattbrugg;ZH;47.427643;8.567225;true;https://glattbrugg.emk-schweiz.ch/;;044 814 37 20;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-f509fdfc
+EMK;EMK Heiligenschwendi;Bim Schuelhus;3625;Heiligenschwendi;BE;46.752733;7.674712;true;https://emk-thun.ch/;;033 243 01 61;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-f734d81c
+EMK;EMK Horgen;Seestrasse 184;8810;Horgen;ZH;47.25935;8.601028;true;;;044 718 44 29;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-8aca5b69
+EMK;EMK Interlaken;Waldeggstrasse 5;3800;Interlaken;BE;46.682977;7.857445;true;https://interlaken.emk-schweiz.ch/;;033 822 36 71;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-d0cf6355
+EMK;EMK Kleinbasel;Riehenering 131;4058;Basel;BS;47.567049;7.597229;true;https://kleinbasel.emk-schweiz.ch/;info@emk-kleinbasel.ch;+41 61 692 42 61;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-a9305678
+EMK;EMK Klingenberg-Kreuzlingen;Hirtenstrasse 12;8508;Homburg;TG;47.626431;9.011841;true;https://emk-klingenberg.ch/;klingenberg@emk-schweiz.ch;052 763 21 50;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-c8cf7d35
+EMK;EMK Kloten;Holbergstrasse 9;8302;Kloten;ZH;47.448691;8.581011;true;https://emk-kloten.ch/;;044 814 37 20;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-74ae1eff
+EMK;EMK Langnau im Emmental;Alleestrasse 34;3550;Langnau im Emmental;BE;46.940572;7.791002;true;https://emk-oberemmental.ch;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-04bac26a
+EMK;EMK Lenk;Lenkstrasse 12;3775;Lenk;BE;46.458418;7.443279;true;;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-2ffb9fec
+EMK;EMK Liestal;Kasernenstrasse 37;4410;Liestal;BL;47.481626;7.739765;true;https://emk-liestal.ch;liestal@methodisten.ch;+41 61 921 59 74;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-701ea93d
+EMK;EMK Oberglatt;Bahnhofstrasse 40;8154;Oberglatt;ZH;47.472805;8.513738;true;https://buelach-oberglatt.emk-schweiz.ch;sekretariat@emkbuelach.ch;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-8f0096e3
+EMK;Regenbogenkirche Zürich;Mutschellenstrasse 188;8038;Zürich;ZH;47.34454;8.529614;true;https://regenbogenkirche.ch;regenbogenkirche@gmx.ch;044 310 23 90;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-a8e5c9fa
+EMK;EMK Rhein-Bodensee;Neudorfstrasse 7;9444;Diepoldsau;SG;47.382696;9.651881;true;https://rhein-bodensee.emk-schweiz.ch/;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-b63b1809
+EMK;EMK Romanshorn;Bahnhofstrasse 41;8590;Romanshorn;TG;47.565683;9.370717;true;https://emk-romanshorn.ch;;071 460 28 24;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-afc1116b
+EMK;EMK Schaffhausen;Parkstrasse 24;8200;Schaffhausen;SH;47.694731;8.630251;true;https://www.schaffhausen.emk-schweiz.ch;schaffhausen@emk-schweiz.ch;+41 52 625 44 78;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-8e66e8e4
+EMK;EMK Schwarzenburg;Flüehli 10;3150;Schwarzenburg;BE;46.816951;7.346349;true;https://emk-schwarzenburg.ch;schwarzenburg@emk-schweiz.ch;031 731 03 49;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-f32fe1e4
+EMK;EMK Sevelen;Industriestrasse 1;9475;Sevelen;SG;47.12867;9.486285;true;https://sevelen.emk-schweiz.ch/;sevelen@emk-schweiz.ch;081 740 11 46;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-2af6c673
+EMK;EMK Solothurn;Bielstrasse 26;4500;Solothurn;SO;47.209787;7.530871;true;https://solothurn.emk-schweiz.ch;solothurn@methodisten.ch;0326222706;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-5b1a7857
+EMK;EMK St. Gallen;Kapellenstrasse 6;9000;St. Gallen;SG;47.420822;9.37364;true;https://emk-st-gallen.ch/;;+41 71 222 42 12;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-7a5c6ad7
+EMK;EMK Studen (gms seeland);Hurnimattweg 2;2557;Studen;BE;47.116335;7.299669;true;https://gms-seeland.ch/;info@gms-seeland.ch;032 372 10 22;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-faa4cd70
+EMK;EMK Stäfa-Männedorf;Liebeggasse 7;8712;Stäfa;ZH;47.254188;8.691824;true;https://maennedorf.emk-schweiz.ch/;;0449261451;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-57ffed38
+EMK;EMK Thun;Klosestrasse 10;3600;Thun;BE;46.753734;7.627064;true;https://emk-thun.ch/;info@emk-thun.ch;033 222 88 24;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-d1239f2a
+EMK;EMK Turbenthal-Russikon;Tösstalstrasse 68;8488;Turbenthal;ZH;47.437118;8.846223;true;https://www.turbenthal.emk-schweiz.ch;emk.turbenthal@gmail.com;+41 52 385 11 67;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-23de75e3
+EMK;EMK Uster;Bahnstrasse 31;8610;Uster;ZH;47.348082;8.725222;true;http://emk-uster.ch;uster@emk-schweiz.ch;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-d44e44b0
+EMK;EMK Vorstatt Chele;Vorstattstrasse 154;4814;Bottenwil;AG;47.283317;8.005263;true;https://bottenwil.emk-schweiz.ch/;vorstattchele@emk-schweiz.ch;+4162 721 11 16;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-31e3310f
+EMK;EMK Weinfelden;Hermannstrasse 10;8570;Weinfelden;TG;47.568293;9.1049;true;;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-e449351a
+EMK;EMK Windisch-Brugg;Dorfstrasse 27;5210;Windisch;AG;47.469785;8.210035;true;https://windisch.emk-schweiz.ch/;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-b7f1402c
+EMK;EMK Wädenswil;Rosenbergstrasse 4;8820;Wädenswil;ZH;47.229305;8.66878;true;;;;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-4aa74d90
+EMK;EMK Zofingen;Weiherstrasse 7;4800;Zofingen;AG;47.291445;7.947188;true;https://emk-zofingen.ch;;+41 62 751 14 33;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-96ab82cb
+EMK;EMK Zürich 4;Stauffacherstr. 54;8004;Zürich;ZH;47.375002;8.527769;true;https://zuerich-4.emk-schweiz.ch/;;044 241 70 96;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-138a7e0d
+EMK;EMK Zürich Nord;Regensbergstrasse 148;8050;Zürich;ZH;47.408426;8.541896;true;https://zuerinord.emk-schweiz.ch;info@emk-zuerinord.ch;044 310 23 90;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-2d7348a0
+EMK;EMK Zürich-Altstetten;Friedhofstrasse 9;8048;Zürich;ZH;47.385674;8.480524;true;https://www.altstetten.emk-schweiz.ch;;+41 44 432 17 45;;de;https://emk-schweiz.ch/kirchgemeinden/;fk-emk-b96a6ead
+ETG;ETG Au;Schellerstr. 8;8804;Au;ZH;47.244453;8.652715;true;https://www.etg-au.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-9ceb5be9
+ETG;ETG Bachenbülach;Niederglatterstr. 3;8184;Bachenbülach;ZH;47.50107;8.544514;true;https://www.etg-bb.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-ab5a93fa
+ETG;ETG Bern;Konsumstr. 21;3007;Bern;BE;46.944032;7.426922;true;https://etg-bern.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-282162cd
+ETG;ETG Buchwiesen (Erlen);Buchwiesenstr. 3;8586;Erlen;TG;47.554664;9.228303;true;https://www.web.buchwiesen.church;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-023a44c6
+ETG;ETG Chaindon;Chaindon 38;2732;Reconvilier;BE;47.236068;7.214373;true;https://www.eenc.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-5b4d0745
+ETG;ETG Diessbach;Dorfstr. 59;3264;Diessbach bei Büren an der Aare;BE;47.11008;7.368855;true;http://www.etg-diessbach.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-7e6206ec
+ETG;ETG Eggstei (Bischofszell);Ibergstr. 6;9220;Bischofszell;TG;47.499496;9.240229;true;https://www.etg-eggstei.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-d543fc58
+ETG;ETG Erlenbach;Schulhausstr. 23;8703;Erlenbach;ZH;47.303009;8.592871;true;;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-856909b9
+ETG;ETG Giebel;Giebelfeld 619d;3552;Bärau;BE;46.937496;7.807218;true;http://www.etg-giebel.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-38af0d32
+ETG;ETG Hombrechtikon (Sennhütte);Aberenstr. 80;8712;Stäfa;ZH;47.248629;8.745923;true;;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-799082bb
+ETG;ETG Mettmenstetten;Weidstr. 20;8932;Mettmenstetten;ZH;47.245356;8.46206;true;https://www.etg-mettmenstetten.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-a01a8d4a
+ETG;ETG Rümlang;Steinfeldstr. 6;8153;Rümlang;ZH;47.45409;8.526732;true;http://etg-ruemlang.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-bb918c75
+ETG;Kirche Spalen (Basel);Missionsstr. 37;4055;Basel;BS;47.560265;7.577347;true;https://www.kirchespalen.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-db9fe737
+ETG;ETG Weinberg (Rüti);Weinbergstr. 22;8630;Rüti;ZH;47.262102;8.85899;true;https://www.etg-weinberg.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-e67b59b8
+ETG;ETG Zürich;Freiestr. 83;8032;Zürich;ZH;47.367939;8.55944;true;https://etg-zueri.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-fa4f0287
+ETG;ETG Lachern (Schlieren);Lachernweg 2a;8952;Schlieren;ZH;47.402752;8.449443;true;http://www.kirchelachern.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-4156a341
+ETG;Kirche Neuhof (Pfäffikon);Hittnauerstr. 34;8330;Pfäffikon (ZH);ZH;47.364521;8.793963;true;https://kirche-neuhof.ch;;;;de;https://www.etg.church/wir-alt/gemeinden/;fk-etg-befad7e5
+FCELT;CEP Lugano;Via Camara 16;6932;Breganzona;TI;46.015232;8.931947;true;https://ceplugano.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-8c5e1c20
+FCELT;CEP Locarno;Via Vallemaggia 23;6600;Locarno;TI;46.169598;8.787213;true;https://ceplocarno.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-aad563e3
+FCELT;Chiesa Evangelica di Risveglio;Via Municipio 1;6600;Muralto;TI;46.173172;8.806894;true;;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-157ac9e8
+FCELT;Chiesa Evangelica Gesù Vive;Via Asilo 1;6963;Pregassona;TI;46.021069;8.975877;true;;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-82d65f05
+FCELT;Log On Church;Via della Posta 19;6934;Bioggio;TI;46.015011;8.912659;true;https://logon.church/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-78060977
+FCELT;Centro Rehoboth Rivera;Via Cantonale 22;6802;Rivera;TI;46.124844;8.923954;true;https://rehobothrivera.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-4f6c0081
+FCELT;Centro Rehoboth Biasca;Via Lucomagno 5;6710;Biasca;TI;46.360424;8.970403;true;https://rehobothbiasca.ch/;;;;it;https://www.fcelt.ch/membri/;fk-fcelt-d0f106e5
+FCGS;Assemblée Chrétienne La Tanne (Centre évangélique Tavannes);La Combe 10;2710;Tavannes;BE;47.216106;7.184917;true;https://www.cet.ch;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-5fa29459
+FCGS;Alliance Pierres Vivantes;Route de Prez 15;1678;Siviriez;FR;46.655979;6.883915;true;http://www.apv.org/;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-445e657d
+FCGS;CEP Caslano (Centro Evangelico Patmos);Via Camparlungo 28;6987;Caslano;TI;45.973011;8.874718;true;https://patmos.ch/;;;;it;https://fcgs-ecls.ch/gemeinden;fk-fcgs-79f6f1db
+FCGS;Christliche Gemeinde Safenwil;Striegelstrasse 41;5745;Safenwil;AG;47.317272;7.966736;true;https://www.cgsafenwil.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-43568f87
+FCGS;Christliche Gemeinschaft Thun;Uttigenstrasse 62;3661;Uetendorf;BE;46.778698;7.590682;true;http://www.cgt-uetendorf.ch;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-987ca019
+FCGS;Christliche Gemeinde Ursenbach;Aeschi 81a;4937;Ursenbach;BE;47.124786;7.788007;true;https://cg-ursenbach.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-222f0dd1
+FCGS;Christliche Gemeinde Zentrum Kreuz Biglen;Rohrstrasse 44;3507;Biglen;BE;46.92564;7.627056;true;https://www.zentrumkreuz.ch;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-4cd88311
+FCGS;Christliches Zentrum Thalgut;Sägebachweg 1;3114;Wichtrach;BE;46.8353;7.563797;true;http://www.czt.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-f8ca09cc
+FCGS;Evangelium für alle Nationen Reinach;Kägenhofweg 2;4153;Reinach;BL;47.488811;7.599719;true;;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-e7efa75b
+FCGS;Fraternité Chrétienne Moutier;Rue du Moulin 6;2740;Moutier;BE;47.27824;7.369709;true;http://www.lafrat-moutier.ch/;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-67266b2f
+FCGS;Fraternité Chrétienne Porrentruy;Faubourg de France 32;2900;Porrentruy;JU;47.419125;7.073574;true;https://www.frat-porrentruy.ch;;;;fr;https://fcgs-ecls.ch/gemeinden;fk-fcgs-f6e5d77d
+FCGS;Freikirchliche Gemeinde Entlebuch;Dorf 11;6162;Entlebuch;LU;46.994976;8.066099;true;http://www.freikirche-entlebuch.ch;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-3d21dcf3
+FCGS;Freie Christen Oberwallis;;3945;Gampel;VS;46.337112;7.726441;false;;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-aef664e4
+FCGS;Kirche Offene Tür Muttenz;Hagnaustrasse 25;4132;Muttenz;BL;47.54044;7.623671;true;https://offene-tuer.ch;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-76ea1197
+FCGS;Neutestamentliche Gemeinde Philadelphia Zollikofen;Bernstrasse 167;3052;Zollikofen;BE;46.99876;7.458992;true;https://www.ngp.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-976c574e
+FCGS;Neutestamentliche Gemeinde Bern (Kehrsatz);Bernstrasse 70;3122;Kehrsatz;BE;46.915363;7.468114;true;http://www.ntg.ch/;;;;de;https://fcgs-ecls.ch/gemeinden;fk-fcgs-f46f5f5f
+FEG;FEG Thayngen;Schlatterweg 35;8240;Thayngen;;47.751606;8.707269;true;http://www.feg-thayngen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-32c1952b
+FEG;FEG Wilchingen;Kapellenweg 12;8217;Wilchingen;;47.669235;8.464574;true;http://www.feg-wilchingen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-48b6a980
+FEG;FEG Wäldi;;8564;Wäldi;;47.634819;9.0946;true;http://www.feg-wäldi.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-bb8afc26
+FEG;FEG Riehen;Erlensträsschen 47;4125;Riehen;;47.584999;7.646827;true;http://www.feg-riehen.ch;info@feg-riehen.ch;+41 61 641 61 82;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-de38d160
+FEG;Berg-Kehlhof;Kapellenweg 5;8572;Berg-Kehlhof;;47.573853;9.163534;true;http://www.eg-kehlhof.ch;;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-39978d07
+FEG;FEG Unteres Aaretal;Hauptstrasse 26;5314;Kleindöttingen;;47.571442;8.247222;true;http://www.feg-unteresaaretal.ch;info@feg-unteresaaretal.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-4748881c
+FEG;FEG Henggart;Seewadelstrasse 14;8444;Henggart;;47.562607;8.686757;true;http://www.feg-henggart.ch;sekretariat@feg-henggart.ch;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-7b92dc4f
+FEG;Bridgetown Church;;4000;Basel;;47.559597;7.588576;true;http://www.vision-schweiz.ch/projekte/unterstuetzte-projekte;;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-889cec01
+FEG;FEG Birsfelden;Kirchstrasse 10;4127;Birsfelden;;47.555103;7.621492;true;http://www.feg-birsfelden.ch;;;Sa 17:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-19d76e42
+FEG;Steinekirche, FEG Basel;Steinentorstrasse 23;4051;Basel;;47.551517;7.588981;true;http://www.steinekirche.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-3d13533f
+FEG;FEG Rheinfelden;Erlenweg 4;4310;Rheinfelden;;47.550217;7.776933;true;http://www.feg-rheinfelden.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-16949dbc
+FEG;FEG Sulgen;Kapellenstrasse 1;8583;Sulgen;;47.535378;9.186366;true;http://www.feg-sulgen.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-b74d4fe8
+FEG;FEG Seuzach;Forrenbergstrasse 52;8472;Seuzach;;47.527077;8.73026;true;http://www.feg-seuzach.ch;info@feg-seuzach.ch;;Su 09:50;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-9f820149
+FEG;FEG Embrach;Tannenstrasse 95;8424;Embrach;;47.508793;8.58994;true;http://www.feg-embrach.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-1aa88a1e
+FEG;FEG Bülach-Höri;Schulhausstrasse 10;8181;Höri;;47.508308;8.507642;true;http://www.feg-buelach.ch;leitungsteam@feg-buelach.ch;+41 43 543 00 60;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-6143d45a
+FEG;FEG Leimental;Mühlemattstrasse 35 b;4104;Oberwil;;47.507282;7.554696;true;http://www.feg-leimental.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-52956a35
+FEG;FEG Winterthur;Theaterstrasse 27b;8400;Winterthur;;47.503902;8.728636;true;http://www.feg-winterthur.ch;sekretariat@feg-winterthur.ch;+41 52 208 10 90;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-40704878
+FEG;FEG Goldach;Seewiesstrasse 3;9403;Goldach;;47.487366;9.474233;true;http://www.feg-goldach.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-7d0aa622
+FEG;FEG Hauptwil;Oberdorfstrasse 4;9213;Hauptwil;;47.47858;9.254095;true;http://www.feg-hauptwil.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-33379c38
+FEG;Kirche im Park;von Blarer Weg 3;9404;Rorschacherberg;;47.477417;9.528673;true;http://www.kircheimpark.ch;info@kircheimpark.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-1a0c4b29
+FEG;FEG Rheineck;Dietrichsguetstrasse 13;9424;Rheineck;;47.476299;9.583787;true;http://www.feg-rheineck.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-21fc9c1c
+FEG;FEG Sirnach;Winterthurerstrasse 22;8370;Sirnach;;47.463657;8.993072;true;http://www.feg-sirnach.ch;sekretariat@feg-sirnach.ch;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-160c9cb6
+FEG;FEG Wil;Gallusstrasse 15/17;9500;Wil;;47.46349;9.039755;true;http://www.feg-wil.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-657aff7a
+FEG;ChrüzPunkt, FEG Baden-Wettingen;Landstrasse 170;5430;Wettingen;;47.461536;8.336039;true;http://www.chruezpunkt.ch;info@chruezpunkt.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-53a16ac7
+FEG;FEG Kloten;Schaffhauserstrasse 76;8302;Kloten;;47.446327;8.58014;true;http://www.feg-kloten.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-a0130ee7
+FEG;FEG Heiden;Seeallee 1;9410;Heiden;;47.444984;9.533875;true;http://www.feg-heiden.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-6d8c8211
+FEG;St. Gallen Stadtmission;Winkelbachstrasse 7;9000;St. Gallen;;47.433117;9.391185;true;http://www.stami.ch;sekretariat@stami.ch;+41 71 508 09 50;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-0e0fedd2
+FEG;FEG Uzwil;Gewerbestrasse 6;9242;Oberuzwil;;47.431587;9.130877;true;http://www.feg-uzwil.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-9729d69a
+FEG;FEG St. Gallen Goldbrunnen;Goldbrunnenstrasse 44;9000;St. Gallen;;47.430237;9.401306;true;https://feg-goldbrunnen.org/;sekretariat@feg-goldbrunnen.org;+41 71 245 82 82;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-d85586bc
+FEG;FEG Dietlikon;Dorfstrasse 5a;8305;Dietlikon;;47.424961;8.617269;true;http://www.feg-dietlikon.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-84ecf5ec
+FEG;FEG Effretikon;Vogelsangstrasse 9;8307;Effretikon;;47.421165;8.684027;true;http://www.feg-effretikon.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-3d6eb457
+FEG;FEG Gossau;Mooswiesstrasse 32;9200;Gossau;;47.413116;9.258994;true;http://www.feg-gossau.ch;;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-54f6de19
+FEG;FEG Heerbrugg;Engelgasse 2;9435;Heerbrugg;;47.411835;9.626134;true;;feg.heerbrugg@bluewin.ch;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-3863f8b7
+FEG;FEG Wallisellen;Spitzackerstrasse 12;8304;Wallisellen;;47.411308;8.60793;true;http://www.feg-wallisellen.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-49327749
+FEG;FEG Altstätten;Rorschacherstrasse 41;9450;Altstätten;;47.38332;9.548428;true;http://www.feg-altstaetten.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-91da40fe
+FEG;FEG Zürich Albisrieden;Albisriederstrasse 399;8047;Zürich;;47.374092;8.482688;true;http://www.egazh.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-c65e96bf
+FEG;FEG Fällanden;Wigartenstrasse 6;8117;Fällanden;;47.371132;8.641259;true;http://www.kirchewigarten.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-4b22a14b
+FEG;FEG Aarau;Parkstrasse 16;5012;Schönenwerd;;47.370605;7.998203;true;http://www.feg-aarau.ch;info@feg-aarau.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-ff37b7f2
+FEG;FEG Zürich Trittligasse;Trittligasse 3;8001;Zürich;;47.36932;8.545168;true;http://www.feg-zürich.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-994dd7e9
+FEG;FEG Gais;Gaiserau 44;9056;Gais;;47.359184;9.450521;true;http://www.feg-gais.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-442bbfce
+FEG;FEG Olten;Mühlegasse 10;4600;Olten;;47.349442;7.901831;true;http://fegolten.ch;info@fegolten.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-ab4429ac
+FEG;FEG Freiamt;Gewerbering 12;5610;Wohlen;;47.34288;8.278369;true;http://www.feg-freiamt.ch;info@feg-freiamt.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-28b05545
+FEG;FEG Wetzikon;Langfurrenstrasse 2;8623;Wetzikon;;47.327629;8.81029;true;http://www.feg-wetzikon.ch;sekretariat@feg-wetzikon.ch;+41 43 931 40 10;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-4c92506d
+FEG;FEG Balsthal;Brunnersmoosstrasse 13;4710;Balsthal;;47.308002;7.677244;true;http://www.feg-balsthal.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-1ebd4d4d
+FEG;FEG Bubikon;Allmenstrasse 2;8608;Bubikon;;47.267536;8.820436;true;http://www.feg-bubikon.ch;;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-6dd2539d
+FEG;IER Igreja Evangélica de Rüti;Tobelstrasse 20;8632;Tann;;47.266296;8.857232;true;http://www.ierueti.ch;;;Su 15:00;pt;https://www.feg.ch/besuchen/feg-standorte;fk-feg-eddbc302
+FEG;FEG Männedorf / Uetikon;Bühlstrasse 3;8707;Uetikon;;47.265392;8.684336;true;http://www.feg-uetikon.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-813db1e1
+FEG;FEG Rüti;Werner-Weber-Strasse 9;8630;Rüti;;47.259876;8.849803;true;https://sidehof.ch;info@sidehof.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-db374e7e
+FEG;Prisma Kirche, FEG Rapperswil-Jona;Glärnischstrasse 7;8640;Rapperswil;;47.227657;8.820883;true;http://www.prisma.ch;info@prisma.ch;+41 55 220 26 26;"Fr 20:15; Su 10:00";de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-0ea3f0e4
+FEG;FEG Wädenswil;Fuhrstrasse 19;8820;Wädenswil;;47.227261;8.667768;true;http://www.feg-fuhr.ch;info@feg-fuhr.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-34ca4e69
+FEG;FEG Langenthal;Weissensteinstrasse 7;4900;Langenthal;;47.217293;7.774227;true;http://www.feg-langenthal.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-19c09d91
+FEG;FEG Höfe;Konradshalde 4;8832;Wilen bei Wollerau;;47.196651;8.735581;true;http://www.feg-hoefe.ch;sekretariat@feg-hoefe.ch;+41 44 784 80 78;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-53197b0c
+FEG;FEG Hochdorf;Bellevuestrasse 8b;6280;Hochdorf;;47.169514;8.288331;true;http://www.feg-hochdorf.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-73329a1e
+FEG;FEG Schaan;Im Rösle 2;9494;Schaan;;47.168655;9.503874;true;http://www.feg.li;info@feg.li;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-7532af44
+FEG;FEG Buchs;Rosengasse 7;9470;Buchs;;47.164349;9.474372;true;http://www.fegbuchs.ch;;;"Su 09:00; Su 10:30";de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-6c1405d6
+FEG;FEG Ägeri;Gewerbestrasse 1;6314;Unterägeri;;47.135067;8.574445;true;http://www.feg-aegeri.ch;kontakt@feg-aegeri.ch;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-be5807e7
+FEG;FEG Utzenstorf;Landshutstrasse 61;3427;Utzenstorf;;47.132523;7.546344;true;http://www.feg-utzenstorf.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-084f242a
+FEG;FEG Niederurnen;Weidstrasse 3;8867;Niederurnen;;47.131477;9.056447;true;https://www.garagechilä.ch/;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-7bec3259
+FEG;FEG Einsiedeln;Schmiedenstrasse 10;8840;Einsiedeln;;47.127701;8.74757;true;https://www.feg-einsiedeln.ch;info@feg-einsiedeln.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-8aab4f84
+FEG;FEG Willisau;;6130;Willisau;;47.093525;7.974546;true;http://www.feg-willisau.ch;;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-43f8c738
+FEG;FEG Lyss;Hauptstrasse 29;3273;Kappelen;;47.080833;7.27547;true;http://www.feg-lyss.ch;info@feg-lyss.ch;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-df677ac0
+FEG;FEG Emmen;Mooshüslistrasse 32;6032;Emmen;;47.078518;8.290371;true;http://www.feg-emmen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-4ea8f3f3
+FEG;FEG Sargans;Tiefriet;7320;Sargans;;47.047417;9.447459;true;http://www.feg-sargans.ch;info@feg-sargans.ch;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-be63c15c
+FEG;FEG Sumiswald;Spitalstrasse 41;3454;Sumiswald;;47.033211;7.750484;true;http://www.fegsumiswald.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-9aa14b87
+FEG;FEG Ennenda;Hohlensteinstrasse 7;8755;Ennenda;;47.031509;9.079302;true;http://www.feg-ennenda.ch;;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-7ca650a3
+FEG;FEG LuzernSüd;Nidfeldstrasse 12;6010;Kriens;;47.026546;8.29898;true;http://www.fegluzernsued.ch;info@fegluzernsued.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-3ea83d5b
+FEG;FEG Schiers;Rosmaringasse 167;7220;Schiers;;46.969086;9.685405;true;http://www.feg-schiers.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-897351ee
+FEG;FEG Landquart;Gartenstrasse 12;7302;Landquart;;46.96685;9.560813;true;http://www.feg-landquart.ch;info@feg-landquart.ch;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-f8726c3b
+FEG;FEG Stans;Eichli 9;6370;Stans;;46.9655;8.362613;true;http://www.feg-stans.ch;;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-78747aa4
+FEG;FEG Bern;Zeughausgasse 35/39;3011;Bern;;46.948887;7.444806;true;http://www.feg-bern.ch;;;;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-e7dc01b9
+FEG;FEG Muri-Gümligen;Hessstrasse 8;3073;Gümligen;;46.933102;7.496674;true;http://www.feg-guemligen.ch;info@feg-guemligen.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-911bd4ba
+FEG;FEG Murten;Meylandstrasse 8;3280;Murten;;46.926884;7.118651;true;http://www.feg-murten.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-f9c92da3
+FEG;FEG Laupen/Bösingen;Süri 90;3204;Rosshäusern;;46.920048;7.266676;true;http://www.feg-laupen.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-b714d141
+FEG;FEG Grosshöchstetten;Kapellenweg 6;3506;Grosshöchstetten;;46.90802;7.63599;true;http://www.kapelle.ch;info@kapelle.ch;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-e7312194
+FEG;FEG Obwalden;Industriestrasse 2;6060;Sarnen;;46.898811;8.249023;true;http://www.feg-ow.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-4131c858
+FEG;FEG Belp;Steinbachstrasse 25;3123;Belp;;46.895813;7.493139;true;http://www.feg-belp.ch;info@feg-belp.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-aa8a19d4
+FEG;FEG Altdorf;Gotthardstrasse 4;6460;Altdorf;;46.879929;8.643465;true;http://www.feg-altdorf.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-b38fab5d
+FEG;FEG Münsingen;Sonnhaldeweg 2;3110;Münsingen;;46.877392;7.566178;true;http://www.feg-muensingen.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-97dacf46
+FEG;focusC, FEG Chur;Calandastrasse 38;7000;Chur;;46.857407;9.528774;true;http://www.focusC.ch;info@focusC.ch;+41 81 353 57 22;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-af33e680
+FEG;FEG Düdingen / Freiburg;Bonnstrasse 18;3186;Düdingen;;46.857273;7.185216;true;http://www.feg-duedingen-freiburg.ch;administration@feg-duedingen-freiburg.ch;+41 26 493 11 77;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-cdc660ff
+FEG;FEG Davos;Scalettastrasse 1;7270;Davos-Platz;;46.801468;9.82858;true;http://www.feg-davos.ch;kontakt@feg-davos.ch;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-f1d8a405
+FEG;FEG Steffisburg;Unterdorfstrasse 2;3612;Steffisburg;;46.778381;7.635;true;http://www.feg-steffisburg.ch;sekretariat@feg-steffisburg.ch;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-22160fc7
+FEG;FEG Ilanz;Spitalstrasse 7;7130;Ilanz;;46.77634;9.20412;true;http://www.feg-ilanz.ch;;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-665aa22a
+FEG;FEG Thun;Waisenhausstrasse 5;3600;Thun;;46.754665;7.624993;true;http://www.feg-thun.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-82999cd5
+FEG;FEG Thierachern;Mühlestrasse 14;3634;Thierachern;;46.752686;7.576898;true;http://www.feg-thierachern.ch;info@feg-thierachern.ch;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-17a1175f
+FEG;FEG Meiringen (HasliChurch);Hauptstrasse 12;3860;Meiringen;;46.728642;8.183836;true;http://www.haslichurch.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-d3df810f
+FEG;FEG Gwatt;Eisenbahnstrasse 58;3645;Gwatt;;46.724636;7.620233;true;http://www.feggwatt.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-8c22293a
+FEG;FEG Thusis;Stutz 5;7430;Thusis;;46.701523;9.439378;true;http://www.feg-thusis.ch;;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-b1c63538
+FEG;FEG Unterseen-Interlaken;Seestrasse 46;3800;Unterseen;;46.683174;7.843292;true;http://www.feg-ui.ch;;;Su 10:00;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-daee94d6
+FEG;Benaja Aeschi;Aeschiriedstrasse 8;3703;Aeschi bei Spiez;;46.650204;7.707971;true;http://www.benaja-aeschi.ch;info@benaja-aeschi.ch;;Su 09:45;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-8cdf7ac3
+FEG;FEG Visp;Kleegärtenweg 12;3930;Visp;;46.299374;7.87448;true;http://www.feg-visp.ch;;;Su 09:30;de;https://www.feg.ch/besuchen/feg-standorte;fk-feg-a0431854
+G-Movement;Airport Church Kloten;Neubrunnenstr. 21;8302;Kloten;ZH;47.445274;8.575686;true;https://airport.church/;;;;;https://www.g-movement.com/about;fk-g-movement-077ee59a
+G-Movement;Glow Church Luzern;;;Luzern;LU;47.054733;8.300895;false;http://www.glowchurch.ch;;;;;https://www.g-movement.com/about;fk-g-movement-e3e9f0c0
+G-Movement;Move Corgémont;;;Corgémont;BE;47.186703;7.139458;false;http://www.move2606.com;;;;fr;https://www.g-movement.com/about;fk-g-movement-d9dc9f85
+G-Movement;CONNECT Lyss;;;Lyss;BE;47.082302;7.318274;false;;;;;;https://www.g-movement.com/about;fk-g-movement-be183ec3
+G-Movement;GPmC Thun;;;Thun;BE;46.740459;7.607642;false;http://www.gpmc.ch;;;;;https://www.g-movement.com/about;fk-g-movement-e1e55a6c
+G-Movement;newlife Bern;Fabrikstrasse 2a;3012;Bern;BE;46.952377;7.422866;true;http://www.newlifebern.ch;office@newlifebern.ch;;;;https://www.g-movement.com/about;fk-g-movement-81bb34e3
+G-Movement;Connect Zollikofen;;;Zollikofen;BE;46.995239;7.453623;false;;;;;;https://www.g-movement.com/about;fk-g-movement-5cee4eb6
+G-Movement;Living Church Baden;;;Baden;AG;47.470165;8.292152;false;http://www.livingchurch.ch;;;;;https://www.g-movement.com/about;fk-g-movement-942f93d0
+G-Movement;nordufer Zürichsee;Etzelstrasse 4;8712;Stäfa;ZH;47.243759;8.727433;true;http://www.nordufer.ch;info@nordufer.ch;;;;https://www.g-movement.com/about;fk-g-movement-e29b41e0
+G-Movement;Dynamo Köniz Bern;;;Köniz;BE;46.898464;7.398941;false;;;;;;https://www.g-movement.com/about;fk-g-movement-715f3fba
+G-Movement;Möser Church Saanenmöser;Dorfstrasse 74;3792;Saanen;BE;46.489902;7.260474;true;http://www.moeserchurch.ch;;;;;https://www.g-movement.com/about;fk-g-movement-ba5ca8af
+G-Movement;HUUS-CHELE Willisau (Willision);;;Willisau;LU;47.096889;8.000203;false;https://www.willision.ch/;;;;;https://www.g-movement.com/about;fk-g-movement-89eafec5
+GfC;GfC Zürich;Gräbligasse 14;8001;Zürich;ZH;47.375502;8.54494;true;https://zuerich.gfc.ch;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-420b0e6a
+GfC;VIA Zug;;6300;Zug;ZG;47.15583;8.531488;true;https://via.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-e1eb43f7
+GfC;GfC Worb (de & fr);Bollstrasse 61a;3076;Worb;BE;46.936703;7.558197;true;https://worb.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-54b72cce
+GfC;GfC Winterthur;Kreuzstrasse 5;8400;Winterthur;ZH;47.503549;8.729096;true;https://winterthur.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-71c6e2b8
+GfC;GfC Wattenwil;Bernstrasse 15;3665;Wattenwil;BE;46.771471;7.512977;true;;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-6b947b92
+GfC;GfC Unterseen/Interlaken | Evangelical Fellowship;Freihofstrasse 16;3800;Unterseen;BE;46.68684;7.846864;true;https://unterseen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-3bd0e90c
+GfC;GfC Trogen;Bühlerstrasse 11;9043;Trogen;AR;47.404022;9.464113;true;https://trogen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-969063b5
+GfC;EpC Tramelan;rue du Chalet 9;2720;Tramelan;BE;47.224179;7.093371;true;https://tramelan.gfc.ch/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-2b0eac0a
+GfC;GfC Thürnen;Brückmatt 2;4441;Thürnen;BL;47.458354;7.827789;true;https://thuernen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-4775d638
+GfC;GfC Tafers;Freiburgstrasse 2;1712;Tafers;FR;46.814942;7.215672;true;https://tafers.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-c16b600e
+GfC;GfC Steffisburg;Bernstrasse 75;3613;Steffisburg;BE;46.768381;7.61955;true;https://steffisburg.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-7acc3a47
+GfC;GfC St. Stefan;Haselacker 20;3772;St. Stephan;BE;46.511404;7.394314;true;https://ststephan.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-46cc6a00
+GfC;GfC Solothurn;Hauptstrasse 4;4528;Zuchwil;SO;47.202539;7.547529;true;https://solothurn.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-cff90797
+GfC;GfC Seehof;Wirtlisberg 19;2747;Seehof;BE;47.308043;7.530361;true;https://epcmoutier.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-9e06e309
+GfC;GfC Schaffhausen;Neustadt 33;8200;Schaffhausen;SH;47.694927;8.632119;true;https://schaffhausen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-c84d73cd
+GfC;GfC Salvisberg;Salvisbergstrasse 33;3036;Detligen;BE;46.979415;7.28357;true;https://salvisberg.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-da4f749b
+GfC;GfC Rümlang;Glattalstrasse 524;8153;Rümlang;ZH;47.437691;8.535014;true;https://ruemlang.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-96e4bfd5
+GfC;GfC Rothrist;Rishaldenweg 7;4852;Rothrist;AG;47.311954;7.89363;true;https://rothrist.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-0aa65ff8
+GfC;GfC Ried;Riedstrasse 34;3724;Ried;BE;46.56307;7.612051;true;https://frutigen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-d54efde3
+GfC;GfC Rafz;Chrischonawäg 7;8197;Rafz;ZH;47.611554;8.537526;true;https://rafz.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-e0e5ffc3
+GfC;GfC Räfis;Wohnheim Neufeld, Hostetgass 9;9470;Buchs;SG;47.14498;9.483169;true;;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-dfd69a6e
+GfC;EpC Prangins;ch. de Bellevue 4F;1197;Prangins;VD;46.389432;6.248409;true;https://lausanne.epc.onl/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-3b9caa4c
+GfC;V3 Ostermundigen;Schiessplatzweg 2a;3072;Ostermundigen;BE;46.957335;7.49544;true;https://ostermundigen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-631b177c
+GfC;GfC Oberhünigen;Lochmattstrasse 61;3504;Oberhünigen;BE;46.879983;7.658697;true;https://oberhuenigen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-d56c11cb
+GfC;GfC Niederönz;Mühlestrasse 34a;3362;Niederönz;BE;47.189076;7.69159;true;https://niederoenz.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-0f066bd7
+GfC;GfC Niedermuhlern;Mühlerain 152;3087;Niedermuhlern;BE;46.862585;7.460459;true;;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-8ea705f8
+GfC;GfC Neuenegg;Denkmalstrasse 53;3176;Neuenegg;BE;46.898097;7.307742;true;;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-ebd3b136
+GfC;GfC Belp/Münsingen | Standort Münsingen;Dorfmattweg 26;3110;Münsingen;BE;46.872793;7.554738;true;https://belp-muensingen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-6a9cfeac
+GfC;EpC Moutier;rue des Jardins 5;2740;Moutier;BE;47.27892;7.36631;true;https://epcmoutier.ch/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-35ebe8ea
+GfC;EpC Miécourt;ch. du Voitet 59c;2946;Miécourt;JU;47.429409;7.173875;true;;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-f19389e2
+GfC;GfC Marchbach;Adelbodenstrasse 329;3725;Achseten;BE;46.517052;7.588138;true;https://marchbach.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-87a2812c
+GfC;EpC Malleray;Grand-Rue 17;2735;Malleray;BE;47.23776;7.275216;true;https://epcmalleray.ch/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-01deaeff
+GfC;GfC Luzern;Rotseehöhe 17;6006;Luzern;LU;47.066912;8.312553;true;https://luzern.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-81ad18f0
+GfC;GfC Lausanne;Chemin de Budron B15;1052;Le Mont-sur-Lausanne;VD;46.571557;6.628802;true;https://lausanne.gfc.ch/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-797f79d9
+GfC;GfC Landquart;Schulstrasse 29;7302;Landquart;GR;46.964923;9.558658;true;https://landquart.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-65b575ac
+GfC;EpC La Chaux-de-Fonds;rue des Musées 37;2300;La Chaux-de-Fonds;NE;47.100169;6.828805;true;;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-1c1b9c9c
+GfC;GfC Kreuzlingen;Tägerwilerstrasse 3;8280;Kreuzlingen;TG;47.654782;9.161534;true;https://kreuzlingen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-38ec0e73
+GfC;GfC Huttwil;Feldstrasse 8;4950;Huttwil;BE;47.113428;7.836211;true;https://huttwil.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-c17ea927
+GfC;GfC Herbligen/Wydibühl;Wydibühlstrasse 22;3671;Herbligen;BE;46.823582;7.618311;true;;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-bd5bae1f
+GfC;GfC Heimenschwand;Dorf 35;3615;Heimenschwand;BE;46.829264;7.695021;true;https://heimenschwand.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-1fec2923
+GfC;GfC Hasle-Rüegsau;Kalchofenstrasse 21;3415;Hasle b. Burgdorf;BE;47.018225;7.65005;true;https://hasle.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-320fcc87
+GfC;GfC Gutenburg;Badstrasse 10;4932;Gutenburg;BE;47.180745;7.794484;true;https://gutenburg.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-7457d243
+GfC;GfC Guggisberg;Eigen 184 A;3158;Guggisberg;BE;46.770377;7.309926;true;https://guggisberg.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-ff31f6c5
+GfC;GfC Grenchen;Freiestrasse 30;2540;Grenchen;SO;47.190471;7.400341;true;https://grenchen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-29a6163c
+GfC;GfC Frutigen;Adelbodenstrasse 22;3714;Frutigen;BE;46.584891;7.641154;true;https://frutigen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-cffbcd4c
+GfC;EpC Delémont;rue Aug.Quiquerez 41;2800;Delémont;JU;47.366892;7.332472;true;https://epcdelemont.ch/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-4788670f
+GfC;EpC Cortaillod;en Segrin 1;2016;Cortaillod;NE;46.940499;6.839712;true;https://cortaillod.epc.onl/;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-5bc23acf
+GfC;EpC Corgémont;Sur le Crêt 3;2606;Corgémont;BE;47.19352;7.13901;true;;;;;fr;https://www.gfc.ch/unsere-standorte/;fk-gfc-4217af4a
+GfC;GfC Bülach;Schaffhauserstrasse 4;8180;Bülach;ZH;47.516681;8.542521;true;https://buelach.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-65504ef2
+GfC;GfC Bühl;Alte Adelbodenstrasse 12;3725;Achseten;BE;46.551396;7.617447;true;https://marchbach.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-afa35b91
+GfC;GfC Brugg;Altenburgerstrasse 37;5200;Brugg;AG;47.482874;8.200313;true;https://brugg.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-888a255e
+GfC;GfC Brienz;Adler de la Gare;3855;Brienz;BE;46.754477;8.036222;true;https://brienz.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-1329a871
+GfC;GfC Biel/Bienne;Karl-Neuhaus-Strasse 30;2502;Biel/Bienne;BE;47.136826;7.244086;true;https://biel.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-e68dba47
+GfC;GfC Bern;Stadtbachstrasse 10;3012;Bern;BE;46.949122;7.43457;true;https://bern.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-5d59e5f6
+GfC;GfC Bazenheid;Nuetenwilerstrasse 10;9602;Bazenheid;SG;47.409026;9.062289;true;https://bazenheid.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-3f5b27ae
+GfC;GfC Bauma;Unterdorfstrasse 22;8494;Bauma;ZH;47.369268;8.874049;true;https://bauma.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-25000f3f
+GfC;GfC Basel;Sevogelstrasse 57;4052;Basel;BS;47.550079;7.603464;true;https://basel.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-cefd3d84
+GfC;GfC Adelboden;Bonderlenstrasse 2;3715;Adelboden;BE;46.489458;7.56661;true;https://adelboden.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-eb45e47c
+GfC;GfC Aarau;Obere Vorstadt 20;5000;Aarau;AG;47.389738;8.046607;true;https://aarau.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-777e3ae3
+GfC;GfC Belp/Münsingen | Standort Belp;Viehweidstrasse 75;3123;Belp;BE;46.888719;7.524165;true;https://belp-muensingen.gfc.ch/;;;;de;https://www.gfc.ch/unsere-standorte/;fk-gfc-328e4f44
+GfC;CpC Ticino;Via Luserte Sud 8;6572;Magadino;TI;46.151174;8.911083;true;https://www.comunita-per-cristo.ch/;;;;it;https://www.gfc.ch/unsere-standorte/;fk-gfc-5c97a7e6
+GvC;GvC Winterthur;;;Winterthur;ZH;47.49905;8.720227;false;http://www.gvc-winterthur.ch/;;;;;https://www.gvc.ch/Standorte;fk-gvc-40d22641
+GvC;GvC Bassersdorf;;;Bassersdorf;ZH;47.440125;8.625942;false;;;;;;https://www.gvc.ch/Standorte;fk-gvc-bccfe276
+Heilsarmee;Heilsarmee Morges;Rue Centrale 23;1110;Morges;;46.510374;6.496244;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2270b9e5
+Heilsarmee;Heilsarmee Zürich Nord;Saatlenstrasse 256;8050;Zürich;;47.411181;8.563478;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-12c4ecab
+Heilsarmee;Heilsarmee Zürich Oberland;Apothekerstrasse 10;8610;Uster;;47.346755;8.714853;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-ec7bb474
+Heilsarmee;Heilsarmee Zürich Unterland;Grampenweg 15;8180;Bülach;;47.516695;8.536875;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-3fb6b956
+Heilsarmee;Heilsarmee Zürich Zentral;Ankerstrasse 31;8004;Zürich;;47.37366;8.524514;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-1a281b50
+Heilsarmee;Heilsarmee Aigle;Avenue du Chamossaire 8;1860;Aigle;;46.316534;6.96872;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-df572f16
+Heilsarmee;Heilsarmee Aarau;Asylstrasse 34;5000;Aarau;;47.393219;8.04132;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-b7b515b6
+Heilsarmee;Heilsarmee Aargau Süd;Wiesenstrasse 8;5734;Reinach AG;;47.26239;8.178676;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-544e31b0
+Heilsarmee;Heilsarmee Lausanne;Rue de la Louve 10;1003;Lausanne;;46.52172;6.631886;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-0f86c06b
+Heilsarmee;Heilsarmee Affoltern;Wiesenstrasse 10;8910;Affoltern am Albis;;47.280155;8.452705;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-ba1cd462
+Heilsarmee;Heilsarmee Amriswil;Säntisstrasse 44;8580;Amriswil;;47.545028;9.306595;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-40cc5f75
+Heilsarmee;Heilsarmee Aargau Ost;Baslerstrasse 105;5222;Umiken;;47.484561;8.197185;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-bad84073
+Heilsarmee;Heilsarmee Basel;Breisacherstrasse 45;4057;Basel;;47.56561;7.589016;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-224cc2b1
+Heilsarmee;Heilsarmee Bern;Laupenstrasse 5;3008;Bern;;46.94706;7.436991;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-87b5221f
+Heilsarmee;Heilsarmee Biel;Dufourstrasse 46;2502;Biel;;47.141259;7.250985;true;;;;;de,fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-7a53182d
+Heilsarmee;Heilsarmee Burgdorf;Jungfraustrasse 52;3400;Burgdorf;;47.053223;7.620439;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-1dd019fc
+Heilsarmee;Heilsarmee Chur;Gäuggelistrasse 63;7000;Chur;;46.85029;9.525161;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-4dd587d3
+Heilsarmee;Heilsarmee Dagmersellen;Sagenstrasse 20;6252;Dagmersellen;;47.218959;7.975249;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-e2032cfd
+Heilsarmee;Heilsarmee Davos;Bahnhofstrasse 11;7270;Davos Platz;;46.790766;9.819129;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-38f1db5f
+Heilsarmee;Heilsarmee Factory;Bruchstrasse 59;6003;Luzern;;47.048167;8.302012;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-84b9cc0a
+Heilsarmee;Heilsarmee Frutigland (Adelboden);Ahornweg 2;3715;Adelboden;;46.493469;7.561827;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-e40836ac
+Heilsarmee;Heilsarmee Genève Grottes;Rue Baudit 4;1201;Genève;;46.210054;6.138839;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-aeffd2d0
+Heilsarmee;Heilsarmee Genève Verdaine;Rue Verdaine 7;1211;Genève 3;;46.201542;6.150625;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-c6db3b80
+Heilsarmee;Heilsarmee Gundeli;Frobenstrasse 20A;4053;Basel;;47.545189;7.585875;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2af60763
+Heilsarmee;Heilsarmee Gurzelen;Dörfli 105;3663;Gurzelen;;46.779382;7.530315;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2573f05d
+Heilsarmee;Heilsarmee Huttwil;Höhenweg 6;4950;Huttwil;;47.115474;7.851421;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-c6dfb366
+Heilsarmee;Heilsarmee Interlaken;Niesenstrasse 10;3800;Interlaken;;46.682822;7.854571;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2184a792
+Heilsarmee;Heilsarmee «La Birse»;Rue des Oeuches 23;2740;Moutier;;47.276001;7.370356;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-8f7efa58
+Heilsarmee;Heilsarmee La Broye;Rue de la Boverie 15;1530;Payerne;;46.81831;6.936622;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-02f82ad7
+Heilsarmee;Heilsarmee La Chaux-de-Fonds;Rue l’Hôtel de Ville 7;2300;La Chaux-de-Fonds;;47.10282;6.833519;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-aeef5ed9
+Heilsarmee;Heilsarmee Langnau;Alleestrasse 22;3550;Langnau i. E.;;46.940845;7.78868;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-c78fa2d7
+Heilsarmee;Heilsarmee Les Ponts-de-Martel;Rue du Grenier 1;2316;Les Ponts-de-Martel;;46.999727;6.732887;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-29105e99
+Heilsarmee;Heilsarmee Liestal;Oristalstrasse 9;4410;Liestal;;47.482912;7.73197;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-90230aa8
+Heilsarmee;Heilsarmee Münsingen;Schulhausgasse 20;3110;Münsingen;;46.876674;7.565929;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-41096c24
+Heilsarmee;Heilsarmee Neuchâtel;Rue de l'Ecluse 18;2000;Neuchâtel;;46.993078;6.926435;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-6c9de82d
+Heilsarmee;Heilsarmee Orbe;Rue Ste-Claire 5;1350;Orbe;;46.723518;6.531989;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-2d880934
+Heilsarmee;Heilsarmee Rheineck;Thalerstrasse 61;9424;Rheineck;;47.466367;9.581593;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-f3573855
+Heilsarmee;Heilsarmee Schaffhausen;Tannerberg 1;8200;Schaffhausen;;47.700777;8.633446;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-9b4e05f9
+Heilsarmee;Heilsarmee Schwarzenburg;Thunstrasse 20;3150;Schwarzenburg;;46.818534;7.345982;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-e90550b6
+Heilsarmee;Heilsarmee Sierre;Avenue Max Huber 10;3960;Sierre;;46.294147;7.53617;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-b2fb31e8
+Heilsarmee;Heilsarmee Solothurn;Zuchwilerstrasse 56;4500;Solothurn;;47.20254;7.543992;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-bf553dae
+Heilsarmee;Heilsarmee St-Aubin;Chemin de Bayard 7;2024;St-Aubin-Sauges;;46.893766;6.773404;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-711e6184
+Heilsarmee;Heilsarmee St. Gallen;Harfenbergstrasse 5;9000;St. Gallen;;47.423981;9.380557;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-894035de
+Heilsarmee;Heilsarmee Thun;Mittlere Strasse 19;3600;Thun;;46.756665;7.621701;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-5a08c60b
+Heilsarmee;Heilsarmee Tramelan;Grand-Rue 58;2720;Tramelan;;47.223526;7.111388;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-b7fc5b47
+Heilsarmee;Heilsarmee Vevey;Rue du Conseil 33;1800;Vevey;;46.460763;6.843437;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-aa2da8e9
+Heilsarmee;Heilsarmee Wädenswil;Auerenstrasse 23;8820;Wädenswil;;47.230264;8.664631;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-e9d90505
+Heilsarmee;Heilsarmee Wattwil;Unterdorfstrasse 21;9630;Wattwil;;47.304488;9.08693;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-8033c302
+Heilsarmee;Heilsarmee Winterthur;St. Georgen-Strasse 55;8400;Winterthur;;47.502362;8.734961;true;;;;;de;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-3493519a
+Heilsarmee;Heilsarmee Yverdon-les-Bains;Avenue Haldimand 59;1400;Yverdon-les-Bains;;46.779121;6.647821;true;;;;;fr;https://heilsarmee.ch/unsere-standorte/;fk-heilsarmee-ebaded4c
+ICF;ICF Altdorf;;;Altdorf;UR;46.886906;8.638254;false;https://icf.church/altdorf/de/;;;;de;https://icf.church/en/locations/;fk-icf-4b54cb08
+ICF;ICF Basel;Lehenmattstrasse 353;4052;Basel;BS;47.543903;7.62069;true;https://icf.church/basel/de/;;;;de;https://icf.church/en/locations/;fk-icf-2e310e26
+ICF;ICF Baselland;Netzenstrasse 4;4450;Sissach;BL;47.466682;7.800463;true;https://icf.church/baselland/de/;;;;de;https://icf.church/en/locations/;fk-icf-822cda15
+ICF;ICF Bern;;;Bern;BE;46.954559;7.420685;false;https://icf.church/bern/de/;;;;de;https://icf.church/en/locations/;fk-icf-f2661530
+ICF;ICF Biel;Solothurnstrasse 1;2504;Biel/Bienne;BE;47.154003;7.267451;true;https://icf.church/biel/de/;;;;de;https://icf.church/en/locations/;fk-icf-84caa857
+ICF;ICF Brugg;Hauptstrasse 7;5200;Brugg;AG;47.484356;8.206919;true;https://icf.church/brugg/de/;;;;de;https://icf.church/en/locations/;fk-icf-56ae84bb
+ICF;ICF Buchs;Schingasse 2a;9470;Buchs;SG;47.166496;9.468572;true;https://icf.church/buchs/de/;;;;de;https://icf.church/en/locations/;fk-icf-e1cd9755
+ICF;ICF Bulle;;;Bulle;FR;46.605164;7.066939;false;https://icf.church/bulle/;;;;fr;https://icf.church/en/locations/;fk-icf-e3b3935b
+ICF;ICF Chur;Comercialstrasse 19;7000;Chur;GR;46.847279;9.510141;true;https://icf.church/chur/de/;;;;de;https://icf.church/en/locations/;fk-icf-3163f663
+ICF;ICF Startup Fribourg;;;Fribourg;FR;46.803371;7.161779;false;https://icf.church/fribourg/de/;;;;fr,de;https://icf.church/en/locations/;fk-icf-70ac6610
+ICF;ICF Genève;;;Genève;GE;46.204559;6.142456;false;https://icf.church/geneve/;;;;fr;https://icf.church/en/locations/;fk-icf-24812cb7
+ICF;ICF Interlaken;;;Interlaken;BE;46.684219;7.878633;false;https://icf.church/interlaken/de/;;;;de;https://icf.church/en/locations/;fk-icf-64900ac2
+ICF;ICF Langenthal;Ringstrasse 36;4900;Langenthal;BE;47.211906;7.781137;true;https://icf.church/langenthal/de/;;;;de;https://icf.church/en/locations/;fk-icf-da1913d5
+ICF;ICF Lausanne;;;Lausanne;VD;46.528652;6.638522;false;https://icf.church/lausanne/;;;;fr;https://icf.church/en/locations/;fk-icf-8d824cdc
+ICF;ICF Luzern;Industriestrasse 13;6010;Kriens;LU;47.02364;8.299243;true;https://icf.church/luzern/de/;;;;de;https://icf.church/en/locations/;fk-icf-6252a2c1
+ICF;ICF Mittelland;;;Oftringen;AG;47.314011;7.938396;false;https://icf.church/mittelland/de/;;;;de;https://icf.church/en/locations/;fk-icf-a4db5981
+ICF;ICF Startup Oberwallis;;;Brig;VS;46.288948;7.975067;false;https://icf.church/oberwallis/de/;;;;de;https://icf.church/en/locations/;fk-icf-5a7fd6c3
+ICF;ICF Rapperswil;Neue Jonastrasse 65;8640;Rapperswil;SG;47.228096;8.824513;true;https://icf.church/rapperswil/de/;;;;de;https://icf.church/en/locations/;fk-icf-babf55cc
+ICF;ICF Schaffhausen;Bruns-Strasse 20;8212;Neuhausen am Rheinfall;SH;47.679054;8.62542;true;https://icf.church/schaffhausen/de/;;;;de;https://icf.church/en/locations/;fk-icf-76cf7269
+ICF;ICF St. Gallen;Lämmlisbrunnenstrasse 22;9000;St. Gallen;SG;47.424713;9.38137;true;https://icf.church/stgallen/de/;;;;de;https://icf.church/en/locations/;fk-icf-9c72a860
+ICF;ICF Thun;Moosweg 10;3645;Gwatt (Thun);BE;46.725918;7.614669;true;https://icf.church/thun/de/;;;;de;https://icf.church/en/locations/;fk-icf-2095cbec
+ICF;ICF Ticino;;;Pazzallo;TI;47.554554;7.59027;false;https://icf.church/ticino/;;;;it;https://icf.church/en/locations/;fk-icf-5ba924c0
+ICF;ICF Winterthur;Technikumstrasse 84;8400;Winterthur;ZH;47.498344;8.725632;true;https://icf.church/winterthur/de/;;;;de;https://icf.church/en/locations/;fk-icf-d2722c78
+ICF;ICF Zürich;Hoffnigstrasse 1;8600;Dübendorf;ZH;47.395412;8.597771;true;https://icf.church/zuerich/de/;;;;de;https://icf.church/en/locations/;fk-icf-21588a5e
+ICF;ICF Zug;Langgasse 9;6340;Baar;ZG;47.196941;8.530322;true;https://icf.church/zug/de/;;;;de;https://icf.church/en/locations/;fk-icf-a5442cf0
+Mennoniten;Täufergemeinde Bowil;Aebnit 207A;3533;Bowil;BE;46.896305;7.690553;true;https://www.taeufergemeinde.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-82edf93a
+Mennoniten;Mennonitengemeinde Basel-Holee;Holeestrasse 141;4054;Basel;BS;47.545769;7.566364;true;https://www.mennoniten-basel.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-ad47f610
+Mennoniten;Evangelische Mennoniten-Gemeinde Bern (Träffer);Schosshaldenstrasse 43;3006;Bern;BE;46.947918;7.466605;true;https://www.mennoniten-bern.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-ab10267d
+Mennoniten;Mennonitengemeinde Brügg;Poststrasse 3;2555;Brügg BE;BE;47.123177;7.280952;true;https://www.bruegg-menno.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-05919dfc
+Mennoniten;Église Évangélique Mennonite de Courgenay;Le Borbet 38;2950;Courgenay;JU;47.403454;7.117901;true;https://www.menno-courgenay.ch;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-d8b000c5
+Mennoniten;Alttäufergemeinde Emmental (Langnau);Kehrstrasse 12;3550;Langnau im Emmental;BE;46.946861;7.775486;true;https://www.atg-emmental.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-6bdb9095
+Mennoniten;Alttäufergemeinde Emmental (Zollbrück, Bomatt);Bomatt;3436;Zollbrück;BE;46.97118;7.749607;true;https://www.atg-emmental.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-affd8f96
+Mennoniten;Communauté Anabaptiste (Mennonite) La Chaux-d'Abel;Chapelle;2336;La Chaux-d'Abel;BE;47.175251;6.930166;true;https://www.chaux-dabel.ch;;;;de,fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-539ba9d3
+Mennoniten;Église Évangélique Mennonite Les Bulles;Les Bulles 17;2300;La Chaux-de-Fonds;NE;47.125935;6.837226;true;https://www.lesbulles.ch;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-750ccacd
+Mennoniten;Église Évangélique Mennonite du Petit-Val (Moron);Hameau de Moron;2732;Petit-Val;BE;47.27269;7.233452;false;https://www.mennopetitval.com;;;;de,fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-f9eeb743
+Mennoniten;Église Évangélique Mennonite du Petit-Val (Moutier);Rue Neuve 33;2740;Moutier;BE;47.277981;7.366516;true;https://www.mennopetitval.com;;;;de,fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-e37b8374
+Mennoniten;Église Évangélique Mennonite du Petit-Val (Les Ecorcheresses);Le Perceux 25;2732;Les Ecorcheresses;BE;47.27623;7.277868;false;https://www.mennopetitval.com;;;;de,fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-6ffa701e
+Mennoniten;Evangelische Mennonitengemeinde Schänzli;Pestalozzistrasse 4;4132;Muttenz;BL;47.533566;7.630512;true;https://www.menno-schaenzli.ch;;;;de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-fe0d90ae
+Mennoniten;Église évangélique mennonite du Sonnenberg (Tramelan);Rue des Prés 21;2720;Tramelan;BE;47.222069;7.093264;true;https://www.menno-sonnenberg.ch;;;;fr,de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-9dfb5cb8
+Mennoniten;Église évangélique mennonite du Sonnenberg (Jeanguisboden);Jeanguisboden;2720;Tramelan;BE;47.209553;7.153974;true;https://www.menno-sonnenberg.ch;;;;fr,de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-3fc049b6
+Mennoniten;Église évangélique mennonite du Sonnenberg (Le Bémont);Les Mottes 94;2362;Le Bémont;JU;47.249893;7.069671;true;https://www.menno-sonnenberg.ch;;;;fr,de;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-af5677c9
+Mennoniten;Église Évangélique Mennonite de Tavannes;Route de Pierre-Pertuis 30;2710;Tavannes;BE;47.21711;7.195333;true;https://www.eemt.ch;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-b44e1221
+Mennoniten;Église Évangélique Mennonite de la Vallée de Delémont;Fenatte 2;2854;Bassecourt;JU;47.338772;7.245471;true;;;;;fr;https://www.menno.ch/a-propos/les-communautes/;fk-mennoniten-1b193f8a
+SPM;Begegnung im Giessenpark;Thomas-Bornhauser-Strasse 20;8570;Weinfelden;;47.566055;9.113858;true;http://www.big-weinfelden.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-59bb5a3f
+SPM;Bernina Church;;7504;Pontresina;;46.489993;9.904297;true;http://www.bernina.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-04627f03
+SPM;Bodenseekirche Kreuzlingen;Hauptstrasse 7;8280;Kreuzlingen;;47.643942;9.181545;true;http://www.bodenseekirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-fc4a784b
+SPM;Buchegg Church;Hofwiesenstr. 143;8057;Zürich;;47.399742;8.5329;true;http://www.buchegg.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-be64098e
+SPM;CGM Christliche Gemeinde Männedorf;Bahnhofstr. 24;8708;Männedorf;;47.25242;8.694274;true;http://www.cgm-maennedorf.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-265a3b82
+SPM;Christliches Begegnungszentrum Aesch;Nordring 2;4147;Aesch BL;;47.479401;7.590546;true;http://www.cbz.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-f6749758
+SPM;Christliches Zentrum Bern;Fabrikstr. 12;3012;Bern;;46.952732;7.423106;true;http://www.czbern.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-c155f085
+SPM;Christliches Zentrum Brig;Gliserallee 37;3902;Glis;;46.314933;7.985994;true;http://www.czbrig.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-5154c719
+SPM;Christliches Zentrum Posthof Arbon;Turmgasse 2;9320;Arbon;;47.514892;9.434656;true;http://www.czp.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e6945d3d
+SPM;Christliches Zentrum Rheinfelden;Flossländeweg 12;4310;Rheinfelden;;47.559953;7.806216;true;http://www.czr.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-2f93a5c4
+SPM;Christliches Zentrum Rorschach;Eisenbahnstr. 5;9400;Rorschach;;47.476836;9.497898;true;http://www.czr-rorschach.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-d967c855
+SPM;Christliches Zentrum Thalwil;Schützenstrasse 3;8800;Thalwil;;47.284937;8.563097;true;http://www.thalwil.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-23e641b4
+SPM;Comunità Evangelica Pentecostale Arbedo;Via Orbello 29;6517;Arbedo;;46.21863;9.04695;true;http://www.ceparbedo.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-8dc44524
+SPM;Comunità Evangelica Pentecostale Locarno;Via Vallemaggia 23;6600;Locarno;;46.169803;8.790008;true;http://www.ceplocarno.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-f84b39a6
+SPM;Comunità Evangelica Pentecostale Lugano;Via Camara 16;6932;Breganzona;;46.011002;8.930364;true;http://www.ceplugano.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-7735b219
+SPM;CONNECT Zofingen;Im Rank 4;4800;Zofingen;;47.293054;7.939858;true;http://www.connect-zofingen.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-2d7be43a
+SPM;Evangelische Mission Biel;Alexander-Schöni-Str. 28;2503;Biel;;47.13697;7.249857;true;http://www.emb-online.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-93ef756e
+SPM;Family Church Gossau;;9200;Gossau;;47.301781;8.767113;false;http://www.familychurch.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-90d6f987
+SPM;Freie Christengemeinde Chur;Wiesentalstr. 7;7000;Chur;;46.856893;9.530413;true;http://www.fcg-chur.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-20ce8c30
+SPM;Freie Christengemeinde Flawil;Waldau 1;9230;Flawil;;47.414097;9.194252;true;http://www.fcgf.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-934a03a9
+SPM;Freie Christengemeinde Lenzburg;Hauptstr. 12;5603;Staufen;;47.386404;8.168895;true;http://www.fcg-lenzburg.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-99c17ad5
+SPM;Freie Christengemeinde Olten;Leberngasse 4;4600;Olten;;47.349502;7.900308;true;http://www.gottseidank.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-c95af8f0
+SPM;Freie Christengemeinde SPM Langenthal;Güterstrasse 6;4900;Langenthal;;47.215601;7.7805;true;http://www.pfimi-langenthal.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-5ff13b27
+SPM;Freie Christengemeinde SPM Oensingen;Gummertliweg 7;4702;Oensingen;;47.292051;7.733582;true;http://www.fcg-oensingen.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-567acff7
+SPM;Freie Christengemeinde Toggenburg;Hofstr. 21;9642;Ebnat-Kappel;;47.261709;9.128709;true;http://www.fcgt.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-99d78d12
+SPM;Freie Christengemeinde Wetzikon;Guyer-Zeller-Str. 2;8620;Wetzikon;;47.314893;8.794269;true;http://www.fcgw.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-788d63b8
+SPM;Freie Christengemeinde Winterthur;Schaffhauserstrasse 133a;8400;Winterthur;;47.514613;8.720655;true;http://www.fcg-winti.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-7d480430
+SPM;Gemeindezentrum Bethel Baden-Wettingen;Seminarstr. 37;5430;Wettingen;;47.461009;8.315399;true;http://www.gzb.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-8bfc5375
+SPM;glattal.church;Wiesenstrasse 5;8603;Schwerzenbach;;47.386972;8.656983;true;http://www.glattal.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-74d3546d
+SPM;Heartbeat Church St. Margrethen;Industriestr. 8;9430;St. Margrethen;;47.451796;9.639392;true;http://www.heartbeat.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-dc70cc6d
+SPM;Kaleo Kirche Münchwilen;Neuwies 5;9542;Münchwilen;;47.475995;9.000368;true;http://www.kaleo-kirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-1b002c10
+SPM;Kaleo Kirche Romanshorn;Bahnhofstrasse 40a;8590;Romanshorn;;47.565171;9.36604;true;http://www.kaleo-kirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-86b3ec08
+SPM;Kaleo Kirche Schönenberg;Weitenaustr. 6a;9215;Schönenberg an der Thur;;47.523289;9.194497;true;http://www.kaleo-kirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-13faa600
+SPM;Kaleo Kirche Tägerwilen;Hauptstrasse 137 C;8274;Tägerwilen;;47.657831;9.127064;true;http://www.kaleo-kirche.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-7a54a600
+SPM;Life Church Schaffhausen;Schweizersbildstrasse 41;8207;Schaffhausen;;47.718579;8.650482;true;http://www.life-church.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-fef4ca72
+SPM;lifechurch Wil;Sonnmattstrasse 7;9532;Rickenbach b. Wil;;47.452896;9.046775;true;http://www.lifechurchwil.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-855f18db
+SPM;Momentum Church Aarau;Delfterstr. 14;5000;Aarau;;47.397562;8.062581;true;http://www.momentum-church.com;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-d147f823
+SPM;Momentum Church Standort Reinach;Hauptstrasse 32;5734;Reinach;;47.250412;8.183282;true;http://reinach.momentum-church.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b1b63b69
+SPM;Neubrunnen.Church;Neubrunnenstr. 21;8302;Kloten;;47.445315;8.57582;true;http://www.neubrunnen.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e790215b
+SPM;Oberdorfkirche Wädenswil;Auerenstr. 10;8820;Wädenswil;;47.229492;8.666795;true;http://www.auerehuus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-a8ac63c0
+SPM;Oikos Kirche Schötz;Hofmattstrasse 13;6247;Schötz;;47.168527;7.987451;true;http://www.oikos-schoetz.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-42d67776
+SPM;Persisch sprechende christliche Gemeinde Schweiz;Steinfeldstrasse 6;8153;Rümlang;;47.453918;8.526368;true;http://www.pcgswiss.com;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-1ad13fed
+SPM;Pfimi Bern;Holenackerstr. 32;3027;Bern;;46.950119;7.381791;true;http://www.pfimibern.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-82f05ffd
+SPM;Pfimi Burgdorf;Dammstr. 30b;3400;Burgdorf;;47.062171;7.62468;true;http://www.pfimi-burgdorf.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b7fd7f06
+SPM;Pfimi Grünenmatt;Lützelflühstrasse 2;3452;Grünenmatt;;47.007847;7.722346;true;http://www.pfimi-gruenenmatt.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-6b0c4aa2
+SPM;Pfimi Herzogenbuchsee;Lagerstrasse 41;3360;Herzogenbuchsee;;47.191975;7.702452;true;http://www.pfimibuchsi.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-03cbfe0b
+SPM;Pfimi Prättigau;;7235;Fideris;;46.887451;9.747748;false;http://www.pfimi-praettigau.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-81f86b24
+SPM;Pfimi-Kirche Waldau;Zürcher Strasse 68b;9000;St. Gallen;;47.41818;9.349928;true;http://www.pfimi-sg.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-ebb704c4
+SPM;Pfingstgemeinde Adelboden;Kreuzgasse 7;3715;Adelboden;;46.481771;7.558546;true;http://www.pfimi-adelboden.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-d4d35c79
+SPM;Pfingstgemeinde Affoltern a.A.;Alte Obfelderstr. 55;8910;Affoltern am Albis;;47.273532;8.441029;true;http://www.pfimiaffoltern.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-0a006a29
+SPM;Pfingstgemeinde Bargen/Aarberg;Murtenstr. 27;3282;Bargen;;47.039447;7.265318;true;http://www.pfimi-bargen.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-59fac64a
+SPM;Pfingstgemeinde Brugg;Aegertenstrasse 7;5200;Brugg;;47.493184;8.223539;true;http://www.pfimibrugg.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-9939cc0b
+SPM;Pfingstgemeinde Buchs;Kappelistr. 31;9470;Buchs;;47.163962;9.476512;true;http://www.pfimi-buchs.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b1f882ae
+SPM;Pfingstgemeinde Davos;Promenade 105;7270;Davos Platz;;46.801621;9.832611;true;http://www.pfimi-davos.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-6fe42ae6
+SPM;Pfingstgemeinde Frauenfeld;Schaffhauserstrasse 6;8500;Frauenfeld;;47.56115;8.889112;true;;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-1aff7edd
+SPM;Pfingstgemeinde Frutigen;Zeughausstr. 6;3714;Frutigen;;46.584097;7.645605;true;http://www.pfimi-frutigen.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-653464e8
+SPM;Pfingstgemeinde Glarus;Burgstr. 47;8750;Glarus;;47.041648;9.067739;true;http://www.pfimi-glarus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-9688af21
+SPM;Pfingstgemeinde Heiden;Asylstr. 26;9410;Heiden;;47.442366;9.533049;true;http://www.pfimi-heiden.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-4ba4561b
+SPM;Pfingstgemeinde Herisau;Rosenaustr. 1;9100;Herisau;;47.386942;9.282984;true;http://www.pfimiherisau.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-ebbd4578
+SPM;Pfingstgemeinde Interlaken;Eichzun 4C;3800;Unterseen;;46.679183;7.826747;true;http://www.pfimi-interlaken.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-12e8d4cb
+SPM;Pfingstgemeinde Rüti;Tobelstr. 20;8632;Rüti;;47.265598;8.854214;true;http://www.pfimi-rueti.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-9b25c401
+SPM;Pfingstgemeinde Thun;Frutigenstr. 45;3600;Thun;;46.748666;7.626515;true;http://www.pfimi-thun.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-5d25c26b
+SPM;Pfingstgemeinde Uster;Gerichtsstr. 8;8610;Uster;;47.350445;8.715977;true;http://www.spm-uster.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-a49a857d
+SPM;Pfingstgemeinde Winterthur;Hinterdorfstr. 58;8405;Winterthur;;47.486968;8.765367;true;http://www.pfimi-winti.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-db139f2d
+SPM;Rigi Kirche Rotkreuz;Lettenstrasse 7;6343;Rotkreuz;;47.146856;8.431571;true;;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-67b0d6bd
+SPM;Silbern Church;Riedstrasse 3;8953;Dietikon;;47.420131;8.39275;true;http://www.silbern.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b594c38e
+SPM;Wynachile Oberkulm;Bettlerweg 4;5727;Oberkulm;;47.296602;8.129307;true;http://www.wynachile.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-b5fd07b9
+SPM;Zollhaus Kirche Standort Luzern;Zollhausstr. 5;6015;Luzern;;47.067126;8.280047;true;http://www.zollhaus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e0a99b48
+SPM;Zollhaus Kirche Standort Mythen;Hauptplatz 7;6430;Schwyz;;47.021214;8.654133;true;http://www.zollhaus.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-e106e31f
+VFMG;Assemblée Missionnaire de Delémont;Rue St-Maurice 30g;2800;Delémont;;47.352345;7.341537;true;http://amdelemont.ch;am-delemont@bluewin.ch;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/am-delemont/;fk-vfmg-be9aaeaa
+VFMG;AM Reconvilier;Grand-Rue 98;2732;Reconvilier;;47.23563;7.233;true;http://www.am-reconvilier.ch;pasteur@am-reconvilier.ch;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/am-reconvilier/;fk-vfmg-f6de2433
+VFMG;Christliche Gemeinde forum G;Hans Huber-Strasse 38;4500;Solothurn;;47.201065;7.527427;true;http://www.forum-g.ch;;;Su 10:00;de;https://www.vfmg.ch/gemeinde/christliche-gemeinde-forum-g/;fk-vfmg-9e66b095
+VFMG;EEM-Bienne;Rue des Pianos 47 (1er étage);2503;Biel/Bienne;;47.135941;7.256063;true;http://eemb.ch;;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/eem-bienne/;fk-vfmg-df7655ca
+VFMG;EEM Val-de-Ruz;Rue des Grandes-Planches 24;2206;Geneveys-Coffrane;;47.011463;6.844928;true;http://www.eem-val-de-ruz.ch;;;Su 10:00;fr;https://www.vfmg.ch/gemeinde/eem-val-de-ruz/;fk-vfmg-1808e842
+VFMG;Evang. Freikirche FMG Celerina;Via Nouva 9;7505;Celerina;;46.509277;9.860127;true;http://www.freikirche-celerina.ch;info@freikirche-celerina.ch;;"Su[1] 17:00; Su[2,3,4,5] 10:00";de;https://www.vfmg.ch/gemeinde/evang-freikirche-fmg-celerina/;fk-vfmg-454ccf60
+VFMG;FMG Adelboden;Liimerweg 4;3715;Adelboden;;46.502533;7.572737;true;http://www.fmg-adelboden.ch;info@fmg-adelboden.ch;;"Su[1,3,4,5] 10:00; Su[2] 11:00";de;https://www.vfmg.ch/gemeinde/fmg-adelboden/;fk-vfmg-e6c951c0
+VFMG;FMG Bern;Talweg 2;3013;Bern;;46.960098;7.445271;true;http://www.fmg-bern.ch;info@fmg-bern.ch;;Su 10:00;de;https://www.vfmg.ch/gemeinde/fmg-bern/;fk-vfmg-7583abce
+VFMG;Begegnungskirche Biel;Pianostrasse 47;2503;Biel/Bienne;;47.135941;7.256063;true;http://begegnungskirche.ch;office@begegnungskirche.ch;;Su 09:45;de;https://www.vfmg.ch/gemeinde/fmg-biel/;fk-vfmg-9756acab
+VFMG;FMG Dinhard;Im Obmann 2;8478;Thalheim;;47.570549;8.759184;true;http://fmg-dinhard.ch;info@fmg-dinhard.ch;;Su 09:45;de;https://www.vfmg.ch/gemeinde/fmg-dinhard/;fk-vfmg-759013ae
+VFMG;FMG Grosshöchstetten;Mühlebachweg 13;3506;Grosshöchstetten;;46.900272;7.635377;true;http://www.fmg-grosshoechstetten.ch;info@fmg-grosshoechstetten.ch;;"Su[1,2,4] 09:30; Su[5] 19:00";de;https://www.vfmg.ch/gemeinde/fmg-grosshoechstetten/;fk-vfmg-bf018641
+VFMG;FMG Hunzenschwil;Schafisheimerstrasse 4;5502;Hunzenschwil;;47.385727;8.124945;true;http://fmgh.ch;;;Su 10:00;de;https://www.vfmg.ch/gemeinde/fmg-hunzenschwil/;fk-vfmg-548632a5
+VFMG;FMG Kollbrunn;Untere Bahnhofstrasse 6;8483;Kollbrunn;;47.458092;8.772272;true;http://www.fmg-kollbrunn.ch;info@fmg-kollbrunn.ch;;Su 09:30;de;https://www.vfmg.ch/gemeinde/fmg-kollbrunn/;fk-vfmg-8820e42f
+VFMG;FMG Laufental-Thierstein;Bodenackerstrasse 21;4226;Breitenbach;;47.403343;7.544623;true;http://fmglt.ch;info@fmglt.ch;;"Su[1,3,4,5] 10:00; Su[2] 19:30";de;https://www.vfmg.ch/gemeinde/fmg-laufental-thierstein/;fk-vfmg-1fb3ae11
+VFMG;SELA;Liestalerstrasse 2;4415;Lausen;;47.472557;7.753745;true;http://www.sela-lausen.ch;info@fmg-lausen.ch;;Su[1,2,3] 10:00;de;https://www.vfmg.ch/gemeinde/fmg-lausen/;fk-vfmg-ed632b52
+VFMG;FOCUS LYSS;Oberer Aareweg 32;3250;Lyss;;47.07687;7.294477;true;http://www.focuslyss.ch;;;Su 09:45;de;https://www.vfmg.ch/gemeinde/fmg-lyss/;fk-vfmg-0861d043
+VFMG;Begegnungszentrum;Sägegasse 11;3110;Münsingen;;46.873844;7.557076;true;http://www.bez-muensingen.ch;office@bez-muensingen.ch;;Su[1,2,3,4] 10:00;de;https://www.vfmg.ch/gemeinde/fmg-muensingen/;fk-vfmg-1648d564
+VFMG;FMG Oberwil;Weissenstalden 169;3765;Oberwil i. S.;;46.659885;7.45029;true;http://www.fmg-oberwil.ch;;;Su 09:50;de;https://www.vfmg.ch/gemeinde/fmg-oberwil/;fk-vfmg-e7a2b763
+VFMG;FMG Oetwil am See;Felsengrund 1;8618;Oetwil am See;;47.282417;8.714437;true;http://www.kirche-felsengrund.ch;info@kirche-felsengrund.ch;;"Su[1,2,3,4] 09:45; Su[5] 18:00";de;https://www.vfmg.ch/gemeinde/fmg-oetwil-am-see/;fk-vfmg-029479d2
+VFMG;FMG Region Langenthal;Badstrasse 10;4932;Gutenburg;;47.180729;7.794707;true;http://www.fmgl.ch;kontakt@fmgl.ch;;"Su[1,4,5] 09:45; Su[2] 18:00";de;https://www.vfmg.ch/gemeinde/fmg-region-langenthal/;fk-vfmg-ce19a744
+VFMG;FMG Region Zofingen;Wiggerweg 4;4802;Strengelbach;;47.282467;7.934601;true;https://www.fmgz.ch/;info@fmgz.ch;;Su 09:45;de;https://www.vfmg.ch/gemeinde/fmg-region-zofingen/;fk-vfmg-2a6c72f3
+VFMG;FMG Uster;Freiestrasse 33;8610;Uster;;47.347878;8.723803;true;http://www.fmg-uster.ch;fmgu@fmg-uster.ch;;Su 10:00;de;https://www.vfmg.ch/gemeinde/fmg-uster-2/;fk-vfmg-9f74dc96
+VFMG;FMG Wynigen;Kappelenstrasse 19;3472;Wynigen;;47.106148;7.669227;true;http://www.fmg-wynigen.ch;;;Su[1,2,4] 10:00;de;https://www.vfmg.ch/gemeinde/fmg-wynigen/;fk-vfmg-f64ed9ec
+VFMG;Freie Kirche Wipkingen;Habsburgstrasse 17;8037;Zürich;;47.391781;8.526865;true;http://kirchewipkingen.ch;;;Su 10:00;de;https://www.vfmg.ch/gemeinde/fmg-zuerich/;fk-vfmg-8f9845f7
+VFMG;FMG Oberburg-Burgdorf;Schwandgasse 7;3414;Oberburg;;47.037151;7.625516;true;http://www.fmg-oberburg.ch;info@fmg-oberburg.ch;;Su[1,2,3,4] 09:30;de;https://www.vfmg.ch/gemeinde/freie-missionsgemeinde-fmg/;fk-vfmg-d26db971
+VFMG;Kirche B-Nord;Bernstrasse 124;3613;Steffisburg;;46.771244;7.619377;true;http://b-nord.ch;kontakt@b-nord.ch;;Su 10:00;de;https://www.vfmg.ch/gemeinde/kirche-b-nord/;fk-vfmg-e69af164
+VFMG;Raspada Libra Engiadina Bassa;Stradun 400;7550;Scuol;;46.796646;10.296324;true;http://www.raspadalibra.ch;;;Su 09:45;de;https://www.vfmg.ch/gemeinde/raspada-libra-engiadina-bassa/;fk-vfmg-97171a50
+VFMG;Treffpunkt Christliche Gemeinde;Saluferstrasse 41;7000;Chur;;46.860313;9.532495;true;http://www.treffpunkt-chur.ch;info@treffpunkt-chur.ch;;"Su[1,2,3,4] 10:00; Su[5] 19:00";de;https://www.vfmg.ch/gemeinde/treffpunkt-christliche-gemeinde/;fk-vfmg-08865aa1
+VFMG;Zentrum Rybrügg;Rybrüggstrasse 5;3714;Frutigen;;46.57494;7.653559;true;http://www.rybruegg.ch;info@rybruegg.ch;;"Su[1,3,4] 10:00; Su[2] 17:00";de;https://www.vfmg.ch/gemeinde/zentrum-rybruegg/;fk-vfmg-3f44f4a6
+Vineyard;Vineyard Aarau;Kirchbergstrasse 16;5000;Aarau;AG;47.39883;8.045753;true;https://www.vineyardaarau.ch;info@vineyardaarau.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-09991004
+Vineyard;Basileia Vineyard Basel;;;Basel;BS;47.554554;7.59027;false;https://www.vineyard-basel.ch;vineyard@vineyard-basel.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-7fd795db
+Vineyard;Vineyard Bern;Marktgasse 63;;Bern;BE;46.948029;7.444324;true;https://www.vineyard-bern.ch;office@vineyard-bern.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-fac04bfa
+Vineyard;La Vigne de Berne;Marktgasse 63;;Bern;BE;46.948029;7.444324;true;https://www.vineyard-bern.ch;office@vineyard-bern.ch;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-c73fb1b8
+Vineyard;Vineyard Bülach;Feldstrasse 60;8180;Bülach;ZH;47.511189;8.536517;true;https://vineyard-buelach.ch;office@vineyard-buelach.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-c301c21d
+Vineyard;La Vigne de Fribourg;;;Fribourg;FR;46.803371;7.161779;false;;;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-890365a8
+Vineyard;La Vigne de Genève;;;Genève;GE;46.204559;6.142456;false;;info@vineyard-geneva.ch;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-d1cfed4f
+Vineyard;Vineyard Herisau;Kasernenstrasse 9a;9100;Herisau;AR;47.386429;9.281635;true;https://www.vineyard-herisau.ch;info@vineyard-herisau.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-1ff0b095
+Vineyard;Vineyard Hombrechtikon;Eichtalstrasse 62;8634;Hombrechtikon;ZH;47.249107;8.779526;true;https://www.vineyard-hombrechtikon.ch;poscht@vineyard-hombrechtikon.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-4e9a26ca
+Vineyard;Vineyard Langenthal;Marktgasse 34b;4900;Langenthal;BE;47.211124;7.787919;true;https://www.vineyard-langenthal.ch;office@lavine.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-b62c4846
+Vineyard;La Vigne de Lausanne;;;Lausanne;VD;46.528652;6.638522;false;;;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-9c62dd0d
+Vineyard;Vineyard Liestal;Benzburweg 30a;4410;Liestal;BL;47.475517;7.740843;true;https://www.vineyard-liestal.ch;office@vineyard-liestal.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-5b922bb3
+Vineyard;Vineyard Luzern;;;Luzern;LU;47.054733;8.300895;false;https://www.vineyard-luzern.ch;info@vineyard-luzern.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-e6174808
+Vineyard;La Vigne de Neuchâtel;;;Neuchâtel;NE;47.020973;6.948079;false;;;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-16412944
+Vineyard;Vineyard Olten;Tannwaldstrasse 2;;Olten;SO;47.349106;7.907884;true;https://www.vineyard-olten.ch;info@vineyard-olten.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-ac43abbe
+Vineyard;Vineyard Sursee;Industriestrasse 3;6210;Sursee;LU;47.174053;8.096396;true;https://www.vineyard-sursee.ch;info@vineyard-sursee.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-9041e416
+Vineyard;La Vigne de Vevey;;;Vevey;VD;46.442059;6.832638;false;;;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-887908ba
+Vineyard;Vineyard Wiggertal;Rotfarbstrasse 2;4800;Zofingen;AG;47.283001;7.937407;true;https://www.vineyard-wiggertal.ch;info@vineyard-wiggertal.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-72ee3324
+Vineyard;Vineyard Winterthur;;;Winterthur;ZH;47.49905;8.720227;false;https://www.vineyard-winterthur.ch/;info@vineyard-winterthur.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-eb7332ec
+Vineyard;Vineyard Zürich;Leutschenbachstrasse 95;8050;Zürich;ZH;47.417866;8.558957;true;https://www.vineyard-zuerich.ch;info@vineyard-zuerich.ch;;;de;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-2a3c4c9d
+Vineyard;La Vigne de Zurich;Leutschenbachstrasse 95;8050;Zürich;ZH;47.417866;8.558957;true;https://www.vineyard-zuerich.ch;office@vineyard-zuerich.ch;;;fr;https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/;fk-vineyard-3d98d7ad
+Viva Kirche;Viva Kirche Aadorf;Kapellstrasse 12;8355;Aadorf;TG;47.490514;8.902658;true;https://vivakirche-aadorf.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-c1e56721
+Viva Kirche;Viva Kirche Amriswil;Sandbreitestrasse 1;8580;Amriswil;TG;47.548658;9.295142;true;https://vivakirche-amriswil.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-80ede6da
+Viva Kirche;Impuls-Kirche Andelfingen;Bodenwiesstrasse 16;8450;Andelfingen;ZH;47.598606;8.67568;true;https://impulskirche-andelfingen.ch;;;;de;https://www.vivakirche.ch/kirchen/;fk-viva-7253608a
+Viva Kirche;Viva Kirche Arbon;Brühlstrasse 4;9320;Arbon;TG;47.513029;9.431135;true;https://vivakirche-arbon.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-b29eaefe
+Viva Kirche;Sihltal-Kirche (Adliswil);Austrasse 7;8134;Adliswil;ZH;47.314235;8.525241;true;https://sihltalkirche.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-48855f47
+Viva Kirche;Viva Kirche Affoltern am Albis;Alte Obfelderstrasse 24;8910;Affoltern am Albis;ZH;47.275576;8.443359;true;https://sunntig.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-a62dce4a
+Viva Kirche;Viva Kirche Arth;Zaystrasse 44;6410;Goldau;SZ;47.045656;8.553851;true;https://vivakirche-arth.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-f4eb2c22
+Viva Kirche;Viva Kirche Basel;Wartenbergstrasse 33;4052;Basel;BS;47.547622;7.607529;true;https://vivakirche-basel.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-0abe8371
+Viva Kirche;Viva Kirche Brunnen;Bahnhofstrasse 44;6440;Brunnen;SZ;46.997435;8.608645;true;https://vivakirche-brunnen.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-f9c8feb0
+Viva Kirche;RegiChile Bauma;Altlandenbergstrasse 11;8494;Bauma;ZH;47.369826;8.872311;true;https://regichile.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-1e8a00aa
+Viva Kirche;Chrischona Beringen;Schleitheimerstrasse 22/24;8222;Beringen;SH;47.698077;8.571572;true;https://chrischona-beringen.ch;;;Su 09:45;de;https://www.vivakirche.ch/kirchen/;fk-viva-69a93371
+Viva Kirche;Viva Kirche Neckertal;Dorfstrasse 13;9125;Brunnadern;SG;47.336477;9.130748;true;https://vivakirche-neckertal.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-0dc9414d
+Viva Kirche;Chrischona Brugg;Vereinsweg 10;5200;Brugg AG;AG;47.483123;8.2044;true;https://chrischona-brugg.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-dbd24652
+Viva Kirche;Fabrik Chile (Beinwil am See);Hombergstrasse 4;5712;Beinwil am See;AG;47.267772;8.201649;true;https://fabrik-chile.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-77d34f9d
+Viva Kirche;Gate 44 (Böckten);Schaubsmattweg 3;4461;Böckten;BL;47.465449;7.84136;true;https://gate44.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-c5d85007
+Viva Kirche;neuland (Buchs);Wüeristrasse 6;8107;Buchs ZH;ZH;47.451983;8.439453;true;https://neuland-kirche.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-436af042
+Viva Kirche;Viva Kirche Dottikon;Bahnhofstrasse 55;5605;Dottikon;AG;47.377656;8.236181;true;https://vivakirche-dottikon.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-3a345228
+Viva Kirche;Viva Kirche Ebnat-Kappel;Sonneggstrasse 29;9642;Ebnat-Kappel;SG;47.265291;9.123023;true;https://vivakirche-ebnat-kappel.ch;;;Su 09:45;de;https://www.vivakirche.ch/kirchen/;fk-viva-58ddfedb
+Viva Kirche;Église Coeur Ouvert (Echandens);Route de la Chocolatière 11;1026;Echandens;VD;46.538399;6.545803;true;;;;Su 13:30;fr;https://www.vivakirche.ch/kirchen/;fk-viva-3dc449ac
+Viva Kirche;Viva Kirche Thurtal (Felben);Aurütelistrasse 4;8552;Felben-Wellhausen;TG;47.583294;8.946592;true;https://vivakirche-thurtal.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-9b3545d3
+Viva Kirche;Viva Kirche Frauenfeld;Ringstrasse 2;8500;Frauenfeld;TG;47.553929;8.902351;true;https://chrischona-frauenfeld.ch;;;"Su 09:15; Su 10:45";de;https://www.vivakirche.ch/kirchen/;fk-viva-8dfa0a37
+Viva Kirche;Viva Kirche Frick;Werkstrasse 7;5070;Frick;AG;47.512851;8.014825;true;https://vivakirche-frick.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-e4bcfae9
+Viva Kirche;Chrischona Fünflibertal (Ziefen);Im Krummacker 1;4417;Ziefen;BL;47.431863;7.700826;true;https://chrischona-5libertal.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-81c0f78f
+Viva Kirche;Eglise évangélique de Plainpalais;Rue M.-Dellenbach 7;1205;Genève;GE;46.197822;6.138307;true;https://eglise-ouverte.ch;;;Su 10:00;fr;https://www.vivakirche.ch/kirchen/;fk-viva-333d464b
+Viva Kirche;Viva Kirche Glattfelden;Emmerstrasse 2;8192;Glattfelden;ZH;47.557389;8.501917;true;https://vivakirche-glattfelden.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-c778b2be
+Viva Kirche;Viva Kirche Gossau ZH;Bertschikerstrasse 6;8625;Gossau ZH;ZH;47.308213;8.760657;true;https://vivakirche-gossau.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-27c53ff1
+Viva Kirche;Viva Kirche Gränichen;Lochgasse 2;5722;Gränichen;AG;47.358722;8.09692;true;https://vivakirche-graenichen.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-f86a069a
+Viva Kirche;Viva Kirche Grüningen;Brunnenwisstrasse 1;8627;Grüningen;ZH;47.284371;8.757422;true;https://vivakirche-grueningen.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-0b7e1ec6
+Viva Kirche;Chrischona Hallau;Atlingerstrasse 34;8215;Hallau;SH;47.697;8.466892;true;https://chrischona-hallau.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-de595666
+Viva Kirche;Viva Kirche Hinwil;In der Gass 2;8340;Hinwil;ZH;47.302113;8.843877;true;https://vivakirche-hinwil.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-dbef22e8
+Viva Kirche;Evangelische Freikirche Ins;Fauggersweg 16/25;3232;Ins;BE;47.00462;7.100016;true;https://chrischona-ins.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-c6be3abd
+Viva Kirche;Viva Kirche Interlaken;Strandbadstrasse 15;3800;Interlaken;BE;46.688848;7.855642;true;https://vivakirche-interlaken.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-2b66d6d8
+Viva Kirche;Chrischona Känerkinden;Neuackerweg 5;4447;Känerkinden;BL;47.414792;7.838;true;https://chrischona-kaenerkinden.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-0d3a2628
+Viva Kirche;Viva Kirche Leerau (Kirchleerau);Dorfstrasse 73;5054;Kirchleerau;AG;47.276369;8.066339;true;https://vivakirche-leerau.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-0d7b4798
+Viva Kirche;Chrischona Kölliken;Schönenwerderstrasse 7;5742;Kölliken;AG;47.337532;8.02295;true;https://chrischona-koelliken.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-9fdb0a4f
+Viva Kirche;Viva Kirche Kreuzlingen;Romanshornerstrasse 29;8280;Kreuzlingen;TG;47.642605;9.188191;true;https://vivakirche-kreuzlingen.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-7e0fc846
+Viva Kirche;Lenzokirche (Lenzburg);Langsamstig 4;5600;Lenzburg;AG;47.390345;8.161133;true;https://lenzokirche.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-82f0d14a
+Viva Kirche;Stadtmission La Chaux-de-Fonds;rue des Musées 37;2300;La Chaux-de-Fonds;NE;47.100183;6.828812;true;https://stadtmission-cdf.ch;;;;fr;https://www.vivakirche.ch/kirchen/;fk-viva-040c939f
+Viva Kirche;Stami Lausanne (une église ouverte);Route de la Chocolatière 11;1026;Echandens;VD;46.538325;6.546346;true;https://stami-lausanne.ch;;;Su 09:50;fr;https://www.vivakirche.ch/kirchen/;fk-viva-27d1b082
+Viva Kirche;Viva Kirche Liestal;Langhagstrasse 1;4410;Liestal;BL;47.480406;7.736831;true;https://vivakirche-liestal.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-8e152eff
+Viva Kirche;Eglise ouverte pour toutes les nations (Montreux);Av. des Alpes 94;1820;Montreux;VD;46.437327;6.909647;true;https://egliseouvertemontreux.ch;;;Su 10:00;fr,de;https://www.vivakirche.ch/kirchen/;fk-viva-2283a9b5
+Viva Kirche;Viva Kirche Muttenz;Breitestrasse 12;4132;Muttenz;BL;47.522962;7.648716;true;https://vivakirche-muttenz.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-74cdbfc8
+Viva Kirche;Viva Kirche Meilen;Pfannenstielstrasse 1;8706;Meilen;ZH;47.269114;8.647234;true;https://vivakirche-meilen.ch;;;;de;https://www.vivakirche.ch/kirchen/;fk-viva-0519f4fb
+Viva Kirche;Viva Kirche Marthalen;Stationsstrasse 1;8460;Marthalen;ZH;47.628283;8.650758;true;https://vivakirche-marthalen.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-246dee71
+Viva Kirche;Viva Kirche Mattwil;Dorfstrasse 33;8585;Mattwil;TG;47.57651;9.205506;true;https://vivakirche-mattwil.ch;;;Su 09:45;de;https://www.vivakirche.ch/kirchen/;fk-viva-49bb5705
+Viva Kirche;Mosaik-Kirche (Neftenbach);Alte SHstrasse 14;8413;Neftenbach;ZH;47.531447;8.66705;true;https://mosaik-kirche.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-d200ed1a
+Viva Kirche;RHYLIFE (Neuhausen);Zelgstrasse 20;8212;Neuhausen am Rheinfall;SH;47.683685;8.616806;true;https://rhylife.ch;;;;de;https://www.vivakirche.ch/kirchen/;fk-viva-55dc096c
+Viva Kirche;Église Évangélique du Rédempteur (Neuchâtel);av. J.-J. Rousseau 6;2000;Neuchâtel;NE;46.994651;6.934257;true;https://eglise-e-redempteur.ch;;;Su 10:00;fr;https://www.vivakirche.ch/kirchen/;fk-viva-b52c75bf
+Viva Kirche;Viva Kirche Wehntal (Oberweningen);Chlupfwiesstrasse 18;8165;Oberweningen;ZH;47.500975;8.407519;true;https://vivakirche-wehntal.ch;;;Su 09:45;de;https://www.vivakirche.ch/kirchen/;fk-viva-b9d440f6
+Viva Kirche;Viva Kirche Pratteln;Vereinshausstrasse 9;4133;Pratteln;BL;47.51765;7.69749;true;https://vivakirche-pratteln.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-394c36ff
+Viva Kirche;mosaic church Rheinfelden;Erlenweg 4;4310;Rheinfelden;AG;47.550044;7.776834;true;https://mosaichurch.ch;;;;de;https://www.vivakirche.ch/kirchen/;fk-viva-2f2e56ad
+Viva Kirche;Viva Kirche Pfäffikon;Bruggwiesenstrasse 19;8330;Pfäffikon ZH;ZH;47.369639;8.778429;true;https://vivakirche-pfaeffikon.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-94e99301
+Viva Kirche;Eglise Pied du Jura;Rue des Artisans 2;1148;L'Isle;VD;46.621574;6.417007;true;https://stamipieddujura.ch;;;Su 10:00;fr;https://www.vivakirche.ch/kirchen/;fk-viva-b92e237c
+Viva Kirche;Viva Kirche Romanshorn;Hueber Rebgarten 16;8590;Romanshorn;TG;47.561827;9.368066;true;https://vivakirche-romanshorn.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-f0389c78
+Viva Kirche;EFRA (Rafz);Tannewäg 28;8197;Rafz;ZH;47.603676;8.542076;true;https://efra.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-ed3f6c2c
+Viva Kirche;Lenzchile (Reinach);Lenzstrasse 1;5734;Reinach AG;AG;47.256161;8.168634;true;https://lenzchile.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-39631900
+Viva Kirche;Chrischona Richterswil-Samstagern;Weberrütistrasse 6;8833;Samstagern;ZH;47.189952;8.680801;true;https://chrischona-samstagern.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-5650b61b
+Viva Kirche;Viva Kirche Rorbas Freienstein;Alte Brücke 2;8427;Freienstein;ZH;47.530313;8.580874;true;https://vivakirche-rorbas-freienstein.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-bc484a51
+Viva Kirche;Viva Kirche Rümlang;Katzenrütistrasse 2;8153;Rümlang;ZH;47.450583;8.529074;true;https://vivakirche-ruemlang.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-51243d90
+Viva Kirche;Chrischona Reinach;Wiedenweg 7;4153;Reinach BL;BL;47.497269;7.600527;true;https://chrischonareinach.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-806d882f
+Viva Kirche;Eglise ouverte de Renens;Rue de la Savonnerie 7;1020;Renens VD;VD;46.537768;6.58252;true;https://egliseouverterenens.ch;;;;fr;https://www.vivakirche.ch/kirchen/;fk-viva-1f5d9e46
+Viva Kirche;Chrischona Saas Grund;Hotel Atlas;3910;Saas-Grund;VS;46.119413;7.939103;true;;;;Su 20:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-e81f61fd
+Viva Kirche;Viva Kirche Schöftland;Bahnhofstrasse 14;5040;Schöftland;AG;47.303627;8.04935;true;https://vivakirche-schoeftland.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-3da3084c
+Viva Kirche;Église Viva Sierre;Avenue du Rothorn 22;3960;Sierre;VS;46.293597;7.531328;true;https://egliseviva-sierre.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-49bdfa90
+Viva Kirche;Eglise Evangélique Mosaïque Sion;Rue de la Blancherie 17;1950;Sion;VS;46.226101;7.35788;true;https://sion-eglise-mosaique.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-89371347
+Viva Kirche;Viva Kirche Sursee;Sandgruebestrasse 3;6210;Sursee;LU;47.176776;8.110681;true;https://vivakirche-sursee.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-967e77aa
+Viva Kirche;Viva Kirche Schaffhausen;Hauentalstrasse 144;8200;Schaffhausen;SH;47.715304;8.622093;true;https://vivakirche-schaffhausen.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-b2539ec7
+Viva Kirche;Chrischona Schleitheim;Hofstatt 5;8226;Schleitheim;SH;47.74804;8.481469;true;https://chrischona-schleitheim.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-27328f41
+Viva Kirche;Viva Kirche Stammheim;Müsliweg 1;8477;Oberstammheim;ZH;47.634849;8.79469;true;https://vivakirche-stammheim.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-e4652ebb
+Viva Kirche;Viva Kirche Steckborn;Frauenfelderstrasse 21;8266;Steckborn;TG;47.663836;8.985532;true;https://vivakirche-steckborn.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-b8f93921
+Viva Kirche;Viva Kirche Stein am Rhein;Wagenhauserstrasse 38;8260;Stein am Rhein;SH;47.65792;8.853761;true;https://vivakirche-steinamrhein.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-b728d66b
+Viva Kirche;Chrischona Schinznach;Degerfeldstrasse 13;5107;Schinznach Dorf;AG;47.451647;8.146207;true;https://chrischona-schinznach.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-09017fcc
+Viva Kirche;Viva Kirche Limmattal (Schlieren);Urdorferstrasse 38;8952;Schlieren;ZH;47.395043;8.442237;true;https://vivakirche-limmattal.ch;;;"Su 10:00; Su 18:00";de;https://www.vivakirche.ch/kirchen/;fk-viva-07cec5ab
+Viva Kirche;seetal chile (Seon);Chrischonaweg 2;5703;Seon;AG;47.343097;8.159798;true;https://seetal-chile.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-d3840828
+Viva Kirche;Kompass Kirche (Stäfa);Etzelstrasse 44;8712;Stäfa;ZH;47.245241;8.722431;true;https://kompass-kirche.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-363ee582
+Viva Kirche;Chrischona Thalwil;Alte Landstrasse 143;8800;Thalwil;ZH;47.295562;8.561876;true;https://chrischona-thalwil.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-ce764eec
+Viva Kirche;Viva Kirche Thun;Steffisburgstrasse 8;3600;Thun;BE;46.762105;7.630305;true;https://vivakirche-thun.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-8caf4636
+Viva Kirche;Viva Kirche Uri (Brennpunkt);Umfahrungsstrasse 32;6467;Schattdorf;UR;46.858063;8.640824;true;https://brennpunkt-vivakirche-uri.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-a37007b3
+Viva Kirche;Kirche Neuwies (Uster);Neuwiesenstrasse 10;8610;Uster;ZH;47.349424;8.721927;true;https://kirche-neuwies.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-efd1dbb7
+Viva Kirche;Chrischona Wald;Waldeggstrasse 8;8636;Wald ZH;ZH;47.277752;8.917969;true;https://chrischona-wald.ch;;;Su 09:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-5afc576b
+Viva Kirche;Chrischona Waldenburgertal (Oberdorf);Hauptstrasse 4;4436;Oberdorf BL;BL;47.388748;7.749704;true;https://chrischona-waldenburgertal.ch;;;Su 10:10;de;https://www.vivakirche.ch/kirchen/;fk-viva-994a55eb
+Viva Kirche;Viva Kirche Wattwil-Nesslau;Rollenstrasse 13;9630;Wattwil;SG;47.29671;9.086908;true;https://vivakirche-wattwil-nesslau.ch;;;Su 09:45;de;https://www.vivakirche.ch/kirchen/;fk-viva-8df17eaf
+Viva Kirche;Viva Kirche Weinfelden;Marktstrasse 20;8570;Weinfelden;TG;47.566583;9.109842;true;https://vivakirche-weinfelden.ch;;;Sa 17:30;de;https://www.vivakirche.ch/kirchen/;fk-viva-a27cfe92
+Viva Kirche;Viva Kirche Weingarten;Dorfstrasse 26;9508;Weingarten-Kalthäusern;TG;47.524262;8.984149;true;https://vivakirche-weingarten.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-1ca09bed
+Viva Kirche;Viva Kirche Wila;Bahndammstrasse 38;8492;Wila;ZH;47.42008;8.846936;true;https://vivakirche-wila.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-8d8c12cc
+Viva Kirche;Chile Grüze (Winterthur);Industriestrasse 1;8404;Winterthur;ZH;47.4966;8.748355;true;https://chilegrueze.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-e406deab
+Viva Kirche;Viva Kirche Zürich;Wilfriedstrasse 5;8032;Zürich;ZH;47.370329;8.554411;true;https://vivakirche-zuerich.ch;;;"Su 09:30; Su 11:00";de;https://www.vivakirche.ch/kirchen/;fk-viva-6ccc6969
+Viva Kirche;Viva Kirche Zofingen;Frikartstrasse 6;4800;Zofingen;AG;47.283549;7.944832;true;https://vivakirche-zofingen.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-ed0cdfd8
+Viva Kirche;Viva Kirche Zug;Beim Bahnhof 5;6312;Steinhausen;ZG;47.192402;8.479354;true;https://vivakirche-zug.ch;;;Su 10:00;de;https://www.vivakirche.ch/kirchen/;fk-viva-47cdfae6
+Viva Kirche;Chiesa Viva Giubiasco;Via Dr. Falleroni, 5;6512;Giubiasco;TI;46.172449;9.005257;true;https://chiesaviva-giubiasco.ch;;;Su 10:00;it,de;https://www.vivakirche.ch/kirchen/;fk-viva-218dfd3c
+Viva Kirche;Chiesa Viva Lugano;Via Boscioro 20;6962;Viganello;TI;46.013795;8.962056;true;https://chiesaviva-lugano.ch;;;Su 10:00;it,de;https://www.vivakirche.ch/kirchen/;fk-viva-2926228b
+Viva Kirche;Chiesa Viva Locarno;Via G. Cattori 11;6600;Locarno;TI;46.167026;8.800635;true;https://chiesaviva-locarno.ch;;;Su 10:00;it,de;https://www.vivakirche.ch/kirchen/;fk-viva-0d698f37
+Viva Kirche;Chiesa Viva Mendrisio;Via al Gas 8;6850;Mendrisio;TI;45.871375;8.979322;true;https://chiesaviva-mendrisio.ch;;;;it;https://www.vivakirche.ch/kirchen/;fk-viva-6f2937b3

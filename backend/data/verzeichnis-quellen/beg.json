@@ -1,0 +1,75 @@
+{
+ "verband": {
+  "slug": "beg",
+  "name": "BEG NewLife – Bund Evangelischer Gemeinden",
+  "kurzname": "BEG",
+  "website": "https://www.beg-newlife.ch",
+  "logoDatei": "logos/beg.png",
+  "logoQuelle": "https://beg-newlife.ch/wp-content/uploads/2023/11/Logo2.png",
+  "farbe": "#FDD21E",
+  "standortListeUrl": "https://beg-newlife.ch/mitglieder-copy/",
+  "bemerkung": "Mitgliederseite nennt 6 Eintraege; 'Zueger Beratung' (Beratungsfirma, keine Gemeinde) weggelassen, daher 5 Gemeinden. Kleiner Verband."
+ },
+ "gemeinden": [
+  {
+   "name": "Hasli Chile – Evangelische Kirche",
+   "strasse": "Spitzstrasse 10",
+   "plz": "8155",
+   "ort": "Niederhasli",
+   "kanton": "ZH",
+   "website": "http://www.haslichile.ch/",
+   "email": "info@haslichile.ch",
+   "telefon": "+41 44 851 25 36",
+   "sprache": "de",
+   "quelleUrl": "https://beg-newlife.ch/mitglieder-copy/"
+  },
+  {
+   "name": "Evangelische Gemeinde Bremgarten AG",
+   "strasse": "Gartenstrasse 1",
+   "plz": "5620",
+   "ort": "Bremgarten AG",
+   "kanton": "AG",
+   "website": "http://www.egbremgarten.ch/",
+   "email": "office@egbremgarten.ch",
+   "telefon": "+41 56 631 10 10",
+   "sprache": "de",
+   "quelleUrl": "https://beg-newlife.ch/mitglieder-copy/"
+  },
+  {
+   "name": "Evangelische Gemeinde Muri AG",
+   "strasse": "Aarauerstrasse 26",
+   "plz": "5630",
+   "ort": "Muri AG",
+   "kanton": "AG",
+   "website": "http://www.egmuri.ch/",
+   "email": "info@egmuri.ch",
+   "telefon": "+41 56 664 17 61",
+   "sprache": "de",
+   "quelleUrl": "https://beg-newlife.ch/mitglieder-copy/"
+  },
+  {
+   "name": "Fabrikchilä",
+   "strasse": "Kantonsstrasse 15",
+   "plz": "8863",
+   "ort": "Buttikon",
+   "kanton": "SZ",
+   "website": "http://www.fabrikchilä.ch",
+   "email": "info@fabrikpost.ch",
+   "telefon": "+41 55 511 88 15",
+   "sprache": "de",
+   "quelleUrl": "https://beg-newlife.ch/mitglieder-copy/"
+  },
+  {
+   "name": "Evangelische Gemeinde Wohlen AG",
+   "strasse": "Zentralstrasse 17",
+   "plz": "5610",
+   "ort": "Wohlen AG",
+   "kanton": "AG",
+   "website": "http://www.egwohlen.ch/",
+   "email": "info@egwohlen.ch",
+   "telefon": "+41 77 435 30 33",
+   "sprache": "de",
+   "quelleUrl": "https://beg-newlife.ch/mitglieder-copy/"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "verband": {
+  "slug": "vineyard",
+  "name": "Vineyard D-A-CH",
+  "kurzname": "Vineyard",
+  "website": "https://www.vineyard-dach.net",
+  "logoDatei": "logos/vineyard.svg",
+  "logoQuelle": "https://www.vineyard-dach.net/wp-content/uploads/2022/08/vineyardlogo22.svg",
+  "farbe": "#E89460",
+  "standortListeUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/",
+  "bemerkung": "Alle 21 Schweizer Einträge der Verbandsliste (Name, Website, E-Mail), das Verband listet keine Adressen. Strassen von Gemeinde-Websites bzw. Websuche; viele nur mit Ort (Basel, Luzern, Genève, Winterthur, 4 Romandie-Gemeinden ohne eigene Website). Oft Mietlokale, Treffpunkte können wechseln. 'La Vigne de Berne/Zurich' = französischsprachige Gruppen derselben Gemeinde. Farbe aus Website-Akzent (Logo ist schwarz)."
+ },
+ "gemeinden": [
+  {
+   "name": "Vineyard Aarau",
+   "strasse": "Kirchbergstrasse 16",
+   "plz": "5000",
+   "ort": "Aarau",
+   "kanton": "AG",
+   "website": "https://www.vineyardaarau.ch",
+   "email": "info@vineyardaarau.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Basileia Vineyard Basel",
+   "strasse": "",
+   "plz": "",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.vineyard-basel.ch",
+   "email": "vineyard@vineyard-basel.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Bern",
+   "strasse": "Marktgasse 63",
+   "plz": "",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "https://www.vineyard-bern.ch",
+   "email": "office@vineyard-bern.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Berne",
+   "strasse": "Marktgasse 63",
+   "plz": "",
+   "ort": "Bern",
+   "kanton": "BE",
+   "website": "https://www.vineyard-bern.ch",
+   "email": "office@vineyard-bern.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Bülach",
+   "strasse": "Feldstrasse 60",
+   "plz": "8180",
+   "ort": "Bülach",
+   "kanton": "ZH",
+   "website": "https://vineyard-buelach.ch",
+   "email": "office@vineyard-buelach.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Fribourg",
+   "strasse": "",
+   "plz": "",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Genève",
+   "strasse": "",
+   "plz": "",
+   "ort": "Genève",
+   "kanton": "GE",
+   "email": "info@vineyard-geneva.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Herisau",
+   "strasse": "Kasernenstrasse 9a",
+   "plz": "9100",
+   "ort": "Herisau",
+   "kanton": "AR",
+   "website": "https://www.vineyard-herisau.ch",
+   "email": "info@vineyard-herisau.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Hombrechtikon",
+   "strasse": "Eichtalstrasse 62",
+   "plz": "8634",
+   "ort": "Hombrechtikon",
+   "kanton": "ZH",
+   "website": "https://www.vineyard-hombrechtikon.ch",
+   "email": "poscht@vineyard-hombrechtikon.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Langenthal",
+   "strasse": "Marktgasse 34b",
+   "plz": "4900",
+   "ort": "Langenthal",
+   "kanton": "BE",
+   "website": "https://www.vineyard-langenthal.ch",
+   "email": "office@lavine.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Lausanne",
+   "strasse": "",
+   "plz": "",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Liestal",
+   "strasse": "Benzburweg 30a",
+   "plz": "4410",
+   "ort": "Liestal",
+   "kanton": "BL",
+   "website": "https://www.vineyard-liestal.ch",
+   "email": "office@vineyard-liestal.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Luzern",
+   "strasse": "",
+   "plz": "",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "website": "https://www.vineyard-luzern.ch",
+   "email": "info@vineyard-luzern.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Neuchâtel",
+   "strasse": "",
+   "plz": "",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Olten",
+   "strasse": "Tannwaldstrasse 2",
+   "plz": "",
+   "ort": "Olten",
+   "kanton": "SO",
+   "website": "https://www.vineyard-olten.ch",
+   "email": "info@vineyard-olten.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Sursee",
+   "strasse": "Industriestrasse 3",
+   "plz": "6210",
+   "ort": "Sursee",
+   "kanton": "LU",
+   "website": "https://www.vineyard-sursee.ch",
+   "email": "info@vineyard-sursee.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Vevey",
+   "strasse": "",
+   "plz": "",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Wiggertal",
+   "strasse": "Rotfarbstrasse 2",
+   "plz": "4800",
+   "ort": "Zofingen",
+   "kanton": "AG",
+   "website": "https://www.vineyard-wiggertal.ch",
+   "email": "info@vineyard-wiggertal.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Winterthur",
+   "strasse": "",
+   "plz": "",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "website": "https://www.vineyard-winterthur.ch/",
+   "email": "info@vineyard-winterthur.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "Vineyard Zürich",
+   "strasse": "Leutschenbachstrasse 95",
+   "plz": "8050",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://www.vineyard-zuerich.ch",
+   "email": "info@vineyard-zuerich.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  },
+  {
+   "name": "La Vigne de Zurich",
+   "strasse": "Leutschenbachstrasse 95",
+   "plz": "8050",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "website": "https://www.vineyard-zuerich.ch",
+   "email": "office@vineyard-zuerich.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.vineyard-dach.net/entdecke-uns/unsere-vineyards/"
+  }
+ ]
+}
