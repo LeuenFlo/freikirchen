@@ -35,6 +35,9 @@ interface Geste { x0: number; y0: number; h0: number; h: number; imInhalt: boole
   <header class="kopf" (focusin)="kopfFokus($event)">
     <div class="kopf-zeile">
       <a class="wordmark" routerLink="/">Freikirche finden</a>
+      <a class="ibtn" routerLink="/kriterien" aria-label="Welche Gemeinden sind hier?" title="Welche Gemeinden sind hier?">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.info"></path></svg>
+      </a>
       <a class="ibtn" routerLink="/gemerkt" [attr.aria-label]="'Gemerkt' + (m.eintraege().length ? ', ' + m.eintraege().length : '')" title="Gemerkt">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.mark"></path></svg>
         <span class="count">{{ m.eintraege().length || '' }}</span>
@@ -126,6 +129,8 @@ export class KartenSeite {
       // Profil geöffnet: Sheet auf halbe Höhe, damit Karte und Infos sichtbar sind
       if (url.startsWith('/gemeinde')) this.stufe.set('halb');
       else if (url.startsWith('/gemerkt') && this.stufe() === 'klein') this.stufe.set('halb');
+      // Text zum Lesen: ganz öffnen
+      else if (url.startsWith('/kriterien')) this.stufe.set('voll');
     });
 
     afterNextRender(() => {

@@ -28,6 +28,7 @@ const MAX_ZEILEN = 80;
       <button type="button" class="btn primary naehe" [disabled]="s.ortet()" (click)="s.ortung()">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.locate"></path></svg>{{ s.ortet() ? 'Standort wird ermittelt …' : 'In meiner Nähe suchen' }}
       </button>
+      <a class="info-link" routerLink="/kriterien">Welche Gemeinden zeigt die Karte?</a>
     } @else {
       <p class="panel-unter">{{ untertitel() }}</p>
     }
@@ -78,7 +79,7 @@ const MAX_ZEILEN = 80;
     }
   }
 
-  <p class="foot quellen">Standorte aus den Gemeindelisten der Freikirchen-Verbände{{ v.stand() ? ' (Stand ' + v.stand() + ')' : '' }},
+  <p class="foot quellen"><a routerLink="/kriterien">Welche Gemeinden sind hier – und welche nicht?</a><br>Standorte aus den Gemeindelisten der Freikirchen-Verbände{{ v.stand() ? ' (Stand ' + v.stand() + ')' : '' }},
     ergänzt mit Daten © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a> (ODbL)
     und der <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a>.
     Ortssuche: geo.admin.ch. Logos © der jeweiligen Verbände.</p>`,

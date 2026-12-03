@@ -230,6 +230,15 @@ kf-filter{display:block;min-width:0}
 .panel-titel:focus{outline:none}
 .panel-unter{margin:0;color:var(--muted);font-size:14px}
 .btn.naehe{align-self:flex-start;min-height:48px;margin-top:10px}
+.info-link{align-self:flex-start;margin-top:8px;font-size:14px;color:var(--muted);text-underline-offset:3px}
+/* Fliesstext (Seite «Welche Gemeinden sind hier?») */
+.text .lead{margin:0;font-size:16px;line-height:1.5}
+.text .abschnitt{display:flex;flex-direction:column;gap:8px}
+.text h2{display:flex;align-items:baseline;gap:10px;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.text h2 .anz{margin-left:auto;font-size:14px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.text .abschnitt>p,.text .abschnitt>ul:not(.rows){margin:0;font-size:15px;line-height:1.5}
+.text .abschnitt>ul:not(.rows){padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.text .rows .rt{font-size:15px}
 .seg.zwei{grid-template-columns:1fr 1fr}
 .panel-inhalt .row{min-height:58px;padding:9px 6px;margin:0 -6px;border-radius:12px;gap:12px}
 .panel-inhalt .rows>li+li{border-top:1px solid var(--line)}

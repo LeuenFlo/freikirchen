@@ -91,7 +91,9 @@ import { VerbandLogo } from '../ui/verband-logo';
       <span>@if (g.verzeichnis; as vz) { @if (vz.ohneVerband) { Angaben von der Website der Gemeinde (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }geprüft am {{ vz.stand }}). } @else { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). } }
       @if (g.quelle === 'religionslandkarte-be') { Daten: <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a> (Amt für Geoinformation){{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
       @else if (g.quelle !== 'verzeichnis') { Daten © OpenStreetMap-Mitwirkende (ODbL){{ g.ergaenztDurch ? ', ergänzt durch die Religionslandkarte Kanton Bern' : '' }}{{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
-      @if (g.osmUrl) { <a [href]="g.osmUrl" target="_blank" rel="noopener">Eintrag auf OpenStreetMap ansehen oder verbessern</a> }</span></p>
+      @if (!g.verzeichnis && g.quelle !== 'testdaten') { Steht in keiner Verbandsliste und ist nicht einzeln geprüft. }
+      @if (g.osmUrl) { <a [href]="g.osmUrl" target="_blank" rel="noopener">Eintrag auf OpenStreetMap ansehen oder verbessern</a> }
+      <br><a routerLink="/kriterien">Warum steht diese Gemeinde hier?</a></span></p>
   </section>
   <kf-kontakt-sheet [gemeinde]="g" />
   } @else if (fehler()) {
