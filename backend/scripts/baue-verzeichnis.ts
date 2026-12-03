@@ -13,7 +13,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { config } from '../src/config';
-import { distanzKm } from '../src/geo';
+import { distanzKm, trefferPasst } from '../src/geo';
 import { parseServiceTimes } from '../src/gottesdienste';
 import type { Verband } from '../src/types';
 import type { Verzeichnis, VerzeichnisEintrag } from '../src/verzeichnis';
@@ -48,8 +48,8 @@ export function gottesdiensteNachOsm(roh: string | undefined): string | undefine
 type Treffer = { lat: number; lon: number; genau: boolean } | null;
 const cache: Record<string, Treffer> = existsSync(CACHE_DATEI) ? JSON.parse(readFileSync(CACHE_DATEI, 'utf8')) : {};
 
-async function suche(text: string, origins: string): Promise<{ lat: number; lon: number; origin: string; label: string }[]> {
-  const url = `${config.geoAdminUrl}?type=locations&limit=3&sr=4326&origins=${origins}&searchText=${encodeURIComponent(text)}`;
+async function suche(text: string, origins: string, limit = 3): Promise<{ lat: number; lon: number; origin: string; label: string }[]> {
+  const url = `${config.geoAdminUrl}?type=locations&limit=${limit}&sr=4326&origins=${origins}&searchText=${encodeURIComponent(text)}`;
   const res = await fetch(url, { headers: { 'User-Agent': config.userAgent } });
   if (!res.ok) throw new Error(`geo.admin.ch ${res.status}`);
   const j = (await res.json()) as { results?: { attrs: { lat: number; lon: number; origin: string; label: string } }[] };
@@ -62,9 +62,14 @@ async function geokodieren(g: RohGemeinde): Promise<Treffer> {
   if (schluessel in cache) return cache[schluessel];
   let t: Treffer = null;
   if (strasse && (plz || ort)) {
-    const r = (await suche(`${strasse} ${plz ?? ''} ${ort ?? ''}`, 'address'))[0];
-    // Nur übernehmen, wenn die PLZ passt (sonst ist es oft dieselbe Strasse in einem anderen Ort).
-    if (r && (!plz || r.label.includes(plz))) t = { lat: r.lat, lon: r.lon, genau: true };
+    // Abgekürzte Strassen («Seminarstr. 37») findet die Suche schlechter; Biel schreibt «Jakob-Strasse» statt «Jakobstrasse».
+    const text = strasse.replace(/str\.(?=\s|\d|$)/i, 'strasse');
+    for (const variante of new Set([text, text.replace(/([a-zäöü])strasse\b/i, '$1-Strasse')])) {
+      // Nur übernehmen, wenn PLZ bzw. Ort passen (sonst ist es oft dieselbe Strasse in einem anderen Ort) und Strasse/Hausnummer stimmen.
+      const treffer = (await suche(`${variante} ${plz ?? ''} ${ort ?? ''}`, 'address', 10)).filter((x) => (plz ? x.label.includes(plz) : !ort || x.label.toLowerCase().includes(ort.toLowerCase())));
+      const r = treffer.find((x) => trefferPasst(variante, x.label)) ?? treffer.find((x) => trefferPasst(variante, x.label, true));
+      if (r) { t = { lat: r.lat, lon: r.lon, genau: true }; break; }
+    }
   }
   if (!t && (plz || ort)) {
     const r = (await suche(`${plz ?? ''} ${ort ?? ''}`.trim(), 'zipcode,gg25'))[0];
@@ -122,10 +127,11 @@ async function main() {
   }
 
   // Dubletten über Verbände hinweg. Rang 0 = Verband/Bewegung, Rang 1 = kantonaler Dachverband (FCELT, AVEE: führt
-  // Gemeinden, die auch bei ihrem Bundesverband stehen), Rang 2 = Dachverband mit Einzelmitgliedern (RES, SEA).
+  // Gemeinden, die auch bei ihrem Bundesverband stehen), Rang 2/3 = Dachverband mit Einzelmitgliedern (RES, SEA),
+  // Rang 4 = einzeln geprüfte Gemeinden ohne Verband («weitere»).
   // Steht dieselbe Gemeinde in zwei Listen, gilt der Eintrag mit dem tieferen Rang. Gleiche ID (doppelt erfasst)
   // wird ebenfalls entfernt. Bei gleichem Rang wird nichts entfernt, nur gemeldet.
-  const RANG: Record<string, number> = { fcelt: 1, avee: 1, res: 2, sea: 3 };
+  const RANG: Record<string, number> = { fcelt: 1, avee: 1, res: 2, sea: 3, weitere: 4 };
   const rang = (slug: string) => RANG[slug] ?? 0;
   const host = (u?: string) => { try { return new URL(u!).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; } };
   // Hosts, die viele Gemeinden teilen (soziale Medien, Baukästen, Verbandsseiten), sagen nichts über Gleichheit.
@@ -148,7 +154,9 @@ async function main() {
     if (normName(a.name) === normName(b.name)) return true;
     const ha = eigenerHost(a);
     if (ha && ha === eigenerHost(b)) return true;
-    if (!(a.lageGenau && b.lageGenau && d < 0.1)) return false;
+    // Gleiches Gebäude: beide Lagen genau und < 100 m, oder dieselbe Adresse (auch wenn sie nicht genau geokodiert werden konnte).
+    const gleicheAdresse = !!a.strasse && !!b.strasse && normName(a.strasse) === normName(b.strasse) && (a.plz === b.plz || normName(a.ort ?? '') === normName(b.ort ?? ''));
+    if (!(gleicheAdresse || (a.lageGenau && b.lageGenau && d < 0.1))) return false;
     return teile(a).some((w) => teile(b).includes(w)) || kuerzelPasst(a, b) || kuerzelPasst(b, a);
   };
   const weg = new Set<number>();

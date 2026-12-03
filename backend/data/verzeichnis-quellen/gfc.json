@@ -550,8 +550,6 @@
    "plz": "2800",
    "ort": "Delémont",
    "kanton": "JU",
-   "lat": 47.3668919,
-   "lon": 7.3324722,
    "website": "https://epcdelemont.ch/",
    "sprache": "fr",
    "quelleUrl": "https://www.gfc.ch/unsere-standorte/"
@@ -727,7 +725,7 @@
    "name": "CpC Ticino",
    "strasse": "Via Luserte Sud 8",
    "plz": "6572",
-   "ort": "Magadino",
+   "ort": "Quartino",
    "kanton": "TI",
    "lat": 46.15117366950848,
    "lon": 8.911083477999714,

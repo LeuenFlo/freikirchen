@@ -139,7 +139,7 @@
    "kanton": "ZH",
    "lat": 47.3352084,
    "lon": 8.8543976,
-   "website": "http://www.emkb.ch",
+   "website": "https://baeretswil-uster-duebendorf.emk-schweiz.ch/",
    "email": "baeretswil@emk-schweiz.ch",
    "sprache": "de",
    "quelleUrl": "https://emk-schweiz.ch/kirchgemeinden/"
@@ -191,7 +191,7 @@
    "kanton": "ZH",
    "lat": 47.3980458,
    "lon": 8.6164251,
-   "website": "http://emk-duebendorf.ch",
+   "website": "https://baeretswil-uster-duebendorf.emk-schweiz.ch/",
    "sprache": "de",
    "quelleUrl": "https://emk-schweiz.ch/kirchgemeinden/"
   },
@@ -592,7 +592,7 @@
    "kanton": "ZH",
    "lat": 47.3480818,
    "lon": 8.7252217,
-   "website": "http://emk-uster.ch",
+   "website": "https://baeretswil-uster-duebendorf.emk-schweiz.ch/",
    "email": "uster@emk-schweiz.ch",
    "sprache": "de",
    "quelleUrl": "https://emk-schweiz.ch/kirchgemeinden/"
@@ -628,8 +628,6 @@
    "plz": "5210",
    "ort": "Windisch",
    "kanton": "AG",
-   "lat": 47.4697846,
-   "lon": 8.2100347,
    "website": "https://windisch.emk-schweiz.ch/",
    "sprache": "de",
    "quelleUrl": "https://emk-schweiz.ch/kirchgemeinden/"

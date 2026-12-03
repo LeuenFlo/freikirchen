@@ -36,8 +36,6 @@
    "strasse": "Hauptstrasse 7",
    "plz": "8280",
    "ort": "Kreuzlingen",
-   "lat": 47.6439419,
-   "lon": 9.1815454,
    "website": "http://www.bodenseekirche.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -156,8 +154,6 @@
    "strasse": "Via Camara 16",
    "plz": "6932",
    "ort": "Breganzona",
-   "lat": 46.0110023,
-   "lon": 8.9303637,
    "website": "http://www.ceplugano.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -281,11 +277,9 @@
   },
   {
    "name": "Gemeindezentrum Bethel Baden-Wettingen",
-   "strasse": "Seminarstr. 37",
+   "strasse": "Seminarstrasse 37",
    "plz": "5430",
    "ort": "Wettingen",
-   "lat": 47.4610087,
-   "lon": 8.3153993,
    "website": "http://www.gzb.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -324,8 +318,6 @@
    "strasse": "Bahnhofstrasse 40a",
    "plz": "8590",
    "ort": "Romanshorn",
-   "lat": 47.5651709,
-   "lon": 9.3660401,
    "website": "http://www.kaleo-kirche.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -344,8 +336,6 @@
    "strasse": "Hauptstrasse 137 C",
    "plz": "8274",
    "ort": "Tägerwilen",
-   "lat": 47.6578313,
-   "lon": 9.127064,
    "website": "http://www.kaleo-kirche.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -354,8 +344,6 @@
    "strasse": "Schweizersbildstrasse 41",
    "plz": "8207",
    "ort": "Schaffhausen",
-   "lat": 47.7185792,
-   "lon": 8.6504819,
    "website": "http://www.life-church.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },
@@ -384,8 +372,6 @@
    "strasse": "Hauptstrasse 32",
    "plz": "5734",
    "ort": "Reinach",
-   "lat": 47.250412,
-   "lon": 8.1832819,
    "website": "http://reinach.momentum-church.ch",
    "quelleUrl": "https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/"
   },

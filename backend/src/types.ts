@@ -49,7 +49,7 @@ export interface Gemeinde {
   lageUngefaehr?: boolean;    // nur die Ortsmitte ist bekannt
   quelle: 'openstreetmap' | 'religionslandkarte-be' | 'verzeichnis' | 'testdaten';
   ergaenztDurch?: 'religionslandkarte-be';  // OSM-Eintrag mit Angaben aus der Religionslandkarte ergänzt
-  verzeichnis?: { verband: string; quelleUrl?: string; stand: string };  // Angaben aus dem Freikirchen-Verzeichnis
+  verzeichnis?: { verband: string; quelleUrl?: string; stand: string; ohneVerband?: boolean };  // Angaben aus dem Freikirchen-Verzeichnis
   verzeichnisId?: string;     // ID des Verzeichniseintrags, wenn er mit dieser Gemeinde zusammengeführt wurde
   selbstgepflegt: boolean;    // Angaben wurden von der Gemeinde ergänzt
   distanzKm?: number;

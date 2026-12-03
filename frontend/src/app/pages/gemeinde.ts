@@ -88,7 +88,7 @@ import { VerbandLogo } from '../ui/verband-logo';
     </dl>
 
     <p class="trust"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.shield"></path></svg>
-      <span>@if (g.verzeichnis; as vz) { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). }
+      <span>@if (g.verzeichnis; as vz) { @if (vz.ohneVerband) { Angaben von der Website der Gemeinde (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }geprüft am {{ vz.stand }}). } @else { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). } }
       @if (g.quelle === 'religionslandkarte-be') { Daten: <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a> (Amt für Geoinformation){{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
       @else if (g.quelle !== 'verzeichnis') { Daten © OpenStreetMap-Mitwirkende (ODbL){{ g.ergaenztDurch ? ', ergänzt durch die Religionslandkarte Kanton Bern' : '' }}{{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
       @if (g.osmUrl) { <a [href]="g.osmUrl" target="_blank" rel="noopener">Eintrag auf OpenStreetMap ansehen oder verbessern</a> }</span></p>

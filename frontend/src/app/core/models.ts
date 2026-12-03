@@ -25,7 +25,7 @@ export interface Gemeinde {
   lageUngefaehr?: boolean;
   quelle: 'openstreetmap' | 'religionslandkarte-be' | 'verzeichnis' | 'testdaten';
   ergaenztDurch?: 'religionslandkarte-be';
-  verzeichnis?: { verband: string; quelleUrl?: string; stand: string };
+  verzeichnis?: { verband: string; quelleUrl?: string; stand: string; ohneVerband?: boolean };
   verzeichnisId?: string;
   selbstgepflegt: boolean;
   distanzKm?: number;

@@ -193,8 +193,8 @@
   },
   {
    "name": "EGW Luzern",
-   "strasse": "",
-   "plz": "",
+   "strasse": "St. Karlistrasse 13",
+   "plz": "6004",
    "ort": "Luzern",
    "kanton": "LU",
    "lat": 47.054235,

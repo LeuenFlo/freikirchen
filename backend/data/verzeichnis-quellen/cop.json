@@ -1,0 +1,92 @@
+{
+ "verband": {
+  "slug": "cop",
+  "name": "The Church of Pentecost Switzerland",
+  "kurzname": "Church of Pentecost",
+  "website": "https://thecop-swiss.ch",
+  "farbe": "#1F4E9C",
+  "standortListeUrl": "https://thecop-swiss.ch/districts/",
+  "bemerkung": "Standortliste «Districts»/«Locations» von thecop-swiss.ch (vier Districts, 9 Gemeinden). Basel: englisch/deutsche und französische Fortified City Church am selben Ort als ein Eintrag; «Winterthur City Church» ohne Adresse auf der Seite (nur Ort). Gottesdienstzeiten von den Seiten der einzelnen Gemeinden. Telefonnummern auf der Seite sind Mobilnummern von Ältesten – nicht übernommen. Kein Logo übernommen."
+ },
+ "gemeinden": [
+  {
+   "name": "The Church of Pentecost – PIWC Geneva",
+   "strasse": "Rue de Lausanne 14",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "sprache": "en,fr",
+   "quelleUrl": "https://thecop-swiss.ch/districts/"
+  },
+  {
+   "name": "The Church of Pentecost – PIWC Lausanne",
+   "strasse": "Chemin du Martinet 28",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "gottesdienste": "So 10:00",
+   "sprache": "en,fr",
+   "quelleUrl": "https://thecop-swiss.ch/districts/geneva-district/lausanne-assembly/"
+  },
+  {
+   "name": "The Church of Pentecost – PIWC Sion (St-Maurice)",
+   "strasse": "Rue Antoine de Quartéry 1",
+   "plz": "1890",
+   "ort": "Saint-Maurice",
+   "kanton": "VS",
+   "gottesdienste": "So 10:00",
+   "sprache": "en,fr",
+   "quelleUrl": "https://thecop-swiss.ch/districts/geneva-district/sion-assembly/"
+  },
+  {
+   "name": "The Church of Pentecost – PIWC Bern",
+   "strasse": "Zentweg 17A",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "gottesdienste": "So 11:00",
+   "sprache": "en",
+   "quelleUrl": "https://thecop-swiss.ch/districts/zurich-district/piwc-bern/"
+  },
+  {
+   "name": "Fortified City Church Basel (Church of Pentecost)",
+   "strasse": "Schwarzwaldallee 175",
+   "plz": "4058",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.baselcitychurches.ch/",
+   "email": "info@baselcitychurches.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "en,de,fr",
+   "quelleUrl": "https://thecop-swiss.ch/districts/"
+  },
+  {
+   "name": "ZurichCityChurch (Church of Pentecost)",
+   "strasse": "Althardstrasse 158",
+   "plz": "8105",
+   "ort": "Regensdorf",
+   "kanton": "ZH",
+   "website": "https://zurichcitychurch.org/",
+   "gottesdienste": "So 10:00",
+   "sprache": "en,de,fr",
+   "quelleUrl": "https://zurichcitychurch.org/"
+  },
+  {
+   "name": "The Church of Pentecost – Zurich Central Assembly",
+   "strasse": "Hertistrasse 27A",
+   "plz": "8304",
+   "ort": "Wallisellen",
+   "kanton": "ZH",
+   "gottesdienste": "So 12:00",
+   "sprache": "en",
+   "quelleUrl": "https://thecop-swiss.ch/districts/zurich-district/zurich-central-assembly/"
+  },
+  {
+   "name": "The Church of Pentecost – Winterthur City Church",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "sprache": "en",
+   "quelleUrl": "https://thecop-swiss.ch/districts/"
+  }
+ ]
+}

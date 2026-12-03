@@ -117,3 +117,53 @@ test('Alttäufer gelten als Mennoniten, Neutäufer als ETG', async () => {
   assert.equal(verbandSlugAusName('Baptistengemeinde Basel'), 'baptisten');
   assert.equal(verbandSlugAusName('Eglise évangélique méthodiste Onex'), 'emk');
 });
+
+test('Gleicher Name geht vor Distanz: Nachbargemeinde schnappt sich den OSM-Punkt nicht (Meyrin)', () => {
+  const vzM: Verzeichnis = { ...vz, verbaende: [...vz.verbaende,
+    { slug: 'adventisten', name: 'Adventisten', kurzname: 'Adventisten', website: 'https://adventisten.example', farbe: '#000', anzahl: 1 },
+    { slug: 'free', name: 'FREE', kurzname: 'FREE', website: 'https://free.example', farbe: '#000', anzahl: 1 }] };
+  const basis = [osm({ id: 'way-ee', name: 'Église Evangélique de Meyrin', kontakt: { website: 'https://www.eemeyrin.ch/' }, lat: 46.22846, lon: 6.0703 })];
+  // Der Adventisten-Eintrag liegt näher am OSM-Punkt und wird zuerst verarbeitet
+  const eintraege = [
+    verzeichnisZuGemeinde(eintrag({ id: 'fk-adventisten-1', verband: 'adventisten', name: 'Eglise Adventiste Meyrin', lat: 46.228441, lon: 6.070342 }), vzM),
+    verzeichnisZuGemeinde(eintrag({ id: 'fk-free-1', verband: 'free', name: 'Eglise évangélique de Meyrin', website: 'https://eemeyrin.ch/', lat: 46.228451, lon: 6.0703 }), vzM),
+  ];
+  const r = mitVerzeichnis(basis, eintraege);
+  assert.equal(r.find((g) => g.id === 'way-ee')?.verzeichnisId, 'fk-free-1');
+  assert.ok(r.some((g) => g.id === 'fk-adventisten-1'), 'Adventisten bleiben eigener Eintrag');
+});
+
+test('Liste «weitere»: Gemeinde ohne Verband, auch wenn der Name nach einem Verband klingt', async () => {
+  const { verbandSlugAusName } = await import('../src/verzeichnis');
+  const vzW: Verzeichnis = { ...vz, verbaende: [...vz.verbaende,
+    { slug: 'weitere', name: 'Weitere Freikirchen', kurzname: 'Weitere', website: 'https://w.example', farbe: '#000', anzahl: 1 }] };
+  const w = verzeichnisZuGemeinde(eintrag({ id: 'fk-weitere-1', verband: 'weitere', name: 'Evangelical Baptist Church of Geneva', quelleUrl: 'https://ebcg.example' }), vzW);
+  assert.equal(w.verbandSlug, undefined);
+  assert.equal(w.verzeichnis?.ohneVerband, true);
+  assert.equal(w.verzeichnis?.quelleUrl, 'https://ebcg.example');
+  // Ohne Gegenstück in OSM bleibt sie ohne Verband (keine Erkennung «baptisten» am Namen)
+  const allein = mitVerzeichnis([], [w]);
+  assert.equal(allein[0].verbandSlug, undefined);
+  // Mit OSM-Punkt «Chiesa Battista …» im selben Gebäude und gemeinsamem Namensteil: zusammengeführt, weiterhin ohne Verband
+  const r = mitVerzeichnis([osm({ id: 'node-b', name: 'Evangelical Baptist Church' })], [w]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].verzeichnisId, 'fk-weitere-1');
+  assert.equal(r[0].verbandSlug, undefined);
+  // Ohne Verband zählt nicht als «gleicher Verband»: keine Zuordnung über 150 m hinaus
+  const weit = mitVerzeichnis([osm({ id: 'node-x', name: 'Freikirche', lat: 46.6852, lon: 7.85737 })], [w]);
+  assert.equal(weit.length, 2);
+  assert.equal(verbandSlugAusName('Chiesa Viva (Missione Popolare Evangelica)'), 'viva');
+  assert.equal(verbandSlugAusName('Centro Cristiano', 'https://mpe-mendrisio.ch'), 'viva');
+  assert.equal(verbandSlugAusName('Église réformée baptiste de la Broye'), undefined);
+  assert.equal(verbandSlugAusName('Baptistengemeinde Bülach'), 'baptisten');
+});
+
+test('Gleicher Name ohne Füllwörter: dieselbe Gemeinde auch 300 m daneben (Chavornay); allgemeine Namen nicht', () => {
+  const vzR: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'res', name: 'RES', kurzname: 'RES', website: 'https://res.example', farbe: '#000', anzahl: 1 }] };
+  const e = verzeichnisZuGemeinde(eintrag({ id: 'fk-res-1', verband: 'res', name: 'Centre Chrétien de Chavornay', lat: 46.71093, lon: 6.56408 }), vzR);
+  const r = mitVerzeichnis([osm({ id: 'node-c', name: 'Centre Chrétien Chavornay', lat: 46.71093, lon: 6.56805 })], [e]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].verzeichnisId, 'fk-res-1');
+  const allgemein = verzeichnisZuGemeinde(eintrag({ id: 'fk-res-2', verband: 'res', name: 'Freikirche', lat: 46.71093, lon: 6.56408 }), vzR);
+  assert.equal(mitVerzeichnis([osm({ id: 'node-f', name: 'Freikirche', lat: 46.71093, lon: 6.56805 })], [allgemein]).length, 2);
+});

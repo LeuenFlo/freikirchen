@@ -1,13 +1,14 @@
 # Herkunft der Daten im Freikirchen-Verzeichnis
 
-Stand: 2026-12-03. Das Verzeichnis umfasst **977 Gemeinden aus 38 Listen**. Aufgenommen ist, wer zu einem der folgenden Kreise gehört:
+Stand: 2026-12-03. Das Verzeichnis umfasst **1029 Gemeinden aus 40 Listen**. Aufgenommen ist, wer zu einem der folgenden Kreise gehört:
 
 1. die 19 Mitglieder von [Freikirchen.ch](https://freikirchen.ch/organisation/mitglieder/) (Dachverband Freikirchen und christliche
    Gemeinschaften Schweiz) und sein Beobachter Foursquare Suisse,
 2. die Kirchen-Unionen des [Réseau évangélique suisse (RES)](https://evangelique.ch/unions/) in der Romandie,
-3. weitere Bewegungen mit mehreren Schweizer Standorten (ICF, Action Biblique, Hillsong, C3, Gospel Center, CCINE),
+3. weitere Bewegungen mit mehreren Schweizer Standorten (ICF, Action Biblique, Hillsong, C3, Gospel Center, CCINE, Church of Pentecost),
 4. Gemeinden ohne Verband, die Mitglied des RES, einer seiner kantonalen Sektionen oder einer Sektion der
-   [Schweizerischen Evangelischen Allianz (SEA)](https://each.ch/unsere-mitglieder/lokale-allianzen/) sind (zwei Sammellisten).
+   [Schweizerischen Evangelischen Allianz (SEA)](https://each.ch/unsere-mitglieder/lokale-allianzen/) sind (zwei Sammellisten),
+5. einzeln geprüfte Freikirchen ohne erfassten Verband (Liste `weitere`, siehe unten) – in der App «ohne Verband».
 
 Pro Verband wurde die Standortliste auf der **eigenen Website des Verbands** übernommen; wo sie nur Namen oder Orte nennt, stammen
 Adresse und Gottesdienstzeit von der **Website der jeweiligen Gemeinde** (`quelleUrl`). Nicht übernommen: Namen, persönliche
@@ -20,10 +21,10 @@ Einzelheiten zu jeder Liste stehen im Feld `verband.bemerkung` der jeweiligen JS
 |---|---|---:|---|---:|---|
 | Viva Kirche | [vivakirche.ch/kirchen](https://www.vivakirche.ch/kirchen/) | 93 | ja (eingebettete Daten) | 86 | vollständig |
 | FEG | [feg.ch/besuchen/feg-standorte](https://www.feg.ch/besuchen/feg-standorte) | 91 | ja (Kartenmarker) | 84 | Kinderheim weggelassen |
-| SPM | [pfingstmission.ch/…/eine-spm-gemeinde-finden](https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/) | 69 | ja, 2 Koordinaten falsch → geokodiert | – | Vandans (AT) weggelassen |
+| SPM | [pfingstmission.ch/…/eine-spm-gemeinde-finden](https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/) | 69 | ja, 9 Koordinaten falsch → geokodiert | – | Vandans (AT) weggelassen |
 | Adventisten | [termine.adventisten.ch/api/churches](https://adventisten.ch/kontakt/kirchensuche/) + [adventiste.ch](https://www.adventiste.ch/contact/eglises/) | 64 | ja | 59 | Deutschschweiz + Romandie/Tessin |
-| GfC | [gfc.ch/unsere-standorte](https://www.gfc.ch/unsere-standorte/) | 61 | ja (Karte) | – | inkl. EpC/CpC |
-| EMK | [emk-schweiz.ch/kirchgemeinden](https://emk-schweiz.ch/kirchgemeinden/) | 53 | 49 ja, 4 geokodiert | – | Bregenz (AT) weggelassen |
+| GfC | [gfc.ch/unsere-standorte](https://www.gfc.ch/unsere-standorte/) | 61 | ja (Karte), 1 Koordinate falsch → geokodiert | – | inkl. EpC/CpC |
+| EMK | [emk-schweiz.ch/kirchgemeinden](https://emk-schweiz.ch/kirchgemeinden/) | 53 | 48 ja, 5 geokodiert | – | Bregenz (AT) weggelassen |
 | Heilsarmee | [heilsarmee.ch/unsere-standorte](https://heilsarmee.ch/unsere-standorte/) | 50 | ja | – | nur «Korps», keine Sozialinstitutionen |
 | EGW | [egw.ch/egw/gemeinden](https://www.egw.ch/egw/gemeinden) | 35 | ja (Karte) | – | Quelle ohne Adressen |
 | BewegungPlus | [bewegungplus.ch/standorte](https://www.bewegungplus.ch/standorte) | 30 | ja (Karte) | – | |
@@ -67,6 +68,30 @@ Nicht erfasst: Mouvement de discipulat **@home** – ein Netz von Hausgemeinden 
 | Gospel Center (Gospel Wave) | [gospel-center.org](https://gospel-center.org/) | 4 | geokodiert | 3 | 6 weitere Standorte sind FREE-Mitglied und stehen dort |
 | C3 Church | Websites der Gemeinden ([c3zurich.ch](https://c3zurich.ch/sunday-services/)) | 3 | geokodiert | 3 | weltweite Standortsuche nicht auslesbar – evtl. unvollständig |
 | Hillsong | [hillsong.com/switzerland](https://hillsong.com/switzerland/) | 3 | geokodiert | 2 | Zürich, Genève, Lausanne |
+| Church of Pentecost | [thecop-swiss.ch/districts](https://thecop-swiss.ch/districts/) | 8 | geokodiert, 1 nur Ort | 6 | ghanaisch-pfingstlich, 4 Districts; Basel (zwei Sprachgruppen) als ein Eintrag; Telefonnummern sind Mobilnummern von Ältesten – nicht übernommen |
+
+## Einzeln geprüfte Gemeinden ohne Verband (Liste `weitere`, erfasst am 3.12.2026)
+
+Freikirchen, die in keiner Verbands- oder Sammelliste stehen. Entdeckt über Hinweislisten – Allianz-/Netzwerkseiten (z. B.
+Allianz Zug, Réseau évangélique Genève), kantonale Religionsverzeichnisse (geo-religions.ch, Re:Spiri Tessin, Religionsvielfalt
+im Kanton Luzern), das Lexikon von relinfo (Brüdergemeinden), ein Verzeichnis der Migrationsgemeinden (SPI St. Gallen, 2015) und
+Websuche. **Aus diesen Hinweislisten wurde nichts übernommen**: Jede Gemeinde ist einzeln auf ihrer eigenen Website geprüft
+(`quelleUrl`) – regelmässiger öffentlicher Gottesdienst in der Schweiz, freikirchliche Selbstbezeichnung oder Bekenntnis,
+Lebenszeichen 2025/2026. Nicht aufgenommen: Gemeinden, die zu einer Landeskirche gehören, nicht-trinitarische Gruppen,
+umstrittene Bewegungen (z. B. Universalkirche/IURD, International Churches of Christ, Christ Embassy) und Gemeinden ohne
+prüfbare Website (nur Facebook/Instagram). Keine Telefonnummern (oft private Anschlüsse).
+
+| Region | Gemeinden | Beispiele |
+|---|---:|---|
+| Tessin | 2 | Chiesa Logos (Taverne), Centro Cristiano Parola Vivente (Vezia) |
+| Zug, Luzern | 5 | Church ErLäbt (Cham), Lift International Church (Baar), All for Jesus (Unterägeri), International Church of Lucerne, Gemeinde Christi Luzern |
+| Genf | 8 | Église évangélique internationale, Geneva Bible Church, Chinese Bible Church, Evangelical Baptist Church, Redeemer Grace, Renaissance u. a. |
+| Waadt, Neuenburg, Freiburg, Wallis | 12 | 4 reformiert-baptistische Gemeinden, Lausanne Free Church, F.E.P.E.S «L'Eternel est Bon» (4 Orte), portugiesischsprachige Gemeinden |
+| Deutschschweiz | 17 | chinesische Gemeinden Zürich/Basel/Bern, tamilische, portugiesische, spanische und afrikanische Gemeinden, 10 Brüdergemeinden (Christliche Versammlungen) |
+
+Weitere Hinweise (v. a. Migrationsgemeinden nur mit Facebook-Seite in Genf, Lausanne, Tessin) sind nicht geprüft und fehlen.
+Im Tessin und in Graubünden fanden sich trotz gezielter Suche kaum weitere Freikirchen: Die Abdeckung dort ist bei Gemeinden
+mit eigener Website hoch; die Zahl ist tief, weil es dort wenige Freikirchen gibt.
 
 ## Sammellisten: Gemeinden ohne erfassten Verband (erfasst am 3.12.2026)
 
@@ -79,20 +104,22 @@ Steht eine Gemeinde in mehreren Listen, gilt beim Build (`scripts/baue-verzeichn
 (FCELT, AVEE) und dieser vor den Sammellisten (RES vor SEA). Als dieselbe Gemeinde gilt: gleicher Name, gleiche eigene Website oder
 gleiches Gebäude mit gemeinsamem Namensteil – die Lage allein nie, weil oft zwei Gemeinden ein Gebäude teilen.
 
-**Geokodierung:** fehlende Koordinaten über die Adresssuche von [geo.admin.ch](https://api3.geo.admin.ch) (Bund);
-ohne Strasse nur Ortsmitte (`lageGenau: false`, in der App vermerkt; 32 Einträge).
+**Geokodierung:** fehlende Koordinaten über die Adresssuche von [geo.admin.ch](https://api3.geo.admin.ch) (Bund). Ein Treffer
+gilt nur, wenn PLZ (bzw. Ort), Strassenname und Hausnummer passen (`trefferPasst` in `src/geo.ts`); sonst nur Ortsmitte
+(`lageGenau: false`, in der App vermerkt; 46 Einträge).
 
 ## Geprüfte, aber nicht genutzte Quellen
 
 - **Kanton Solothurn, «Religionsgemeinschaften»** ([opendata.swiss](https://opendata.swiss/de/dataset/religionsgemeinschaften3), freie Nutzung, Stand 2024):
   16 freikirchliche Einträge, 13 schon im Verzeichnis; EMK Grenchen und Gerlafingen fehlen in der EMK-Liste und wurden nicht übernommen.
 - **geo-religions.ch** (Centre intercantonal d'information sur les croyances; Genf, Waadt, Tessin, über 1500 Kultusorte):
-  inhaltlich die beste Quelle, aber ohne Lizenzangabe – nicht kopiert. Anfrage an das CIC nötig.
+  inhaltlich die beste Quelle, aber ohne Lizenzangabe – nicht kopiert, nur als Hinweisliste für die Liste `weitere` genutzt.
+  Für eine vollständige Übernahme wäre eine Anfrage an das CIC nötig.
 - **Religionsvielfalt im Kanton Luzern** (Universität Luzern) und **Inforel Basel**: keine Lizenzangabe – nicht kopiert.
 - **SITG Genf, swissNAMES3D, Wikidata, Geodaten BS/JU/Winterthur:** offen, enthalten aber kaum oder keine Freikirchen.
 - **Google Maps:** nicht genutzt (Nutzungsbedingungen erlauben kein Übernehmen der Einträge auf eine eigene Karte).
-- Nicht belegbar und deshalb weggelassen: Kirche des Nazareners (nur eine Gründung in Genf ohne Adresse), Brüdergemeinden (keine
-  offizielle Standortliste), International Baptist Convention (Liste nur als Google-Karte).
+- Nicht belegbar und deshalb weggelassen: Kirche des Nazareners (nur eine Gründung in Genf ohne Adresse), International Baptist
+  Convention (Liste nur als Google-Karte). Brüdergemeinden haben keine offizielle Standortliste; 10 mit eigener Website stehen in `weitere`.
 
 ## Prüfungen
 
@@ -101,5 +128,13 @@ ohne Strasse nur Ortsmitte (`lageGenau: false`, in der App vermerkt; 32 Einträg
 - 2026-12-03 (neue Listen): Adressen gegen die Adresssuche von geo.admin.ch geprüft; alle Einträge der Sammellisten und der neuen
   Verbände einzeln gegen ihre nächsten Nachbarn im Verzeichnis verglichen (Dubletten ausgeschlossen, Gastgemeinden im selben Gebäude belassen).
   Die Website-Links der neuen Einträge wurden **nicht** systematisch auf Erreichbarkeit geprüft.
+- 2026-12-03 (Qualitätsprüfung, ganzes Verzeichnis):
+  - Alle 790 Website-Links abgerufen: 36 nicht erreichbar; 6 korrigiert (EMK Bäretswil/Uster/Dübendorf auf die gemeinsame Bezirksseite,
+    zwei nicht mehr existierende Domains entfernt), die übrigen sind Serverfehler/Zeitüberschreitungen und wurden nicht entfernt.
+  - Alle Koordinaten aus Verbandslisten mit Adresse gegen die Adresssuche von geo.admin.ch verglichen: 10 lagen 0,4–1,9 km daneben → entfernt und geokodiert.
+  - Alle Adressen mit der strengeren Prüfung neu geokodiert: 10 frühere Treffer lagen in einer anderen Strasse (bis 28 km daneben) und sind jetzt «ungefähre Lage».
+  - Zusammenführung mit OSM: zuerst Paare mit gleichem Namen oder gleicher Website, dann nach Distanz (verhindert vertauschte
+    Nachbargemeinden wie Adventisten/Église évangélique Meyrin); 6 als Baptisten eingestufte Kirchen «St. Johann Baptist» und 4
+    historische Dorfkirchen (Elsau, Salez, Sitzberg, Tuileries) sind keine Freikirchen mehr.
 - Zusammenführung mit OpenStreetMap (6713 christliche Gotteshäuser) und der Religionslandkarte Bern für die ganze Schweiz nachgerechnet:
-  1071 Freikirchen, davon 465 mit OSM/Religionslandkarte zusammengeführt, 512 nur aus dem Verzeichnis, 70 nur aus OSM, 24 nur aus der Religionslandkarte.
+  1104 Freikirchen, davon 481 mit OSM/Religionslandkarte zusammengeführt, 548 nur aus dem Verzeichnis, 54 nur aus OSM, 21 nur aus der Religionslandkarte.

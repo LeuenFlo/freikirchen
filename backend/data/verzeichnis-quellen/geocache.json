@@ -1,243 +1,8 @@
 {
- "Neustrasse 57|5430|Wettingen": {
-  "lat": 47.46479415893555,
-  "lon": 8.313426971435547,
-  "genau": true
- },
- "St. Johanns-Ring 122|4056|Basel": {
-  "lat": 47.562477111816406,
-  "lon": 7.57488489151001,
-  "genau": true
- },
- "Schaffhauserstr. 10|8180|Bülach": {
-  "lat": 47.517242431640625,
-  "lon": 8.542770385742188,
-  "genau": true
- },
- "Via Dufour 13|6900|Lugano": {
-  "lat": 46.01000213623047,
-  "lon": 8.952383041381836,
-  "genau": true
- },
- "Gheistrasse 33|8803|Rüschlikon": {
-  "lat": 47.3129768371582,
-  "lon": 8.546731948852539,
-  "genau": true
- },
- "Kesselstrasse 14|8200|Schaffhausen": {
-  "lat": 47.700965881347656,
-  "lon": 8.648134231567383,
-  "genau": true
- },
- "Hintersteig 25|8200|Schaffhausen": {
-  "lat": 47.69871520996094,
-  "lon": 8.630194664001465,
-  "genau": true
- },
- "Piccardstrasse 18|9015|St. Gallen": {
-  "lat": 47.41071319580078,
-  "lon": 9.311983108520508,
-  "genau": true
- },
- "Archstrasse 4|8800|Thalwil": {
-  "lat": 47.2957763671875,
-  "lon": 8.561177253723145,
-  "genau": true
- },
- "Steinwiesstrasse 34|8032|Zürich": {
-  "lat": 47.37032699584961,
-  "lon": 8.55350112915039,
-  "genau": true
- },
- "Spitzstrasse 10|8155|Niederhasli": {
-  "lat": 47.480812072753906,
-  "lon": 8.487403869628906,
-  "genau": true
- },
- "Gartenstrasse 1|5620|Bremgarten AG": {
-  "lat": 47.34951400756836,
-  "lon": 8.345383644104004,
-  "genau": true
- },
- "Aarauerstrasse 26|5630|Muri AG": {
-  "lat": 47.27814483642578,
-  "lon": 8.337639808654785,
-  "genau": true
- },
- "Kantonsstrasse 15|8863|Buttikon": {
-  "lat": 47.1755256652832,
-  "lon": 8.946921348571777,
-  "genau": true
- },
- "Zentralstrasse 17|5610|Wohlen AG": {
-  "lat": 47.34933090209961,
-  "lon": 8.27711009979248,
-  "genau": true
- },
- "Turnhallenstrasse 11|4460|Gelterkinden": {
-  "lat": 47.463470458984375,
-  "lon": 7.853442668914795,
-  "genau": true
- },
- "Seestrasse 184|8810|Horgen": {
-  "lat": 47.25934982299805,
-  "lon": 8.601028442382812,
-  "genau": true
- },
- "Mutschellenstrasse 188|8038|Zürich": {
-  "lat": 47.344539642333984,
-  "lon": 8.529614448547363,
-  "genau": true
- },
- "Rosenbergstrasse 4|8820|Wädenswil": {
-  "lat": 47.229305267333984,
-  "lon": 8.668780326843262,
-  "genau": true
- },
- "Via Orbello 29|6517|Arbedo": {
-  "lat": 46.21908187866211,
-  "lon": 9.046541213989258,
-  "genau": true
- },
- "Via Camara 16|6932|Breganzona": {
-  "lat": 46.01523208618164,
-  "lon": 8.931946754455566,
-  "genau": true
- },
- "Via Vallemaggia 23|6600|Locarno": {
-  "lat": 46.16959762573242,
-  "lon": 8.787213325500488,
-  "genau": true
- },
- "Via Municipio 1|6600|Muralto": {
-  "lat": 46.17317199707031,
-  "lon": 8.806894302368164,
-  "genau": true
- },
- "Via Asilo 1|6963|Pregassona": {
-  "lat": 46.02106857299805,
-  "lon": 8.975876808166504,
-  "genau": true
- },
- "Via Dr. Falleroni 5|6512|Giubiasco": {
-  "lat": 46.172393798828125,
-  "lon": 9.005125045776367,
-  "genau": true
- },
- "Via G. Cattori 11|6600|Locarno": {
-  "lat": 46.16704177856445,
-  "lon": 8.800477027893066,
-  "genau": true
- },
- "Via Boscioro 20|6962|Viganello": {
-  "lat": 46.01374053955078,
-  "lon": 8.962005615234375,
-  "genau": true
- },
- "Via al Gas 8|6850|Mendrisio": {
-  "lat": 45.87139129638672,
-  "lon": 8.979401588439941,
-  "genau": true
- },
- "Via della Posta 19|6934|Bioggio": {
-  "lat": 46.015010833740234,
-  "lon": 8.91265869140625,
-  "genau": true
- },
- "Via Cantonale 22|6802|Rivera": {
-  "lat": 46.12484359741211,
-  "lon": 8.923954010009766,
-  "genau": true
- },
- "Via Lucomagno 5|6710|Biasca": {
-  "lat": 46.36042404174805,
-  "lon": 8.970402717590332,
-  "genau": true
- },
- "Via Camparlungo 28|6987|Caslano": {
-  "lat": 45.9730110168457,
-  "lon": 8.874717712402344,
-  "genau": true
- },
- "La Combe 10|2710|Tavannes": {
-  "lat": 47.21610641479492,
-  "lon": 7.184916973114014,
-  "genau": true
- },
- "Route de Prez 15|1678|Siviriez": {
-  "lat": 46.65597915649414,
-  "lon": 6.883914947509766,
-  "genau": true
- },
- "Striegelstrasse 41|5745|Safenwil": {
-  "lat": 47.3172721862793,
-  "lon": 7.96673583984375,
-  "genau": true
- },
- "Uttigenstrasse 62|3661|Uetendorf": {
-  "lat": 46.7786979675293,
-  "lon": 7.590681552886963,
-  "genau": true
- },
- "Aeschi 81a|4937|Ursenbach": {
-  "lat": 47.124786376953125,
-  "lon": 7.7880072593688965,
-  "genau": true
- },
- "Rohrstrasse 44|3507|Biglen": {
-  "lat": 46.92564010620117,
-  "lon": 7.627056121826172,
-  "genau": true
- },
- "Sägebachweg 1|3114|Wichtrach": {
-  "lat": 46.83530044555664,
-  "lon": 7.5637969970703125,
-  "genau": true
- },
- "Kägenhofweg 2|4153|Reinach": {
-  "lat": 47.48881149291992,
-  "lon": 7.599719047546387,
-  "genau": true
- },
- "Rue du Moulin 6|2740|Moutier": {
-  "lat": 47.27824020385742,
-  "lon": 7.36970853805542,
-  "genau": true
- },
- "Faubourg de France 32|2900|Porrentruy": {
-  "lat": 47.419124603271484,
-  "lon": 7.073574066162109,
-  "genau": true
- },
- "Dorf 11|6162|Entlebuch": {
-  "lat": 46.99497604370117,
-  "lon": 8.066099166870117,
-  "genau": true
- },
  "|3945|Gampel": {
   "lat": 46.33711242675781,
   "lon": 7.726441383361816,
   "genau": false
- },
- "Hagnaustrasse 25|4132|Muttenz": {
-  "lat": 47.54043960571289,
-  "lon": 7.62367057800293,
-  "genau": true
- },
- "Bernstrasse 167|3052|Zollikofen": {
-  "lat": 46.99876022338867,
-  "lon": 7.458992004394531,
-  "genau": true
- },
- "Bernstrasse 70|3122|Kehrsatz": {
-  "lat": 46.91536331176758,
-  "lon": 7.468114376068115,
-  "genau": true
- },
- "Neubrunnenstr. 21|8302|Kloten": {
-  "lat": 47.445274353027344,
-  "lon": 8.57568645477295,
-  "genau": true
  },
  "||Luzern": {
   "lat": 47.05473327636719,
@@ -259,11 +24,6 @@
   "lon": 7.60764217376709,
   "genau": false
  },
- "Fabrikstrasse 2a|3012|Bern": {
-  "lat": 46.95237731933594,
-  "lon": 7.422865867614746,
-  "genau": true
- },
  "||Zollikofen": {
   "lat": 46.9952392578125,
   "lon": 7.453622817993164,
@@ -274,20 +34,10 @@
   "lon": 8.292152404785156,
   "genau": false
  },
- "Etzelstrasse 4|8712|Stäfa": {
-  "lat": 47.24375915527344,
-  "lon": 8.727433204650879,
-  "genau": true
- },
  "||Köniz": {
   "lat": 46.89846420288086,
   "lon": 7.398940563201904,
   "genau": false
- },
- "Dorfstrasse 74|3792|Saanen": {
-  "lat": 46.48990249633789,
-  "lon": 7.260473728179932,
-  "genau": true
  },
  "||Willisau": {
   "lat": 47.09688949584961,
@@ -304,91 +54,6 @@
   "lon": 8.62594223022461,
   "genau": false
  },
- "Aebnit 207A|3533|Bowil": {
-  "lat": 46.896305084228516,
-  "lon": 7.690553188323975,
-  "genau": true
- },
- "Holeestrasse 141|4054|Basel": {
-  "lat": 47.54576873779297,
-  "lon": 7.566364288330078,
-  "genau": true
- },
- "Schosshaldenstrasse 43|3006|Bern": {
-  "lat": 46.94791793823242,
-  "lon": 7.466604709625244,
-  "genau": true
- },
- "Poststrasse 3|2555|Brügg BE": {
-  "lat": 47.12317657470703,
-  "lon": 7.280951976776123,
-  "genau": true
- },
- "Le Borbet 38|2950|Courgenay": {
-  "lat": 47.4034538269043,
-  "lon": 7.117900848388672,
-  "genau": true
- },
- "Kehrstrasse 12|3550|Langnau im Emmental": {
-  "lat": 46.946861267089844,
-  "lon": 7.775485992431641,
-  "genau": true
- },
- "Bomatt|3436|Zollbrück": {
-  "lat": 46.9711799621582,
-  "lon": 7.749606609344482,
-  "genau": true
- },
- "Chapelle|2336|La Chaux-d'Abel": {
-  "lat": 47.17525100708008,
-  "lon": 6.930166244506836,
-  "genau": true
- },
- "Les Bulles 17|2300|La Chaux-de-Fonds": {
-  "lat": 47.12593460083008,
-  "lon": 6.837226390838623,
-  "genau": true
- },
- "Hameau de Moron|2732|Petit-Val": {
-  "lat": 47.27268981933594,
-  "lon": 7.233451843261719,
-  "genau": false
- },
- "Rue Neuve 33|2740|Moutier": {
-  "lat": 47.27798080444336,
-  "lon": 7.366515636444092,
-  "genau": true
- },
- "Pestalozzistrasse 4|4132|Muttenz": {
-  "lat": 47.533565521240234,
-  "lon": 7.63051176071167,
-  "genau": true
- },
- "Rue des Prés 21|2720|Tramelan": {
-  "lat": 47.222068786621094,
-  "lon": 7.093263626098633,
-  "genau": true
- },
- "Jeanguisboden|2720|Tramelan": {
-  "lat": 47.20955276489258,
-  "lon": 7.1539740562438965,
-  "genau": true
- },
- "Les Mottes 94|2362|Le Bémont": {
-  "lat": 47.24989318847656,
-  "lon": 7.069671154022217,
-  "genau": true
- },
- "Route de Pierre-Pertuis 30|2710|Tavannes": {
-  "lat": 47.21710968017578,
-  "lon": 7.195333480834961,
-  "genau": true
- },
- "Fenatte 2|2854|Bassecourt": {
-  "lat": 47.33877182006836,
-  "lon": 7.245471477508545,
-  "genau": true
- },
  "|9200|Gossau": {
   "lat": 47.301780700683594,
   "lon": 8.767112731933594,
@@ -399,170 +64,10 @@
   "lon": 9.747748374938965,
   "genau": false
  },
- "Rue St-Maurice 30g|2800|Delémont": {
-  "lat": 47.35234451293945,
-  "lon": 7.3415374755859375,
-  "genau": true
- },
- "Grand-Rue 98|2732|Reconvilier": {
-  "lat": 47.23563003540039,
-  "lon": 7.2330002784729,
-  "genau": true
- },
- "Hans Huber-Strasse 38|4500|Solothurn": {
-  "lat": 47.20106506347656,
-  "lon": 7.5274271965026855,
-  "genau": true
- },
- "Rue des Pianos 47 (1er étage)|2503|Biel/Bienne": {
-  "lat": 47.13594055175781,
-  "lon": 7.256063461303711,
-  "genau": true
- },
- "Rue des Grandes-Planches 24|2206|Geneveys-Coffrane": {
-  "lat": 47.0114631652832,
-  "lon": 6.84492826461792,
-  "genau": true
- },
- "Via Nouva 9|7505|Celerina": {
-  "lat": 46.50927734375,
-  "lon": 9.860127449035645,
-  "genau": true
- },
- "Liimerweg 4|3715|Adelboden": {
-  "lat": 46.502532958984375,
-  "lon": 7.572736740112305,
-  "genau": true
- },
- "Talweg 2|3013|Bern": {
-  "lat": 46.96009826660156,
-  "lon": 7.4452714920043945,
-  "genau": true
- },
- "Pianostrasse 47|2503|Biel/Bienne": {
-  "lat": 47.13594055175781,
-  "lon": 7.256063461303711,
-  "genau": true
- },
- "Im Obmann 2|8478|Thalheim": {
-  "lat": 47.57054901123047,
-  "lon": 8.759183883666992,
-  "genau": true
- },
- "Mühlebachweg 13|3506|Grosshöchstetten": {
-  "lat": 46.900272369384766,
-  "lon": 7.635376930236816,
-  "genau": true
- },
- "Schafisheimerstrasse 4|5502|Hunzenschwil": {
-  "lat": 47.38572692871094,
-  "lon": 8.124944686889648,
-  "genau": true
- },
- "Untere Bahnhofstrasse 6|8483|Kollbrunn": {
-  "lat": 47.458091735839844,
-  "lon": 8.772272109985352,
-  "genau": true
- },
- "Bodenackerstrasse 21|4226|Breitenbach": {
-  "lat": 47.403343200683594,
-  "lon": 7.544622898101807,
-  "genau": true
- },
- "Liestalerstrasse 2|4415|Lausen": {
-  "lat": 47.472557067871094,
-  "lon": 7.753745079040527,
-  "genau": true
- },
- "Oberer Aareweg 32|3250|Lyss": {
-  "lat": 47.07686996459961,
-  "lon": 7.294476509094238,
-  "genau": true
- },
- "Sägegasse 11|3110|Münsingen": {
-  "lat": 46.873844146728516,
-  "lon": 7.557076454162598,
-  "genau": true
- },
- "Weissenstalden 169|3765|Oberwil i. S.": {
-  "lat": 46.65988540649414,
-  "lon": 7.450290203094482,
-  "genau": true
- },
- "Felsengrund 1|8618|Oetwil am See": {
-  "lat": 47.28241729736328,
-  "lon": 8.714437484741211,
-  "genau": true
- },
- "Badstrasse 10|4932|Gutenburg": {
-  "lat": 47.180728912353516,
-  "lon": 7.794707298278809,
-  "genau": true
- },
- "Wiggerweg 4|4802|Strengelbach": {
-  "lat": 47.282466888427734,
-  "lon": 7.934601306915283,
-  "genau": true
- },
- "Freiestrasse 33|8610|Uster": {
-  "lat": 47.347877502441406,
-  "lon": 8.72380256652832,
-  "genau": true
- },
- "Kappelenstrasse 19|3472|Wynigen": {
-  "lat": 47.10614776611328,
-  "lon": 7.66922664642334,
-  "genau": true
- },
- "Habsburgstrasse 17|8037|Zürich": {
-  "lat": 47.391780853271484,
-  "lon": 8.526865005493164,
-  "genau": true
- },
- "Schwandgasse 7|3414|Oberburg": {
-  "lat": 47.03715133666992,
-  "lon": 7.625515937805176,
-  "genau": true
- },
- "Bernstrasse 124|3613|Steffisburg": {
-  "lat": 46.771244049072266,
-  "lon": 7.619377136230469,
-  "genau": true
- },
- "Stradun 400|7550|Scuol": {
-  "lat": 46.79664611816406,
-  "lon": 10.296323776245117,
-  "genau": true
- },
- "Saluferstrasse 41|7000|Chur": {
-  "lat": 46.860313415527344,
-  "lon": 9.53249454498291,
-  "genau": true
- },
- "Rybrüggstrasse 5|3714|Frutigen": {
-  "lat": 46.5749397277832,
-  "lon": 7.65355920791626,
-  "genau": true
- },
- "Kirchbergstrasse 16|5000|Aarau": {
-  "lat": 47.39883041381836,
-  "lon": 8.045753479003906,
-  "genau": true
- },
  "||Basel": {
   "lat": 47.5545539855957,
   "lon": 7.590269565582275,
   "genau": false
- },
- "Marktgasse 63||Bern": {
-  "lat": 46.948028564453125,
-  "lon": 7.444324493408203,
-  "genau": true
- },
- "Feldstrasse 60|8180|Bülach": {
-  "lat": 47.51118850708008,
-  "lon": 8.536517143249512,
-  "genau": true
  },
  "||Fribourg": {
   "lat": 46.80337142944336,
@@ -574,126 +79,41 @@
   "lon": 6.1424560546875,
   "genau": false
  },
- "Kasernenstrasse 9a|9100|Herisau": {
-  "lat": 47.38642883300781,
-  "lon": 9.281635284423828,
-  "genau": true
- },
- "Eichtalstrasse 62|8634|Hombrechtikon": {
-  "lat": 47.249107360839844,
-  "lon": 8.779525756835938,
-  "genau": true
- },
- "Marktgasse 34b|4900|Langenthal": {
-  "lat": 47.211124420166016,
-  "lon": 7.787919044494629,
-  "genau": true
- },
  "||Lausanne": {
   "lat": 46.52865219116211,
   "lon": 6.638521671295166,
   "genau": false
- },
- "Benzburweg 30a|4410|Liestal": {
-  "lat": 47.47551727294922,
-  "lon": 7.740842819213867,
-  "genau": true
  },
  "||Neuchâtel": {
   "lat": 47.020973205566406,
   "lon": 6.9480791091918945,
   "genau": false
  },
- "Tannwaldstrasse 2||Olten": {
-  "lat": 47.34910583496094,
-  "lon": 7.907884120941162,
-  "genau": true
- },
- "Industriestrasse 3|6210|Sursee": {
-  "lat": 47.17405319213867,
-  "lon": 8.096396446228027,
-  "genau": true
- },
  "||Vevey": {
   "lat": 46.44205856323242,
   "lon": 6.832638263702393,
   "genau": false
  },
- "Rotfarbstrasse 2|4800|Zofingen": {
-  "lat": 47.28300094604492,
-  "lon": 7.93740701675415,
-  "genau": true
- },
- "Leutschenbachstrasse 95|8050|Zürich": {
-  "lat": 47.41786575317383,
-  "lon": 8.55895709991455,
-  "genau": true
- },
  "||": null,
- "Le Perceux 25|2732|Les Ecorcheresses": {
-  "lat": 47.27622985839844,
-  "lon": 7.277868270874023,
-  "genau": false
- },
  "||Altdorf": {
   "lat": 46.886905670166016,
   "lon": 8.638254165649414,
   "genau": false
- },
- "Lehenmattstrasse 353|4052|Basel": {
-  "lat": 47.54390335083008,
-  "lon": 7.62069034576416,
-  "genau": true
- },
- "Netzenstrasse 4|4450|Sissach": {
-  "lat": 47.46668243408203,
-  "lon": 7.80046272277832,
-  "genau": true
  },
  "||Bern": {
   "lat": 46.954559326171875,
   "lon": 7.420684814453125,
   "genau": false
  },
- "Solothurnstrasse 1|2504|Biel/Bienne": {
-  "lat": 47.15400314331055,
-  "lon": 7.267451286315918,
-  "genau": true
- },
- "Hauptstrasse 7|5200|Brugg": {
-  "lat": 47.48435592651367,
-  "lon": 8.206918716430664,
-  "genau": true
- },
- "Schingasse 2a|9470|Buchs": {
-  "lat": 47.16649627685547,
-  "lon": 9.468571662902832,
-  "genau": true
- },
  "||Bulle": {
   "lat": 46.60516357421875,
   "lon": 7.066939353942871,
   "genau": false
  },
- "Comercialstrasse 19|7000|Chur": {
-  "lat": 46.8472785949707,
-  "lon": 9.510141372680664,
-  "genau": true
- },
  "||Interlaken": {
   "lat": 46.68421936035156,
   "lon": 7.878632545471191,
   "genau": false
- },
- "Ringstrasse 36|4900|Langenthal": {
-  "lat": 47.21190643310547,
-  "lon": 7.781136512756348,
-  "genau": true
- },
- "Industriestrasse 13|6010|Kriens": {
-  "lat": 47.02363967895508,
-  "lon": 8.299242973327637,
-  "genau": true
  },
  "||Oftringen": {
   "lat": 47.31401062011719,
@@ -705,49 +125,104 @@
   "lon": 7.975067138671875,
   "genau": false
  },
- "Neue Jonastrasse 65|8640|Rapperswil": {
-  "lat": 47.22809600830078,
-  "lon": 8.82451343536377,
-  "genau": true
- },
- "Bruns-Strasse 20|8212|Neuhausen am Rheinfall": {
-  "lat": 47.679054260253906,
-  "lon": 8.625419616699219,
-  "genau": true
- },
- "Lämmlisbrunnenstrasse 22|9000|St. Gallen": {
-  "lat": 47.424713134765625,
-  "lon": 9.381369590759277,
-  "genau": true
- },
- "Moosweg 10|3645|Gwatt (Thun)": {
-  "lat": 46.72591781616211,
-  "lon": 7.614669322967529,
-  "genau": true
- },
  "||Pazzallo": {
   "lat": 47.5545539855957,
   "lon": 7.590269565582275,
   "genau": false
  },
- "Technikumstrasse 84|8400|Winterthur": {
-  "lat": 47.49834442138672,
-  "lon": 8.725631713867188,
-  "genau": true
+ "|2000|Neuchâtel": {
+  "lat": 47.020973205566406,
+  "lon": 6.9480791091918945,
+  "genau": false
  },
- "Hoffnigstrasse 1|8600|Dübendorf": {
-  "lat": 47.39541244506836,
-  "lon": 8.597770690917969,
-  "genau": true
+ "|5057|Reitnau": {
+  "lat": 47.25543212890625,
+  "lon": 8.036952018737793,
+  "genau": false
  },
- "Langgasse 9|6340|Baar": {
-  "lat": 47.19694137573242,
-  "lon": 8.530322074890137,
-  "genau": true
+ "|3257|Grossaffoltern": {
+  "lat": 47.06968688964844,
+  "lon": 7.358858108520508,
+  "genau": false
+ },
+ "|4142|Münchenstein": {
+  "lat": 47.520084381103516,
+  "lon": 7.611070156097412,
+  "genau": false
+ },
+ "|1635|La Tour-de-Trême": {
+  "lat": 46.6085205078125,
+  "lon": 7.062032222747803,
+  "genau": false
+ },
+ "|2333|La Ferrière": {
+  "lat": 47.14745330810547,
+  "lon": 6.9000043869018555,
+  "genau": false
+ },
+ "|1007|Lausanne": {
+  "lat": 46.526302337646484,
+  "lon": 6.686537742614746,
+  "genau": false
+ },
+ "|1211|Genève": {
+  "lat": 46.204559326171875,
+  "lon": 6.1424560546875,
+  "genau": false
+ },
+ "|1290|Versoix": {
+  "lat": 46.291229248046875,
+  "lon": 6.156105995178223,
+  "genau": false
+ },
+ "|1800|Vevey": {
+  "lat": 46.493797302246094,
+  "lon": 6.871525287628174,
+  "genau": false
+ },
+ "||Saint-Aubin": {
+  "lat": 46.89182662963867,
+  "lon": 6.98240327835083,
+  "genau": false
+ },
+ "|2300|La Chaux-de-Fonds": {
+  "lat": 47.11421203613281,
+  "lon": 6.84379243850708,
+  "genau": false
+ },
+ "|2316|Les Ponts-de-Martel": {
+  "lat": 46.99752426147461,
+  "lon": 6.73091983795166,
+  "genau": false
+ },
+ "|8048|Zürich": {
+  "lat": 47.37721252441406,
+  "lon": 8.527311325073242,
+  "genau": false
+ },
+ "|8050|Zürich": {
+  "lat": 47.37721252441406,
+  "lon": 8.527311325073242,
+  "genau": false
+ },
+ "|3647|Reutigen": {
+  "lat": 46.698158264160156,
+  "lon": 7.60653018951416,
+  "genau": false
+ },
+ "|9200|Gossau SG": {
+  "lat": 47.42510986328125,
+  "lon": 9.262721061706543,
+  "genau": false
+ },
+ "|8500|Frauenfeld": {
+  "lat": 47.5566520690918,
+  "lon": 8.906560897827148,
+  "genau": false
  },
  "Leimenstrasse 8a|4051|Basel": {
-  "lat": 47.552486419677734,
-  "lon": 7.579986095428467,
+  "lat": 47.55524826049805,
+  "lon": 7.582894325256348,
   "genau": true
  },
  "Zurlindenstrasse 52|8003|Zürich": {
@@ -845,6 +320,81 @@
   "lon": 6.622914791107178,
   "genau": true
  },
+ "Neustrasse 57|5430|Wettingen": {
+  "lat": 47.46479415893555,
+  "lon": 8.313426971435547,
+  "genau": true
+ },
+ "St. Johanns-Ring 122|4056|Basel": {
+  "lat": 47.562477111816406,
+  "lon": 7.57488489151001,
+  "genau": true
+ },
+ "Schaffhauserstr. 10|8180|Bülach": {
+  "lat": 47.517242431640625,
+  "lon": 8.542770385742188,
+  "genau": true
+ },
+ "Via Dufour 13|6900|Lugano": {
+  "lat": 46.01000213623047,
+  "lon": 8.952383041381836,
+  "genau": true
+ },
+ "Gheistrasse 33|8803|Rüschlikon": {
+  "lat": 47.3129768371582,
+  "lon": 8.546731948852539,
+  "genau": true
+ },
+ "Kesselstrasse 14|8200|Schaffhausen": {
+  "lat": 47.700965881347656,
+  "lon": 8.648134231567383,
+  "genau": true
+ },
+ "Hintersteig 25|8200|Schaffhausen": {
+  "lat": 47.69871520996094,
+  "lon": 8.630194664001465,
+  "genau": true
+ },
+ "Piccardstrasse 18|9015|St. Gallen": {
+  "lat": 47.41071319580078,
+  "lon": 9.311983108520508,
+  "genau": true
+ },
+ "Archstrasse 4|8800|Thalwil": {
+  "lat": 47.2957763671875,
+  "lon": 8.561177253723145,
+  "genau": true
+ },
+ "Steinwiesstrasse 34|8032|Zürich": {
+  "lat": 47.37032699584961,
+  "lon": 8.55350112915039,
+  "genau": true
+ },
+ "Spitzstrasse 10|8155|Niederhasli": {
+  "lat": 47.480812072753906,
+  "lon": 8.487403869628906,
+  "genau": true
+ },
+ "Gartenstrasse 1|5620|Bremgarten AG": {
+  "lat": 47.34951400756836,
+  "lon": 8.345383644104004,
+  "genau": true
+ },
+ "Aarauerstrasse 26|5630|Muri AG": {
+  "lat": 47.27814483642578,
+  "lon": 8.337639808654785,
+  "genau": true
+ },
+ "Kantonsstrasse 15|8863|Buttikon": {
+  "lat": 47.1755256652832,
+  "lon": 8.946921348571777,
+  "genau": true
+ },
+ "Zentralstrasse 17|5610|Wohlen AG": {
+  "lat": 47.34933090209961,
+  "lon": 8.27711009979248,
+  "genau": true
+ },
  "Pfingstweidstrasse 101|8005|Zürich": {
   "lat": 47.39033508300781,
   "lon": 8.50892162322998,
@@ -853,6 +403,96 @@
  "Lessingstrasse 5|8002|Zürich": {
   "lat": 47.35947799682617,
   "lon": 8.524044036865234,
+  "genau": true
+ },
+ "Weihermattstrasse 86||Aarau": {
+  "lat": 47.39698028564453,
+  "lon": 8.065010070800781,
+  "genau": true
+ },
+ "Via del Carmagnola 28|6517|Arbedo": {
+  "lat": 46.21012496948242,
+  "lon": 9.040112495422363,
+  "genau": true
+ },
+ "Socinstrasse 13|4051|Basel": {
+  "lat": 47.5576171875,
+  "lon": 7.579204082489014,
+  "genau": true
+ },
+ "Jakob-Stämpfli-Strasse 6|2502|Biel/Bienne": {
+  "lat": 47.14219665527344,
+  "lon": 7.256495475769043,
+  "genau": true
+ },
+ "Via Rompada 40||Caslano": {
+  "lat": 45.973297119140625,
+  "lon": 8.872160911560059,
+  "genau": true
+ },
+ "Avenue de Châtelaine 86||Châtelaine": {
+  "lat": 46.211708068847656,
+  "lon": 6.110689163208008,
+  "genau": true
+ },
+ "Reussstrasse 2|6038|Gisikon": {
+  "lat": 47.12568664550781,
+  "lon": 8.397794723510742,
+  "genau": true
+ },
+ "Via Praella 11||Mendrisio": {
+  "lat": 45.87042236328125,
+  "lon": 8.984806060791016,
+  "genau": true
+ },
+ "Schoretshuebstrasse 21||St. Gallen": {
+  "lat": 47.423583984375,
+  "lon": 9.388508796691895,
+  "genau": false
+ },
+ "Hinterdorfstrasse 58|8405|Winterthur": {
+  "lat": 47.4869499206543,
+  "lon": 8.765175819396973,
+  "genau": true
+ },
+ "Hirzenbachstrasse 102||Zürich": {
+  "lat": 47.40587615966797,
+  "lon": 8.585395812988281,
+  "genau": true
+ },
+ "Rue de Lausanne 14|1201|Genève": {
+  "lat": 46.21088790893555,
+  "lon": 6.144306182861328,
+  "genau": true
+ },
+ "Chemin du Martinet 28|1007|Lausanne": {
+  "lat": 46.5247802734375,
+  "lon": 6.604681968688965,
+  "genau": true
+ },
+ "Rue Antoine de Quartéry 1|1890|Saint-Maurice": {
+  "lat": 46.219905853271484,
+  "lon": 7.006072044372559,
+  "genau": true
+ },
+ "Zentweg 17A|3006|Bern": {
+  "lat": 46.957176208496094,
+  "lon": 7.474396228790283,
+  "genau": true
+ },
+ "Schwarzwaldallee 175|4058|Basel": {
+  "lat": 47.56603240966797,
+  "lon": 7.607145309448242,
+  "genau": true
+ },
+ "Althardstrasse 158|8105|Regensdorf": {
+  "lat": 47.441322326660156,
+  "lon": 8.466513633728027,
+  "genau": true
+ },
+ "Hertistrasse 27A|8304|Wallisellen": {
+  "lat": 47.41582107543945,
+  "lon": 8.576615333557129,
   "genau": true
  },
  "Rue Tabazan 7|1204|Genève": {
@@ -885,15 +525,165 @@
   "lon": 6.164581298828125,
   "genau": true
  },
+ "Turnhallenstrasse 11|4460|Gelterkinden": {
+  "lat": 47.463470458984375,
+  "lon": 7.853442668914795,
+  "genau": true
+ },
+ "Seestrasse 184|8810|Horgen": {
+  "lat": 47.25934982299805,
+  "lon": 8.601028442382812,
+  "genau": true
+ },
+ "Mutschellenstrasse 188|8038|Zürich": {
+  "lat": 47.344539642333984,
+  "lon": 8.529614448547363,
+  "genau": true
+ },
+ "Rosenbergstrasse 4|8820|Wädenswil": {
+  "lat": 47.229305267333984,
+  "lon": 8.668780326843262,
+  "genau": true
+ },
+ "Via Orbello 29|6517|Arbedo": {
+  "lat": 46.21908187866211,
+  "lon": 9.046541213989258,
+  "genau": true
+ },
+ "Via Camara 16|6932|Breganzona": {
+  "lat": 46.01523208618164,
+  "lon": 8.931946754455566,
+  "genau": true
+ },
+ "Via Vallemaggia 23|6600|Locarno": {
+  "lat": 46.16959762573242,
+  "lon": 8.787213325500488,
+  "genau": true
+ },
+ "Via Municipio 1|6600|Muralto": {
+  "lat": 46.17229461669922,
+  "lon": 8.803741455078125,
+  "genau": false
+ },
+ "Via Asilo 1|6963|Pregassona": {
+  "lat": 46.02199172973633,
+  "lon": 8.970854759216309,
+  "genau": false
+ },
+ "Via Dr. Falleroni 5|6512|Giubiasco": {
+  "lat": 46.172393798828125,
+  "lon": 9.005125045776367,
+  "genau": true
+ },
+ "Via G. Cattori 11|6600|Locarno": {
+  "lat": 46.16704177856445,
+  "lon": 8.800477027893066,
+  "genau": true
+ },
+ "Via Boscioro 20|6962|Viganello": {
+  "lat": 46.01374053955078,
+  "lon": 8.962005615234375,
+  "genau": true
+ },
+ "Via al Gas 8|6850|Mendrisio": {
+  "lat": 45.87139129638672,
+  "lon": 8.979401588439941,
+  "genau": true
+ },
+ "Via della Posta 19|6934|Bioggio": {
+  "lat": 46.015010833740234,
+  "lon": 8.91265869140625,
+  "genau": true
+ },
+ "Via Cantonale 22|6802|Rivera": {
+  "lat": 46.12484359741211,
+  "lon": 8.923954010009766,
+  "genau": true
+ },
+ "Via Lucomagno 5|6710|Biasca": {
+  "lat": 46.36042404174805,
+  "lon": 8.970402717590332,
+  "genau": true
+ },
+ "Via Camparlungo 28|6987|Caslano": {
+  "lat": 45.9730110168457,
+  "lon": 8.874717712402344,
+  "genau": true
+ },
+ "La Combe 10|2710|Tavannes": {
+  "lat": 47.21610641479492,
+  "lon": 7.184916973114014,
+  "genau": true
+ },
+ "Route de Prez 15|1678|Siviriez": {
+  "lat": 46.65597915649414,
+  "lon": 6.883914947509766,
+  "genau": true
+ },
+ "Striegelstrasse 41|5745|Safenwil": {
+  "lat": 47.3172721862793,
+  "lon": 7.96673583984375,
+  "genau": true
+ },
+ "Uttigenstrasse 62|3661|Uetendorf": {
+  "lat": 46.7786979675293,
+  "lon": 7.590681552886963,
+  "genau": true
+ },
+ "Aeschi 81a|4937|Ursenbach": {
+  "lat": 47.124786376953125,
+  "lon": 7.7880072593688965,
+  "genau": true
+ },
+ "Rohrstrasse 44|3507|Biglen": {
+  "lat": 46.92564010620117,
+  "lon": 7.627056121826172,
+  "genau": true
+ },
+ "Sägebachweg 1|3114|Wichtrach": {
+  "lat": 46.83530044555664,
+  "lon": 7.5637969970703125,
+  "genau": true
+ },
+ "Kägenhofweg 2|4153|Reinach": {
+  "lat": 47.48881149291992,
+  "lon": 7.599719047546387,
+  "genau": true
+ },
+ "Rue du Moulin 6|2740|Moutier": {
+  "lat": 47.27824020385742,
+  "lon": 7.36970853805542,
+  "genau": true
+ },
+ "Faubourg de France 32|2900|Porrentruy": {
+  "lat": 47.419124603271484,
+  "lon": 7.073574066162109,
+  "genau": true
+ },
+ "Dorf 11|6162|Entlebuch": {
+  "lat": 46.99497604370117,
+  "lon": 8.066099166870117,
+  "genau": true
+ },
+ "Hagnaustrasse 25|4132|Muttenz": {
+  "lat": 47.54043960571289,
+  "lon": 7.62367057800293,
+  "genau": true
+ },
+ "Bernstrasse 167|3052|Zollikofen": {
+  "lat": 46.99876022338867,
+  "lon": 7.458992004394531,
+  "genau": true
+ },
+ "Bernstrasse 70|3122|Kehrsatz": {
+  "lat": 46.91536331176758,
+  "lon": 7.468114376068115,
+  "genau": true
+ },
  "Rue Jacques-David 12|2610|St-Imier": {
   "lat": 47.15190505981445,
   "lon": 7.000408172607422,
   "genau": true
- },
- "|2000|Neuchâtel": {
-  "lat": 47.020973205566406,
-  "lon": 6.9480791091918945,
-  "genau": false
  },
  "Le Crêt 2|2534|Orvin": {
   "lat": 47.1591682434082,
@@ -935,11 +725,6 @@
   "lon": 7.576544761657715,
   "genau": true
  },
- "|5057|Reitnau": {
-  "lat": 47.25543212890625,
-  "lon": 8.036952018737793,
-  "genau": false
- },
  "Mühleweg 19|5053|Staffelbach": {
   "lat": 47.279056549072266,
   "lon": 8.04716682434082,
@@ -955,20 +740,10 @@
   "lon": 8.005237579345703,
   "genau": true
  },
- "|3257|Grossaffoltern": {
-  "lat": 47.06968688964844,
-  "lon": 7.358858108520508,
-  "genau": false
- },
  "Schoren 2|3645|Gwatt": {
   "lat": 46.72589111328125,
   "lon": 7.618547439575195,
   "genau": true
- },
- "|4142|Münchenstein": {
-  "lat": 47.520084381103516,
-  "lon": 7.611070156097412,
-  "genau": false
  },
  "Avenue de Préville 2|1510|Moudon": {
   "lat": 46.669254302978516,
@@ -990,6 +765,26 @@
   "lon": 6.754735469818115,
   "genau": true
  },
+ "Neubrunnenstr. 21|8302|Kloten": {
+  "lat": 47.445274353027344,
+  "lon": 8.57568645477295,
+  "genau": true
+ },
+ "Fabrikstrasse 2a|3012|Bern": {
+  "lat": 46.95237731933594,
+  "lon": 7.422865867614746,
+  "genau": true
+ },
+ "Etzelstrasse 4|8712|Stäfa": {
+  "lat": 47.24375915527344,
+  "lon": 8.727433204650879,
+  "genau": true
+ },
+ "Dorfstrasse 74|3792|Saanen": {
+  "lat": 46.48990249633789,
+  "lon": 7.260473728179932,
+  "genau": true
+ },
  "Rue St-Georges 5|2800|Delémont": {
   "lat": 47.353755950927734,
   "lon": 7.345430374145508,
@@ -998,6 +793,11 @@
  "Avenue des Découvertes 1|1400|Yverdon-les-Bains": {
   "lat": 46.76597213745117,
   "lon": 6.642552852630615,
+  "genau": true
+ },
+ "Solothurnstrasse 1|2504|Biel/Bienne": {
+  "lat": 47.15400314331055,
+  "lon": 7.267451286315918,
   "genau": true
  },
  "Route Neuve 3|1347|Le Sentier": {
@@ -1045,9 +845,29 @@
   "lon": 8.626505851745605,
   "genau": true
  },
+ "Lehenmattstrasse 353|4052|Basel": {
+  "lat": 47.54390335083008,
+  "lon": 7.62069034576416,
+  "genau": true
+ },
+ "Netzenstrasse 4|4450|Sissach": {
+  "lat": 47.46668243408203,
+  "lon": 7.80046272277832,
+  "genau": true
+ },
  "Fabrikstrasse 12|3012|Bern": {
   "lat": 46.95293045043945,
   "lon": 7.423381328582764,
+  "genau": true
+ },
+ "Hauptstrasse 7|5200|Brugg": {
+  "lat": 47.48435592651367,
+  "lon": 8.206918716430664,
+  "genau": true
+ },
+ "Schingasse 2a|9470|Buchs": {
+  "lat": 47.16649627685547,
+  "lon": 9.468571662902832,
   "genau": true
  },
  "Rue de Gruyères 70|1630|Bulle": {
@@ -1055,19 +875,34 @@
   "lon": 7.058489799499512,
   "genau": true
  },
- "Rue de la Servette 2|1202|Genève": {
-  "lat": 46.21107864379883,
-  "lon": 6.136590003967285,
+ "Comercialstrasse 19|7000|Chur": {
+  "lat": 46.8472785949707,
+  "lon": 9.510141372680664,
   "genau": true
+ },
+ "Rue de la Servette 2|1202|Genève": {
+  "lat": 46.204559326171875,
+  "lon": 6.1424560546875,
+  "genau": false
  },
  "Kammistrasse 11|3800|Interlaken": {
   "lat": 46.69159698486328,
   "lon": 7.87459135055542,
   "genau": true
  },
+ "Ringstrasse 36|4900|Langenthal": {
+  "lat": 47.21190643310547,
+  "lon": 7.781136512756348,
+  "genau": true
+ },
  "Rue de Lausanne 60|1020|Renens": {
   "lat": 46.53298568725586,
   "lon": 6.591073989868164,
+  "genau": true
+ },
+ "Industriestrasse 13|6010|Kriens": {
+  "lat": 47.02363967895508,
+  "lon": 8.299242973327637,
   "genau": true
  },
  "Zürichstrasse 52|4665|Oftringen": {
@@ -1076,8 +911,13 @@
   "genau": true
  },
  "Saflistrasse 6|3900|Brig": {
-  "lat": 46.31878662109375,
-  "lon": 7.982725143432617,
+  "lat": 46.31800842285156,
+  "lon": 7.99149751663208,
+  "genau": true
+ },
+ "Neue Jonastrasse 65|8640|Rapperswil": {
+  "lat": 47.22809600830078,
+  "lon": 8.82451343536377,
   "genau": true
  },
  "Victor von Bruns-Strasse 20|8212|Neuhausen am Rheinfall": {
@@ -1085,14 +925,124 @@
   "lon": 8.625419616699219,
   "genau": true
  },
+ "Lämmlisbrunnenstrasse 22|9000|St. Gallen": {
+  "lat": 47.424713134765625,
+  "lon": 9.381369590759277,
+  "genau": true
+ },
  "Burgstrasse 8|3600|Thun": {
   "lat": 46.75985336303711,
   "lon": 7.631738662719727,
   "genau": true
  },
+ "Technikumstrasse 84|8400|Winterthur": {
+  "lat": 47.49834442138672,
+  "lon": 8.725631713867188,
+  "genau": true
+ },
  "Zürcherstrasse 71|8620|Wetzikon": {
   "lat": 47.3274040222168,
   "lon": 8.781397819519043,
+  "genau": true
+ },
+ "Hoffnigstrasse 1|8600|Dübendorf": {
+  "lat": 47.39541244506836,
+  "lon": 8.597770690917969,
+  "genau": true
+ },
+ "Langgasse 9|6340|Baar": {
+  "lat": 47.19694137573242,
+  "lon": 8.530322074890137,
+  "genau": true
+ },
+ "Aebnit 207A|3533|Bowil": {
+  "lat": 46.896305084228516,
+  "lon": 7.690553188323975,
+  "genau": true
+ },
+ "Holeestrasse 141|4054|Basel": {
+  "lat": 47.54576873779297,
+  "lon": 7.566364288330078,
+  "genau": true
+ },
+ "Schosshaldenstrasse 43|3006|Bern": {
+  "lat": 46.94791793823242,
+  "lon": 7.466604709625244,
+  "genau": true
+ },
+ "Poststrasse 3|2555|Brügg BE": {
+  "lat": 47.12317657470703,
+  "lon": 7.280951976776123,
+  "genau": true
+ },
+ "Le Borbet 38|2950|Courgenay": {
+  "lat": 47.4034538269043,
+  "lon": 7.117900848388672,
+  "genau": true
+ },
+ "Kehrstrasse 12|3550|Langnau im Emmental": {
+  "lat": 46.946861267089844,
+  "lon": 7.775485992431641,
+  "genau": true
+ },
+ "Bomatt|3436|Zollbrück": {
+  "lat": 46.9711799621582,
+  "lon": 7.749606609344482,
+  "genau": true
+ },
+ "Chapelle|2336|La Chaux-d'Abel": {
+  "lat": 47.149131774902344,
+  "lon": 6.911561965942383,
+  "genau": false
+ },
+ "Les Bulles 17|2300|La Chaux-de-Fonds": {
+  "lat": 47.12593460083008,
+  "lon": 6.837226390838623,
+  "genau": true
+ },
+ "Hameau de Moron|2732|Petit-Val": {
+  "lat": 47.27268981933594,
+  "lon": 7.233451843261719,
+  "genau": false
+ },
+ "Rue Neuve 33|2740|Moutier": {
+  "lat": 47.27798080444336,
+  "lon": 7.366515636444092,
+  "genau": true
+ },
+ "Le Perceux 25|2732|Les Ecorcheresses": {
+  "lat": 47.27622985839844,
+  "lon": 7.277868270874023,
+  "genau": false
+ },
+ "Pestalozzistrasse 4|4132|Muttenz": {
+  "lat": 47.533565521240234,
+  "lon": 7.63051176071167,
+  "genau": true
+ },
+ "Rue des Prés 21|2720|Tramelan": {
+  "lat": 47.222068786621094,
+  "lon": 7.093263626098633,
+  "genau": true
+ },
+ "Jeanguisboden|2720|Tramelan": {
+  "lat": 47.20955276489258,
+  "lon": 7.1539740562438965,
+  "genau": true
+ },
+ "Les Mottes 94|2362|Le Bémont": {
+  "lat": 47.24989318847656,
+  "lon": 7.069671154022217,
+  "genau": true
+ },
+ "Route de Pierre-Pertuis 30|2710|Tavannes": {
+  "lat": 47.21710968017578,
+  "lon": 7.195333480834961,
+  "genau": true
+ },
+ "Fenatte 2|2854|Bassecourt": {
+  "lat": 47.33877182006836,
+  "lon": 7.245471477508545,
   "genau": true
  },
  "Route du Verdel 8|1630|Bulle": {
@@ -1115,11 +1065,6 @@
   "lon": 6.916069030761719,
   "genau": true
  },
- "|1635|La Tour-de-Trême": {
-  "lat": 46.6085205078125,
-  "lon": 7.062032222747803,
-  "genau": false
- },
  "Rue Jean-Jacques Rousseau 6|1800|Vevey": {
   "lat": 46.46116256713867,
   "lon": 6.841113567352295,
@@ -1141,8 +1086,8 @@
   "genau": true
  },
  "Chemin de Rionzi 54 bis|1052|Le Mont-sur-Lausanne": {
-  "lat": 46.541900634765625,
-  "lon": 6.629255294799805,
+  "lat": 46.54218673706055,
+  "lon": 6.629090785980225,
   "genau": true
  },
  "Place du Centenaire 3|1860|Aigle": {
@@ -1158,226 +1103,6 @@
  "Av. du Crochetan 2|1870|Monthey": {
   "lat": 46.253135681152344,
   "lon": 6.948586463928223,
-  "genau": true
- },
- "Faubourg du Jura 44|2502|Biel/Bienne": {
-  "lat": 47.14482498168945,
-  "lon": 7.251182556152344,
-  "genau": true
- },
- "Faubourg du Jura 9|2502|Biel/Bienne": {
-  "lat": 47.14324188232422,
-  "lon": 7.2470479011535645,
-  "genau": true
- },
- "Chemin du Vallon 24|1030|Bussigny": {
-  "lat": 46.54349136352539,
-  "lon": 6.553449630737305,
-  "genau": true
- },
- "Chemin du Croset 9|1024|Ecublens": {
-  "lat": 46.534847259521484,
-  "lon": 6.564198970794678,
-  "genau": true
- },
- "Route de Moncor 2A|1752|Villars-sur-Glâne": {
-  "lat": 46.798614501953125,
-  "lon": 7.126913070678711,
-  "genau": true
- },
- "Rue du Jura 4|1201|Genève": {
-  "lat": 46.20926284790039,
-  "lon": 6.1376471519470215,
-  "genau": true
- },
- "Rue de Genève 77|1225|Chêne-Bourg": {
-  "lat": 46.19407272338867,
-  "lon": 6.198116302490234,
-  "genau": true
- },
- "Rue du Nord 116|2300|La Chaux-de-Fonds": {
-  "lat": 47.104034423828125,
-  "lon": 6.822406768798828,
-  "genau": true
- },
- "Avenue des Boveresses 58|1010|Lausanne": {
-  "lat": 46.535091400146484,
-  "lon": 6.6696858406066895,
-  "genau": true
- },
- "Place de la Riponne 7|1005|Lausanne": {
-  "lat": 46.523887634277344,
-  "lon": 6.632197380065918,
-  "genau": true
- },
- "Grande-Rue 50|1347|Le Sentier": {
-  "lat": 46.6092643737793,
-  "lon": 6.233028888702393,
-  "genau": true
- },
- "Rue de la Moya 1|1920|Martigny": {
-  "lat": 46.10490798950195,
-  "lon": 7.078392028808594,
-  "genau": true
- },
- "Chemin de Bournoud 3|1217|Meyrin": {
-  "lat": 46.228515625,
-  "lon": 6.070383548736572,
-  "genau": true
- },
- "Route de Genolier 17|1266|Duillier": {
-  "lat": 46.4141731262207,
-  "lon": 6.226029872894287,
-  "genau": true
- },
- "Chemin du Coteau 16|1009|Pully": {
-  "lat": 46.511695861816406,
-  "lon": 6.653952598571777,
-  "genau": true
- },
- "Rue de l'Ancienne-Poste 9|1337|Vallorbe": {
-  "lat": 46.71229934692383,
-  "lon": 6.376698970794678,
-  "genau": true
- },
- "Avenue des Crosets 40|1800|Vevey": {
-  "lat": 46.47103500366211,
-  "lon": 6.849536418914795,
-  "genau": true
- },
- "Rue des Prés-du-Lac 30A|1400|Yverdon-les-Bains": {
-  "lat": 46.79111099243164,
-  "lon": 6.632411003112793,
-  "genau": true
- },
- "Weihermattstrasse 86||Aarau": {
-  "lat": 47.39698028564453,
-  "lon": 8.065010070800781,
-  "genau": true
- },
- "Via del Carmagnola 28||Arbedo": {
-  "lat": 46.21012496948242,
-  "lon": 9.040112495422363,
-  "genau": true
- },
- "Socinstrasse 13|4051|Basel": {
-  "lat": 47.5576171875,
-  "lon": 7.579204082489014,
-  "genau": true
- },
- "Jakob-Stämpfli-Strasse 6|2502|Biel/Bienne": {
-  "lat": 47.14219665527344,
-  "lon": 7.256495475769043,
-  "genau": true
- },
- "Via Rompada 40||Caslano": {
-  "lat": 45.973297119140625,
-  "lon": 8.872160911560059,
-  "genau": true
- },
- "Avenue de Châtelaine 86||Châtelaine": {
-  "lat": 46.211708068847656,
-  "lon": 6.110689163208008,
-  "genau": true
- },
- "Reussstrasse 2|6038|Gisikon": {
-  "lat": 47.12255096435547,
-  "lon": 8.400745391845703,
-  "genau": true
- },
- "Via Praella 11||Mendrisio": {
-  "lat": 45.87042236328125,
-  "lon": 8.984806060791016,
-  "genau": true
- },
- "Schoretshuebstrasse 21||St. Gallen": {
-  "lat": 47.40609359741211,
-  "lon": 9.293549537658691,
-  "genau": true
- },
- "Hinterdorfstrasse 58|8405|Winterthur": {
-  "lat": 47.4869499206543,
-  "lon": 8.765175819396973,
-  "genau": true
- },
- "Hirzenbachstrasse 102||Zürich": {
-  "lat": 47.40587615966797,
-  "lon": 8.585395812988281,
-  "genau": true
- },
- "Avenue du Chamossaire 8|1860|Aigle": {
-  "lat": 46.316566467285156,
-  "lon": 6.968751907348633,
-  "genau": true
- },
- "Rue Sainte-Claire 5|1350|Orbe": {
-  "lat": 46.72354507446289,
-  "lon": 6.5319061279296875,
-  "genau": true
- },
- "Avenue Haldimand 59|1400|Yverdon-les-Bains": {
-  "lat": 46.779048919677734,
-  "lon": 6.647809028625488,
-  "genau": true
- },
- "Rue Baudit 4|1202|Genève": {
-  "lat": 46.204559326171875,
-  "lon": 6.1424560546875,
-  "genau": false
- },
- "Rue Verdaine 7|1204|Genève": {
-  "lat": 46.20155334472656,
-  "lon": 6.15061616897583,
-  "genau": true
- },
- "Rue de la Louve 10|1003|Lausanne": {
-  "lat": 46.52172088623047,
-  "lon": 6.631933689117432,
-  "genau": true
- },
- "Rue des Oeuches 23|2740|Moutier": {
-  "lat": 47.27605438232422,
-  "lon": 7.370351314544678,
-  "genau": true
- },
- "Rue de la Boverie 15|1530|Payerne": {
-  "lat": 46.81833267211914,
-  "lon": 6.936598300933838,
-  "genau": true
- },
- "Rue Numa-Droz 102|2300|La Chaux-de-Fonds": {
-  "lat": 47.1013069152832,
-  "lon": 6.8221893310546875,
-  "genau": true
- },
- "Rue de l'Ecluse 16|2000|Neuchâtel": {
-  "lat": 46.99336624145508,
-  "lon": 6.9265618324279785,
-  "genau": true
- },
- "Avenue Max Huber 10|3960|Sierre": {
-  "lat": 46.294151306152344,
-  "lon": 7.53609561920166,
-  "genau": true
- },
- "Chemin de Bayard 7|2024|Saint-Aubin-Sauges": {
-  "lat": 46.893802642822266,
-  "lon": 6.773565769195557,
-  "genau": true
- },
- "Grand-Rue 58|2720|Tramelan": {
-  "lat": 47.22336959838867,
-  "lon": 7.111382961273193,
-  "genau": true
- },
- "Rue du Conseil 33|1800|Vevey": {
-  "lat": 46.460758209228516,
-  "lon": 6.843566417694092,
-  "genau": true
- },
- "Grenier 1||Les Ponts-de-Martel": {
-  "lat": 46.999656677246094,
-  "lon": 6.732905864715576,
   "genau": true
  },
  "Mattenstrasse 151||Bienne": {
@@ -1400,19 +1125,24 @@
   "lon": 7.3415374755859375,
   "genau": true
  },
+ "Grand-Rue 98|2732|Reconvilier": {
+  "lat": 47.23563003540039,
+  "lon": 7.2330002784729,
+  "genau": true
+ },
  "Rue Voltaire 27|1201|Genève": {
   "lat": 46.20816421508789,
   "lon": 6.135409832000732,
   "genau": true
  },
  "Avenue des Bergières 12|1004|Lausanne": {
-  "lat": 46.526939392089844,
-  "lon": 6.62687349319458,
-  "genau": true
+  "lat": 46.526302337646484,
+  "lon": 6.686537742614746,
+  "genau": false
  },
- "Chemin de l'Eglise 4|2056|Dombresson": {
-  "lat": 47.07295608520508,
-  "lon": 6.9588446617126465,
+ "Chemin du Croset 9|1024|Ecublens": {
+  "lat": 46.534847259521484,
+  "lon": 6.564198970794678,
   "genau": true
  },
  "Chemin du Chêne 7C|1020|Renens": {
@@ -1426,9 +1156,9 @@
   "genau": true
  },
  "Rue de la Jaluse 1|2400|Le Locle": {
-  "lat": 47.05116271972656,
-  "lon": 6.750363349914551,
-  "genau": true
+  "lat": 47.057640075683594,
+  "lon": 6.746370792388916,
+  "genau": false
  },
  "Chemin du Pont-de-Ville 24|1224|Chêne-Bougeries": {
   "lat": 46.197044372558594,
@@ -1441,24 +1171,19 @@
   "genau": true
  },
  "Rue de l'Allée 11|2503|Bienne": {
-  "lat": 47.13668441772461,
-  "lon": 7.253041744232178,
-  "genau": true
- },
- "Rue de Monthoux 3|1200|Genève": {
-  "lat": 46.204559326171875,
-  "lon": 6.1424560546875,
+  "lat": 47.14948654174805,
+  "lon": 7.269010066986084,
   "genau": false
+ },
+ "Rue de Monthoux 3|1201|Genève": {
+  "lat": 46.20990753173828,
+  "lon": 6.150041580200195,
+  "genau": true
  },
  "Rue du Grand-Bay 17|1220|Les Avanchets": {
   "lat": 46.221153259277344,
   "lon": 6.108330249786377,
   "genau": true
- },
- "|2333|La Ferrière": {
-  "lat": 47.14745330810547,
-  "lon": 6.9000043869018555,
-  "genau": false
  },
  "Chemin De-Sales 3|1214|Vernier": {
   "lat": 46.21525573730469,
@@ -1474,11 +1199,6 @@
   "lat": 46.52279281616211,
   "lon": 6.626126289367676,
   "genau": true
- },
- "|1007|Lausanne": {
-  "lat": 46.526302337646484,
-  "lon": 6.686537742614746,
-  "genau": false
  },
  "Chemin de Marjolin 83|1860|Aigle": {
   "lat": 46.30830001831055,
@@ -1503,6 +1223,11 @@
  "Place Chauderon 16|1003|Lausanne": {
   "lat": 46.5239143371582,
   "lon": 6.6257734298706055,
+  "genau": true
+ },
+ "Avenue des Boveresses 58|1010|Lausanne": {
+  "lat": 46.535091400146484,
+  "lon": 6.6696858406066895,
   "genau": true
  },
  "Chemin du Vernay 34|1196|Gland": {
@@ -1556,9 +1281,9 @@
   "genau": true
  },
  "Rue des Casernes 60|1950|Sion": {
-  "lat": 46.228370666503906,
-  "lon": 7.371798515319824,
-  "genau": true
+  "lat": 46.21693801879883,
+  "lon": 7.342846393585205,
+  "genau": false
  },
  "Chemin des Artisans 17|1616|Attalens": {
   "lat": 46.51388168334961,
@@ -1630,6 +1355,21 @@
   "lon": 7.2470479011535645,
   "genau": true
  },
+ "Rue du Nord 116|2300|La Chaux-de-Fonds": {
+  "lat": 47.104034423828125,
+  "lon": 6.822406768798828,
+  "genau": true
+ },
+ "Rue du Jura 4|1201|Genève": {
+  "lat": 46.20926284790039,
+  "lon": 6.1376471519470215,
+  "genau": true
+ },
+ "Rue des Prés-du-Lac 30A|1400|Yverdon-les-Bains": {
+  "lat": 46.79111099243164,
+  "lon": 6.632411003112793,
+  "genau": true
+ },
  "Place de la Riponne 7|1004|Lausanne": {
   "lat": 46.526302337646484,
   "lon": 6.686537742614746,
@@ -1638,6 +1378,36 @@
  "Grand'Rue 50|1347|Le Sentier": {
   "lat": 46.6092643737793,
   "lon": 6.233028888702393,
+  "genau": true
+ },
+ "Rue de Genève 77|1225|Chêne-Bourg": {
+  "lat": 46.19407272338867,
+  "lon": 6.198116302490234,
+  "genau": true
+ },
+ "Chemin du Vallon 24|1030|Bussigny": {
+  "lat": 46.54349136352539,
+  "lon": 6.553449630737305,
+  "genau": true
+ },
+ "Route de Genolier 17|1266|Duillier": {
+  "lat": 46.4141731262207,
+  "lon": 6.226029872894287,
+  "genau": true
+ },
+ "Avenue des Crosets 40|1800|Vevey": {
+  "lat": 46.47103500366211,
+  "lon": 6.849536418914795,
+  "genau": true
+ },
+ "Rue de la Moya 1|1920|Martigny": {
+  "lat": 46.10490798950195,
+  "lon": 7.078392028808594,
+  "genau": true
+ },
+ "Route de Moncor 2A|1752|Villars-sur-Glâne": {
+  "lat": 46.798614501953125,
+  "lon": 7.126913070678711,
   "genau": true
  },
  "Av. Gérard Clerc 6|1680|Romont": {
@@ -1745,11 +1515,6 @@
   "lon": 6.81736421585083,
   "genau": true
  },
- "Rue Beau-Site 27|2400|Le Locle": {
-  "lat": 47.05613327026367,
-  "lon": 6.753040790557861,
-  "genau": true
- },
  "Zeughausgasse 35|3011|Bern": {
   "lat": 46.948917388916016,
   "lon": 7.444947719573975,
@@ -1791,8 +1556,8 @@
   "genau": true
  },
  "Route de Chaindon 38|2732|Reconvilier": {
-  "lat": 47.23537063598633,
-  "lon": 7.221105098724365,
+  "lat": 47.23591232299805,
+  "lon": 7.213397979736328,
   "genau": true
  },
  "Rue Marguerite-Dellenbach 7|1205|Genève": {
@@ -1906,9 +1671,9 @@
   "genau": true
  },
  "Grand-Rue 97|1820|Montreux": {
-  "lat": 46.43130874633789,
-  "lon": 6.910377502441406,
-  "genau": true
+  "lat": 46.44832229614258,
+  "lon": 6.9359564781188965,
+  "genau": false
  },
  "Rue de la Madeleine 10|1204|Genève": {
   "lat": 46.20219802856445,
@@ -1990,90 +1755,25 @@
   "lon": 6.126362323760986,
   "genau": true
  },
- "Rue Sonnex 34|1218|Le Grand-Saconnex": {
-  "lat": 46.22844314575195,
-  "lon": 6.119479656219482,
-  "genau": true
- },
  "Vieux-Chemin d'Onex 54|1213|Onex": {
   "lat": 46.1850471496582,
   "lon": 6.1054229736328125,
   "genau": true
- },
- "Chemin de Beaux-Champs 3C-12|1234|Vessy": {
-  "lat": 46.17713928222656,
-  "lon": 6.1605658531188965,
-  "genau": true
- },
- "|1211|Genève": {
-  "lat": 46.204559326171875,
-  "lon": 6.1424560546875,
-  "genau": false
- },
- "|1290|Versoix": {
-  "lat": 46.291229248046875,
-  "lon": 6.156105995178223,
-  "genau": false
  },
  "Chemin de la Bossonnaz 12|1023|Crissier": {
   "lat": 46.54862976074219,
   "lon": 6.588143825531006,
   "genau": true
  },
- "Chemin Rionza 2|1003|Lausanne": {
-  "lat": 46.518333435058594,
-  "lon": 6.6296539306640625,
-  "genau": true
- },
- "Rue de la Gare 3|1020|Renens": {
-  "lat": 46.535274505615234,
-  "lon": 6.582472801208496,
-  "genau": true
- },
- "Prés-du-Lac 30 A|1400|Yverdon-les-Bains": {
-  "lat": 46.786556243896484,
-  "lon": 6.633766174316406,
-  "genau": true
- },
  "Rue de l'Industrie 3|1373|Chavornay": {
-  "lat": 46.7109260559082,
-  "lon": 6.5640788078308105,
-  "genau": true
- },
- "Rue de France 4|1450|Sainte-Croix": {
-  "lat": 46.82346725463867,
-  "lon": 6.499641418457031,
-  "genau": true
+  "lat": 46.71168899536133,
+  "lon": 6.572860240936279,
+  "genau": false
  },
  "Rue de l'Agriculture|1337|Vallorbe": {
   "lat": 46.71099090576172,
   "lon": 6.379655838012695,
   "genau": true
- },
- "Avenue des Bosquets 31|1800|Vevey": {
-  "lat": 46.46552658081055,
-  "lon": 6.845531463623047,
-  "genau": true
- },
- "Rue de l'Ancienne Poste 1|1337|Vallorbe": {
-  "lat": 46.712039947509766,
-  "lon": 6.376163005828857,
-  "genau": true
- },
- "|1800|Vevey": {
-  "lat": 46.493797302246094,
-  "lon": 6.871525287628174,
-  "genau": false
- },
- "Avenue de la Gare 4|1022|Renens": {
-  "lat": 46.53620910644531,
-  "lon": 6.577924728393555,
-  "genau": true
- },
- "||Saint-Aubin": {
-  "lat": 46.89182662963867,
-  "lon": 6.98240327835083,
-  "genau": false
  },
  "Rue de l'Evole 59|2000|Neuchâtel": {
   "lat": 46.98824691772461,
@@ -2084,16 +1784,6 @@
   "lat": 46.946266174316406,
   "lon": 6.840435981750488,
   "genau": true
- },
- "|2300|La Chaux-de-Fonds": {
-  "lat": 47.11421203613281,
-  "lon": 6.84379243850708,
-  "genau": false
- },
- "|2316|Les Ponts-de-Martel": {
-  "lat": 46.99752426147461,
-  "lon": 6.73091983795166,
-  "genau": false
  },
  "Grand'Rue 56|2054|Chézard-Saint-Martin": {
   "lat": 47.06466293334961,
@@ -2195,6 +1885,11 @@
   "lon": 7.263894557952881,
   "genau": true
  },
+ "Faubourg du Jura 9|2502|Biel/Bienne": {
+  "lat": 47.14324188232422,
+  "lon": 7.2470479011535645,
+  "genau": true
+ },
  "Rue Jakob-Stämpfli 3|2502|Biel/Bienne": {
   "lat": 47.14258575439453,
   "lon": 7.256502151489258,
@@ -2210,6 +1905,11 @@
   "lon": 7.237613201141357,
   "genau": true
  },
+ "Faubourg du Jura 44|2502|Biel/Bienne": {
+  "lat": 47.14482498168945,
+  "lon": 7.251182556152344,
+  "genau": true
+ },
  "Portstrasse 28|2503|Biel/Bienne": {
   "lat": 47.12544631958008,
   "lon": 7.258832931518555,
@@ -2221,13 +1921,13 @@
   "genau": true
  },
  "Waldeckstrasse 100|4127|Birsfelden": {
-  "lat": 47.55652618408203,
-  "lon": 7.638250827789307,
-  "genau": true
+  "lat": 47.55126190185547,
+  "lon": 7.63207483291626,
+  "genau": false
  },
  "Jakobstrasse 56|2504|Biel/Bienne": {
-  "lat": 47.146236419677734,
-  "lon": 7.284559726715088,
+  "lat": 47.14894485473633,
+  "lon": 7.274501323699951,
   "genau": true
  },
  "Route de Boujean 39|2502|Biel/Bienne": {
@@ -2380,20 +2080,10 @@
   "lon": 8.532322883605957,
   "genau": true
  },
- "|8048|Zürich": {
-  "lat": 47.37721252441406,
-  "lon": 8.527311325073242,
-  "genau": false
- },
  "Zelgstrasse 25|8003|Zürich": {
   "lat": 47.36779022216797,
   "lon": 8.521760940551758,
   "genau": true
- },
- "|8050|Zürich": {
-  "lat": 47.37721252441406,
-  "lon": 8.527311325073242,
-  "genau": false
  },
  "Badenerstrasse 808|8048|Zürich": {
   "lat": 47.39308547973633,
@@ -2405,9 +2095,454 @@
   "lon": 8.417746543884277,
   "genau": true
  },
- "Rue de Monthoux 3|1201|Genève": {
-  "lat": 46.20990753173828,
-  "lon": 6.150041580200195,
+ "Place de la Riponne 7|1005|Lausanne": {
+  "lat": 46.523887634277344,
+  "lon": 6.632197380065918,
+  "genau": true
+ },
+ "Grande-Rue 50|1347|Le Sentier": {
+  "lat": 46.6092643737793,
+  "lon": 6.233028888702393,
+  "genau": true
+ },
+ "Chemin de Bournoud 3|1217|Meyrin": {
+  "lat": 46.228515625,
+  "lon": 6.070383548736572,
+  "genau": true
+ },
+ "Chemin du Coteau 16|1009|Pully": {
+  "lat": 46.511695861816406,
+  "lon": 6.653952598571777,
+  "genau": true
+ },
+ "Rue de l'Ancienne-Poste 9|1337|Vallorbe": {
+  "lat": 46.71229934692383,
+  "lon": 6.376698970794678,
+  "genau": true
+ },
+ "Rue St-Maurice 30g|2800|Delémont": {
+  "lat": 47.35234451293945,
+  "lon": 7.3415374755859375,
+  "genau": true
+ },
+ "Hans Huber-Strasse 38|4500|Solothurn": {
+  "lat": 47.20106506347656,
+  "lon": 7.5274271965026855,
+  "genau": true
+ },
+ "Rue des Pianos 47 (1er étage)|2503|Biel/Bienne": {
+  "lat": 47.13594055175781,
+  "lon": 7.256063461303711,
+  "genau": true
+ },
+ "Rue des Grandes-Planches 24|2206|Geneveys-Coffrane": {
+  "lat": 47.0114631652832,
+  "lon": 6.84492826461792,
+  "genau": true
+ },
+ "Via Nouva 9|7505|Celerina": {
+  "lat": 46.50927734375,
+  "lon": 9.860127449035645,
+  "genau": true
+ },
+ "Liimerweg 4|3715|Adelboden": {
+  "lat": 46.502532958984375,
+  "lon": 7.572736740112305,
+  "genau": true
+ },
+ "Talweg 2|3013|Bern": {
+  "lat": 46.96009826660156,
+  "lon": 7.4452714920043945,
+  "genau": true
+ },
+ "Pianostrasse 47|2503|Biel/Bienne": {
+  "lat": 47.13594055175781,
+  "lon": 7.256063461303711,
+  "genau": true
+ },
+ "Im Obmann 2|8478|Thalheim": {
+  "lat": 47.57054901123047,
+  "lon": 8.759183883666992,
+  "genau": true
+ },
+ "Mühlebachweg 13|3506|Grosshöchstetten": {
+  "lat": 46.900272369384766,
+  "lon": 7.635376930236816,
+  "genau": true
+ },
+ "Schafisheimerstrasse 4|5502|Hunzenschwil": {
+  "lat": 47.38572692871094,
+  "lon": 8.124944686889648,
+  "genau": true
+ },
+ "Untere Bahnhofstrasse 6|8483|Kollbrunn": {
+  "lat": 47.458091735839844,
+  "lon": 8.772272109985352,
+  "genau": true
+ },
+ "Bodenackerstrasse 21|4226|Breitenbach": {
+  "lat": 47.403343200683594,
+  "lon": 7.544622898101807,
+  "genau": true
+ },
+ "Liestalerstrasse 2|4415|Lausen": {
+  "lat": 47.472557067871094,
+  "lon": 7.753745079040527,
+  "genau": true
+ },
+ "Oberer Aareweg 32|3250|Lyss": {
+  "lat": 47.07686996459961,
+  "lon": 7.294476509094238,
+  "genau": true
+ },
+ "Sägegasse 11|3110|Münsingen": {
+  "lat": 46.873844146728516,
+  "lon": 7.557076454162598,
+  "genau": true
+ },
+ "Weissenstalden 169|3765|Oberwil i. S.": {
+  "lat": 46.65988540649414,
+  "lon": 7.450290203094482,
+  "genau": true
+ },
+ "Felsengrund 1|8618|Oetwil am See": {
+  "lat": 47.28241729736328,
+  "lon": 8.714437484741211,
+  "genau": true
+ },
+ "Badstrasse 10|4932|Gutenburg": {
+  "lat": 47.180728912353516,
+  "lon": 7.794707298278809,
+  "genau": true
+ },
+ "Wiggerweg 4|4802|Strengelbach": {
+  "lat": 47.28168869018555,
+  "lon": 7.921847343444824,
+  "genau": false
+ },
+ "Freiestrasse 33|8610|Uster": {
+  "lat": 47.347877502441406,
+  "lon": 8.72380256652832,
+  "genau": true
+ },
+ "Kappelenstrasse 19|3472|Wynigen": {
+  "lat": 47.10614776611328,
+  "lon": 7.66922664642334,
+  "genau": true
+ },
+ "Habsburgstrasse 17|8037|Zürich": {
+  "lat": 47.391780853271484,
+  "lon": 8.526865005493164,
+  "genau": true
+ },
+ "Schwandgasse 7|3414|Oberburg": {
+  "lat": 47.03715133666992,
+  "lon": 7.625515937805176,
+  "genau": true
+ },
+ "Bernstrasse 124|3613|Steffisburg": {
+  "lat": 46.771244049072266,
+  "lon": 7.619377136230469,
+  "genau": true
+ },
+ "Stradun 400|7550|Scuol": {
+  "lat": 46.79664611816406,
+  "lon": 10.296323776245117,
+  "genau": true
+ },
+ "Saluferstrasse 41|7000|Chur": {
+  "lat": 46.83235549926758,
+  "lon": 9.516542434692383,
+  "genau": false
+ },
+ "Rybrüggstrasse 5|3714|Frutigen": {
+  "lat": 46.5749397277832,
+  "lon": 7.65355920791626,
+  "genau": true
+ },
+ "Kirchbergstrasse 16|5000|Aarau": {
+  "lat": 47.39883041381836,
+  "lon": 8.045753479003906,
+  "genau": true
+ },
+ "Marktgasse 63||Bern": {
+  "lat": 46.948028564453125,
+  "lon": 7.444324493408203,
+  "genau": true
+ },
+ "Feldstrasse 60|8180|Bülach": {
+  "lat": 47.51118850708008,
+  "lon": 8.536517143249512,
+  "genau": true
+ },
+ "Kasernenstrasse 9a|9100|Herisau": {
+  "lat": 47.38642883300781,
+  "lon": 9.281635284423828,
+  "genau": true
+ },
+ "Eichtalstrasse 62|8634|Hombrechtikon": {
+  "lat": 47.249107360839844,
+  "lon": 8.779525756835938,
+  "genau": true
+ },
+ "Marktgasse 34b|4900|Langenthal": {
+  "lat": 47.211124420166016,
+  "lon": 7.787919044494629,
+  "genau": true
+ },
+ "Benzburweg 30a|4410|Liestal": {
+  "lat": 47.47551727294922,
+  "lon": 7.740842819213867,
+  "genau": true
+ },
+ "Tannwaldstrasse 2||Olten": {
+  "lat": 47.34910583496094,
+  "lon": 7.907884120941162,
+  "genau": true
+ },
+ "Industriestrasse 3|6210|Sursee": {
+  "lat": 47.17405319213867,
+  "lon": 8.096396446228027,
+  "genau": true
+ },
+ "Rotfarbstrasse 2|4800|Zofingen": {
+  "lat": 47.28300094604492,
+  "lon": 7.93740701675415,
+  "genau": true
+ },
+ "Leutschenbachstrasse 95|8050|Zürich": {
+  "lat": 47.41786575317383,
+  "lon": 8.55895709991455,
+  "genau": true
+ },
+ "Zürcherstrasse 4|4332|Stein AG": {
+  "lat": 47.54275894165039,
+  "lon": 7.947482109069824,
+  "genau": true
+ },
+ "Buchenweg 21|3097|Liebefeld": {
+  "lat": 46.92977523803711,
+  "lon": 7.415215015411377,
+  "genau": true
+ },
+ "Wartenbergstrasse 33|4052|Basel": {
+  "lat": 47.547603607177734,
+  "lon": 7.607426643371582,
+  "genau": true
+ },
+ "Chemin de Bouleyres 79|1630|Bulle": {
+  "lat": 46.61582946777344,
+  "lon": 7.065420150756836,
+  "genau": true
+ },
+ "Route du Bleuet 7|1762|Givisiez": {
+  "lat": 46.81367874145508,
+  "lon": 7.121471405029297,
+  "genau": true
+ },
+ "Place du Temple 13 (Temple de Carouge)|1227|Carouge": {
+  "lat": 46.185028076171875,
+  "lon": 6.1397552490234375,
+  "genau": true
+ },
+ "Rue du Marché 16|1227|Carouge": {
+  "lat": 46.183502197265625,
+  "lon": 6.141018867492676,
+  "genau": true
+ },
+ "Avenue Louis-Casaï 75-77 (Crowne Plaza)|1216|Cointrin": {
+  "lat": 46.2249641418457,
+  "lon": 6.106709957122803,
+  "genau": true
+ },
+ "Rue Jean-Charles Amat 1 (Espace Lumen)|1202|Genève": {
+  "lat": 46.21411895751953,
+  "lon": 6.148732662200928,
+  "genau": true
+ },
+ "Rue des Maraîchers 61|1205|Genève": {
+  "lat": 46.197608947753906,
+  "lon": 6.138185977935791,
+  "genau": true
+ },
+ "Chemin de la Traille 24|1213|Onex": {
+  "lat": 46.183692932128906,
+  "lon": 6.0936994552612305,
+  "genau": true
+ },
+ "Chemin Jean-Baptiste Vandelle 8A|1290|Versoix": {
+  "lat": 46.28059387207031,
+  "lon": 6.165645599365234,
+  "genau": true
+ },
+ "Obergrundstrasse 44|6003|Luzern": {
+  "lat": 47.046142578125,
+  "lon": 8.3038969039917,
+  "genau": true
+ },
+ "Zähringerstrasse 7|6003|Luzern": {
+  "lat": 47.04841232299805,
+  "lon": 8.300378799438477,
+  "genau": true
+ },
+ "Rue du Tombet 24 A|2034|Peseux": {
+  "lat": 46.985557556152344,
+  "lon": 6.896044731140137,
+  "genau": true
+ },
+ "Rue du Lac 10|2034|Peseux": {
+  "lat": 46.985809326171875,
+  "lon": 6.890749454498291,
+  "genau": true
+ },
+ "Juchstrasse 27|8500|Frauenfeld": {
+  "lat": 47.56965255737305,
+  "lon": 8.909136772155762,
+  "genau": true
+ },
+ "Via Centro Carvina 1|6807|Taverne": {
+  "lat": 46.06117630004883,
+  "lon": 8.929125785827637,
+  "genau": true
+ },
+ "Via al Mulino 6|6943|Vezia": {
+  "lat": 46.02537536621094,
+  "lon": 8.931719779968262,
+  "genau": true
+ },
+ "Chemin d'Entre-Bois 31|1018|Lausanne": {
+  "lat": 46.5389518737793,
+  "lon": 6.6299333572387695,
+  "genau": true
+ },
+ "Chemin des Fleurettes 36|1007|Lausanne": {
+  "lat": 46.51724624633789,
+  "lon": 6.620309352874756,
+  "genau": true
+ },
+ "Route du Village 9|1907|Saxon": {
+  "lat": 46.14916229248047,
+  "lon": 7.17611026763916,
+  "genau": true
+ },
+ "Route du Manège 60|1950|Sion": {
+  "lat": 46.227535247802734,
+  "lon": 7.383689880371094,
+  "genau": true
+ },
+ "Route de Fournaises 49|1950|Sion": {
+  "lat": 46.22315979003906,
+  "lon": 7.3722825050354,
+  "genau": true
+ },
+ "Sihlbruggstrasse 3a|6340|Baar": {
+  "lat": 47.19839096069336,
+  "lon": 8.538776397705078,
+  "genau": true
+ },
+ "Riedstrasse 13|6330|Cham": {
+  "lat": 47.18885040283203,
+  "lon": 8.477804183959961,
+  "genau": true
+ },
+ "Buchholzstrasse 15|6314|Unterägeri": {
+  "lat": 47.13467025756836,
+  "lon": 8.581360816955566,
+  "genau": true
+ },
+ "Niederglatterstrasse 3|8184|Bachenbülach": {
+  "lat": 47.5009765625,
+  "lon": 8.543608665466309,
+  "genau": true
+ },
+ "Furthof 13|8107|Buchs ZH": {
+  "lat": 47.4511604309082,
+  "lon": 8.425919532775879,
+  "genau": true
+ },
+ "Zielackerstrasse 2|8953|Dietikon": {
+  "lat": 47.398502349853516,
+  "lon": 8.41478443145752,
+  "genau": true
+ },
+ "Pavillonstrasse 4|8193|Eglisau": {
+  "lat": 47.578861236572266,
+  "lon": 8.515201568603516,
+  "genau": true
+ },
+ "St. Gallerstrasse 16|8353|Elgg": {
+  "lat": 47.498329162597656,
+  "lon": 8.861665725708008,
+  "genau": true
+ },
+ "Goldschmiedstrasse 8|8102|Oberengstringen": {
+  "lat": 47.40795135498047,
+  "lon": 8.461821556091309,
+  "genau": true
+ },
+ "In der Luberzen 19|8902|Urdorf": {
+  "lat": 47.39384078979492,
+  "lon": 8.422009468078613,
+  "genau": true
+ },
+ "Hegmattenstrasse 15|8404|Winterthur": {
+  "lat": 47.51088333129883,
+  "lon": 8.761422157287598,
+  "genau": true
+ },
+ "Herschärenstrasse 4|8633|Wolfhausen": {
+  "lat": 47.25419235229492,
+  "lon": 8.803232192993164,
+  "genau": true
+ },
+ "Wilfriedstrasse 5|8032|Zürich": {
+  "lat": 47.370182037353516,
+  "lon": 8.554436683654785,
+  "genau": true
+ },
+ "Dorfstrasse 27|5210|Windisch": {
+  "lat": 47.48178482055664,
+  "lon": 8.224294662475586,
+  "genau": true
+ },
+ "rue Aug.Quiquerez 41|2800|Delémont": {
+  "lat": 47.36821365356445,
+  "lon": 7.3573198318481445,
+  "genau": true
+ },
+ "Via Grumo 7|6929|Gravesano": {
+  "lat": 46.038578033447266,
+  "lon": 8.92254638671875,
+  "genau": true
+ },
+ "Hauptstrasse 7|8280|Kreuzlingen": {
+  "lat": 47.65441131591797,
+  "lon": 9.173714637756348,
+  "genau": true
+ },
+ "Seminarstrasse 37|5430|Wettingen": {
+  "lat": 47.467872619628906,
+  "lon": 8.312332153320312,
+  "genau": true
+ },
+ "Bahnhofstrasse 40a|8590|Romanshorn": {
+  "lat": 47.565330505371094,
+  "lon": 9.371997833251953,
+  "genau": true
+ },
+ "Hauptstrasse 137 C|8274|Tägerwilen": {
+  "lat": 47.652469635009766,
+  "lon": 9.14749526977539,
+  "genau": true
+ },
+ "Schweizersbildstrasse 41|8207|Schaffhausen": {
+  "lat": 47.72160339355469,
+  "lon": 8.643948554992676,
+  "genau": true
+ },
+ "Hauptstrasse 32|5734|Reinach": {
+  "lat": 47.25381851196289,
+  "lon": 8.182622909545898,
   "genau": true
  }
 }

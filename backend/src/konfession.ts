@@ -33,7 +33,7 @@ export function konfessionAusTags(tags: Record<string, string>): Konfession | nu
       if (!UNGENAU.has(d)) return 'frei';
       const name = tags['name'] ?? '';
       if (sicherReformiert(name)) return 'ref';
-      return landeskircheStattFrei(name, tags['website'] ?? tags['contact:website'] ?? tags['url'] ?? '') ?? 'frei';
+      return landeskircheStattFrei(name, tags['website'] ?? tags['contact:website'] ?? tags['url'] ?? '', !!tags['wikidata']) ?? 'frei';
     }
   }
   return konfessionAusName(tags['name'] ?? '') ?? 'unbekannt';
@@ -47,7 +47,7 @@ const UNGENAU = new Set(['evangelical', 'nondenominational']);
  * vereinzelt an katholischen und an Kapellen. Sagt der Name oder die Website klar etwas anderes, gilt das –
  * ausser der Name nennt selbst eine Freikirche (z. B. «FEG Kapelle»). Gebäudenamen ohne Hinweis → unbekannt.
  */
-function landeskircheStattFrei(name: string, website: string): Konfession | null {
+function landeskircheStattFrei(name: string, website: string, wikidata = false): Konfession | null {
   const ausName = konfessionAusName(name);
   if (ausName === 'frei') return null;
   if (ausName) return ausName;
@@ -60,6 +60,8 @@ function landeskircheStattFrei(name: string, website: string): Konfession | null
     || /kapelle\b|chapp?eli\b/i.test(name)
     || /^ökumenisch/i.test(name)
     || /^[ÉEée]glise de [A-ZÉ][\p{L}'-]+$/u.test(name)) return 'unbekannt';
+  // Historische Dorfkirchen mit Wikidata-Eintrag und reinem Ortsnamen («Kirche Salez», «Église des Tuileries»)
+  if (wikidata && /^(Kirche|Église|Eglise|Temple|Chiesa)\s+(de |des |du |di |de la |l')?\p{Lu}[\p{L}'-]+$/u.test(name)) return 'unbekannt';
   return null;
 }
 
@@ -81,7 +83,7 @@ export function konfessionAusName(name: string): Konfession | null {
   if (/reformiert|evang\.?-ref|\bref\.\s|réformé/.test(n)) return 'ref';
   if (/orthodox/.test(n)) return 'orth';
   if (/katholisch|\bkath\.\s|catholique|cattolic/.test(n)) return 'kath';
-  if (/freikirche|chrischona|viva kirche|\bfeg\b|\bfmg\b|\bemk\b|m[ée]thodist|heilsarmee|armée du salut|pfingst|baptist|vineyard|\bicf\b|bewegungplus|evangelische gemeinde|mennonit/.test(n)) return 'frei';
+  if (/freikirche|chrischona|viva kirche|\bfeg\b|\bfmg\b|\bemk\b|m[ée]thodist|heilsarmee|armée du salut|pfingst|(?<!(?:johann(?:es)?|jean)[\s-])baptist|vineyard|\bicf\b|bewegungplus|evangelische gemeinde|mennonit|freie missionsgemeinde/.test(n)) return 'frei';
   return null;
 }
 
@@ -94,7 +96,7 @@ const VERBAND_AUS_NAME: [RegExp, string][] = [
   [/vineyard/i, 'Vineyard'],
   [/\bicf\b/i, 'ICF Movement'],
   [/\bfmg\b|freie missionsgemeinde/i, 'VFMG'],
-  [/baptist/i, 'Baptisten'],
+  [/(?<!(?:johann(?:es)?|jean)[\s-])baptist/i, 'Baptisten'],
   [/mennonit/i, 'Mennoniten'],
   [/advent/i, 'Adventisten'],
   [/gemeinde für christus|\bgfc\b/i, 'Gemeinde für Christus'],

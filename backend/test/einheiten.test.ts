@@ -18,6 +18,11 @@ test('Konfessionen aus OSM-Tags', () => {
   assert.equal(c({ name: 'Ref. Kirche Oberdorf' }), 'ref');
   assert.equal(c({ name: 'Christkatholische Kirche' }), 'weitere');
   assert.equal(c({ name: 'Kapelle am See' }), 'unbekannt');
+  // Johannes der Täufer ist Kirchenpatron, keine Baptistengemeinde
+  assert.equal(c({ name: 'Baptistengemeinde Bülach' }), 'frei');
+  assert.equal(c({ name: 'Kirche St. Johann Baptist' }), 'unbekannt');
+  assert.equal(c({ name: 'St-Jean Baptiste' }), 'unbekannt');
+  assert.equal(c({ name: 'Église Saint-Jean-Baptiste' }), 'unbekannt');
   assert.equal(konfessionAusTags({ religion: 'muslim', name: 'x' }), null);
 });
 
@@ -63,6 +68,12 @@ test('Deutschschweiz: Landeskirchen mit denomination=evangelical sind keine Frei
   assert.equal(t('St. Leonhardskirche'), 'unbekannt');
   assert.equal(t('Kapelle Sonnegg'), 'unbekannt');
   assert.equal(t('Église de Penthaz'), 'unbekannt');
+  // Historische Dorfkirchen mit Wikidata-Eintrag
+  const w = (name: string) => konfessionAusTags({ religion: 'christian', denomination: 'evangelical', name, wikidata: 'Q1' });
+  assert.equal(w('Kirche Salez'), 'unbekannt');
+  assert.equal(w('Église des Tuileries'), 'unbekannt');
+  assert.equal(t('Kirche Ebenezer'), 'frei');
+  assert.equal(w('Église Evangélique de la Pélisserie'), 'frei');
   // Freikirchen bleiben Freikirchen – auch mit «Kapelle» oder «Evangelische Gemeinde» im Namen
   assert.equal(t('FEG Kapelle'), 'frei');
   assert.equal(t('Evangelische Gemeinde Muri'), 'frei');
@@ -70,4 +81,31 @@ test('Deutschschweiz: Landeskirchen mit denomination=evangelical sind keine Frei
   assert.equal(t('Christliche Gemeinde Winti Ost'), 'frei');
   assert.equal(t('Église Évangélique de la Chapelle'), 'frei');
   assert.equal(konfessionAusTags({ religion: 'christian', denomination: 'pentecostal', name: 'Kapelle' }), 'frei');
+});
+
+test('Geokodierung: Treffer nur, wenn Strasse und Hausnummer passen', async () => {
+  const { trefferPasst: t } = await import('../src/geo');
+  // geo.admin.ch liefert für «Jakobstrasse 56» zuerst eine andere Strasse mit Nr. 56 im selben PLZ-Gebiet
+  assert.equal(t('Jakobstrasse 56', 'Büttenbergstrasse / Route du Büttenberg 56 <b>2504 Biel/Bienne</b>'), false);
+  assert.equal(t('Jakob-Strasse 56', 'Jakob-Strasse / Rue Jakob 56 <b>2504 Biel/Bienne</b>'), true);
+  assert.equal(t('Seminarstrasse 37', 'Seminarstrasse 37 <b>5430 Wettingen</b>'), true);
+  assert.equal(t('Chemin de Bournoud 3', 'Chemin du Bournoud 3 <b>1217 Meyrin</b>'), true);
+  assert.equal(t('Chemin de Bournoud 3', 'Chemin du Bournoud 9.3 <b>1217 Meyrin</b>'), false);
+  assert.equal(t("Rue de l'Industrie 3", "Rue de l'Industrie 4c.3 <b>1373 Chavornay</b>"), false);
+  assert.equal(t('Zugerstrasse 64a', 'Zugerstrasse 64a <b>6340 Baar</b>'), true);
+  assert.equal(t('Zugerstrasse 64a', 'Zugerstrasse 64 <b>6340 Baar</b>'), false);
+  assert.equal(t('Hauptstrasse 5', 'Hauptstrasse 15 <b>4000 Basel</b>'), false);
+  assert.equal(t('Stutz 5', 'Stutz 5 <b>7430 Thusis</b>'), true);
+  assert.equal(t('Via Luserte Sud 8', 'Via Luserte Sud 8 <b>6572 Quartino</b>'), true);
+});
+
+test('Geokodierung: Hausnummer mit/ohne Buchstabe nur im lockeren Vergleich, kleine Schreibvarianten', async () => {
+  const { trefferPasst: t } = await import('../src/geo');
+  assert.equal(t('Hertistrasse 27A', 'Hertistrasse 27 <b>8304 Wallisellen</b>'), false);
+  assert.equal(t('Hertistrasse 27A', 'Hertistrasse 27 <b>8304 Wallisellen</b>', true), true);
+  assert.equal(t('Hertistrasse 27A', 'Pfadhagstrasse 27a <b>8304 Wallisellen</b>', true), false);
+  assert.equal(t('Äulistrasse 1A', 'Aeulistrasse 1a <b>9470 Buchs SG</b>'), true);
+  assert.equal(t('Grande-Rue 50', 'Grand-Rue 50 <b>1347 Le Sentier</b>'), true);
+  assert.equal(t('Höheweg 10', 'Höheweg 10b <b>3550 Langnau im Emmental</b>', true), true);
+  assert.equal(t('Waldeckstrasse 100', 'Hafenstrasse 100 <b>4127 Birsfelden</b>', true), false);
 });

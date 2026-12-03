@@ -35,3 +35,24 @@ Nachträge vom 2026-12-03 (Erweiterung um Romandie, weitere Bewegungen und Samme
 | res | Eglise Monte de Sion, Eglise le Bon Samaritain | Eintrag der REG-Liste weggelassen | RES-Verzeichnis und REG-Liste nennen verschiedene Adressen; übernommen ist die des RES-Verzeichnisses |
 | res | Centre chrétien LE CAP (Dombresson) | Eintrag des RES-Verzeichnisses weggelassen | dieselbe Gemeinde wie «Centre Chrétien le Cap», Chézard-Saint-Martin (FEN-Liste, gegen die Gemeinde-Website geprüft) |
 | ccine | 7 Gemeinden ohne eigene Website | Name «Chiesa Cristiana Italiana – ‹Ort›» gebildet | Verbandsliste nennt nur den Ort, keinen Gemeindenamen |
+
+Nachträge vom 2026-12-03 (Qualitätsprüfung und Ergänzung um einzeln geprüfte Gemeinden):
+
+| Verband | Gemeinde | Änderung | Grund |
+|---|---|---|---|
+| egw | EGW Luzern | Adresse «St. Karlistrasse 13, 6004 Luzern» ergänzt (leere Felder) | Quelle ohne Adresse; Impressum der Gemeinde (stadtmission-luzern.ch) |
+| gfc | CpC Ticino | Ort «Magadino» → «Quartino» | PLZ 6572 und Via Luserte Sud liegen in Quartino |
+| ccine | Chiesa Cristiana Italiana – Arbedo | PLZ 6517 und Website https://mei-bellinzona.org ergänzt | eigene Website der Gemeinde (Chiesa Evangelica Pentecostale M.E.I., Via del Carmagnola 28) |
+| emk | EMK Bäretswil, Uster, Dübendorf | Website → https://baeretswil-uster-duebendorf.emk-schweiz.ch/ | alte Domains leiten dorthin weiter bzw. sind leer |
+| sea | Next Church Global (Biel) | Website https://next-church.com → (entfernt) | Domain existiert nicht mehr (Eintrag der Allianz Biel besteht weiter) |
+| sea | Iglesia Cristiana Cuerpo de Cristo (Uster) | Website https://www.cuerpodecristo.ch → (entfernt) | Domain existiert nicht mehr (Eintrag der Allianz Uster besteht weiter) |
+| spm | Gemeindezentrum Bethel Baden-Wettingen | Koordinate der Quelle → geokodierte Adresse; «Seminarstr.» → «Seminarstrasse» | Kartenmarker lag 750 m neben Seminarstrasse 37 |
+| spm | Kaleo Kirche Tägerwilen, Bodenseekirche Kreuzlingen, Life Church Schaffhausen, CEP Lugano, Kaleo Kirche Romanshorn, Momentum Church Reinach | Koordinate der Quelle → geokodierte Adresse | Kartenmarker 0,4–1,6 km neben der amtlich bekannten Adresse, dort kein Kirchengebäude in OSM |
+| emk | EMK Windisch-Brugg | Koordinate der Quelle → geokodierte Adresse | 1,7 km neben Dorfstrasse 27 |
+| gfc | EpC Delémont | Koordinate der Quelle → geokodierte Adresse | 1,9 km neben Rue Auguste-Quiquerez 41 |
+| icf | ICF Ticino | Koordinate der Quelle → geokodierte Adresse | 550 m neben Via Grumo 7 (lag bei der Dorfkirche) |
+| weitere | Renaissance (Genève) | Adresse «Rue des Maraîchers 61» und Gottesdienst «So 17:00» | Kalender der Gemeinde-Website («entrée à côté de Rue des Maraîchers 61») |
+
+Nicht korrigiert, aber gemeldet: OSM-Punkt «Freikirche Zug» (Cham, denomination=protestant, nicht in der App) verlinkt
+freikirchezug.ch – die Domain zeigt fremde Casino-Werbung. OSM-Punkt «Kirche Altstetten» (Zürich, Pfarrhausstrasse 21) ist als
+«methodist» erfasst, ist aber die reformierte Grosse Kirche Altstetten. Beides wäre direkt in OpenStreetMap zu berichtigen.
