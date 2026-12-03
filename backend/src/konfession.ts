@@ -33,7 +33,7 @@ export function konfessionAusTags(tags: Record<string, string>): Konfession | nu
       if (!UNGENAU.has(d)) return 'frei';
       const name = tags['name'] ?? '';
       if (sicherReformiert(name)) return 'ref';
-      return landeskircheStattFrei(name, tags['website'] ?? tags['contact:website'] ?? tags['url'] ?? '', !!tags['wikidata']) ?? 'frei';
+      return landeskircheStattFrei(name, tags['website'] ?? tags['contact:website'] ?? tags['url'] ?? '', !!tags['wikidata'], tags['addr:city']) ?? 'frei';
     }
   }
   return konfessionAusName(tags['name'] ?? '') ?? 'unbekannt';
@@ -47,7 +47,7 @@ const UNGENAU = new Set(['evangelical', 'nondenominational']);
  * vereinzelt an katholischen und an Kapellen. Sagt der Name oder die Website klar etwas anderes, gilt das –
  * ausser der Name nennt selbst eine Freikirche (z. B. «FEG Kapelle»). Gebäudenamen ohne Hinweis → unbekannt.
  */
-function landeskircheStattFrei(name: string, website: string, wikidata = false): Konfession | null {
+function landeskircheStattFrei(name: string, website: string, wikidata = false, ort?: string): Konfession | null {
   const ausName = konfessionAusName(name);
   if (ausName === 'frei') return null;
   if (ausName) return ausName;
@@ -62,6 +62,8 @@ function landeskircheStattFrei(name: string, website: string, wikidata = false):
     || /^[ÉEée]glise de [A-ZÉ][\p{L}'-]+$/u.test(name)) return 'unbekannt';
   // Historische Dorfkirchen mit Wikidata-Eintrag und reinem Ortsnamen («Kirche Salez», «Église des Tuileries»)
   if (wikidata && /^(Kirche|Église|Eglise|Temple|Chiesa)\s+(de |des |du |di |de la |l')?\p{Lu}[\p{L}'-]+$/u.test(name)) return 'unbekannt';
+  // Dorfkirche, die nur nach dem Ort ihrer Adresse heisst («Kirche Gondiswil», addr:city=Gondiswil) – auch ohne Wikidata
+  if (ort && name.toLowerCase() === `kirche ${ort.toLowerCase()}`) return 'unbekannt';
   return null;
 }
 

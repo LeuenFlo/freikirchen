@@ -99,7 +99,7 @@
    "logo": "res.png",
    "farbe": "#5B7BBE",
    "standortListeUrl": "https://evangelique.ch/eglises/",
-   "anzahl": 45
+   "anzahl": 44
   },
   {
    "slug": "weitere",
@@ -3023,12 +3023,14 @@
    "quelleUrl": "https://www.egw.ch/egw/gemeinden"
   },
   {
-   "id": "fk-egw-bd304711",
+   "id": "fk-egw-fb1198a1",
    "verband": "egw",
    "name": "EGW Gondiswil",
-   "lat": 47.14613,
-   "lon": 7.87192,
+   "lat": 47.134266,
+   "lon": 7.860213,
    "lageGenau": true,
+   "strasse": "Brüggenweid 122c",
+   "plz": "4955",
    "ort": "Gondiswil",
    "kanton": "BE",
    "website": "https://www.egw-gondiswil.ch/",
@@ -3271,12 +3273,14 @@
    "quelleUrl": "https://www.egw.ch/egw/gemeinden"
   },
   {
-   "id": "fk-egw-c6b389ea",
+   "id": "fk-egw-e9c17d26",
    "verband": "egw",
    "name": "EGW Wangen a. A.",
-   "lat": 47.23179,
-   "lon": 7.657507,
+   "lat": 47.233925,
+   "lon": 7.653926,
    "lageGenau": true,
+   "strasse": "Rotfarbgasse 8",
+   "plz": "3380",
    "ort": "Wangen an der Aare",
    "kanton": "BE",
    "website": "http://www.egw-wangen.ch",
@@ -7218,15 +7222,17 @@
    "quelleUrl": "https://www.g-movement.com/about"
   },
   {
-   "id": "fk-g-movement-d9dc9f85",
+   "id": "fk-g-movement-3dc60ed5",
    "verband": "g-movement",
    "name": "Move Corgémont",
-   "lat": 47.186703,
-   "lon": 7.139458,
-   "lageGenau": false,
+   "lat": 47.194408,
+   "lon": 7.130157,
+   "lageGenau": true,
+   "strasse": "Chemin des Longines 9",
+   "plz": "2606",
    "ort": "Corgémont",
    "kanton": "BE",
-   "website": "http://www.move2606.com",
+   "website": "https://eglisemove.ch/",
    "sprache": "fr",
    "quelleUrl": "https://www.g-movement.com/about"
   },
@@ -10399,20 +10405,6 @@
    "quelleUrl": "https://evangelique.ch/eglises/"
   },
   {
-   "id": "fk-res-f78e812d",
-   "verband": "res",
-   "name": "Eglise Move",
-   "lat": 47.194408,
-   "lon": 7.130157,
-   "lageGenau": true,
-   "strasse": "Chemin des Longines 9",
-   "plz": "2606",
-   "ort": "Corgémont",
-   "kanton": "BE",
-   "website": "https://eglisemove.ch/",
-   "quelleUrl": "https://evangelique.ch/eglises/"
-  },
-  {
    "id": "fk-res-94e5b6d1",
    "verband": "res",
    "name": "Eglise Passion",
@@ -11935,8 +11927,8 @@
    "id": "fk-spm-f84b39a6",
    "verband": "spm",
    "name": "Comunità Evangelica Pentecostale Locarno",
-   "lat": 46.169803,
-   "lon": 8.790008,
+   "lat": 46.169598,
+   "lon": 8.787213,
    "lageGenau": true,
    "strasse": "Via Vallemaggia 23",
    "plz": "6600",

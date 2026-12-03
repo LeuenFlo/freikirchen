@@ -145,12 +145,10 @@
   },
   {
    "name": "EGW Gondiswil",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Brüggenweid 122c",
+   "plz": "4955",
    "ort": "Gondiswil",
    "kanton": "BE",
-   "lat": 47.14613,
-   "lon": 7.87192,
    "website": "https://www.egw-gondiswil.ch/",
    "sprache": "de",
    "quelleUrl": "https://www.egw.ch/egw/gemeinden"
@@ -372,12 +370,10 @@
   },
   {
    "name": "EGW Wangen a. A.",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Rotfarbgasse 8",
+   "plz": "3380",
    "ort": "Wangen an der Aare",
    "kanton": "BE",
-   "lat": 47.23179,
-   "lon": 7.657507,
    "website": "http://www.egw-wangen.ch",
    "sprache": "de",
    "quelleUrl": "https://www.egw.ch/egw/gemeinden"

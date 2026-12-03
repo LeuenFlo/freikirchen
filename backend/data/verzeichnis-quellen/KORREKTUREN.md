@@ -53,6 +53,15 @@ Nachträge vom 2026-12-03 (Qualitätsprüfung und Ergänzung um einzeln geprüft
 | icf | ICF Ticino | Koordinate der Quelle → geokodierte Adresse | 550 m neben Via Grumo 7 (lag bei der Dorfkirche) |
 | weitere | Renaissance (Genève) | Adresse «Rue des Maraîchers 61» und Gottesdienst «So 17:00» | Kalender der Gemeinde-Website («entrée à côté de Rue des Maraîchers 61») |
 
+Nachträge vom 2026-12-03 (Dublettenprüfung):
+
+| Verband | Gemeinde | Änderung | Grund |
+|---|---|---|---|
+| egw | EGW Gondiswil | Adresse «Brüggenweid 122c, 4955 Gondiswil» ergänzt; Koordinate der Quelle → geokodierte Adresse | Quelle ohne Adresse, Koordinate lag bei der Dorfkirche (1,5 km daneben); Adresse von der Gemeinde-Website, gleich wie Religionslandkarte |
+| egw | EGW Wangen a. A. | Adresse «Rotfarbgasse 8, 3380 Wangen an der Aare» ergänzt; Koordinate der Quelle → geokodierte Adresse | Quelle ohne Adresse, Koordinate 360 m daneben; Adresse von der Gemeinde-Website |
+| g-movement | Move Corgémont | Website http://www.move2606.com → https://eglisemove.ch/; Adresse «Chemin des Longines 9, 2606» ergänzt | alte Domain leitet weiter; Adresse von der Kontaktseite. Dadurch als dieselbe Gemeinde wie «Eglise Move» (RES) erkannt |
+| spm | Comunità Evangelica Pentecostale Locarno | Koordinate der Quelle → geokodierte Adresse | Kartenmarker 220 m neben Via Vallemaggia 23 (dort steht der OSM-Punkt der Gemeinde) |
+
 Nicht korrigiert, aber gemeldet: OSM-Punkt «Freikirche Zug» (Cham, denomination=protestant, nicht in der App) verlinkt
 freikirchezug.ch – die Domain zeigt fremde Casino-Werbung. OSM-Punkt «Kirche Altstetten» (Zürich, Pfarrhausstrasse 21) ist als
 «methodist» erfasst, ist aber die reformierte Grosse Kirche Altstetten. Beides wäre direkt in OpenStreetMap zu berichtigen.

@@ -174,7 +174,7 @@ EGW;EGW Grindelwald;;;Grindelwald;BE;46.628025;8.024922;true;http://www.egw-grin
 EGW;EGW Gstaad;;;Gstaad;BE;46.478672;7.28235;true;http://www.egw-gstaad.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7573d01f
 EGW;EGW Hasle-Rüegsau;;;Hasle-Rüegsau;BE;47.015898;7.661306;true;http://www.egw-hr.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-2545c297
 EGW;EGW Herzogenbuchsee;;;Herzogenbuchsee;BE;47.185124;7.708228;true;http://www.egw-herzogenbuchsee.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e91d9b5d
-EGW;EGW Gondiswil;;;Gondiswil;BE;47.14613;7.87192;true;https://www.egw-gondiswil.ch/;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-bd304711
+EGW;EGW Gondiswil;Brüggenweid 122c;4955;Gondiswil;BE;47.134266;7.860213;true;https://www.egw-gondiswil.ch/;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-fb1198a1
 EGW;EGW Kerzers;;;Kerzers;FR;46.97485;7.20151;true;http://www.egw-kerzers.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-481cec59
 EGW;EGW Konolfingen;;;Konolfingen;BE;46.878792;7.61833;true;http://www.egw-konolfingen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7a235ff7
 EGW;EGW Langenthal;;;Langenthal;BE;47.210476;7.786803;true;http://www.egw-langenthal.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-12e73642
@@ -193,7 +193,7 @@ EGW;EGW Sumiswald;;;Sumiswald;BE;47.027772;7.742129;true;http://www.egw-sumiswal
 EGW;EGW Uetendorf;;;Uetendorf;BE;46.775277;7.570354;true;http://www.egw-uetendorf.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-7ee2f4b7
 EGW;EGW Unterlangenegg;;;Unterlangenegg;BE;46.798899;7.685581;true;http://www.egw-unterlangenegg.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-8142647b
 EGW;EGW Weier;;;Weier;BE;47.062471;7.745168;true;http://www.traeffpunkt-weier.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e58fa4df
-EGW;EGW Wangen a. A.;;;Wangen an der Aare;BE;47.23179;7.657507;true;http://www.egw-wangen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-c6b389ea
+EGW;EGW Wangen a. A.;Rotfarbgasse 8;3380;Wangen an der Aare;BE;47.233925;7.653926;true;http://www.egw-wangen.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-e9c17d26
 EGW;EGW Wattenwil;;;Wattenwil;BE;46.765674;7.503907;true;http://www.egw-wattenwil.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-310cf530
 EGW;EGW Worb;;;Worb;BE;46.928927;7.560144;true;http://www.egw-worb.ch;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-d45752d7
 EGW;EGW Schüpfheim (Freikirche Schüpfheim);;;Schüpfheim;LU;46.949496;8.013226;true;https://www.freikirche-schuepfheim.ch/;;;;de;https://www.egw.ch/egw/gemeinden;fk-egw-f0594879
@@ -446,7 +446,7 @@ FREE;Eglise évangélique libre, la Rochette;Avenue de la Gare 18;2000;Neuchâte
 FREE;Gospel Center la Béroche;Le Château 3;2028;Vaumarcus;NE;46.878662;6.754735;true;https://gc-beroche.org/;info@gc-beroche.org;;Su 10:00;fr;https://lafree.ch/eglises/gospel-center-la-beroche/;fk-free-db60ced1
 G-Movement;Airport Church Kloten;Neubrunnenstr. 21;8302;Kloten;ZH;47.445274;8.575686;true;https://airport.church/;;;;;https://www.g-movement.com/about;fk-g-movement-077ee59a
 G-Movement;Glow Church Luzern;;;Luzern;LU;47.054733;8.300895;false;http://www.glowchurch.ch;;;;;https://www.g-movement.com/about;fk-g-movement-e3e9f0c0
-G-Movement;Move Corgémont;;;Corgémont;BE;47.186703;7.139458;false;http://www.move2606.com;;;;fr;https://www.g-movement.com/about;fk-g-movement-d9dc9f85
+G-Movement;Move Corgémont;Chemin des Longines 9;2606;Corgémont;BE;47.194408;7.130157;true;https://eglisemove.ch/;;;;fr;https://www.g-movement.com/about;fk-g-movement-3dc60ed5
 G-Movement;CONNECT Lyss;;;Lyss;BE;47.082302;7.318274;false;;;;;;https://www.g-movement.com/about;fk-g-movement-be183ec3
 G-Movement;GPmC Thun;;;Thun;BE;46.740459;7.607642;false;http://www.gpmc.ch;;;;;https://www.g-movement.com/about;fk-g-movement-e1e55a6c
 G-Movement;newlife Bern;Fabrikstrasse 2a;3012;Bern;BE;46.952377;7.422866;true;http://www.newlifebern.ch;office@newlifebern.ch;;;;https://www.g-movement.com/about;fk-g-movement-81bb34e3
@@ -666,7 +666,6 @@ RES;Eglise Evangélique Libre La Chaux-de-Fonds;Rue de la Paix 126;2300;La Chaux
 RES;Eglise Missionnaire Christ est Roi;Route de Saint-Julien 173;1228;Plan-les-Ouates;GE;46.166367;6.114319;true;;;;;;https://www.evangelique-geneve.ch/eglises-membres;fk-res-bc403918
 RES;Eglise Missionnaire Evangélique (EME);Rue de la Navigation 15;1201;Genève;GE;46.212132;6.147548;true;https://www.emege.ch/;contact@emege.ch;;Su 10:00;fr;https://www.evangelique-geneve.ch/eglises-membres;fk-res-a47064c2
 RES;Eglise Monte de Sion (Iglesia);Rue des Gares 18;1201;Genève;;46.212955;6.141942;true;;;;;;https://evangelique.ch/eglises/;fk-res-eb5db14b
-RES;Eglise Move;Chemin des Longines 9;2606;Corgémont;BE;47.194408;7.130157;true;https://eglisemove.ch/;;;;;https://evangelique.ch/eglises/;fk-res-f78e812d
 RES;Eglise Passion;Avenue de Clos-Brochet 10;2000;Neuchâtel;NE;46.996521;6.940598;true;https://eglisepassion.ch/;info@eglisepassion.ch;;;fr;https://lafen.ch/#membres;fk-res-94e5b6d1
 RES;Eglise Welcome;Rue du Soleil 16;2300;La Chaux-de-Fonds;NE;47.106041;6.832344;true;https://eglisewelcome.ch/;;;;;https://evangelique.ch/eglises/;fk-res-b09c1558
 RES;Espace Plénitude;Chemin François-Lehmann 18 A;1218;Le Grand-Saconnex;GE;46.230366;6.122255;true;https://espaceplenitude.ch/;;;We 20:00;fr;https://www.evangelique-geneve.ch/eglises-membres;fk-res-81da96e7
@@ -766,7 +765,7 @@ SPM;Christliches Zentrum Rheinfelden;Flossländeweg 12;4310;Rheinfelden;;47.5599
 SPM;Christliches Zentrum Rorschach;Eisenbahnstr. 5;9400;Rorschach;;47.476836;9.497898;true;http://www.czr-rorschach.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-d967c855
 SPM;Christliches Zentrum Thalwil;Schützenstrasse 3;8800;Thalwil;;47.284937;8.563097;true;http://www.thalwil.church;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-23e641b4
 SPM;Comunità Evangelica Pentecostale Arbedo;Via Orbello 29;6517;Arbedo;;46.21863;9.04695;true;http://www.ceparbedo.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-8dc44524
-SPM;Comunità Evangelica Pentecostale Locarno;Via Vallemaggia 23;6600;Locarno;;46.169803;8.790008;true;http://www.ceplocarno.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-f84b39a6
+SPM;Comunità Evangelica Pentecostale Locarno;Via Vallemaggia 23;6600;Locarno;;46.169598;8.787213;true;http://www.ceplocarno.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-f84b39a6
 SPM;Comunità Evangelica Pentecostale Lugano;Via Camara 16;6932;Breganzona;;46.015232;8.931947;true;http://www.ceplugano.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-7735b219
 SPM;CONNECT Zofingen;Im Rank 4;4800;Zofingen;;47.293054;7.939858;true;http://www.connect-zofingen.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-2d7be43a
 SPM;Evangelische Mission Biel;Alexander-Schöni-Str. 28;2503;Biel;;47.13697;7.249857;true;http://www.emb-online.ch;;;;;https://www.pfingstmission.ch/wo-wir-sind/eine-spm-gemeinde-finden/;fk-spm-93ef756e

@@ -31,11 +31,11 @@
   },
   {
    "name": "Move Corgémont",
-   "strasse": "",
-   "plz": "",
+   "strasse": "Chemin des Longines 9",
+   "plz": "2606",
    "ort": "Corgémont",
    "kanton": "BE",
-   "website": "http://www.move2606.com",
+   "website": "https://eglisemove.ch/",
    "sprache": "fr",
    "quelleUrl": "https://www.g-movement.com/about"
   },

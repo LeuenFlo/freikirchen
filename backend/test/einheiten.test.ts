@@ -73,6 +73,9 @@ test('Deutschschweiz: Landeskirchen mit denomination=evangelical sind keine Frei
   assert.equal(w('Kirche Salez'), 'unbekannt');
   assert.equal(w('Église des Tuileries'), 'unbekannt');
   assert.equal(t('Kirche Ebenezer'), 'frei');
+  // Dorfkirche, die nur nach dem Ort ihrer Adresse heisst – auch ohne Wikidata
+  assert.equal(konfessionAusTags({ religion: 'christian', denomination: 'evangelical', name: 'Kirche Gondiswil', 'addr:city': 'Gondiswil' }), 'unbekannt');
+  assert.equal(konfessionAusTags({ religion: 'christian', denomination: 'evangelical', name: 'Kirche Neuwies', 'addr:city': 'Uster' }), 'frei');
   assert.equal(w('Église Evangélique de la Pélisserie'), 'frei');
   // Freikirchen bleiben Freikirchen – auch mit «Kapelle» oder «Evangelische Gemeinde» im Namen
   assert.equal(t('FEG Kapelle'), 'frei');

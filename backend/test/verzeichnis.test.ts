@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mitVerzeichnis, verzeichnisZuGemeinde, type Verzeichnis, type VerzeichnisEintrag } from '../src/verzeichnis';
+import { distanzKm } from '../src/geo';
 import type { Gemeinde } from '../src/types';
 
 const vz: Verzeichnis = {
@@ -166,4 +167,50 @@ test('Gleicher Name ohne Füllwörter: dieselbe Gemeinde auch 300 m daneben (Cha
   assert.equal(r[0].verzeichnisId, 'fk-res-1');
   const allgemein = verzeichnisZuGemeinde(eintrag({ id: 'fk-res-2', verband: 'res', name: 'Freikirche', lat: 46.71093, lon: 6.56408 }), vzR);
   assert.equal(mitVerzeichnis([osm({ id: 'node-f', name: 'Freikirche', lat: 46.71093, lon: 6.56805 })], [allgemein]).length, 2);
+});
+
+test('Abweichende Lage: gleicher Verband bis 1 km – die Lage der Verbandsliste gilt (GfC Winterthur, alter OSM-Punkt)', () => {
+  const vzG: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'gfc', name: 'GfC', kurzname: 'GfC', website: 'https://gfc.example', farbe: '#000', anzahl: 1 }] };
+  const basis = [osm({ id: 'node-alt', name: 'Gemeinde für Christus', lat: 47.50109, lon: 8.73926, adresse: { strasse: 'Pflanzschulstrasse 52', ort: 'Winterthur' } })];
+  const v = verzeichnisZuGemeinde(eintrag({ id: 'fk-gfc-1', verband: 'gfc', name: 'GfC Winterthur', lat: 47.50355, lon: 8.7291, strasse: 'Kreuzstrasse 5', ort: 'Winterthur' }), vzG);
+  assert.ok(distanzKm(47.50109, 8.73926, 47.50355, 8.7291) > 0.8);
+  const r = mitVerzeichnis(basis, [v]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].id, 'node-alt');
+  assert.equal(r[0].verzeichnisId, 'fk-gfc-1');
+  assert.equal(r[0].adresse.strasse, 'Kreuzstrasse 5');
+  assert.equal(r[0].lat, 47.50355);
+  // Zu weit weg (über 1 km) oder ein anderer Verband: zwei Einträge
+  assert.equal(mitVerzeichnis([osm({ ...basis[0], lat: 47.513 })], [v]).length, 2);
+  assert.equal(mitVerzeichnis([osm({ ...basis[0], name: 'FEG Winterthur' })], [v]).length, 2);
+});
+
+test('Abweichende Lage: gleiche eigene Website bis 5 km, nur wenn keine zweite Gemeinde sie nennt (Quelle Belp)', () => {
+  const rlk = osm({ id: 'be-quelle', quelle: 'religionslandkarte-be', name: 'Verein Quelle', lat: 46.91535, lon: 7.46812,
+    adresse: { strasse: 'Bernstrasse 70', ort: 'Kehrsatz' }, kontakt: { website: 'https://www.vereinquelle.ch/' } });
+  const belp = verzeichnisZuGemeinde(eintrag({ id: 'fk-bewegungplus-1', verband: 'bewegungplus', name: 'Quelle Belp', lat: 46.905153, lon: 7.49617,
+    strasse: 'Hühnerhubelstrasse 66', ort: 'Belp', website: 'https://www.vereinquelle.ch/' }), vz);
+  const r = mitVerzeichnis([rlk], [belp]);
+  assert.equal(r.length, 1);
+  assert.equal(r[0].name, 'Quelle Belp');
+  assert.equal(r[0].adresse.strasse, 'Hühnerhubelstrasse 66');
+  // Eine Gemeinde mit zwei Standorten (beide mit derselben Website im Verzeichnis): der andere Standort bleibt eigener Eintrag
+  const zweiter = verzeichnisZuGemeinde(eintrag({ id: 'fk-bewegungplus-2', verband: 'bewegungplus', name: 'Quelle Thun', lat: 46.75, lon: 7.62,
+    website: 'https://www.vereinquelle.ch/' }), vz);
+  assert.equal(mitVerzeichnis([rlk], [belp, zweiter]).length, 3);
+});
+
+test('Religionslandkarte: zweiter Eintrag derselben Gemeinde (gleiche Website, gleicher Verband) neben der zugeordneten verschwindet', () => {
+  const vzG: Verzeichnis = { ...vz, verbaende: [...vz.verbaende, { slug: 'gfc', name: 'GfC', kurzname: 'GfC', website: 'https://gfc.example', farbe: '#000', anzahl: 1 }] };
+  const rlk = (id: string, name: string, website: string, lat: number) => osm({ id, quelle: 'religionslandkarte-be', name, lat, kontakt: { website } });
+  const basis = [
+    rlk('be-ef', 'Evangelical Fellowship (GfC)', 'https://unterseen.gfc.ch/english-service/', 46.686912),
+    rlk('be-gfc', 'Gemeinde für Christus Unterseen', 'https://unterseen.gfc.ch/startseite/', 46.686777),
+    rlk('be-gast', 'Iglesia Hispana (GfC)', 'https://iglesia.example/', 46.68685),   // eigene Website → eigene Gemeinde
+  ];
+  const v = verzeichnisZuGemeinde(eintrag({ id: 'fk-gfc-1', verband: 'gfc', name: 'GfC Unterseen/Interlaken | Evangelical Fellowship', lat: 46.68684, website: 'https://unterseen.gfc.ch/' }), vzG);
+  const r = mitVerzeichnis(basis, [v]);
+  assert.equal(r.length, 2);
+  assert.ok(r.some((g) => g.id === 'be-gast'));
+  assert.equal(r.filter((g) => g.verzeichnisId === 'fk-gfc-1').length, 1);
 });

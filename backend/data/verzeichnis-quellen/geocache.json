@@ -2544,5 +2544,15 @@
   "lat": 47.25381851196289,
   "lon": 8.182622909545898,
   "genau": true
+ },
+ "Brüggenweid 122c|4955|Gondiswil": {
+  "lat": 47.1342658996582,
+  "lon": 7.860213279724121,
+  "genau": true
+ },
+ "Rotfarbgasse 8|3380|Wangen an der Aare": {
+  "lat": 47.233924865722656,
+  "lon": 7.653925895690918,
+  "genau": true
  }
 }

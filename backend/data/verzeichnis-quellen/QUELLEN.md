@@ -136,5 +136,13 @@ gilt nur, wenn PLZ (bzw. Ort), Strassenname und Hausnummer passen (`trefferPasst
   - Zusammenführung mit OSM: zuerst Paare mit gleichem Namen oder gleicher Website, dann nach Distanz (verhindert vertauschte
     Nachbargemeinden wie Adventisten/Église évangélique Meyrin); 6 als Baptisten eingestufte Kirchen «St. Johann Baptist» und 4
     historische Dorfkirchen (Elsau, Salez, Sitzberg, Tuileries) sind keine Freikirchen mehr.
+- 2026-12-03 (Dublettenprüfung, fertiger Datensatz): alle Paare mit gleicher Website, gleicher Adresse, gemeinsamem Namensteil oder
+  < 60 m Abstand einzeln beurteilt (rund 200, meist Gastgemeinden im selben Gebäude oder Sprachgruppen – belassen). 13 Dubletten bzw.
+  falsche Zuordnungen behoben: 4 Rohdaten-Korrekturen (siehe `KORREKTUREN.md`); OSM-/Religionslandkarte-Punkte an veralteter Lage
+  oder Postadresse werden bei gleichem Verband (bis 1 km) oder gleicher eigener Website (bis 5 km) zugeordnet, die Lage der
+  Verbandsliste gilt (GfC Winterthur, EMK Flaach, Quelle Belp, Möser Church, EFG Wiedlisbach); doppelte Einträge der
+  Religionslandkarte mit gleicher Website entfallen (GfC Unterseen); Migrationsgemeinden zu Gast nehmen der Gastgeberin den
+  OSM-Punkt nicht mehr (EMK Biel), OSM-Punkte, die mit Namen eine andere Gemeinde nennen, werden nicht umbenannt
+  (Église des Écluses Biel, Assemblia de Deus Bern); «Kirche Gondiswil» (Dorfkirche) ist keine Freikirche mehr.
 - Zusammenführung mit OpenStreetMap (6713 christliche Gotteshäuser) und der Religionslandkarte Bern für die ganze Schweiz nachgerechnet:
-  1104 Freikirchen, davon 481 mit OSM/Religionslandkarte zusammengeführt, 548 nur aus dem Verzeichnis, 54 nur aus OSM, 21 nur aus der Religionslandkarte.
+  1095 Freikirchen, davon 491 mit OSM/Religionslandkarte zusammengeführt, 537 nur aus dem Verzeichnis, 49 nur aus OSM, 18 nur aus der Religionslandkarte.

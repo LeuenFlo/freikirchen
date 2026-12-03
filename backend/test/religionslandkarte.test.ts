@@ -55,3 +55,28 @@ test('Religionslandkarte: Gemeinden verschiedener Verbände im selben Gebäude n
   assert.equal(r.find((g) => g.id === 'node-1')!.name, 'BewegungPlus Interlaken');
   assert.equal(r.find((g) => g.id === 'node-2')!.name, 'EMK Interlaken');
 });
+
+test('Religionslandkarte: Migrationsgemeinde zu Gast nimmt der Gastgeberin den OSM-Punkt nicht (EMK Biel)', () => {
+  const osm = osmZuGemeinde({ type: 'node', id: 7, lat: 47.13705, lon: 7.24393, tags: { amenity: 'place_of_worship', religion: 'christian', denomination: 'methodist', name: 'Evangelisch-methodistische Kirche', website: 'https://www.emk-biel.ch/' } })!;
+  const gast = rlkZuGemeinde(e({ uuid: '00000000-0000-0000-0000-0000000000c1', name: 'Communauté Chrétienne Reste de Victoire EMK/Biel/Bienne', kategorie: 'evangelische Migrationskirche', lat: 47.13702, lon: 7.24398, website: 'https://emk-biel.ch/' }))!;
+  const emk = rlkZuGemeinde(e({ uuid: '00000000-0000-0000-0000-0000000000c2', name: 'Evangelisch-methodistische Kirche Biel', lat: 47.13713, lon: 7.24398, website: 'https://emk-biel.ch/' }))!;
+  // Die Gastgemeinde steht in der Liste zuerst und liegt näher – trotzdem bekommt die EMK den Punkt
+  const r = zusammenfuehren([osm], [gast, emk]);
+  assert.equal(r.length, 2);
+  assert.equal(r.find((g) => g.id === 'node-7')!.name, 'Evangelisch-methodistische Kirche Biel');
+  assert.ok(r.some((g) => g.id === gast.id), 'Gastgemeinde bleibt eigener Eintrag');
+});
+
+test('Religionslandkarte: OSM-Punkt einer anderen Gemeinde wird nicht umbenannt', () => {
+  const o = (id: number, name: string, denomination = 'evangelical') => osmZuGemeinde({ type: 'node', id, lat: 46.9436, lon: 7.42648, tags: { amenity: 'place_of_worship', religion: 'christian', denomination, name } })!;
+  const etg = rlkZuGemeinde(e({ uuid: '00000000-0000-0000-0000-0000000000d1', name: 'Evangelische Täufergemeinde Bern', lat: 46.94379, lon: 7.4263 }))!;
+  // «Assemblia de Deus» nennt eine andere Gemeinde (25 m daneben): kein Zusammenführen
+  assert.equal(zusammenfuehren([o(1, 'Assemblia de Deus - Impacto de Glória', 'pentecostal')], [etg]).length, 2);
+  // Gebäudename («Burgsaal») oder derselbe Verband: zusammenführen
+  assert.equal(zusammenfuehren([o(2, 'Burgsaal')], [etg]).length, 1);
+  assert.equal(zusammenfuehren([o(3, 'ETG Bern')], [etg]).length, 1);
+  // Name ohne Verband, aber denomination passt zum Verband der Religionslandkarte (früherer Name der Pfimi Herzogenbuchsee)
+  const pfimi = rlkZuGemeinde(e({ uuid: '00000000-0000-0000-0000-0000000000d2', name: 'Pfimi Herzogenbuchsee', lat: 46.9436, lon: 7.42648 }))!;
+  assert.equal(zusammenfuehren([o(4, 'CGO Christliche Gemeinde im Oberaargau', 'pentecostal')], [pfimi]).length, 1);
+  assert.equal(zusammenfuehren([o(5, 'CGO Christliche Gemeinde im Oberaargau', 'baptist')], [pfimi]).length, 2);
+});

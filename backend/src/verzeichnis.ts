@@ -157,7 +157,7 @@ const gleicherName = (a: string, b: string) => {
   return x.join(' ') === y.join(' ') && x.some((w) => !GENERISCH.has(w));
 };
 /** Unterscheidende Namensteile (ohne allgemeine Wörter und ohne den Ort). */
-function namensteile(name: string, ort?: string): Set<string> {
+export function namensteile(name: string, ort?: string): Set<string> {
   const norm = (x: string) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const orte = new Set(norm(ort ?? '').split(/[^a-z0-9]+/));
   return new Set(norm(name).split(/[^a-z0-9]+/).filter((w) => w.length >= 4 && !ALLGEMEIN.has(w) && !orte.has(w)));
@@ -168,7 +168,7 @@ const host = (u?: string) => { try { return new URL(u!).hostname.replace(/^www\.
 const SAMMELHOST = /(^|\.)(facebook|instagram|youtube|linktr|google|churchcenter|wixsite|webself|wordpress|jimdofree|jimdosite|weebly|site123)\./;
 
 /** Eindeutig dieselbe Gemeinde: gleicher Name oder gleiche eigene Website (voller Hostname, nicht nur die Domain). */
-function eindeutig(g: Gemeinde, v: Gemeinde): boolean {
+export function eindeutig(g: Gemeinde, v: Gemeinde): boolean {
   if (gleicherName(g.name, v.name)) return true;
   const h = host(g.kontakt.website);
   return !!h && !SAMMELHOST.test(h + '.') && h === host(v.kontakt.website);
@@ -190,7 +190,9 @@ function passt(g: Gemeinde, v: Gemeinde, d: number): boolean {
     const a = namensteile(g.name, g.adresse.ort ?? v.adresse.ort), b = namensteile(v.name, v.adresse.ort);
     return [...a].some((w) => b.has(w));
   }
-  if (!vg && g.kontakt.website && v.kontakt.website && domain(g.kontakt.website) !== domain(v.kontakt.website)) {
+  // Eine Facebook-Seite o. Ä. sagt nichts darüber, ob es eine andere Gemeinde ist.
+  const eigene = (u?: string) => (u && !SAMMELHOST.test(host(u) + '.') ? u : undefined);
+  if (!vg && eigene(g.kontakt.website) && eigene(v.kontakt.website) && domain(g.kontakt.website) !== domain(v.kontakt.website)) {
     const a = namensteile(g.name, g.adresse.ort ?? v.adresse.ort), b = namensteile(v.name, v.adresse.ort);
     if (![...a].some((w) => b.has(w))) return false;
   }
@@ -211,6 +213,34 @@ function passt(g: Gemeinde, v: Gemeinde, d: number): boolean {
   return g.konfession === 'ref' && d <= MAX_DISTANZ_REF_KM;
 }
 
+/** Eigene Website (voller Hostname), die sonst kein Verzeichniseintrag nennt – also keine Gemeinde mit mehreren Standorten. */
+function einzigeWebsite(v: Gemeinde, eintraege: Gemeinde[]): string {
+  const h = host(v.kontakt.website);
+  if (!h || SAMMELHOST.test(h + '.')) return '';
+  return eintraege.filter((x) => host(x.kontakt.website) === h).length === 1 ? h : '';
+}
+
+/**
+ * Runde 3: dieselbe Gemeinde, aber an anderer Lage erfasst – meist ist der Punkt in OSM / der Religionslandkarte veraltet
+ * (Gemeinde umgezogen) oder nennt die Postadresse statt des Gottesdienstorts. Nur wenn es eindeutig ist:
+ * gleicher Verband auf beiden Seiten bis 1 km (GfC Winterthur, EMK Flaach), oder gleiche eigene Website bis 5 km,
+ * die kein anderer Eintrag des Verzeichnisses nennt (Quelle Belp, Möser Church). Ein anderer Verband schliesst es aus.
+ */
+const ABWEICHEND_GLEICHER_VERBAND_KM = 1;
+const ABWEICHEND_GLEICHE_WEBSITE_KM = 5;
+function abweichendeLage(g: Gemeinde, v: Gemeinde, d: number, website: string): boolean {
+  if (g.konfession !== 'frei' && g.konfession !== 'unbekannt') return false;
+  const vg = familie(erkannterVerband(g)), vv = familie(v.verbandSlug);
+  if (vg && vg !== vv) return false;
+  if (vg && d <= ABWEICHEND_GLEICHER_VERBAND_KM) {
+    // Der Name im Verzeichnis darf nichts enthalten, was dem OSM-Namen fehlt: «FEG Kloten Nord» ≠ «FEG Kloten»,
+    // aber «GfC Winterthur» = «Gemeinde für Christus» (der Ort zählt nicht).
+    const osmName = [...namensteile(g.name, g.adresse.ort ?? v.adresse.ort)].join(' ');
+    if ([...namensteile(v.name, v.adresse.ort)].every((w) => osmName.includes(w))) return true;
+  }
+  return !!website && host(g.kontakt.website) === website && d <= ABWEICHEND_GLEICHE_WEBSITE_KM;
+}
+
 /**
  * Führt Gemeinden aus OSM / Religionslandkarte mit dem Verzeichnis zusammen.
  * Passender Eintrag: Name, Verband und fehlende Angaben kommen aus dem Verzeichnis, die genauere Lage bleibt.
@@ -222,16 +252,20 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
   const offen = new Set(eintraege);
   // Runde 1 ordnet nur eindeutige Paare zu (gleicher Name oder gleiche eigene Website), Runde 2 den Rest nach Distanz.
   // Sonst schnappt sich ein früher verarbeiteter Eintrag den OSM-Punkt einer Nachbargemeinde (Adventisten und
-  // Église évangélique Meyrin liegen 30 m auseinander).
-  for (const runde of [1, 2]) for (const v of eintraege) {
+  // Église évangélique Meyrin liegen 30 m auseinander). Runde 3 nimmt die übrigen, deren Lagen voneinander abweichen.
+  for (const runde of [1, 2, 3]) for (const v of eintraege) {
     if (!offen.has(v)) continue;
+    const website = runde === 3 ? einzigeWebsite(v, eintraege) : '';
     // Bester Kandidat: gleicher Verband erkannt vor «ohne Angabe», danach die kleinere Distanz
     let beste = -1, besteWert = Infinity;
     ergebnis.forEach((g, i) => {
       if (vergeben.has(i) || g.quelle === 'verzeichnis') return;
       if (runde === 1 && !eindeutig(g, v)) return;
       const d = distanzKm(g.lat, g.lon, v.lat, v.lon);
-      if (!passt(g, v, d)) return;
+      if (runde < 3 ? !passt(g, v, d) : !abweichendeLage(g, v, d, website)) return;
+      // Runde 3: Liegt ein anderer offener Eintrag desselben Verbands näher, gehört der Punkt eher zu jenem.
+      if (runde === 3 && [...offen].some((x) => x !== v && familie(x.verbandSlug) === familie(v.verbandSlug)
+        && distanzKm(g.lat, g.lon, x.lat, x.lon) < d)) return;
       const wert = d + (familie(erkannterVerband(g)) === familie(v.verbandSlug) ? 0 : 10);
       if (wert < besteWert) { beste = i; besteWert = wert; }
     });
@@ -239,6 +273,12 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
     offen.delete(v);
     vergeben.add(beste);
     const g = ergebnis[beste];
+    // Abweichende Lage: Die Verbandsliste (bzw. die Website der Gemeinde) nennt den heutigen Gottesdienstort.
+    // Ohne Strasse ist ihr Punkt aber nur ungefähr – dann bleibt die Lage aus OSM / der Religionslandkarte.
+    if (runde === 3 && v.adresse.strasse && !v.lageUngefaehr) {
+      g.lat = v.lat; g.lon = v.lon;
+      g.adresse = { ...v.adresse };
+    }
     // Steht die Gemeinde nur in einer Sammelliste, bleibt ein am Namen erkannter Verband (z. B. EMK) bestehen.
     const eigener = SAMMELLISTE.has(v.verbandSlug ?? '') ? vz.verbaende.find((x) => x.slug === erkannterVerband(g)) : undefined;
     g.name = v.name;
@@ -258,7 +298,7 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
   }
   for (const v of eintraege) if (offen.has(v)) ergebnis.push(v);
   // Weitere OSM-Punkte desselben Verbands direkt daneben sind dieselbe Gemeinde (z. B. «Kindergarten» FEG Sulgen).
-  // Nur OSM: Die Religionslandkarte führt Gemeinden im selben Gebäude bewusst einzeln (z. B. Sprachgruppen).
+  // Die Religionslandkarte führt Gemeinden im selben Gebäude bewusst einzeln (z. B. Sprachgruppen) – dort braucht es mehr.
   const zugeordnet = ergebnis.filter((g) => g.verzeichnisId);
   // Ist am OSM-Punkt kein Verband erkennbar (z. B. FREE-Gemeinden), gilt ein gemeinsamer Namensteil als Beleg.
   const gleicheGemeinde = (g: Gemeinde, z: Gemeinde) => {
@@ -267,8 +307,20 @@ export function mitVerzeichnis(basis: Gemeinde[], eintraege: Gemeinde[]): Gemein
     const a = namensteile(g.name, g.adresse.ort ?? z.adresse.ort), b = namensteile(z.name, z.adresse.ort);
     return [...a].some((w) => b.has(w));
   };
-  const ergebnisOhneDubletten = ergebnis.filter((g) => g.verzeichnisId || g.quelle !== 'openstreetmap' || g.selbstgepflegt || !zugeordnet.some((z) =>
-    distanzKm(g.lat, g.lon, z.lat, z.lon) <= OSM_DUBLETTE_KM && gleicheGemeinde(g, z)));
+  // Die Religionslandkarte nur, wenn zusätzlich die eigene Website dieselbe ist (GfC Unterseen: Hauptgemeinde und
+  // englischsprachiger Gottesdienst sind dort zwei Einträge, in der Verbandsliste einer).
+  const gleicheWebsite = (g: Gemeinde, z: Gemeinde) => {
+    const h = host(g.kontakt.website);
+    return !!h && !SAMMELHOST.test(h + '.') && h === host(z.kontakt.website);
+  };
+  const doppelt = (g: Gemeinde) => {
+    if (g.verzeichnisId || g.selbstgepflegt) return false;
+    if (g.quelle === 'openstreetmap') return zugeordnet.some((z) => distanzKm(g.lat, g.lon, z.lat, z.lon) <= OSM_DUBLETTE_KM && gleicheGemeinde(g, z));
+    if (g.quelle === 'religionslandkarte-be') return zugeordnet.some((z) => distanzKm(g.lat, g.lon, z.lat, z.lon) <= OSM_DUBLETTE_KM
+      && gleicheWebsite(g, z) && !!erkannterVerband(g) && gleicheGemeinde(g, z));
+    return false;
+  };
+  const ergebnisOhneDubletten = ergebnis.filter((g) => !doppelt(g));
   ergebnis.length = 0;
   ergebnis.push(...ergebnisOhneDubletten);
   // Gemeinden ohne Verzeichniseintrag: Verband am Namen erkennen, damit Logo und Bezeichnung einheitlich sind.
