@@ -12,7 +12,8 @@ const AUSGESCHLOSSEN = new Set([
 ]);
 
 const REF = new Set(['reformed', 'evangelical_reformed', 'swiss_reformed', 'protestant', 'calvinist', 'presbyterian', 'reformiert', 'united']);
-const WEITERE = new Set(['old_catholic', 'christ_catholic', 'christkatholisch', 'anglican', 'episcopal', 'lutheran', 'evangelical_lutheran', 'new_apostolic', 'quaker']);
+const CHRISTKATH = new Set(['old_catholic', 'christ_catholic', 'christkatholisch', 'catholic_christian']);
+const WEITERE = new Set(['anglican', 'episcopal', 'lutheran', 'evangelical_lutheran', 'new_apostolic', 'quaker']);
 const FREI = new Set([
   'evangelical', 'baptist', 'pentecostal', 'methodist', 'united_methodist', 'mennonite', 'free_church',
   'evangelical_free_church', 'salvation_army', 'adventist', 'seventh_day_adventist', 'apostolic',
@@ -26,6 +27,7 @@ export function konfessionAusTags(tags: Record<string, string>): Konfession | nu
   if (d) {
     if (AUSGESCHLOSSEN.has(d)) return null;
     if (REF.has(d)) return 'ref';
+    if (CHRISTKATH.has(d)) return 'christkath';
     if (WEITERE.has(d)) return 'weitere';
     if (d.includes('orthodox') || d === 'armenian_apostolic' || d === 'assyrian' || d === 'church_of_the_east') return 'orth';
     if (d.includes('catholic')) return 'kath';
@@ -81,7 +83,7 @@ function sicherReformiert(name: string): boolean {
 
 export function konfessionAusName(name: string): Konfession | null {
   const n = name.toLowerCase();
-  if (/christkath/.test(n)) return 'weitere';
+  if (/christkath|catholique[- ]chr[ée]tien|cattolic[oa][- ]cristian/.test(n)) return 'christkath';
   if (/reformiert|evang\.?-ref|\bref\.\s|réformé/.test(n)) return 'ref';
   if (/orthodox/.test(n)) return 'orth';
   if (/katholisch|\bkath\.\s|catholique|cattolic/.test(n)) return 'kath';
@@ -122,10 +124,10 @@ export function verbandAusTags(tags: Record<string, string>, k: Konfession): str
   }
   if (k === 'ref') return 'Evang.-ref. Landeskirche';
   if (k === 'kath') return 'Röm.-kath. Kirche';
+  if (k === 'christkath') return 'Christkath. Kirche der Schweiz';
   const d = (tags['denomination'] ?? '').toLowerCase();
   if (k === 'orth') return ORTH_NAMEN[d] ?? 'Orthodoxe Kirche';
   if (k === 'weitere') {
-    if (/old_catholic|christ_catholic|christkath/.test(d) || /christkath/i.test(name)) return 'Christkath. Kirche der Schweiz';
     if (/anglican|episcopal/.test(d)) return 'Anglikanische Kirche';
     if (/lutheran/.test(d)) return 'Evang.-lutherische Kirche';
     if (d === 'new_apostolic') return 'Neuapostolische Kirche';

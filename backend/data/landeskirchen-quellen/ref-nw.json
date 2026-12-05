@@ -1,0 +1,112 @@
+{
+ "verband": {
+  "slug": "ref-nw",
+  "konfession": "ref",
+  "name": "Evangelisch-Reformierte Kirche Nidwalden",
+  "kurzname": "Ref. Kirche Nidwalden",
+  "kuerzel": "NW",
+  "website": "https://www.nw-ref.ch",
+  "farbe": "#E40044",
+  "standortListeUrl": "https://www.nw-ref.ch/ueber-uns/gesamtkirche",
+  "logoQuelle": "https://www.nw-ref.ch/_assets/406e3100ed5a9e3fe145bf2899b602df/img/logo_nw-ref.svg",
+  "logoDatei": "logos/ref-nw.svg",
+  "bemerkung": "Eine einzige Kirchgemeinde für den ganzen Kanton mit drei Gemeindekreisen (Stans, Buochs, Hergiswil; nw-ref.ch, Menü «Über uns»). Erfasst: 3 Gemeindekreise (uebergeordnet = Kantonalkirche) mit ihren Kirchen (Adresse = Kirche laut Kirchenseiten). Gemeindekreis Stans: Telefon/E-Mail = Sekretariat der Kantonalkirche (gleiche Adresse), da das Kreissekretariat nur persönliche Adressen nennt. Bergkapelle Wirzweli wird von einem eigenen Verein getragen, aber vom Gemeindekreis Stans als Gottesdienstort geführt."
+ },
+ "gemeinden": [
+  {
+   "name": "Gemeindekreis Stans",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-Reformierte Kirche Nidwalden",
+   "strasse": "Buochserstrasse 16",
+   "plz": "6370",
+   "ort": "Stans",
+   "kanton": "NW",
+   "adresseIstKirche": true,
+   "website": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-stans",
+   "email": "sekretariat.kirchenrat@nw-ref.ch",
+   "telefon": "041 610 56 53",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stans",
+    "Stansstad",
+    "Ennetmoos",
+    "Oberdorf",
+    "Dallenwil",
+    "Wolfenschiessen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Stans",
+     "strasse": "Buochserstrasse 16",
+     "plz": "6370",
+     "ort": "Stans"
+    },
+    {
+     "name": "Kirche Stansstad «Oeki» (Ökumenisches Kirchenzentrum)",
+     "strasse": "Kirchmatte 12",
+     "plz": "6362",
+     "ort": "Stansstad"
+    },
+    {
+     "name": "Bergkapelle Wirzweli",
+     "ort": "Wirzweli"
+    }
+   ],
+   "quelleUrl": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-stans"
+  },
+  {
+   "name": "Gemeindekreis Buochs",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-Reformierte Kirche Nidwalden",
+   "strasse": "Seefeldstrasse 12",
+   "plz": "6374",
+   "ort": "Buochs",
+   "kanton": "NW",
+   "adresseIstKirche": true,
+   "website": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-buochs",
+   "email": "sekretariat.pfarramt.buochs@nw-ref.ch",
+   "telefon": "041 610 21 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Beckenried",
+    "Buochs",
+    "Emmetten",
+    "Ennetbürgen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Buochs",
+     "strasse": "Seefeldstrasse 12",
+     "plz": "6374",
+     "ort": "Buochs"
+    }
+   ],
+   "quelleUrl": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-buochs/kirchen"
+  },
+  {
+   "name": "Gemeindekreis Hergiswil",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-Reformierte Kirche Nidwalden",
+   "strasse": "Steinrütistrasse 8",
+   "plz": "6052",
+   "ort": "Hergiswil",
+   "kanton": "NW",
+   "adresseIstKirche": true,
+   "website": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-hergiswil",
+   "telefon": "041 630 19 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hergiswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Hergiswil",
+     "strasse": "Steinrütistrasse 8",
+     "plz": "6052",
+     "ort": "Hergiswil"
+    }
+   ],
+   "quelleUrl": "https://www.nw-ref.ch/ueber-uns/gemeindekreis-hergiswil/kirchen"
+  }
+ ]
+}

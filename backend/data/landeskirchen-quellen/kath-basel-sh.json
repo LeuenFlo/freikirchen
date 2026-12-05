@@ -1,0 +1,153 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Pfarrei Hallau, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Neuhausen-Hallau",
+   "ort": "Hallau",
+   "kanton": "SH",
+   "website": "https://kath.neuhausen-hallau.ch",
+   "email": "hallau@kath.neuhausen-hallau.ch",
+   "telefon": "052 680 19 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bruder Klaus Hallau",
+     "ort": "Hallau"
+    },
+    {
+     "name": "Kirche Johannes XXIII. Neunkirch",
+     "ort": "Neunkirch"
+    },
+    {
+     "name": "Marienkapelle Schleitheim",
+     "ort": "Schleitheim"
+    }
+   ],
+   "quelleUrl": "https://www.kathschaffhausen.ch/de/bistum-pastoralraeume-pfarreien/pfarreien-und-pastoralraeume-im-kanton-schaffhausen"
+  },
+  {
+   "name": "Pfarrei Neuhausen, Heilig Kreuz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Neuhausen-Hallau",
+   "strasse": "Rheinfallstrasse 2a",
+   "plz": "8212",
+   "ort": "Neuhausen am Rheinfall",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://kath.neuhausen-hallau.ch",
+   "email": "neuhausen@kath.neuhausen-hallau.ch",
+   "telefon": "052 672 10 77",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/schaffhausen/sh-01-neuhausen-hallau"
+  },
+  {
+   "name": "Pfarrei Ramsen SH, Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "strasse": "Pfarrhofweg 241",
+   "plz": "8262",
+   "ort": "Ramsen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.ramsen@kath-amseeundrhy.ch",
+   "telefon": "052 740 11 18",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Peter und Paul Ramsen",
+     "ort": "Ramsen"
+    },
+    {
+     "name": "Wallfahrtskirche Maria Hilf, Wiesholz",
+     "ort": "Ramsen"
+    },
+    {
+     "name": "Kapelle Bruder Klaus, Hofenacker",
+     "ort": "Ramsen"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Schaffhausen, St. Konrad",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Schaffhausen-Reiat",
+   "strasse": "Stauffacherstrasse 3",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-schaffhausen-reiat.ch",
+   "email": "st.konrad@pfarreien-schaffhausen.ch",
+   "telefon": "052 625 83 78",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/schaffhausen/sh-02-schaffhausen-reiat"
+  },
+  {
+   "name": "Pfarrei Schaffhausen, St. Maria",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Schaffhausen-Reiat",
+   "strasse": "Promenadenstrasse 23",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-schaffhausen-reiat.ch",
+   "email": "st.maria@pfarreien-schaffhausen.ch",
+   "telefon": "052 625 41 08",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/schaffhausen/sh-02-schaffhausen-reiat"
+  },
+  {
+   "name": "Pfarrei Schaffhausen, St. Peter",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Schaffhausen-Reiat",
+   "strasse": "St. Peterstrasse 11",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-schaffhausen-reiat.ch",
+   "email": "st.peter@pfarreien-schaffhausen.ch",
+   "telefon": "052 643 31 80",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/schaffhausen/sh-02-schaffhausen-reiat"
+  },
+  {
+   "name": "Pfarrei Stein am Rhein SH, Herz Jesu",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "ort": "Stein am Rhein",
+   "kanton": "SH",
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.eschenz@kath-amseeundrhy.ch",
+   "telefon": "052 741 49 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Herz Jesu Stein am Rhein",
+     "ort": "Stein am Rhein"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Thayngen, St. Maria und Antonius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Schaffhausen-Reiat",
+   "strasse": "Schlatterweg 7",
+   "plz": "8240",
+   "ort": "Thayngen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-schaffhausen-reiat.ch",
+   "email": "kath.thayngen@bluewin.ch",
+   "telefon": "052 649 31 72",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/schaffhausen/sh-02-schaffhausen-reiat"
+  }
+ ]
+}

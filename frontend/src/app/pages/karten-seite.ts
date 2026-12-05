@@ -3,6 +3,7 @@ import { Component, ElementRef, afterNextRender, computed, effect, inject, signa
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
+import { istProfil, istSeite, link } from '../core/bereich';
 import { KartenStore } from '../core/karte-store';
 import { MerklisteStore } from '../core/stores';
 import { FilterLeiste } from '../ui/filter';
@@ -34,11 +35,11 @@ interface Geste { x0: number; y0: number; h0: number; h: number; imInhalt: boole
   template: `
   <header class="kopf" (focusin)="kopfFokus($event)">
     <div class="kopf-zeile">
-      <a class="wordmark" routerLink="/">Freikirche finden</a>
-      <a class="ibtn" routerLink="/kriterien" aria-label="Welche Gemeinden sind hier?" title="Welche Gemeinden sind hier?">
+      <a class="wordmark" [routerLink]="lk()">{{ store.info().titel }}</a>
+      <a class="ibtn" [routerLink]="lk('kriterien')" aria-label="Was zeigt die Karte?" title="Was zeigt die Karte?">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.info"></path></svg>
       </a>
-      <a class="ibtn" routerLink="/gemerkt" [attr.aria-label]="'Gemerkt' + (m.eintraege().length ? ', ' + m.eintraege().length : '')" title="Gemerkt">
+      <a class="ibtn" [routerLink]="lk('gemerkt')" [attr.aria-label]="'Gemerkt' + (m.eintraege().length ? ', ' + m.eintraege().length : '')" title="Gemerkt">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.mark"></path></svg>
         <span class="count">{{ m.eintraege().length || '' }}</span>
       </a>
@@ -50,13 +51,13 @@ interface Geste { x0: number; y0: number; h0: number; h: number; imInhalt: boole
   <kf-karte (hintergrund)="karteGetippt()" />
 
   <button type="button" class="fab" [class.bekannt]="!!store.standort()" [class.an]="store.standortImBild()" [class.sucht]="store.ortet()"
-          [attr.aria-label]="store.ortet() ? 'Standort wird ermittelt' : 'Freikirchen in meiner Nähe zeigen'" title="Mein Standort" (click)="store.ortung()">
+          [attr.aria-label]="store.ortet() ? 'Standort wird ermittelt' : store.info().Plural + ' in meiner Nähe zeigen'" title="Mein Standort" (click)="store.ortung()">
     <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.locate"></path></svg>
   </button>
 
-  @if (store.laedtDetails() > 0) { <div class="lade-hinweis" role="status">Weitere Gemeinden werden geladen …</div> }
+  @if (store.laedtDetails() > 0) { <div class="lade-hinweis" role="status">Weitere {{ store.bereich() === 'frei' ? 'Gemeinden' : 'Kirchen' }} werden geladen …</div> }
 
-  <aside class="panel" #panel aria-label="Gemeinden">
+  <aside class="panel" #panel [attr.aria-label]="store.info().Plural">
     <button type="button" class="griff" (click)="griffTipp()" (pointerdown)="mausStart($event)"
             [attr.aria-label]="stufe() === 'voll' ? 'Liste verkleinern' : 'Liste vergrössern'"><span class="grab" aria-hidden="true"></span></button>
     <div class="panel-inhalt" #inhalt (focusin)="inhaltFokus($event)"><router-outlet /></div>
@@ -73,6 +74,7 @@ export class KartenSeite {
   private panel = viewChild<ElementRef<HTMLElement>>('panel');
   private inhalt = viewChild<ElementRef<HTMLElement>>('inhalt');
   private probe = viewChild<ElementRef<HTMLElement>>('probe');
+  protected lk(seite?: string) { return link(this.store.bereich(), ...(seite ? [seite] : [])); }
 
   /** Bottom-Sheet statt Seitenpanel: schmale Fenster und Smartphones im Hochformat (dieselbe Abfrage steht in styles.css). */
   private mq = matchMedia('(max-width: 899px) and (orientation: portrait), (max-width: 599px)');
@@ -120,17 +122,17 @@ export class KartenSeite {
     // Nach der Ortung oder der Wahl eines Orts: Liste der nächsten Gemeinden zeigen (halbe Höhe, Karte bleibt sichtbar).
     effect(() => {
       if (!this.store.standort() && !this.store.suchort()) return;
-      untracked(() => { if (!this.ort.path().startsWith('/gemeinde')) this.stufe.set('halb'); });
+      untracked(() => { if (!istProfil(this.ort.path())) this.stufe.set('halb'); });
     });
 
     this.router.events.pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd), takeUntilDestroyed()).subscribe((e) => {
       this.inhalt()?.nativeElement.scrollTo(0, 0);
       const url = e.urlAfterRedirects;
       // Profil geöffnet: Sheet auf halbe Höhe, damit Karte und Infos sichtbar sind
-      if (url.startsWith('/gemeinde')) this.stufe.set('halb');
-      else if (url.startsWith('/gemerkt') && this.stufe() === 'klein') this.stufe.set('halb');
+      if (istProfil(url)) this.stufe.set('halb');
+      else if (istSeite(url, 'gemerkt') && this.stufe() === 'klein') this.stufe.set('halb');
       // Text zum Lesen: ganz öffnen
-      else if (url.startsWith('/kriterien')) this.stufe.set('voll');
+      else if (istSeite(url, 'kriterien')) this.stufe.set('voll');
     });
 
     afterNextRender(() => {
@@ -146,7 +148,7 @@ export class KartenSeite {
       document.addEventListener('touchstart', () => { /* nur für :active */ }, { passive: true });
 
       // Standort schon früher freigegeben: direkt bei den Gemeinden in der Nähe starten (nicht bei Direktlinks).
-      if (!/^\/(gemeinde|gemerkt)/.test(this.ort.path())) {
+      if (!istProfil(this.ort.path()) && !istSeite(this.ort.path(), 'gemerkt')) {
         navigator.permissions?.query({ name: 'geolocation' })
           .then((p) => { if (p.state === 'granted') this.store.ortung({ leise: true }); })
           .catch(() => { /* Browser ohne Permissions-API: Ortung nur auf Knopfdruck */ });
@@ -177,7 +179,7 @@ export class KartenSeite {
   protected karteGetippt() {
     (document.activeElement as HTMLElement | null)?.blur?.();
     if (!this.mobil()) return;
-    if (this.router.url.startsWith('/gemeinde')) this.router.navigate(['/']);
+    if (istProfil(this.router.url)) this.router.navigate(this.lk());
     this.stufe.set('klein');
   }
 

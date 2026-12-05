@@ -1,6 +1,7 @@
 import { Component, ElementRef, OnDestroy, afterNextRender, effect, inject, output, untracked, viewChild } from '@angular/core';
 import { Router } from '@angular/router';
 import * as L from 'leaflet';
+import { link } from '../core/bereich';
 import { KartenStore } from '../core/karte-store';
 import { lade, speichere } from '../core/speicher';
 import { VerbandStore } from '../core/stores';
@@ -13,17 +14,18 @@ const OHNE_CLUSTER_ZOOM = 14;
 const CLUSTER_PX = 58;
 
 /**
- * Vollflächige Karte aller Freikirchen. Herausgezoomt werden nahe Kirchen zu Gruppen mit Anzahl
- * zusammengefasst (Ring in den Verbandsfarben), hineingezoomt zeigt jede Kirche das Logo ihres Verbands.
+ * Vollflächige Karte aller Kirchen des aktiven Bereichs. Herausgezoomt werden nahe Kirchen zu Gruppen mit Anzahl
+ * zusammengefasst (Ring in den Verbandsfarben), hineingezoomt zeigt jede Kirche das Logo ihres Verbands
+ * (Freikirchen-Verband, Kantonalkirche, Bistum).
  */
 @Component({
   selector: 'kf-karte',
   host: { class: 'karte-flaeche' },
-  template: `<div #el class="karte-el" role="region" aria-label="Karte der Freikirchen. Die Liste enthält dieselben Gemeinden."></div>`,
+  template: `<div #el class="karte-el" role="region" [attr.aria-label]="'Karte: ' + store.info().Plural + '. Die Liste enthält dieselben Einträge.'"></div>`,
 })
 export class Karte implements OnDestroy {
   readonly hintergrund = output<void>();
-  private store = inject(KartenStore);
+  protected store = inject(KartenStore);
   private verbaende = inject(VerbandStore);
   private router = inject(Router);
   private el = viewChild.required<ElementRef<HTMLDivElement>>('el');
@@ -151,11 +153,12 @@ export class Karte implements OnDestroy {
   private pin(g: Gemeinde, versatz?: [number, number]) {
     const v = this.verbaende.finde(g.verbandSlug);
     const [dx, dy] = versatz ?? [0, 0];
+    const html = logoMarkerHtml(v, this.store.info().farbe);
     const icon = versatz
-      ? L.divIcon({ html: logoMarkerHtml(v).replace('class="pin', 'class="pin gefaechert') + `<span class="pin-punkt" style="left:${26 - dx}px;top:${16 - dy}px"></span>`, className: 'kf-pin', iconSize: [52, 32], iconAnchor: [26 - dx, 16 - dy] })
-      : L.divIcon({ html: logoMarkerHtml(v), className: 'kf-pin', iconSize: [52, 32], iconAnchor: [26, 39] });
+      ? L.divIcon({ html: html.replace('class="pin', 'class="pin gefaechert') + `<span class="pin-punkt" style="left:${26 - dx}px;top:${16 - dy}px"></span>`, className: 'kf-pin', iconSize: [52, 32], iconAnchor: [26 - dx, 16 - dy] })
+      : L.divIcon({ html, className: 'kf-pin', iconSize: [52, 32], iconAnchor: [26, 39] });
     const m = L.marker([g.lat, g.lon], { icon, title: g.name, alt: g.name, keyboard: true, riseOnHover: true })
-      .on('click', () => this.router.navigate(['/gemeinde', g.id]))
+      .on('click', () => this.router.navigate(link(this.store.bereich(), 'gemeinde', g.id)))
       .on('mouseover', () => this.store.zeigeHover(g.id))
       .on('mouseout', () => this.store.zeigeHover(null))
       .addTo(this.ebene);
@@ -168,7 +171,8 @@ export class Karte implements OnDestroy {
     const lon = gruppe.reduce((s, g) => s + g.lon, 0) / gruppe.length;
     // Ring in den Farben der Verbände, anteilig zur Anzahl Kirchen
     const proFarbe = new Map<string, number>();
-    for (const g of gruppe) { const f = this.verbaende.finde(g.verbandSlug)?.farbe ?? '#13836F'; proFarbe.set(f, (proFarbe.get(f) ?? 0) + 1); }
+    const ohne = this.store.info().farbe;
+    for (const g of gruppe) { const f = this.verbaende.finde(g.verbandSlug)?.farbe ?? ohne; proFarbe.set(f, (proFarbe.get(f) ?? 0) + 1); }
     let summe = 0;
     const stopps = [...proFarbe.entries()].sort((a, b) => b[1] - a[1]).map(([f, n]) => {
       const von = (summe / gruppe.length) * 360; summe += n;
@@ -179,7 +183,8 @@ export class Karte implements OnDestroy {
       html: `<span class="gruppe" style="width:${groesse}px;height:${groesse}px;background:conic-gradient(${stopps.join(',')})"><span>${gruppe.length}</span></span>`,
       className: 'kf-pin', iconSize: [groesse, groesse], iconAnchor: [groesse / 2, groesse / 2],
     });
-    L.marker([lat, lon], { icon, title: `${gruppe.length} Freikirchen – hineinzoomen`, alt: `${gruppe.length} Freikirchen`, keyboard: true })
+    const plural = this.store.info().Plural;
+    L.marker([lat, lon], { icon, title: `${gruppe.length} ${plural} – hineinzoomen`, alt: `${gruppe.length} ${plural}`, keyboard: true })
       .on('click', () => {
         const b = L.latLngBounds(gruppe.map((g) => [g.lat, g.lon] as [number, number]));
         // Alle am gleichen Ort: direkt so weit hineinzoomen, dass die Logos erscheinen

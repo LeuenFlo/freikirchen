@@ -45,7 +45,8 @@ export function konfessionAusKategorie(kategorie: string, name: string): Konfess
   if (k === 'römisch-katholisch') return 'kath';
   if (k === 'freikirchlich' || k === 'mennonitisch' || k === 'evangelische migrationskirche') return 'frei';
   if (k.includes('orthodox')) return 'orth';
-  if (k === 'christkatholisch' || k === 'lutherisch' || k === 'anglikanisch') return 'weitere';
+  if (k === 'christkatholisch') return 'christkath';
+  if (k === 'lutherisch' || k === 'anglikanisch') return 'weitere';
   // "christlich, weitere": anhand des Namens unterscheiden
   if (/neuapostol|néo-apostol/.test(n)) return 'weitere';
   if (/advent/.test(n)) return 'frei';

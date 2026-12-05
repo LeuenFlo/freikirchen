@@ -1,0 +1,869 @@
+{
+ "verband": "bistum-chur",
+ "gemeinden": [
+  {
+   "name": "Alpthal, Hl. Apollonia",
+   "art": "pfarrei",
+   "strasse": "Dorfstrasse 28",
+   "plz": "8849",
+   "ort": "Alpthal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.st-apollonia.ch",
+   "email": "pfarramt@st-apollonia.ch",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Altendorf, Hl. Michael",
+   "art": "pfarrei",
+   "strasse": "Dorfplatz 5",
+   "plz": "8852",
+   "ort": "Altendorf",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-altendorf.ch",
+   "email": "pfarramt@pfarrei-altendorf.ch",
+   "telefon": "055 442 24 55",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Arth, Hll. Georg und Zeno",
+   "art": "pfarrei",
+   "strasse": "Bahnhofstrasse 6",
+   "plz": "6415",
+   "ort": "Arth",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-arth-goldau.ch",
+   "email": "sekretariat.arth@kath-arth-goldau.ch",
+   "telefon": "041 855 11 57",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Buttikon, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Kirchweg 1",
+   "plz": "8863",
+   "ort": "Buttikon",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-buttikon.ch",
+   "email": "info@pfarrei-buttikon.ch",
+   "telefon": "055 444 15 41",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Einsiedeln, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "email": "sekretariat@pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 11",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Feusisberg, Hl. Jakobus d. Ä.",
+   "art": "pfarrei",
+   "strasse": "Dorfstrasse 37",
+   "plz": "8835",
+   "ort": "Feusisberg",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-feusisberg.ch",
+   "email": "pfarramt@pfarrei-feusisberg.ch",
+   "telefon": "044 784 04 63",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Freienbach SZ Hl. Adelrich",
+   "art": "pfarrei",
+   "strasse": "Kirchstrasse 47",
+   "plz": "8807",
+   "ort": "Freienbach SZ",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeindefreienbach.ch",
+   "email": "sekretariat@pfarreifreienbach.ch",
+   "telefon": "055 410 14 18",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Galgenen, Hl. Martin",
+   "art": "pfarrei",
+   "strasse": "Kirchweg 1",
+   "plz": "8854",
+   "ort": "Galgenen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://kg-galgenen.ch",
+   "email": "sekretariat@kg-galgenen.ch",
+   "telefon": "055 440 13 94",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Gersau, Hl. Marzellus",
+   "art": "pfarrei",
+   "strasse": "Gütschstrasse 2",
+   "plz": "6442",
+   "ort": "Gersau",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-gersau.ch",
+   "email": "pfarramt@kirchgemeinde-gersau.ch",
+   "telefon": "041 828 11 75",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Goldau, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "strasse": "Gotthardstrasse 31",
+   "plz": "6410",
+   "ort": "Goldau",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-arth-goldau.ch/pfarrei/goldau/",
+   "email": "sekretariat.goldau@kath-arth-goldau.ch",
+   "telefon": "041 855 57 65",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Ibach, Hl. Antonius Erm.",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Schwyz-Ibach-Seewen",
+   "strasse": "Gotthardstrasse 87",
+   "plz": "6438",
+   "ort": "Ibach",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-schwyz.ch/pfarrei/ibach/",
+   "email": "pfarramt.ibach@kirchgemeinde-schwyz.ch",
+   "telefon": "041 818 61 20",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Illgau, Dreikönigen",
+   "art": "pfarrei",
+   "plz": "6434",
+   "ort": "Illgau",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-illgau.ch",
+   "email": "pfarramt.illgau@bluewin.ch",
+   "telefon": "041 830 12 33",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Immensee, Hl. Sebastian",
+   "art": "pfarrei",
+   "strasse": "Eichlistrasse 11",
+   "plz": "6405",
+   "ort": "Immensee",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-immensee.ch",
+   "email": "sekretariat@kath-immensee.ch",
+   "telefon": "041 850 11 33",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Ingenbohl-Brunnen, Hl. Leonhard",
+   "art": "pfarrei",
+   "strasse": "Klosterstrasse 6",
+   "plz": "6440",
+   "ort": "Brunnen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-ingenbohl.ch",
+   "email": "sekretariat@pfarrei-ingenbohl.ch",
+   "telefon": "041 820 18 63",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Leonhard",
+     "ort": "Ingenbohl-Brunnen"
+    }
+   ],
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Innerthal, Hl. Katharina",
+   "art": "pfarrei",
+   "strasse": "Wägitalstrasse 49",
+   "plz": "8857",
+   "ort": "Vorderthal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-waegital.ch",
+   "email": "pfarramt.vorderthal@bluewin.ch",
+   "telefon": "055 446 11 41",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Katharina",
+     "ort": "Innerthal"
+    }
+   ],
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Küssnacht am Rigi, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Pfarrhausplatz 1",
+   "plz": "6403",
+   "ort": "Küssnacht am Rigi",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-kuessnacht.ch",
+   "email": "info@pfarrei-kuessnacht.ch",
+   "telefon": "041 854 30 11",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Lachen SZ, Heilig Kreuz",
+   "art": "pfarrei",
+   "strasse": "Kirchweg 1",
+   "plz": "8853",
+   "ort": "Lachen SZ",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchelachen.ch",
+   "email": "sekretariat@kirchelachen.ch",
+   "telefon": "055 451 04 70",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Lauerz, Hl. Nikolaus",
+   "art": "pfarrei",
+   "strasse": "Seestrasse 12",
+   "plz": "6424",
+   "ort": "Lauerz",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://kirchelauerz.ch",
+   "email": "kath.pfarramt-lauerz@kfanet.ch",
+   "telefon": "041 811 24 05",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Morschach, Hl. Gallus",
+   "art": "pfarrei",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6443",
+   "ort": "Morschach",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.morschach.ch/uebersicht",
+   "email": "pfarrei.morschach@bluewin.ch",
+   "telefon": "041 820 11 49",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Muotathal, Hl. Sigismund",
+   "art": "pfarrei",
+   "strasse": "Wil 27",
+   "plz": "6436",
+   "ort": "Muotathal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-muotathal.ch",
+   "email": "info@pfarrei-muotathal.ch",
+   "telefon": "041 830 11 25",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Nuolen, Hl. Margaretha",
+   "art": "pfarrei",
+   "strasse": "Seestrasse 71",
+   "plz": "8855",
+   "ort": "Nuolen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-nuolen.ch",
+   "email": "sekretariat@pfarrei-wangensz.ch",
+   "telefon": "055 460 10 38",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Oberiberg, Hl. Johannes d. T.",
+   "art": "pfarrei",
+   "strasse": "Kirchenstrasse 44",
+   "plz": "8843",
+   "ort": "Oberiberg",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-oberiberg.ch",
+   "email": "sekretariat@kirche-oberiberg.ch",
+   "telefon": "055 414 11 46",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Personalpfarrei Maria Immaculata (ausserordentliche Form des römischen Ritus, Urschweiz)",
+   "art": "pfarrei",
+   "ort": "Oberarth",
+   "kanton": "SZ",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uri",
+    "Schwyz",
+    "Obwalden",
+    "Nidwalden"
+   ],
+   "kirchen": [
+    {
+     "name": "Marienkapelle Oberarth",
+     "ort": "Oberarth"
+    }
+   ],
+   "quelleUrl": "https://petrusbruderschaft.de/pages/wo-wir-sind/schweiz/niederlassungen.php"
+  },
+  {
+   "name": "Pfäffikon SZ, St. Meinrad",
+   "art": "pfarrei",
+   "strasse": "Mühlematte 3",
+   "plz": "8808",
+   "ort": "Pfäffikon SZ",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeindefreienbach.ch",
+   "email": "pfarramt@pfarreipfaeffikon.ch",
+   "telefon": "055 410 22 65",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Reichenburg, Hl. Laurentius",
+   "art": "pfarrei",
+   "strasse": "Kantonsstrasse 20",
+   "plz": "8864",
+   "ort": "Reichenburg SZ",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://st-laurentius-pfarrei.ch",
+   "email": "st.laurentius@bluewin.ch",
+   "telefon": "055 444 11 26",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Riemenstalden, Maria v. Gutem Rat",
+   "art": "pfarrei",
+   "strasse": "Dörfli 17",
+   "plz": "6452",
+   "ort": "Riemenstalden",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "email": "mariavomgutenratriemenstalden@gmail.com",
+   "telefon": "041 820 30 31",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Rothenthurm, Hl. Antonius Erm.",
+   "art": "pfarrei",
+   "strasse": "Hauptstrasse 9",
+   "plz": "6418",
+   "ort": "Rothenthurm",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.rothenthurm.ch/pfarrei",
+   "email": "sekretariat@pfarrei-rothenthurm.ch",
+   "telefon": "041 838 11 93",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Sattel, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Dorfstrasse 35",
+   "plz": "6417",
+   "ort": "Sattel",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.sattel.ch/roemischkatholisch",
+   "email": "pfarreisekretariat.sattel@bluewin.ch",
+   "telefon": "041 835 11 07",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Schindellegi, Hl. Anna",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Berg (Wollerau, Schindellegi)",
+   "plz": "8832",
+   "ort": "Wollerau",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://seelsorgeraum-berg.ch",
+   "email": "sekretariat@seelsorgeraum-berg.ch",
+   "telefon": "044 787 01 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Anna",
+     "ort": "Schindellegi"
+    }
+   ],
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Schwyz, Hl. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Schwyz-Ibach-Seewen",
+   "strasse": "Herrengasse 22",
+   "plz": "6430",
+   "ort": "Schwyz",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-schwyz.ch/pfarrei/schwyz/",
+   "email": "pfarramt.schwyz@kirchgemeinde-schwyz.ch",
+   "telefon": "041 818 61 10",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Schübelbach, Hll. Konrad u. Ulrich",
+   "art": "pfarrei",
+   "strasse": "Grünhaldenstrasse 11",
+   "plz": "8862",
+   "ort": "Schübelbach",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-schuebelbach.ch",
+   "email": "sekretariat@pfarrei-schuebelbach.ch",
+   "telefon": "055 440 11 75",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Seewen, U.L.F. v. Seewen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Schwyz-Ibach-Seewen",
+   "strasse": "Alte Gasse 19",
+   "plz": "6423",
+   "ort": "Seewen SZ",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-schwyz.ch/pfarrei/seewen/",
+   "email": "pfarramt.seewen@kirchgemeinde-schwyz.ch",
+   "telefon": "041 818 61 30",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Siebnen, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "strasse": "Kirchweg 1",
+   "plz": "8854",
+   "ort": "Siebnen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-siebnen.ch",
+   "email": "sekretariat@pfarrei-siebnen.ch",
+   "telefon": "055 440 13 56",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Steinen, Hl. Jakobus",
+   "art": "pfarrei",
+   "strasse": "Rossbergstrasse 1",
+   "plz": "6422",
+   "ort": "Steinen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-steinen.ch",
+   "email": "sekretariat@pfarrei-steinen.ch",
+   "telefon": "041 832 13 28",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Steinerberg, Hl. Anna",
+   "art": "pfarrei",
+   "plz": "6416",
+   "ort": "Steinerberg",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://steinerberg.ch/freizeit-kultur/kirche/",
+   "email": "pfarramt.steinerberg@bluewin.ch",
+   "telefon": "041 832 13 63",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Studen, Hl. Wendelin",
+   "art": "pfarrei",
+   "strasse": "Waagtalstrasse 31",
+   "plz": "8842",
+   "ort": "Unteriberg",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.sankt-josef.ch",
+   "email": "pfarrei@sankt-josef.ch",
+   "telefon": "055 414 11 16",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Wendelin",
+     "ort": "Studen"
+    }
+   ],
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Tuggen, Hll. Erhard u. Viktor",
+   "art": "pfarrei",
+   "strasse": "Buchbergstrasse 6",
+   "plz": "8856",
+   "ort": "Tuggen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-tuggen.ch",
+   "email": "info@pfarrei-tuggen.ch",
+   "telefon": "055 445 11 74",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Unteriberg, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Waagtalstrasse 31",
+   "plz": "8842",
+   "ort": "Unteriberg",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.sankt-josef.ch",
+   "email": "pfarrei@sankt-josef.ch",
+   "telefon": "055 414 11 16",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Vorderthal, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Wägitalstrasse 49",
+   "plz": "8857",
+   "ort": "Vorderthal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-waegital.ch/pfarrei-vorderthal",
+   "email": "pfarramt.vorderthal@bluewin.ch",
+   "telefon": "055 446 11 41",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Wangen, Hl. Kolumban",
+   "art": "pfarrei",
+   "strasse": "Dorfplatz 8",
+   "plz": "8855",
+   "ort": "Wangen",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-wangensz.ch",
+   "email": "sekretariat@pfarrei-wangensz.ch",
+   "telefon": "055 460 10 38",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Wollerau, Hl. Verena",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Berg (Wollerau, Schindellegi)",
+   "plz": "8832",
+   "ort": "Wollerau",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://seelsorgeraum-berg.ch",
+   "email": "sekretariat@seelsorgeraum-berg.ch",
+   "telefon": "044 787 01 70",
+   "sprache": "de",
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Aufiberg Liebfrauen",
+   "art": "gottesdienstort",
+   "plz": "6432",
+   "ort": "Rickenbach b. Schwyz",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "telefon": "041 811 84 76",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Liebfrauen",
+     "ort": "Aufiberg"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=83"
+  },
+  {
+   "name": "Bennau Hl. Sebastian",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Sebastian",
+     "ort": "Bennau"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3634"
+  },
+  {
+   "name": "Biberegg U.L.F. v. Loreto",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Rothenthurm, Hl. Antonius Erm.",
+   "plz": "6418",
+   "ort": "Rothenthurm",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "telefon": "041 838 01 02",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "U.L.F. v. Loreto",
+     "ort": "Biberegg"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=180"
+  },
+  {
+   "name": "Bisisthal, Hl. Herz Jesu",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Muotathal, Hl. Sigismund",
+   "strasse": "Wil 27",
+   "plz": "6436",
+   "ort": "Muotathal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "email": "pfarreisekretariat@kirche-muotathal.ch",
+   "telefon": "041 830 11 25",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Herz Jesu",
+     "ort": "Bisisthal"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=205"
+  },
+  {
+   "name": "Egg Hl. Johannes d. T.",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Johannes d. T.",
+     "ort": "Egg"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=5033"
+  },
+  {
+   "name": "Euthal Schmerzenmutter",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Schmerzenmutter",
+     "ort": "Euthal"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3635"
+  },
+  {
+   "name": "Frauenkloster St. Josef (Franziskanerinnen-Konventualen), Muotathal",
+   "art": "gottesdienstort",
+   "plz": "6436",
+   "ort": "Muotathal",
+   "kanton": "SZ",
+   "website": "https://www.minoritinnen.ch",
+   "telefon": "041 830 11 14",
+   "gottesdienste": "So 10:00; Mo 07:30; Di 07:30; Mi 07:30; Do 07:30; Fr 07:30; Sa 07:30",
+   "sprache": "de",
+   "quelleUrl": "https://www.minoritinnen.ch/gebetszeiten/"
+  },
+  {
+   "name": "Frauenkloster St. Peter am Bach (Dominikanerinnen), Schwyz",
+   "art": "gottesdienstort",
+   "strasse": "Strehlgasse 18",
+   "plz": "6430",
+   "ort": "Schwyz",
+   "kanton": "SZ",
+   "adresseIstKirche": true,
+   "website": "https://frauenkloster-schwyz.ch",
+   "telefon": "041 811 21 84",
+   "gottesdienste": "So 08:00; Mo 07:00; Di 07:00; Mi 07:00; Fr 07:00; Sa 07:00; Do 16:30",
+   "sprache": "de",
+   "quelleUrl": "https://frauenkloster-schwyz.ch/aktuell/gottesdienste/"
+  },
+  {
+   "name": "Gross Hl. Johannes Nepomuk",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Johannes Nepomuk",
+     "ort": "Gross"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=698"
+  },
+  {
+   "name": "Kapuzinerkloster Schwyz",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Schwyz, Hl. Martin",
+   "strasse": "Herrengasse 33",
+   "plz": "6430",
+   "ort": "Schwyz",
+   "kanton": "SZ",
+   "adresseIstKirche": true,
+   "website": "https://www.kapuziner.ch/schwyz",
+   "gottesdienste": "So 08:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.kapuziner.ch/schwyz"
+  },
+  {
+   "name": "Merlischachen Hl. Jakob d. Ä.",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Küssnacht am Rigi, Hll. Peter und Paul",
+   "strasse": "Pfarrhausplatz 1",
+   "plz": "6403",
+   "ort": "Küssnacht am Rigi",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-kuessnacht.ch",
+   "email": "info@pfarrei-kuessnacht.ch",
+   "telefon": "041 854 30 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Jakob d. Ä.",
+     "ort": "Merlischachen"
+    }
+   ],
+   "quelleUrl": "https://sz.kath.ch/pfarreien/"
+  },
+  {
+   "name": "Ried, Maria v. G. Rat",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Muotathal, Hl. Sigismund",
+   "strasse": "Wil 27",
+   "plz": "6436",
+   "ort": "Ried / Muotathal",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "email": "pfarreisekretariat@kirche-muotathal.ch",
+   "telefon": "041 830 11 25",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1311"
+  },
+  {
+   "name": "Rigi Klösterli Maria zum Schnee",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Arth, Hll. Georg und Zeno",
+   "plz": "6410",
+   "ort": "Rigiklösterli",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "telefon": "041 855 01 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Maria zum Schnee",
+     "ort": "Rigi Klösterli"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1318"
+  },
+  {
+   "name": "Trachslau Hl. Stephanus",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 62 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Stephanus",
+     "ort": "Trachslau"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1651"
+  },
+  {
+   "name": "Willerzell Hl. Josef",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Einsiedeln, Maria Himmelfahrt",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-einsiedeln.ch",
+   "telefon": "055 418 65 93",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Josef",
+     "ort": "Willerzell"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1822"
+  }
+ ]
+}

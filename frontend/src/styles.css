@@ -149,7 +149,7 @@ dialog.sheet[open]{animation:up .3s cubic-bezier(.2,.8,.2,1)}
 .logo img{max-width:100%;max-height:100%;object-fit:contain;display:block}
 .logo .kz{font-size:12px;font-weight:700;letter-spacing:.02em;color:#fff}
 .logo:has(.kz),.logo.hell{background:var(--vf,var(--t-frei));border-color:transparent}
-.logo svg{width:20px;height:20px;fill:none;stroke:var(--t-frei);stroke-width:2.2;stroke-linecap:round}
+.logo svg{width:20px;height:20px;fill:none;stroke:var(--vf,var(--t-frei));stroke-width:2.2;stroke-linecap:round}
 .logo.alle{background:var(--surface);border-color:transparent}
 .logo.alle svg{stroke:var(--ink);stroke-width:1.8}
 .logo.gross{width:96px;height:56px;border-radius:12px;padding:6px 8px}
@@ -162,7 +162,7 @@ dialog.sheet[open]{animation:up .3s cubic-bezier(.2,.8,.2,1)}
 .pin .kz{font:700 11px var(--font);color:var(--vf)}
 .pin.hell{background:var(--vf)}
 .pin.ohne{width:30px;height:30px;border-radius:50%}
-.pin svg{width:18px;height:18px;fill:none;stroke:var(--t-frei);stroke-width:2.4;stroke-linecap:round}
+.pin svg{width:18px;height:18px;fill:none;stroke:var(--vf,var(--t-frei));stroke-width:2.4;stroke-linecap:round}
 .display{overflow-wrap:break-word;hyphens:auto}
 
 /* ====== Karten-Layout ======
@@ -217,6 +217,18 @@ kf-filter{display:block;min-width:0}
 .chip{display:inline-flex;align-items:center;gap:4px}
 .chip svg.i{width:16px;height:16px}
 .chip.leise{border-color:transparent;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+/* Bereich (Freikirchen / Landeskirchen): farbiger Punkt, kräftiger als die übrigen Chips */
+.chip.bereich{font-weight:600;gap:6px}
+.chip.bereich::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--bf)}
+.bereich-opt{gap:14px;padding:8px 0}
+.bereich-opt .punkt{width:14px;height:14px;border-radius:50%;flex:0 0 auto}
+.bereich-opt .rt{font-size:17px}
+.bereich-opt .rs{font-size:14px}
+.bereich-opt[aria-pressed="true"]::before{display:none}
+.bereich-opt[aria-pressed="true"] .rt::after{content:" ✓"}
+.bereich-opt[aria-pressed="true"] .rs{font-weight:400}
+.andere{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font-size:14px;color:var(--muted)}
+.andere a{color:var(--ink);text-underline-offset:3px}
 .wahl{max-height:min(55vh,520px);outline:none;overflow:auto;overscroll-behavior:contain;margin:0 -4px;padding:0 4px}
 .wahl .row{cursor:pointer;min-height:58px;padding:8px 0}
 .wahl input{width:22px;height:22px;margin:0;accent-color:var(--ink);flex:0 0 auto}

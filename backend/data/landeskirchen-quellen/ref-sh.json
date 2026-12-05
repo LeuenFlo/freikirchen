@@ -1,0 +1,689 @@
+{
+ "verband": {
+  "slug": "ref-sh",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Kirche des Kantons Schaffhausen",
+  "kurzname": "Ref. Kirche Kanton SH",
+  "kuerzel": "SH",
+  "website": "https://www.ref-sh.ch",
+  "farbe": "#69053D",
+  "standortListeUrl": "https://www.ref-sh.ch/kirchgemeinden",
+  "logoQuelle": "https://www.ref-sh.ch/bilder/logo.svg",
+  "logoDatei": "logos/ref-sh.svg",
+  "bemerkung": "Offizielle Zahl: 28 Kirchgemeinden (ref-sh.ch/portrait-kantonalkirche; ebenso 28 Flächen im kantonalen Geodatensatz «Kirchgemeinden Kanton Schaffhausen», data.geo.sh.ch/ogd/kirchgemeinden_ref.zip, Export 4.12.2026). Erfasst: alle 28 als je ein Eintrag, auch dort, wo mehrere Kirchgemeinden eine Pastorationsgemeinschaft mit gemeinsamer Website bilden (Ramsen & Buch; Merishausen-Bargen & Hemmental «PAG Randen»; Trasadingen, Osterfingen & Wilchingen «TOW»; Beggingen & Siblingen). Die fünf Stadtschaffhauser Kirchgemeinden (Buchthalen, Herblingen, St. Johann-Münster, Steig, Zwingli) mit uebergeordnet = Kirchgemeindeverband; ein Zusammenschluss der Verbandskirchgemeinden wird geprüft (Stand Ende 2026 noch nicht vollzogen). Der Kirchgemeindeverband selbst ist kein Eintrag. Burg (Stein am Rhein) gehört zur Schaffhauser Kirche (Staatsvertrag SH/TG). Keine fremdsprachige reformierte Gemeinde gefunden. Adressen = Kirchgemeinde-/Sekretariatsadresse aus der Fusszeile bzw. Kontaktseite der Kirchgemeinde; private Wohnadressen von Kirchenstandsmitgliedern und persönliche E-Mails/Mobilnummern bewusst weggelassen – wo keine neutrale Adresse genannt ist, nur Ort bzw. Kirche. Kirchen als Unterliste (Namen aus der kantonalen Gottesdienstagenda bzw. den Kirchgemeindeseiten)."
+ },
+ "gemeinden": [
+  {
+   "name": "Evang.-ref. Kirchgemeinde Beggingen",
+   "art": "kirchgemeinde",
+   "strasse": "Bohlgasse 8",
+   "plz": "8228",
+   "ort": "Beggingen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-beggingen.ch",
+   "email": "beggingen@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Beggingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Beggingen",
+     "ort": "Beggingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-beggingen.ch/kistabegg"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Siblingen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 59",
+   "plz": "8225",
+   "ort": "Siblingen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-siblingen.ch",
+   "email": "siblingen@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Siblingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Siblingen",
+     "ort": "Siblingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-siblingen.ch/kista"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Beringen SH",
+   "art": "kirchgemeinde",
+   "strasse": "Steig 2",
+   "plz": "8222",
+   "ort": "Beringen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/beringen/",
+   "telefon": "052 685 01 76",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Beringen"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Beringen",
+     "ort": "Beringen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/beringen/beringen-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Buchberg-Rüdlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 2",
+   "plz": "8454",
+   "ort": "Buchberg",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/buchberg-ruedlingen/",
+   "telefon": "044 867 05 18",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchberg",
+    "Rüdlingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Buchberg-Rüdlingen",
+     "ort": "Buchberg"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/buchberg-ruedlingen/br-pfarramt"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Buchthalen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierter Kirchgemeindeverband der Stadt Schaffhausen",
+   "strasse": "Alpenstrasse 176",
+   "plz": "8203",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/buchthalen/",
+   "email": "info.buchthalen@kgvsh.ch",
+   "telefon": "052 625 02 03",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schaffhausen-Buchthalen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Buchthalen",
+     "strasse": "Windeggstrasse 1",
+     "plz": "8203",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/buchthalen/btsekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Burg Stein am Rhein",
+   "art": "kirchgemeinde",
+   "strasse": "Burg 3",
+   "plz": "8260",
+   "ort": "Stein am Rhein",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/burg/",
+   "email": "burg@ref-sh.ch",
+   "telefon": "052 741 22 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Burg",
+     "ort": "Stein am Rhein"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/burg/burg-finanzen"
+  },
+  {
+   "name": "Ev.-Ref. Kirchgemeinde Dörflingen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 14",
+   "plz": "8239",
+   "ort": "Dörflingen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/doerflingen/",
+   "email": "doerflingen@ref-sh.ch",
+   "telefon": "052 657 21 14",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dörflingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Dörflingen",
+     "ort": "Dörflingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/doerflingen/doerflingen-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Gächlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 8",
+   "plz": "8214",
+   "ort": "Gächlingen",
+   "kanton": "SH",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-sh.ch/kg/gaechlingen/",
+   "email": "gaechlingen@ref-sh.ch",
+   "telefon": "052 681 12 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gächlingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Gächlingen",
+     "strasse": "Kirchstrasse 8",
+     "plz": "8214",
+     "ort": "Gächlingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/gaechlingen/kirchgemeinde"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Hallau",
+   "art": "kirchgemeinde",
+   "plz": "8215",
+   "ort": "Hallau",
+   "kanton": "SH",
+   "website": "https://www.ref-sh.ch/kg/hallau/",
+   "telefon": "052 681 11 97",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hallau"
+   ],
+   "kirchen": [
+    {
+     "name": "Bergkirche St. Moritz",
+     "ort": "Hallau"
+    },
+    {
+     "name": "Dorfkirche Hallau",
+     "ort": "Hallau"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/hallau/hallau-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Herblingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierter Kirchgemeindeverband der Stadt Schaffhausen",
+   "strasse": "Trüllenbuck 61",
+   "plz": "8207",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/herblingen/",
+   "email": "truelli@ref-sh.ch",
+   "telefon": "052 643 36 89",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schaffhausen-Herblingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Herblingen",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/herblingen/herblingen-pfarramt"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Löhningen-Guntmadingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kloster 3",
+   "plz": "8224",
+   "ort": "Löhningen",
+   "kanton": "SH",
+   "adresseIstKirche": true,
+   "lat": 47.699119,
+   "lon": 8.552905,
+   "website": "https://www.ref-sh.ch/kg/loehningen/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Löhningen",
+    "Guntmadingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Löhningen",
+     "strasse": "Kloster 3",
+     "plz": "8224",
+     "ort": "Löhningen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/loehningen/adressen"
+  },
+  {
+   "name": "Ev.-Ref. Kirchgemeinde Lohn-Stetten-Büttenhardt",
+   "art": "kirchgemeinde",
+   "strasse": "Gässli 9",
+   "plz": "8235",
+   "ort": "Lohn",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/lohn/",
+   "email": "kirche.lohn@ref-sh.ch",
+   "telefon": "052 649 33 04",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lohn",
+    "Stetten",
+    "Büttenhardt"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "Lohn"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/lohn/lohn-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Neuhausen am Rheinfall",
+   "art": "kirchgemeinde",
+   "strasse": "Zentralstrasse 30",
+   "plz": "8212",
+   "ort": "Neuhausen am Rheinfall",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/neuhausen/",
+   "email": "neuhausen@ref-sh.ch",
+   "telefon": "052 672 18 87",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Neuhausen am Rheinfall"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Neuhausen",
+     "strasse": "Zentralstrasse 22",
+     "plz": "8212",
+     "ort": "Neuhausen am Rheinfall"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/neuhausen/neuhausen-adressen"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Neunkirch SH",
+   "art": "kirchgemeinde",
+   "plz": "8213",
+   "ort": "Neunkirch",
+   "kanton": "SH",
+   "website": "https://www.ref-sh.ch/kg/neunkirch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Neunkirch"
+   ],
+   "kirchen": [
+    {
+     "name": "Städtlikirche Neunkirch",
+     "ort": "Neunkirch"
+    },
+    {
+     "name": "Bergkirche Neunkirch",
+     "ort": "Neunkirch"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/neunkirch/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Oberhallau",
+   "art": "kirchgemeinde",
+   "strasse": "Mitteldorfstrasse 10",
+   "plz": "8216",
+   "ort": "Oberhallau",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/oberhallau/",
+   "email": "oberhallau@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberhallau"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Oberhallau",
+     "ort": "Oberhallau"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/oberhallau/sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Ramsen",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 274",
+   "plz": "8262",
+   "ort": "Ramsen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/ramsen-buch/",
+   "telefon": "052 533 64 08",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ramsen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Ramsen",
+     "ort": "Ramsen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/ramsen-buch/ramsen-kirchgemeinde-neu"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Buch",
+   "art": "kirchgemeinde",
+   "plz": "8263",
+   "ort": "Buch",
+   "kanton": "SH",
+   "website": "https://www.ref-sh.ch/kg/ramsen-buch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buch"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Buch",
+     "ort": "Buch"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/ramsen-buch/buch-kirchgemeinde-neu"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Schleitheim",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "8226",
+   "ort": "Schleitheim",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/schleitheim/",
+   "email": "schleitheim@ref-sh.ch",
+   "telefon": "052 680 12 16",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schleitheim"
+   ],
+   "kirchen": [
+    {
+     "name": "Dorfkirche Schleitheim",
+     "ort": "Schleitheim"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/schleitheim/schleitheim-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde St.Johann-Münster",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierter Kirchgemeindeverband der Stadt Schaffhausen",
+   "strasse": "Münsterplatz 32",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/sjm/",
+   "email": "admin.sjm@ref-sh.ch",
+   "telefon": "052 624 39 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schaffhausen (Altstadt)"
+   ],
+   "kirchen": [
+    {
+     "name": "City- und Stadtkirche St. Johann",
+     "ort": "Schaffhausen"
+    },
+    {
+     "name": "Münster",
+     "strasse": "Münsterplatz",
+     "plz": "8200",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/sjm/sjm-kirchen"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Steig",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierter Kirchgemeindeverband der Stadt Schaffhausen",
+   "strasse": "Nordstrasse 33",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/steig/",
+   "email": "admin.steig@ref-sh.ch",
+   "telefon": "052 625 38 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schaffhausen-Steig"
+   ],
+   "kirchen": [
+    {
+     "name": "Steigkirche",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/steig/steig-sekretariat"
+  },
+  {
+   "name": "Ev.-Ref. Kirchgemeinde Stein-Hemishofen",
+   "art": "kirchgemeinde",
+   "strasse": "Orichhöhe 9b",
+   "plz": "8260",
+   "ort": "Stein am Rhein",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/stein-hemishofen/",
+   "email": "stein-hemishofen@ref-sh.ch",
+   "telefon": "052 741 33 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stein am Rhein",
+    "Hemishofen"
+   ],
+   "kirchen": [
+    {
+     "name": "Stadtkirche Stein am Rhein",
+     "ort": "Stein am Rhein"
+    },
+    {
+     "name": "Kirche Hemishofen",
+     "ort": "Hemishofen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/stein-hemishofen/stein-verwaltung"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Thayngen-Opfertshofen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchplatz 2",
+   "plz": "8240",
+   "ort": "Thayngen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/thayngen-opfertshofen/",
+   "email": "thayngen-opfertshofen@ref-sh.ch",
+   "telefon": "052 649 16 58",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thayngen",
+    "Opfertshofen",
+    "Altdorf",
+    "Bibern",
+    "Hofen",
+    "Barzheim"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Thayngen",
+     "strasse": "Kirchplatz",
+     "plz": "8240",
+     "ort": "Thayngen"
+    },
+    {
+     "name": "Kirche Opfertshofen",
+     "strasse": "Dorfstrasse 12",
+     "plz": "8236",
+     "ort": "Opfertshofen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/thayngen-opfertshofen/unsere-kirchen"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zwingli",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierter Kirchgemeindeverband der Stadt Schaffhausen",
+   "strasse": "Hochstrasse 202",
+   "plz": "8200",
+   "ort": "Schaffhausen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/zwingli/",
+   "telefon": "052 643 31 68",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Zwinglikirche",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/zwingli/zwingli-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Hemmental",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Merishausen-Bargen und Hemmental",
+   "strasse": "Schlattergarten 10",
+   "plz": "8231",
+   "ort": "Hemmental",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/pag-randen/",
+   "telefon": "052 681 56 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hemmental"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Hemmental",
+     "ort": "Hemmental"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/pag-randen/pag-randen-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Merishausen-Bargen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Merishausen-Bargen und Hemmental",
+   "plz": "8232",
+   "ort": "Merishausen",
+   "kanton": "SH",
+   "website": "https://www.ref-sh.ch/kg/pag-randen/",
+   "telefon": "052 681 56 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Merishausen",
+    "Bargen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Merishausen",
+     "ort": "Merishausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/pag-randen/pag-randen-sekretariat"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Wilchingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Trasadingen, Osterfingen, Wilchingen",
+   "strasse": "Zinggenstrasse 28",
+   "plz": "8217",
+   "ort": "Wilchingen",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sh.ch/kg/tow/",
+   "email": "tow@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wilchingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Wilchingen",
+     "ort": "Wilchingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/tow/tow-pfarramt"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Osterfingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Trasadingen, Osterfingen, Wilchingen",
+   "strasse": "Dorfstrasse 78",
+   "plz": "8218",
+   "ort": "Osterfingen",
+   "kanton": "SH",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-sh.ch/kg/tow/",
+   "email": "tow@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Osterfingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Osterfingen",
+     "strasse": "Dorfstrasse 78",
+     "plz": "8218",
+     "ort": "Osterfingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/tow/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Trasadingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Trasadingen, Osterfingen, Wilchingen",
+   "strasse": "Dorfstrasse 35",
+   "plz": "8219",
+   "ort": "Trasadingen",
+   "kanton": "SH",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-sh.ch/kg/tow/",
+   "email": "tow@ref-sh.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Trasadingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Trasadingen",
+     "strasse": "Dorfstrasse 35",
+     "plz": "8219",
+     "ort": "Trasadingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sh.ch/kg/tow/"
+  }
+ ]
+}

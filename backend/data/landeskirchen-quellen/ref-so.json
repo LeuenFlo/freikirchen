@@ -1,0 +1,346 @@
+{
+ "verband": {
+  "slug": "ref-so",
+  "konfession": "ref",
+  "name": "Evangelisch-Reformierte Kirche Kanton Solothurn",
+  "kurzname": "Ev.-Ref. Kirche Kt. Solothurn",
+  "kuerzel": "SO",
+  "website": "https://www.ref-so.ch",
+  "farbe": "#FE0000",
+  "standortListeUrl": "https://www.ref-so.ch/portrait/kirchgemeinden/",
+  "logoQuelle": "https://www.ref-so.ch/wp-content/uploads/2019/11/Logo_Ev-Ref-Kirche-Kt-Solothurn_Schrift_10_Pt_RGB.jpg",
+  "logoDatei": "logos/ref-so.png",
+  "bemerkung": "Stand Dezember 2026. Offizielle Zahl: 13 Kirchgemeinden (ref-so.ch «dreizehn Kirchgemeinden»; Staatskalender SO): Büren-Nuglar-St. Pantaleon-Seewen, Dornach-Gempen-Hochwald, Erlinsbach, Fulenbach, Gäu, Kienberg, Kleinlützel, Leimental, Niederamt, Oensingen-Kestenholz, Region Olten (umbenannt per 1.8.2025), Thal, Thierstein = Bezirke Thal, Gäu, Olten, Gösgen, Dorneck, Thierstein. Erfasst 16 Einträge: Region Olten aufgeteilt in die 4 Kirchenkreise Olten-Stadt, Untergäu, Dulliken, Trimbach. Die reformierten Kirchgemeinden der Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt gehören zu Refbejuso (Bezirkssynode Solothurn) und stehen in ref-bejuso.json. Erlinsbach umfasst Erlinsbach SO und AG (mögliche Überschneidung mit der Aargauer Liste); Kienberg wird von Schafmatt-Wisenberg (BL), Kleinlützel von Laufen (BL), Fulenbach von Egerkingen pastoriert. Logo: offizielles JPG der Website, als PNG gespeichert."
+ },
+ "gemeinden": [
+  {
+   "name": "Kirchenkreis Dulliken (Kirchgemeinde Region Olten)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Region Olten",
+   "strasse": "Kleinfeld 2A",
+   "plz": "4657",
+   "ort": "Dulliken",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-olten.ch/kg/dulliken/",
+   "email": "info@ref-olten.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dulliken",
+    "Starrkirch-Wil",
+    "Walterswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Zwinglikirche",
+     "plz": "4657",
+     "ort": "Dulliken"
+    }
+   ],
+   "quelleUrl": "https://www.ref-olten.ch/kg/dulliken/"
+  },
+  {
+   "name": "Kirchenkreis Olten-Stadt (Kirchgemeinde Region Olten)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Region Olten",
+   "strasse": "Reiserstrasse 89",
+   "plz": "4600",
+   "ort": "Olten",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-olten.ch/kg/olten/",
+   "email": "info@ref-olten.ch",
+   "telefon": "062 212 76 17",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Olten"
+   ],
+   "kirchen": [
+    {
+     "name": "Pauluskirche",
+     "plz": "4600",
+     "ort": "Olten"
+    },
+    {
+     "name": "Friedenskirche",
+     "plz": "4600",
+     "ort": "Olten"
+    }
+   ],
+   "quelleUrl": "https://www.ref-olten.ch/kg/olten/"
+  },
+  {
+   "name": "Kirchenkreis Trimbach (Kirchgemeinde Region Olten)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Region Olten",
+   "plz": "4632",
+   "ort": "Trimbach",
+   "kanton": "SO",
+   "website": "https://www.ref-olten.ch/kg/trimbach/",
+   "email": "info@ref-olten.ch",
+   "telefon": "062 293 65 41",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Trimbach",
+    "Winznau",
+    "Hauenstein-Ifenthal",
+    "Wisen"
+   ],
+   "kirchen": [
+    {
+     "name": "Johanneskirche Trimbach",
+     "plz": "4632",
+     "ort": "Trimbach"
+    }
+   ],
+   "quelleUrl": "https://www.ref-olten.ch/kg/trimbach/"
+  },
+  {
+   "name": "Kirchenkreis Untergäu (Kirchgemeinde Region Olten)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Region Olten",
+   "strasse": "Mittelgäustrasse 17",
+   "plz": "4612",
+   "ort": "Wangen bei Olten",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-olten.ch/kg/untergaeu/",
+   "email": "info@ref-olten.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Boningen",
+    "Hägendorf",
+    "Kappel",
+    "Rickenbach",
+    "Wangen bei Olten"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Hägendorf",
+     "plz": "4614",
+     "ort": "Hägendorf"
+    },
+    {
+     "name": "Kirche Wangen",
+     "plz": "4612",
+     "ort": "Wangen bei Olten"
+    }
+   ],
+   "quelleUrl": "https://www.ref-olten.ch/kg/untergaeu/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Büren-Nuglar-St. Pantaleon-Seewen",
+   "art": "kirchgemeinde",
+   "strasse": "Seewenstrasse 13",
+   "plz": "4413",
+   "ort": "Büren",
+   "kanton": "SO",
+   "website": "https://www.refbuerenso.ch/",
+   "email": "pfarramt@refbuerenso.ch",
+   "telefon": "061 911 17 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Büren",
+    "Nuglar-St. Pantaleon",
+    "Seewen"
+   ],
+   "quelleUrl": "https://www.refbuerenso.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dornach-Gempen-Hochwald",
+   "art": "kirchgemeinde",
+   "strasse": "Gempenring 18",
+   "plz": "4143",
+   "ort": "Dornach",
+   "kanton": "SO",
+   "website": "https://www.refkirchedornach.ch/",
+   "email": "sekretariat@refkirchedornach.ch",
+   "telefon": "061 701 29 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dornach",
+    "Gempen",
+    "Hochwald"
+   ],
+   "kirchen": [
+    {
+     "name": "Timotheuszentrum",
+     "plz": "4143",
+     "ort": "Dornach"
+    }
+   ],
+   "quelleUrl": "https://www.refkirchedornach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Fulenbach",
+   "art": "kirchgemeinde",
+   "plz": "4629",
+   "ort": "Fulenbach",
+   "kanton": "SO",
+   "website": "https://www.ref-so.ch/portrait/kirchgemeinden/kirchgemeinde-fulenbach/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fulenbach"
+   ],
+   "quelleUrl": "https://www.ref-so.ch/portrait/kirchgemeinden/kirchgemeinde-fulenbach/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gäu",
+   "art": "kirchgemeinde",
+   "plz": "4622",
+   "ort": "Egerkingen",
+   "kanton": "SO",
+   "website": "https://www.ref-egerkingen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Egerkingen",
+    "Gunzgen",
+    "Härkingen",
+    "Neuendorf",
+    "Niederbuchsiten",
+    "Oberbuchsiten",
+    "Wolfwil"
+   ],
+   "quelleUrl": "https://www.ref-egerkingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kienberg",
+   "art": "kirchgemeinde",
+   "plz": "4468",
+   "ort": "Kienberg",
+   "kanton": "SO",
+   "website": "https://schafmatt-wisenberg.ch/de/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kienberg"
+   ],
+   "quelleUrl": "https://schafmatt-wisenberg.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kleinlützel",
+   "art": "kirchgemeinde",
+   "plz": "4245",
+   "ort": "Kleinlützel",
+   "kanton": "SO",
+   "website": "https://www.ref-so.ch/portrait/kirchgemeinden/kirchgemeinde-kleinluetzel/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kleinlützel"
+   ],
+   "quelleUrl": "https://www.ref-so.ch/portrait/kirchgemeinden/kirchgemeinde-kleinluetzel/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Leimental",
+   "art": "kirchgemeinde",
+   "strasse": "Buttiweg 28",
+   "plz": "4112",
+   "ort": "Flüh",
+   "kanton": "SO",
+   "website": "https://www.kgleimental.ch/",
+   "email": "sekretariat@kgleimental.ch",
+   "telefon": "061 731 38 86",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Witterswil",
+    "Bättwil",
+    "Hofstetten-Flüh",
+    "Metzerlen-Mariastein",
+    "Rodersdorf"
+   ],
+   "quelleUrl": "https://www.kgleimental.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Niederamt",
+   "art": "kirchgemeinde",
+   "strasse": "Schulstrasse 5",
+   "plz": "5012",
+   "ort": "Schönenwerd",
+   "kanton": "SO",
+   "website": "https://www.ref-niederamt.ch/",
+   "telefon": "062 295 70 45",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Obergösgen",
+    "Lostorf",
+    "Stüsslingen",
+    "Niedergösgen",
+    "Däniken",
+    "Gretzenbach",
+    "Schönenwerd",
+    "Eppenberg-Wöschnau"
+   ],
+   "quelleUrl": "https://www.ref-niederamt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oensingen-Kestenholz",
+   "art": "kirchgemeinde",
+   "plz": "4702",
+   "ort": "Oensingen",
+   "kanton": "SO",
+   "website": "https://www.ref-oensingen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oensingen",
+    "Kestenholz"
+   ],
+   "kirchen": [
+    {
+     "name": "Pauluskirche",
+     "plz": "4702",
+     "ort": "Oensingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-oensingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thal",
+   "art": "kirchgemeinde",
+   "strasse": "Tiergartenweg 1",
+   "plz": "4710",
+   "ort": "Balsthal",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.refthal.ch/",
+   "telefon": "062 391 14 04",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Balsthal",
+    "Holderbank",
+    "Mümliswil-Ramiswil",
+    "Welschenrohr-Gänsbrunnen",
+    "Aedermannsdorf",
+    "Herbetswil",
+    "Matzendorf",
+    "Laupersdorf"
+   ],
+   "quelleUrl": "https://www.refthal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thierstein",
+   "art": "kirchgemeinde",
+   "strasse": "Fehrenstrasse 46",
+   "plz": "4226",
+   "ort": "Breitenbach",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirchethierstein.ch/",
+   "email": "sekretariat@refkirchethierstein.ch",
+   "telefon": "061 781 12 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Breitenbach",
+    "Bärschwil",
+    "Büsserach",
+    "Erschwil",
+    "Nunningen",
+    "Zullwil",
+    "Meltingen",
+    "Himmelried",
+    "Beinwil",
+    "Fehren",
+    "Grindel"
+   ],
+   "quelleUrl": "https://www.refkirchethierstein.ch/"
+  }
+ ]
+}

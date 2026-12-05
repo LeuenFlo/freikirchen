@@ -1,0 +1,81 @@
+{
+ "verband": {
+  "slug": "ref-ow",
+  "konfession": "ref",
+  "name": "Verband der evangelisch-reformierten Kirchgemeinden des Kantons Obwalden (VERKOW)",
+  "kurzname": "Ref. Kirche Obwalden",
+  "kuerzel": "OW",
+  "website": "https://www.refow.ch",
+  "farbe": "#2B5BA8",
+  "standortListeUrl": "https://www.refow.ch/h/infos/kirchengemeinde/",
+  "logoQuelle": "https://www.refow.ch/wp-content/themes/refow2014/images/logo-erko.png",
+  "logoDatei": "logos/ref-ow.png",
+  "bemerkung": "Obwalden hat 2 Kirchgemeinden: Obwalden (alter Kantonsteil, Sitz Sarnen) und Engelberg, zusammengeschlossen im Kantonalverband VERKOW (refow.ch/h/infos/kirchengemeinde). Beide erfasst. Kirchen Obwalden laut Seite «Kirchengebäude» (Giswil: Hirseren 12, auf der Standortseite Hirseren 13). Logo = Signet «ERKO» der Kirchgemeinde Obwalden (155 px); ein eigenes Verbandslogo gibt es nicht. Farbe aus dem Logo geschätzt."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Obwalden",
+   "art": "kirchgemeinde",
+   "strasse": "Ennetriederweg 2",
+   "plz": "6060",
+   "ort": "Sarnen",
+   "kanton": "OW",
+   "adresseIstKirche": true,
+   "website": "https://www.refow.ch/",
+   "email": "sekretariat@refow.ch",
+   "telefon": "041 660 18 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sarnen",
+    "Kerns",
+    "Sachseln",
+    "Alpnach",
+    "Giswil",
+    "Lungern"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Sarnen",
+     "strasse": "Ennetriederweg 2",
+     "plz": "6060",
+     "ort": "Sarnen"
+    },
+    {
+     "name": "Kirche Alpnach",
+     "strasse": "Chlewigenmatt 6",
+     "plz": "6055",
+     "ort": "Alpnach"
+    },
+    {
+     "name": "Kirche Giswil",
+     "strasse": "Hirseren 12",
+     "plz": "6074",
+     "ort": "Giswil"
+    }
+   ],
+   "quelleUrl": "https://www.refow.ch/h/infos/kirchengebaeude/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Engelberg",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 50c",
+   "plz": "6391",
+   "ort": "Engelberg",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-engelberg.ch/",
+   "telefon": "041 637 45 44",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Engelberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Engelberg",
+     "ort": "Engelberg"
+    }
+   ],
+   "quelleUrl": "https://www.ref-engelberg.ch/kontakt"
+  }
+ ]
+}

@@ -2,18 +2,19 @@ import Fastify, { type FastifyInstance } from 'fastify';
 import { fileURLToPath } from 'node:url';
 import { config } from './config';
 import { kirchenImUmkreis, kircheNachId, orteSuchen, QuelleFehler } from './quellen';
-import { dubletten, osmZuGemeinde } from './normalisieren';
 import { mitSelbstpflege, ladeSelbstpflege } from './selbstpflege';
 import { distanzKm } from './geo';
-import { ladeReligionslandkarte, rlkImUmkreis, rlkNachId, RLK_PREFIX, RLK_QUELLE, zusammenfuehren } from './religionslandkarte';
-import { ladeVerzeichnis, mitVerzeichnis, verbaende, verzeichnisAlle, verzeichnisImUmkreis, verzeichnisNachId, verzeichnisStand, VZ_PREFIX } from './verzeichnis';
-import type { Gemeinde } from './types';
+import { ladeReligionslandkarte, rlkImUmkreis, rlkNachId, RLK_PREFIX, RLK_QUELLE } from './religionslandkarte';
+import { ladeVerzeichnis, verbaende, verzeichnisAlle, verzeichnisImUmkreis, verzeichnisNachId, verzeichnisStand, VZ_PREFIX } from './verzeichnis';
+import { einheitenImUmkreis, istLandeskirche, ladeLandeskirchen, landeskircheNachId, landeskirchenAlle, landeskirchenStand, landeskirchenVerbaende, LK_PREFIX } from './landeskirchen';
+import { basis, freikirchen, landeskirchen } from './pipeline';
+import { LANDESKIRCHEN, type Gemeinde, type Landeskirche } from './types';
 
-const ID_MUSTER = '^((node|way|relation)-\\d+|be-[0-9a-f-]{36}|fk-[a-z0-9-]{3,60})$';
+const ID_MUSTER = '^((node|way|relation)-\\d+|be-[0-9a-f-]{36}|fk-[a-z0-9-]{3,60}|lk-[a-z0-9-]{3,90})$';
+/** Einheiten des Landeskirchen-Verzeichnisses so weit um den Ausschnitt laden, dass die Zuordnung am Rand stimmt. */
+const LK_RAND_KM = 10;
 /** Verzeichniseinträge mit nur ungefährer Lage werden bis zu dieser Distanz mit OSM abgeglichen. */
 const ABGLEICH_KM = 4;
-/** Die App zeigt nur Freikirchen. */
-const istFreikirche = (g: Gemeinde) => g.konfession === 'frei';
 const quelle = (): Gemeinde['quelle'] => (config.dataSource === 'fixture' ? 'testdaten' : 'openstreetmap');
 
 export function buildApp(): FastifyInstance {
@@ -26,27 +27,49 @@ export function buildApp(): FastifyInstance {
   const vzStandard = config.dataSource === 'fixture' ? '../test/fixtures/verzeichnis-beispiel.json' : '../data/freikirchen-schweiz.json';
   const vzAnzahl = ladeVerzeichnis(config.verzeichnisDatei ?? fileURLToPath(new URL(vzStandard, import.meta.url)));
 
+  const lkStandard = config.dataSource === 'fixture' ? '../test/fixtures/landeskirchen-beispiel.json' : '../data/landeskirchen-schweiz.json';
+  const lkAnzahl = ladeLandeskirchen(config.landeskirchenDatei ?? fileURLToPath(new URL(lkStandard, import.meta.url)));
+
   const app = Fastify({ logger: process.env.NODE_ENV !== 'test' });
 
   if (rlkAnzahl) app.log.info(`Religionslandkarte Kanton Bern geladen: ${rlkAnzahl} Orte`);
   if (vzAnzahl) app.log.info(`Freikirchen-Verzeichnis geladen: ${vzAnzahl} Gemeinden`);
+  if (lkAnzahl) app.log.info(`Landeskirchen-Verzeichnis geladen: ${lkAnzahl} Kirchgemeinden und Pfarreien`);
 
-  /** Eine Freikirche per ID: Verzeichnis, Religionslandkarte oder OSM-Element – jeweils mit den Ergänzungen der anderen Quellen. */
+  /** Basis für einen Ausschnitt: OSM, Religionslandkarte und Freikirchen-Verzeichnis zusammengeführt. */
+  async function basisImUmkreis(lat: number, lon: number, radiusKm: number) {
+    const els = await kirchenImUmkreis(lat, lon, radiusKm);
+    return basis(els, quelle(), rlkImUmkreis(lat, lon, radiusKm), verzeichnisImUmkreis(lat, lon, radiusKm + ABGLEICH_KM));
+  }
+
+  /**
+   * Eine Gemeinde per ID: Verzeichnisse, Religionslandkarte oder OSM-Element – jeweils mit den Ergänzungen der anderen Quellen.
+   * Freikirchen und Kirchen der Landeskirchen; andere Konfessionen gibt es in der App nicht.
+   */
   async function gemeindeNachId(id: string): Promise<Gemeinde | null> {
-    let g: Gemeinde | null;
-    if (id.startsWith(VZ_PREFIX)) g = verzeichnisNachId(id);
-    else if (id.startsWith(RLK_PREFIX)) {
+    if (id.startsWith(VZ_PREFIX)) { const g = verzeichnisNachId(id); return g && mitSelbstpflege(g); }
+    if (id.startsWith(LK_PREFIX)) { const g = landeskircheNachId(id); return g && mitSelbstpflege(g); }
+    let b: Gemeinde[];
+    if (id.startsWith(RLK_PREFIX)) {
       const r = rlkNachId(id);
-      g = r && (mitVerzeichnis([r], verzeichnisImUmkreis(r.lat, r.lon, ABGLEICH_KM)).find((x) => x.id === id) ?? null);
+      if (!r) return null;
+      b = basis([], quelle(), [r], verzeichnisImUmkreis(r.lat, r.lon, ABGLEICH_KM));
     } else {
       const [typ, num] = id.split('-');
       const el = await kircheNachId(typ, Number(num));
-      const o = el && osmZuGemeinde(el, quelle());
-      if (!o) return null;
-      const mitRlk = zusammenfuehren([o], rlkImUmkreis(o.lat, o.lon, 0.2))[0];
-      g = mitVerzeichnis([mitRlk], verzeichnisImUmkreis(o.lat, o.lon, ABGLEICH_KM))[0];
+      const lage = el && (el.lat != null ? { lat: el.lat, lon: el.lon! } : el.center);
+      if (!el || !lage) return null;
+      b = basis([el], quelle(), rlkImUmkreis(lage.lat, lage.lon, 0.2), verzeichnisImUmkreis(lage.lat, lage.lon, ABGLEICH_KM));
     }
-    return g && istFreikirche(g) ? mitSelbstpflege(g) : null;
+    const g = b.find((x) => x.id === id);
+    if (!g) return null;
+    if (g.konfession === 'frei') return mitSelbstpflege(g);
+    const moeglich: readonly Landeskirche[] = istLandeskirche(g.konfession) ? [g.konfession] : g.konfession === 'unbekannt' ? LANDESKIRCHEN : [];
+    for (const k of moeglich) {
+      const lk = landeskirchen([g], k, einheitenImUmkreis(k, g.lat, g.lon, LK_RAND_KM)).find((x) => x.id === id);
+      if (lk) return lk;
+    }
+    return null;
   }
 
   app.setErrorHandler((err, _req, reply) => {
@@ -65,18 +88,30 @@ export function buildApp(): FastifyInstance {
     schema: { querystring: { type: 'object', required: ['q'], properties: { q: { type: 'string', minLength: 1, maxLength: 80 } } } },
   }, async (req) => ({ orte: await orteSuchen(req.query.q) }));
 
-  app.get('/api/verbaende', async () => ({ stand: verzeichnisStand(), verbaende: verbaende() }));
+  // Verbände aller Bereiche; Kantonalkirchen, Bistümer und die Christkatholische Kirche tragen ihre Konfession.
+  app.get('/api/verbaende', async () => ({
+    stand: verzeichnisStand(), standLandeskirchen: landeskirchenStand(), verbaende: [...verbaende(), ...landeskirchenVerbaende()],
+  }));
 
-  // Alle Freikirchen des Verzeichnisses – für die Karte der ganzen Schweiz, ohne Overpass-Abfrage.
+  const KONFESSION = { type: 'string', enum: ['frei', ...LANDESKIRCHEN], default: 'frei' } as const;
+
+  // Alle Einträge eines Verzeichnisses – für die Karte der ganzen Schweiz, ohne Overpass-Abfrage.
   // Beim Hineinzoomen ergänzt das Frontend den Ausschnitt mit /api/gemeinden (OSM, Religionslandkarte).
-  let alleCache: { stand: string; gemeinden: Gemeinde[] } | undefined;
-  app.get('/api/verzeichnis', async (_req, reply) => {
-    alleCache ??= { stand: verzeichnisStand(), gemeinden: verzeichnisAlle().map(mitSelbstpflege) };
+  const alleCache = new Map<string, { stand: string; gemeinden: Gemeinde[] }>();
+  app.get<{ Querystring: { konfession?: string } }>('/api/verzeichnis', {
+    schema: { querystring: { type: 'object', properties: { konfession: KONFESSION } } },
+  }, async (req, reply) => {
+    const k = req.query.konfession ?? 'frei';
+    if (!alleCache.has(k)) {
+      alleCache.set(k, istLandeskirche(k)
+        ? { stand: landeskirchenStand(), gemeinden: landeskirchenAlle(k).map(mitSelbstpflege) }
+        : { stand: verzeichnisStand(), gemeinden: verzeichnisAlle().map(mitSelbstpflege) });
+    }
     reply.header('Cache-Control', 'public, max-age=3600');
-    return alleCache;
+    return alleCache.get(k);
   });
 
-  app.get<{ Querystring: { lat: number; lon: number; radiusKm?: number; verband?: string } }>('/api/gemeinden', {
+  app.get<{ Querystring: { lat: number; lon: number; radiusKm?: number; verband?: string; konfession?: string } }>('/api/gemeinden', {
     schema: {
       querystring: {
         type: 'object', required: ['lat', 'lon'],
@@ -85,24 +120,23 @@ export function buildApp(): FastifyInstance {
           lon: { type: 'number', minimum: 5.8, maximum: 10.6 },
           radiusKm: { type: 'number', minimum: 0.5, maximum: config.maxRadiusKm, default: 5 },
           verband: { type: 'string', pattern: '^[a-z0-9-]{1,40}$' },
+          konfession: KONFESSION,
         },
       },
     },
   }, async (req) => {
-    const { lat, lon, radiusKm = 5, verband } = req.query;
-    const els = await kirchenImUmkreis(lat, lon, radiusKm);
-    const osm = dubletten(els.map((e) => osmZuGemeinde(e, quelle())).filter((g): g is Gemeinde => !!g));
-    const mitRlk = zusammenfuehren(osm, rlkImUmkreis(lat, lon, radiusKm));
-    const alle = mitVerzeichnis(mitRlk, verzeichnisImUmkreis(lat, lon, radiusKm + ABGLEICH_KM))
-      .filter(istFreikirche)
-      .map(mitSelbstpflege)
+    const { lat, lon, radiusKm = 5, verband, konfession = 'frei' } = req.query;
+    // Für die Landeskirchen etwas mehr laden: Kirchen am Rand brauchen ihre Kirchgemeinde/Pfarrei
+    const b = await basisImUmkreis(lat, lon, radiusKm);
+    const liste = istLandeskirche(konfession) ? landeskirchen(b, konfession, einheitenImUmkreis(konfession, lat, lon, radiusKm + LK_RAND_KM)) : freikirchen(b);
+    const alle = liste
       .map((g) => ({ ...g, distanzKm: Math.round(distanzKm(lat, lon, g.lat, g.lon) * 100) / 100 }))
       .filter((g) => g.distanzKm <= radiusKm)
       .sort((a, b) => a.distanzKm - b.distanzKm);
     const anzahlProVerband: Record<string, number> = {};
     for (const g of alle) { const k = g.verbandSlug ?? 'ohne'; anzahlProVerband[k] = (anzahlProVerband[k] ?? 0) + 1; }
     const quellen = ['Daten © OpenStreetMap-Mitwirkende (ODbL)'];
-    if (alle.some((g) => g.verzeichnis)) quellen.push('Standortlisten der Freikirchen-Verbände');
+    if (alle.some((g) => g.verzeichnis)) quellen.push(istLandeskirche(konfession) ? 'Verzeichnisse der Kantonalkirchen und Bistümer' : 'Standortlisten der Freikirchen-Verbände');
     if (alle.some((g) => g.quelle === 'religionslandkarte-be' || g.ergaenztDurch)) quellen.push(RLK_QUELLE);
     return {
       quelle: quelle(),

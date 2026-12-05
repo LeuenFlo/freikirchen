@@ -1,0 +1,206 @@
+{
+ "verband": {
+  "slug": "ref-vs",
+  "konfession": "ref",
+  "name": "Église réformée évangélique du Valais / Evangelisch-reformierte Kirche des Wallis",
+  "kurzname": "Église réf. Valais / ERKW",
+  "kuerzel": "VS",
+  "website": "https://erev.ch",
+  "farbe": "#95203D",
+  "standortListeUrl": "https://erev.ch/paroisses/",
+  "logoQuelle": "https://erev.ch/wp-content/uploads/2019/09/cropped-cropped-Logo_EREV.png",
+  "logoDatei": "logos/ref-vs.png",
+  "bemerkung": "10 Paroisses laut erev.ch («dix paroisses»: Brig, Visp, Leukerbad, Sierre, Crans-Montana, Sion, Coude du Rhône, 2 Rives, Monthey, Haut-Lac), alle erfasst; zusätzlich die deutschsprachige Gemeinde Siders (eigene Website, Teil der Paroisse de Sierre). Adressen = Paroisse-/Sekretariatsadresse aus der EREV-Liste (Leukerbad nur Postfach, daher ohne Strasse; Website leukerbad.erkw.ch beim Abruf nicht erreichbar). Gottesdienstorte nur, soweit die Websites sie nennen; die vielen Touristen-Gottesdienstorte im Oberwallis (tourismus.erkw.ch) sind nicht einzeln erfasst. Kontakte nur Sekretariate."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Brig",
+   "art": "kirchgemeinde",
+   "strasse": "Tunnelstrasse 9",
+   "plz": "3900",
+   "ort": "Brig",
+   "kanton": "VS",
+   "website": "https://brig.erkw.ch/",
+   "email": "brig@erkw.ch",
+   "telefon": "027 923 04 36",
+   "sprache": "de",
+   "quelleUrl": "https://brig.erkw.ch/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Visp",
+   "art": "kirchgemeinde",
+   "strasse": "Terbinerstrasse 16",
+   "plz": "3930",
+   "ort": "Visp",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "https://visp.erkw.ch/",
+   "email": "reformierte-kirche.visp@rhone.ch",
+   "telefon": "027 946 54 73",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Visp",
+     "strasse": "Terbinerstrasse 16",
+     "plz": "3930",
+     "ort": "Visp"
+    }
+   ],
+   "quelleUrl": "https://visp.erkw.ch/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Leukerbad",
+   "art": "kirchgemeinde",
+   "plz": "3954",
+   "ort": "Leukerbad",
+   "kanton": "VS",
+   "website": "http://leukerbad.erkw.ch/",
+   "sprache": "de",
+   "quelleUrl": "https://erev.ch/paroisses/"
+  },
+  {
+   "name": "Paroisse protestante de Sierre",
+   "art": "kirchgemeinde",
+   "strasse": "Avenue des Alpes 14",
+   "plz": "3960",
+   "ort": "Sierre",
+   "kanton": "VS",
+   "website": "https://sierre.erev.ch/",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Sierre",
+     "plz": "3960",
+     "ort": "Sierre"
+    }
+   ],
+   "quelleUrl": "https://sierre.erev.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Siders (deutschsprachige Gemeinde)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisse protestante de Sierre",
+   "strasse": "Avenue des Alpes 14",
+   "plz": "3960",
+   "ort": "Sierre",
+   "kanton": "VS",
+   "website": "https://siders.erev.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Siders (Temple de Sierre)",
+     "plz": "3960",
+     "ort": "Sierre"
+    }
+   ],
+   "quelleUrl": "https://siders.erev.ch/"
+  },
+  {
+   "name": "Paroisse protestante de Crans-Montana",
+   "art": "kirchgemeinde",
+   "strasse": "Route de la Moubra 1",
+   "plz": "3963",
+   "ort": "Crans-Montana",
+   "kanton": "VS",
+   "website": "https://cransmontana.erev.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://erev.ch/paroisses/"
+  },
+  {
+   "name": "Paroisse protestante de Sion / Reformierte Kirchgemeinde Sitten",
+   "art": "kirchgemeinde",
+   "strasse": "Rampe St-Georges 4",
+   "plz": "1950",
+   "ort": "Sion",
+   "kanton": "VS",
+   "website": "https://sion.erev.ch/",
+   "email": "sion@erev.ch",
+   "telefon": "027 322 20 10",
+   "sprache": "fr,de",
+   "kirchen": [
+    {
+     "name": "Temple de Sion",
+     "plz": "1950",
+     "ort": "Sion"
+    }
+   ],
+   "quelleUrl": "https://sion.erev.ch/"
+  },
+  {
+   "name": "Paroisse Coude du Rhône (Martigny – Saxon)",
+   "art": "kirchgemeinde",
+   "strasse": "Rue d'Oche 3A",
+   "plz": "1920",
+   "ort": "Martigny",
+   "kanton": "VS",
+   "website": "https://coudedurhone.erev.ch/",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Martigny",
+     "plz": "1920",
+     "ort": "Martigny"
+    },
+    {
+     "name": "Chapelle de Saxon",
+     "ort": "Saxon"
+    },
+    {
+     "name": "Chapelle de Verbier",
+     "ort": "Verbier"
+    },
+    {
+     "name": "Chapelle des Arolles"
+    }
+   ],
+   "quelleUrl": "https://coudedurhone.erev.ch/"
+  },
+  {
+   "name": "Paroisse des 2 Rives",
+   "art": "kirchgemeinde",
+   "strasse": "Avenue de la Gare 6",
+   "plz": "1890",
+   "ort": "Saint-Maurice",
+   "kanton": "VS",
+   "website": "https://2rives.erev.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://erev.ch/paroisses/"
+  },
+  {
+   "name": "Paroisse protestante de Monthey",
+   "art": "kirchgemeinde",
+   "strasse": "Avenue de l'Europe 42",
+   "plz": "1870",
+   "ort": "Monthey",
+   "kanton": "VS",
+   "website": "https://monthey.erev.ch/",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Monthey",
+     "plz": "1870",
+     "ort": "Monthey"
+    }
+   ],
+   "quelleUrl": "https://monthey.erev.ch/"
+  },
+  {
+   "name": "Paroisse protestante du Haut-Lac",
+   "art": "kirchgemeinde",
+   "strasse": "Grand'Rue 39",
+   "plz": "1896",
+   "ort": "Vouvry",
+   "kanton": "VS",
+   "website": "https://hautlac.erev.ch/",
+   "telefon": "024 481 32 12",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle du Bouveret",
+     "ort": "Le Bouveret"
+    }
+   ],
+   "quelleUrl": "https://hautlac.erev.ch/"
+  }
+ ]
+}

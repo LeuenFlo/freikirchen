@@ -1,0 +1,334 @@
+{
+ "verband": {
+  "slug": "ref-appenzell",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Landeskirche beider Appenzell",
+  "kurzname": "Ref. Landeskirche Appenzell",
+  "kuerzel": "AR",
+  "website": "https://ref-arai.ch",
+  "farbe": "#CB281B",
+  "standortListeUrl": "https://ref-arai.ch/kirchgemeinden",
+  "logoQuelle": "https://ref-arai.ch/wp-content/uploads/2026/11/Logo-Landeskirche-NEU.jpg",
+  "logoDatei": "logos/ref-appenzell.png",
+  "bemerkung": "17 Kirchgemeinden erfasst = offizielle Zahl laut Reglement Kirchgemeinden Art. 2 (vom 27.11.2023, https://ref-arai.ch/wp-content/uploads/2025/12/02.10-Reglement-Kirchgemeinden.pdf) und Liste https://ref-arai.ch/kirchgemeinden. Die Kirchgemeinde Appenzeller Hinterland umfasst die früheren Kirchgemeinden Herisau, Schönengrund, Schwellbrunn und Waldstatt (Kirchen als Unterliste). Lutzenberg (AR) gehört zur St. Galler Kirchgemeinde Thal-Lutzenberg (in ref-sg erfasst), Eggersriet (SG) zur Kirchgemeinde Grub-Eggersriet, der Bezirk Oberegg (AI) zu Reute-Oberegg. Adressen und Kontakte von den Websites der Kirchgemeinden (Sekretariat/Pfarramt, nicht die Kirche); nur Funktions-E-Mails, persönliche Adressen und Mobilnummern weggelassen. Logo: offizielle JPG-Datei der Landeskirche als PNG zugeschnitten (die SVG-Dateien der Website sind nur in Weiss bzw. mit weisser Schrift für dunklen Hintergrund vorhanden). Das Gehörlosenpfarramt (gemeinsam mit SG, GL, TG, GR) ist als Spezialseelsorge nicht erfasst."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Appenzeller Hinterland",
+   "art": "kirchgemeinde",
+   "strasse": "Poststrasse 14",
+   "plz": "9100",
+   "ort": "Herisau",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-hinterland.ch",
+   "telefon": "071 354 70 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Herisau",
+    "Schönengrund",
+    "Schwellbrunn",
+    "Waldstatt"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Herisau",
+     "strasse": "Platz 1",
+     "plz": "9100",
+     "ort": "Herisau"
+    },
+    {
+     "name": "Kreuzkapelle (Friedhofkapelle)",
+     "strasse": "Kreuzstrasse 41",
+     "plz": "9100",
+     "ort": "Herisau"
+    },
+    {
+     "name": "Reformierte Kirche Schönengrund",
+     "plz": "9105",
+     "ort": "Schönengrund"
+    },
+    {
+     "name": "Reformierte Kirche Schwellbrunn",
+     "plz": "9103",
+     "ort": "Schwellbrunn"
+    },
+    {
+     "name": "Reformierte Kirche Waldstatt",
+     "strasse": "Dorfstrasse 27",
+     "plz": "9104",
+     "ort": "Waldstatt"
+    }
+   ],
+   "quelleUrl": "https://www.ref-hinterland.ch/de/ueber-uns/was-ist-wo.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Appenzell",
+   "art": "kirchgemeinde",
+   "strasse": "Zielstrasse 16",
+   "plz": "9050",
+   "ort": "Appenzell",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://www.refappenzell.ch",
+   "email": "sekretariat@refappenzell.ch",
+   "telefon": "071 787 12 43",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kanton Appenzell Innerrhoden (ohne Bezirk Oberegg)"
+   ],
+   "quelleUrl": "https://www.refappenzell.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Bühler",
+   "art": "kirchgemeinde",
+   "plz": "9055",
+   "ort": "Bühler",
+   "kanton": "AR",
+   "website": "https://ref-buehler.ch",
+   "email": "kirche@ref-buehler.ch",
+   "telefon": "071 790 02 51",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bühler"
+   ],
+   "quelleUrl": "https://ref-buehler.ch/index.php?auswahl=102"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Gais",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfplatz 1",
+   "plz": "9056",
+   "ort": "Gais",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gais.ch",
+   "email": "pfarramt@ref-gais.ch",
+   "telefon": "071 793 12 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gais"
+   ],
+   "quelleUrl": "https://www.ref-gais.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grub-Eggersriet",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 71",
+   "plz": "9035",
+   "ort": "Grub",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ref-grub-eggersriet.ch",
+   "email": "sekretariat@ref-grub-eggersriet.ch",
+   "telefon": "071 891 17 58",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grub AR",
+    "Eggersriet (SG)"
+   ],
+   "quelleUrl": "https://ref-grub-eggersriet.ch"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Heiden",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchplatz 3",
+   "plz": "9410",
+   "ort": "Heiden",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ref-heiden.ch",
+   "email": "sekretariat@ref-heiden.ch",
+   "telefon": "071 898 03 73",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Heiden"
+   ],
+   "quelleUrl": "https://ref-heiden.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Hundwil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 21",
+   "plz": "9064",
+   "ort": "Hundwil",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://kirchehundwil.ch",
+   "email": "pfarramt@kirchehundwil.ch",
+   "telefon": "071 367 12 26",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hundwil"
+   ],
+   "quelleUrl": "https://kirchehundwil.ch/?page_id=37"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirche Rehetobel",
+   "art": "kirchgemeinde",
+   "strasse": "Holderenstrasse 4",
+   "plz": "9038",
+   "ort": "Rehetobel",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ref-rehetobel.ch",
+   "email": "sekretariat@ref-rehetobel.ch",
+   "telefon": "071 870 08 24",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rehetobel"
+   ],
+   "quelleUrl": "https://ref-rehetobel.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Reute-Oberegg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchenstrasse 10",
+   "plz": "9411",
+   "ort": "Reute",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-reute-oberegg.ch",
+   "email": "sekretariat@ref-reute-oberegg.ch",
+   "telefon": "071 891 64 14",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Reute",
+    "Bezirk Oberegg (AI, ohne Kapf und Gebiet westlich St. Anton)"
+   ],
+   "quelleUrl": "https://www.ref-reute-oberegg.ch"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Speicher",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 44",
+   "plz": "9042",
+   "ort": "Speicher",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ref-speicher.ch",
+   "telefon": "071 344 32 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Speicher"
+   ],
+   "quelleUrl": "https://ref-speicher.ch/kontakt/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Stein",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 16",
+   "plz": "9063",
+   "ort": "Stein",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://kirche-stein.ch",
+   "email": "sekretariat@kirche-stein.ch",
+   "telefon": "071 333 13 64",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stein AR"
+   ],
+   "quelleUrl": "https://kirche-stein.ch/kontakte/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Teufen",
+   "art": "kirchgemeinde",
+   "strasse": "Hörliweg 272",
+   "plz": "9053",
+   "ort": "Teufen",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ref-teufen.ch",
+   "email": "sekretariat@ref-teufen.ch",
+   "telefon": "071 333 13 64",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Teufen"
+   ],
+   "quelleUrl": "https://ref-teufen.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Trogen",
+   "art": "kirchgemeinde",
+   "strasse": "Landsgemeindeplatz 1",
+   "plz": "9043",
+   "ort": "Trogen",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://kirchetrogen.ch",
+   "telefon": "071 344 13 52",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Trogen"
+   ],
+   "quelleUrl": "https://kirchetrogen.ch/kontakt/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Urnäsch",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfplatz 3",
+   "plz": "9107",
+   "ort": "Urnäsch",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-urnaesch.ch",
+   "telefon": "071 364 11 63",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Urnäsch"
+   ],
+   "quelleUrl": "https://www.ref-urnaesch.ch/kontakt/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wald",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 24",
+   "plz": "9044",
+   "ort": "Wald",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://ev-ref-kirchgemeinde-wald.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wald AR",
+    "Gebiet westlich St. Anton (Oberegg AI)"
+   ],
+   "quelleUrl": "https://ev-ref-kirchgemeinde-wald.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Walzenhausen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 112",
+   "plz": "9428",
+   "ort": "Walzenhausen",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-walzenhausen.ch",
+   "email": "sekretariat@ref-walzenhausen.ch",
+   "telefon": "071 888 64 02",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Walzenhausen"
+   ],
+   "quelleUrl": "https://www.ref-walzenhausen.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wolfhalden",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 5",
+   "plz": "9427",
+   "ort": "Wolfhalden",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-wolfhalden.ch",
+   "email": "pfarramt@ref-wolfhalden.ch",
+   "telefon": "071 891 13 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wolfhalden"
+   ],
+   "quelleUrl": "https://www.kirche-wolfhalden.ch/index.php/kontakte"
+  }
+ ]
+}

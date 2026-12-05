@@ -1,0 +1,4766 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Missione Cattolica di Lingua Italiana Don Bosco (Zürich)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Feldstrasse 109",
+   "plz": "8004",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.mcli.ch/donbosco",
+   "email": "segreteria@mcli.ch",
+   "telefon": "044 246 76 46",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Parrocchia Don Bosco",
+     "strasse": "Feldstrasse 109",
+     "plz": "8004",
+     "ort": "Zürich",
+     "gottesdienste": "Mo-Fr 18:00; Sa 17:30; So 09:00,11:00,17:30"
+    },
+    {
+     "name": "Herz Jesu Oerlikon",
+     "ort": "Zürich",
+     "gottesdienste": "So 19:00"
+    }
+   ],
+   "quelleUrl": "https://www.mcli.ch/donbosco/sante-messe-e-bolletino"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Amt-Limmattal",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Bahnhofplatz 3a",
+   "plz": "8953",
+   "ort": "Dietikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli.ch/amt-limmattal",
+   "email": "mcli.amt-limmattal@zh.kath.ch",
+   "telefon": "044 743 40 26",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Kirche St. Agatha",
+     "ort": "Dietikon",
+     "gottesdienste": "So 11:15; Mi 19:00"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "ort": "Schlieren",
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Kirche St. Josef und St. Antonius",
+     "ort": "Affoltern am Albis"
+    },
+    {
+     "name": "Hausen am Albis",
+     "ort": "Hausen am Albis"
+    },
+    {
+     "name": "Bonstetten",
+     "ort": "Bonstetten"
+    }
+   ],
+   "quelleUrl": "https://www.forum-magazin.ch/mcli-amt-limmattal/agenda/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Flughafen",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Rosenweg 5",
+   "plz": "8302",
+   "ort": "Kloten",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli.ch/flughafen",
+   "email": "flughafen@mcli.ch",
+   "telefon": "044 813 47 55",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Kloten",
+     "ort": "Kloten",
+     "gottesdienste": "So 10:00"
+    },
+    {
+     "name": "Glattbrugg",
+     "ort": "Glattbrugg",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Bülach",
+     "ort": "Bülach",
+     "gottesdienste": "So 09:45"
+    },
+    {
+     "name": "Dielsdorf",
+     "ort": "Dielsdorf",
+     "gottesdienste": "So 11:15"
+    },
+    {
+     "name": "Embrach",
+     "ort": "Embrach",
+     "gottesdienste": "Sa 16:15"
+    },
+    {
+     "name": "Regensdorf",
+     "ort": "Regensdorf",
+     "gottesdienste": "Sa 19:30"
+    },
+    {
+     "name": "Niederhasli",
+     "ort": "Niederhasli",
+     "gottesdienste": "Fr[1] 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.forum-magazin.ch/mcli-flughafen/agenda/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Oberland-Glattal",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Neuwiesenstrasse 17a",
+   "plz": "8610",
+   "ort": "Uster",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli.ch/oberland-glattal",
+   "email": "oberland@mcli.ch",
+   "telefon": "044 944 85 20",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa Maria della Pace (Maria Frieden)",
+     "ort": "Dübendorf",
+     "gottesdienste": "So 09:00; Fr 18:30"
+    },
+    {
+     "name": "Chiesa San Francesco",
+     "ort": "Wetzikon",
+     "gottesdienste": "So 09:00; Mi 09:15"
+    },
+    {
+     "name": "Chiesa Sant'Andrea",
+     "ort": "Uster",
+     "gottesdienste": "So 11:15; Do 18:30"
+    },
+    {
+     "name": "Chiesa San Benignus",
+     "ort": "Pfäffikon ZH",
+     "gottesdienste": "So 11:15"
+    },
+    {
+     "name": "Chiesa Bruder Klaus",
+     "ort": "Volketswil",
+     "gottesdienste": "So 18:00"
+    },
+    {
+     "name": "Chiesa Sant'Antonio",
+     "ort": "Egg",
+     "gottesdienste": "Sa 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.mcli.ch/oberland-glattal/santa-messa"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Zimmerberg",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Burghaldenstrasse 7",
+   "plz": "8810",
+   "ort": "Horgen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli.ch/zimmerberg",
+   "email": "horgen@mcli.ch",
+   "telefon": "044 725 30 95",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa St. Josef",
+     "ort": "Horgen",
+     "gottesdienste": "So 08:45"
+    },
+    {
+     "name": "Chiesa St. Marien",
+     "ort": "Wädenswil",
+     "gottesdienste": "So 11:15"
+    },
+    {
+     "name": "Chiesa St. Felix und Regula",
+     "ort": "Thalwil"
+    },
+    {
+     "name": "Chiesa Hl. Dreifaltigkeit",
+     "ort": "Adliswil"
+    },
+    {
+     "name": "Chiesa Hl. Familie",
+     "ort": "Richterswil"
+    }
+   ],
+   "quelleUrl": "https://www.forum-magazin.ch/mcli-zimmerberg/agenda/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Zürichsee-Oberland",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Bahnhofstrasse 48",
+   "plz": "8712",
+   "ort": "Stäfa",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli.ch/zuerichsee",
+   "email": "staefa@mcli.ch",
+   "telefon": "044 926 59 46",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Pfarrei St. Verena",
+     "strasse": "Kreuzstrasse 15",
+     "plz": "8712",
+     "ort": "Stäfa"
+    },
+    {
+     "name": "Kath. Kirche Hl. Dreifaltigkeit",
+     "strasse": "Kirchenrainstrasse 4",
+     "plz": "8632",
+     "ort": "Tann"
+    },
+    {
+     "name": "Kirche Dreifaltigkeit",
+     "strasse": "Gustav-Maurer-Strasse 11",
+     "plz": "8702",
+     "ort": "Zollikon"
+    },
+    {
+     "name": "Kath. Kirche St. Martin",
+     "strasse": "Stelzenstrasse 27",
+     "plz": "8706",
+     "ort": "Meilen"
+    },
+    {
+     "name": "Kirche St. Margarethen",
+     "strasse": "Rütistrasse 31",
+     "plz": "8636",
+     "ort": "Wald ZH"
+    },
+    {
+     "name": "Röm.-kath. Pfarrei Hinwil",
+     "strasse": "Untere Bahnhofstrasse 17",
+     "plz": "8340",
+     "ort": "Hinwil"
+    },
+    {
+     "name": "Pfarrei St. Stephan Männedorf-Uetikon",
+     "ort": "Uetikon am See"
+    }
+   ],
+   "quelleUrl": "https://www.forum-magazin.ch/mcli-zurichsee-oberland/agenda/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana San Francesco (Winterthur)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "St. Gallerstrasse 18",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.sanfrancesco-winterthur.ch",
+   "email": "sanfrancesco@kath-winterthur.ch",
+   "telefon": "052 266 01 20",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Herz Jesu Kirche",
+     "ort": "Winterthur",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "St. Peter und Paul Kirche",
+     "ort": "Winterthur",
+     "gottesdienste": "So 18:00"
+    },
+    {
+     "name": "St. Martin",
+     "ort": "Effretikon",
+     "gottesdienste": "Sa 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.sanfrancesco-winterthur.ch/mcli/sante-messe-winterthur/51"
+  },
+  {
+   "name": "Parrocchia Cattolica di lingua italiana San Pio X",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pastoralraum Basel-Stadt",
+   "strasse": "Rümelinbachweg 14",
+   "plz": "4054",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.parrocchia-sanpiox.ch",
+   "email": "san.piox@rkk-bs.ch",
+   "telefon": "061 272 07 09",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa San Pio X",
+     "strasse": "Rümelinbachweg 14",
+     "plz": "4054",
+     "ort": "Basel",
+     "gottesdienste": "Mo-Fr 18:30; Sa 18:30; So 10:00,16:30"
+    },
+    {
+     "name": "Chiesa di Santa Chiara",
+     "ort": "Basel",
+     "gottesdienste": "So 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.parrocchia-sanpiox.ch/liturgia/le-messe"
+  },
+  {
+   "name": "Missione Cattolica Italiana Allschwil-Leimental",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Missione Cattolica Italiana (MCI) Basel-Landschaft",
+   "strasse": "Baslerstrasse 242",
+   "plz": "4123",
+   "ort": "Allschwil",
+   "kanton": "BL",
+   "adresseIstKirche": true,
+   "website": "https://www.parrocchia-sanpiox.ch/mci-allschwil-leimental",
+   "email": "mci.segreteria@bluewin.ch",
+   "telefon": "061 272 07 09",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa di S. Teresa",
+     "strasse": "Baslerstrasse 242",
+     "plz": "4123",
+     "ort": "Allschwil",
+     "gottesdienste": "So 11:00"
+    }
+   ],
+   "quelleUrl": "https://www.parrocchia-sanpiox.ch/mci-allschwil-leimental/la-messa"
+  },
+  {
+   "name": "Missione Cattolica Italiana del Birstal",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Missione Cattolica Italiana (MCI) Basel-Landschaft",
+   "strasse": "Fabrikmattenweg 8",
+   "plz": "4144",
+   "ort": "Arlesheim",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbl.ch/standorte/mci-birstal/",
+   "email": "mci.birstal@kathbl.ch",
+   "telefon": "061 701 40 73",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Kloster «Cappuccini» Dornach",
+     "ort": "Dornach",
+     "gottesdienste": "So 10:00"
+    },
+    {
+     "name": "Fiechtenkapelle",
+     "ort": "Reinach BL"
+    },
+    {
+     "name": "MCI Birstal – Standort Laufen",
+     "strasse": "Röschenzstrasse 39",
+     "plz": "4242",
+     "ort": "Laufen",
+     "gottesdienste": "So 11:30"
+    }
+   ],
+   "quelleUrl": "https://www.kathbl.ch/standorte/mci-birstal/"
+  },
+  {
+   "name": "Missione Cattolica Italiana Liestal-Sissach-Oberdorf",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Missione Cattolica Italiana (MCI) Basel-Landschaft",
+   "strasse": "Rheinstrasse 20b",
+   "plz": "4410",
+   "ort": "Liestal",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbl.ch/standorte/mci-liestal-sissach-oberdorf/",
+   "email": "mcil@vtxmail.ch",
+   "telefon": "061 921 37 01",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Liestal",
+     "ort": "Liestal",
+     "gottesdienste": "So 11:30; Do 18:00"
+    },
+    {
+     "name": "Sissach",
+     "ort": "Sissach"
+    },
+    {
+     "name": "Oberdorf",
+     "ort": "Oberdorf BL"
+    }
+   ],
+   "quelleUrl": "https://www.lichtblick-nw.ch/rubriken/meine-kirche/?view=parish&church_id=7877"
+  },
+  {
+   "name": "Missione Cattolica Italiana Muttenz-Birsfelden-Pratteln/Augst",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Missione Cattolica Italiana (MCI) Basel-Landschaft",
+   "strasse": "Baselstrasse 48",
+   "plz": "4132",
+   "ort": "Muttenz",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbl.ch/standorte/mci-muttenz-birsfelden-pratteln-augst/",
+   "email": "mci.birmutprat@kathbl.ch",
+   "telefon": "061 461 33 82",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Kath. Kirche Pratteln",
+     "ort": "Pratteln",
+     "gottesdienste": "So 11:15; Di[3] 19:00"
+    },
+    {
+     "name": "Birsfelden",
+     "ort": "Birsfelden",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Muttenz",
+     "ort": "Muttenz",
+     "gottesdienste": "So 18:00"
+    }
+   ],
+   "quelleUrl": "https://rkk-pratteln-augst.ch/gruppierungen-und-vereine/missione-cattolica-italiana/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Aarau",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Feerstrasse 2",
+   "plz": "5000",
+   "ort": "Aarau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.mci-aarau.ch",
+   "email": "missione.aarau@kathaargau.ch",
+   "telefon": "062 824 57 17",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Aarau, Peter und Paul",
+     "strasse": "Laurenzenvorstadt 80",
+     "plz": "5000",
+     "ort": "Aarau",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Zofingen, Christkönig",
+     "strasse": "Mühlethalstrasse 13",
+     "plz": "4800",
+     "ort": "Zofingen",
+     "gottesdienste": "So 09:15"
+    },
+    {
+     "name": "Menziken, St. Anna",
+     "strasse": "Mühlebühlstrasse 5",
+     "plz": "5737",
+     "ort": "Menziken",
+     "gottesdienste": "So[2,4] 17:30"
+    },
+    {
+     "name": "Aarburg, Guthirt",
+     "strasse": "Bahnhofstrasse 51",
+     "plz": "4663",
+     "ort": "Aarburg",
+     "gottesdienste": "Sa[1] 17:00"
+    },
+    {
+     "name": "Suhr-Gränichen, Heilig Geist",
+     "strasse": "Tramstrasse 38",
+     "plz": "5034",
+     "ort": "Suhr",
+     "gottesdienste": "Sa[3] 17:30"
+    },
+    {
+     "name": "Strengelbach, St. Maria",
+     "strasse": "Altmattweg 4",
+     "plz": "4802",
+     "ort": "Strengelbach"
+    }
+   ],
+   "quelleUrl": "https://www.mci-aarau.ch/s-messe/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Baden-Wettingen",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Nordstrasse 8",
+   "plz": "5430",
+   "ort": "Wettingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/spreitenbach/missione-cattolica-italiana-baden-wettingen/",
+   "email": "missione@kath-wettingen.ch",
+   "telefon": "056 426 47 86",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Wettingen – St. Anton / Klosterkirche",
+     "ort": "Wettingen"
+    },
+    {
+     "name": "Baden-Ennetbaden, Maria Himmelfahrt",
+     "ort": "Baden"
+    },
+    {
+     "name": "S. Kosmas und Damian",
+     "ort": "Spreitenbach",
+     "gottesdienste": "So[2,4] 18:00"
+    },
+    {
+     "name": "S. Giuseppe (St. Josef)",
+     "ort": "Neuenhof",
+     "gottesdienste": "So[1,3,5] 18:00"
+    },
+    {
+     "name": "Kleindöttingen, St. Antonius",
+     "ort": "Kleindöttingen"
+    },
+    {
+     "name": "Zurzach, St. Verena",
+     "ort": "Bad Zurzach"
+    }
+   ],
+   "quelleUrl": "https://www.lichtblick-nw.ch/rubriken/meine-kirche/?view=parish&church_id=311705"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Brugg",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pastoralraum Region Brugg-Windisch",
+   "strasse": "Hauserstrasse 18",
+   "plz": "5210",
+   "ort": "Windisch",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathaargau.ch/seelsorge-unterstuetzung/fuer-alle/fuer-anderssprachige/",
+   "email": "missione.italiana@kathbrugg.ch",
+   "telefon": "056 441 58 43",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Brugg, St. Nikolaus",
+     "ort": "Brugg"
+    },
+    {
+     "name": "Windisch, St. Marien",
+     "ort": "Windisch"
+    },
+    {
+     "name": "Birrfeld, Paulus – Katholisches Kirchenzentrum",
+     "ort": "Birrfeld"
+    },
+    {
+     "name": "Rheinfelden, St. Josef",
+     "ort": "Rheinfelden"
+    },
+    {
+     "name": "Stein, Bruder Klaus",
+     "ort": "Stein AG"
+    },
+    {
+     "name": "Frick, Peter und Paul",
+     "ort": "Frick"
+    },
+    {
+     "name": "Laufenburg, Johannes der Täufer",
+     "ort": "Laufenburg"
+    },
+    {
+     "name": "Möhlin, St. Leodegar",
+     "ort": "Möhlin"
+    }
+   ],
+   "quelleUrl": "https://www.lichtblick-nw.ch/rubriken/meine-kirche/?view=parish&church_id=311706"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Wohlen-Lenzburg",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Chilegässli 3",
+   "plz": "5610",
+   "ort": "Wohlen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreiwohlen.ch/seelsorge-sakramente/anderssprachige-seelsorge/katholische-italienische-mission-missione-cattolica-italiana",
+   "email": "missione.wohlen@pr14.ch",
+   "telefon": "056 622 47 84",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Wohlen, St. Leonhard",
+     "ort": "Wohlen AG",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Anglikon",
+     "ort": "Anglikon",
+     "gottesdienste": "Fr 19:00"
+    },
+    {
+     "name": "Lenzburg, Herz Jesu",
+     "ort": "Lenzburg"
+    }
+   ],
+   "quelleUrl": "https://www.kathaargau.ch/seelsorge-unterstuetzung/fuer-alle/fuer-anderssprachige/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana di Berna",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Bovetstrasse 1",
+   "plz": "3007",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "website": "https://www.missione-berna.ch",
+   "email": "missione.berna@kathbern.ch",
+   "telefon": "031 371 02 43",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa Madonna degli Emigrati",
+     "strasse": "Bovetstrasse 1",
+     "plz": "3007",
+     "ort": "Bern",
+     "gottesdienste": "Mo-So 18:30; So 11:00"
+    },
+    {
+     "name": "Chiesa St. Antonius",
+     "strasse": "Burgunderstrasse 124",
+     "plz": "3018",
+     "ort": "Bern-Bümpliz",
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Chiesa Guthirt",
+     "strasse": "Obere Zollgasse 31",
+     "plz": "3072",
+     "ort": "Ostermundigen",
+     "gottesdienste": "Sa[2] 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.missione-berna.ch/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana di Biel/Bienne",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rue de Morat 50",
+   "plz": "2502",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/region-biel/missione-cattolica-di-lingua-italiana-di-bielbienne",
+   "email": "mci@kathbielbienne.ch",
+   "telefon": "032 328 15 60",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa Cristo Re",
+     "ort": "Biel/Bienne",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "Cappella MCLI",
+     "strasse": "Rue de Morat 50",
+     "plz": "2502",
+     "ort": "Biel/Bienne",
+     "gottesdienste": "Mi 18:30; Fr 08:45"
+    },
+    {
+     "name": "Chiesa S. Maria",
+     "ort": "Biel/Bienne"
+    }
+   ],
+   "quelleUrl": "https://cms.kathbern.ch/media/sibnzg53/liturgia-settimanale-05-11122026.pdf"
+  },
+  {
+   "name": "Comunità Italiana (Berner Oberland)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Martinstrasse 7",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/berner-oberland/comunita-italiana",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Cappella di San Martino (Kapelle St. Martin)",
+     "ort": "Thun",
+     "gottesdienste": "So[1] 09:30"
+    },
+    {
+     "name": "Chiesa Santo Spirito (Kirche Heiliggeist)",
+     "ort": "Interlaken",
+     "gottesdienste": "So[3] 11:30"
+    }
+   ],
+   "quelleUrl": "https://www.kathbern.ch/berner-oberland/comunita-italiana"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Burgdorf",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Pestalozzistrasse 48",
+   "plz": "3400",
+   "ort": "Burgdorf",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-burgdorf.ch/meine-kirche/missione",
+   "email": "missione@kath-burgdorf.ch",
+   "telefon": "034 422 54 20",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Pfarrei Maria Himmelfahrt",
+     "ort": "Burgdorf"
+    }
+   ],
+   "quelleUrl": "https://www.kath-burgdorf.ch/meine-kirche/missione"
+  },
+  {
+   "name": "Missione Cattolica Italiana del Jura",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rue Franche 37",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/groupe_mission/mission-catholique-italienne-du-jura/",
+   "email": "mci.jura@gmail.com",
+   "telefon": "032 422 42 43",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chapelle St-Joseph au Righi",
+     "ort": "Delémont",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Église St-Germain",
+     "ort": "Porrentruy",
+     "gottesdienste": "Sa 17:30"
+    }
+   ],
+   "quelleUrl": "https://www.jurapastoral.ch/groupe_mission/mission-catholique-italienne-du-jura/"
+  },
+  {
+   "name": "Missione Cattolica Italiana Solothurn – Olten",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rossmarktplatz 5",
+   "plz": "4500",
+   "ort": "Solothurn",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://missione-italiana-solothurn.ch",
+   "email": "mciso@bluewin.ch",
+   "telefon": "032 622 15 17",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa dei Gesuiti",
+     "ort": "Solothurn",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Chiesetta dello Spirito Santo (Vorstadt)",
+     "ort": "Solothurn"
+    },
+    {
+     "name": "Chiesa St. Martin",
+     "ort": "Olten",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "St. Marien",
+     "ort": "Olten",
+     "gottesdienste": "Mi 18:30"
+    },
+    {
+     "name": "Chiesa St. Eusebius",
+     "ort": "Grenchen"
+    },
+    {
+     "name": "Chiesa parrocchiale",
+     "ort": "Schönenwerd",
+     "gottesdienste": "Sa 16:00"
+    },
+    {
+     "name": "Bruder Klaus",
+     "ort": "Gerlafingen",
+     "gottesdienste": "Fr 18:00"
+    }
+   ],
+   "quelleUrl": "https://missione-italiana-solothurn.ch/agenda/"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana nel Canton Lucerna",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Seetalstrasse 16",
+   "plz": "6020",
+   "ort": "Emmenbrücke",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.centropapagiovanni.ch",
+   "email": "missionecattolicaitaliana.lu@migrantenseelsorge-luzern.ch",
+   "telefon": "041 268 24 24",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Emmenbrücke St. Maria",
+     "ort": "Emmenbrücke",
+     "gottesdienste": "So 10:00; Mi 18:30"
+    },
+    {
+     "name": "Luzern Jesuitenkirche",
+     "ort": "Luzern",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Luzern St. Paul",
+     "ort": "Luzern",
+     "gottesdienste": "Do 17:30"
+    },
+    {
+     "name": "Hochdorf St. Martin",
+     "ort": "Hochdorf",
+     "gottesdienste": "Sa 18:30"
+    },
+    {
+     "name": "Sursee Klosterkirche",
+     "ort": "Sursee",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "Reiden St. Johannes",
+     "ort": "Reiden"
+    },
+    {
+     "name": "Stans Kapuzinerkirche",
+     "ort": "Stans"
+    },
+    {
+     "name": "Sarnen, Dorfkapelle",
+     "ort": "Sarnen"
+    },
+    {
+     "name": "Nottwil Kapelle Paraplegiker Zentrum",
+     "ort": "Nottwil"
+    }
+   ],
+   "quelleUrl": "https://www.migrantenseelsorge-luzern.ch/missionen/italiener-mission/"
+  },
+  {
+   "name": "Missione Cattolica di lingua Italiana Turgovia",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Freiestrasse 10",
+   "plz": "8570",
+   "ort": "Weinfelden",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli-turgovia.ch",
+   "email": "mcli@kath-tg.ch",
+   "telefon": "071 626 11 64",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Weinfelden",
+     "ort": "Weinfelden"
+    },
+    {
+     "name": "Frauenfeld",
+     "ort": "Frauenfeld"
+    },
+    {
+     "name": "Kreuzlingen",
+     "ort": "Kreuzlingen"
+    },
+    {
+     "name": "Arbon",
+     "ort": "Arbon"
+    },
+    {
+     "name": "Dussnang",
+     "ort": "Dussnang"
+    },
+    {
+     "name": "Chiesa dei Santi Pietro e Paolo",
+     "ort": "Sulgen"
+    }
+   ],
+   "quelleUrl": "https://www.kath-tg.ch/de/spezialseelsorge-0/anderssprachigenseelsorge"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana Schaffhausen",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rheinfallstrasse 2",
+   "plz": "8212",
+   "ort": "Neuhausen am Rheinfall",
+   "kanton": "SH",
+   "adresseIstKirche": false,
+   "website": "https://www.mcli-schaffhausen.ch",
+   "email": "missione@sh.kath.ch",
+   "telefon": "052 625 34 34",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Maria",
+     "strasse": "Promenadenstrasse 23",
+     "ort": "Schaffhausen"
+    },
+    {
+     "name": "S. Croce",
+     "strasse": "Rheinfallstrasse 2",
+     "plz": "8212",
+     "ort": "Neuhausen am Rheinfall"
+    }
+   ],
+   "quelleUrl": "https://www.mcli-schaffhausen.ch/de"
+  },
+  {
+   "name": "Missione Cattolica di Lingua Italiana nel Canton Zugo",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Landhausstrasse 15",
+   "plz": "6340",
+   "ort": "Baar",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.missione-italiana-zug.ch",
+   "email": "missione@zgkath.ch",
+   "telefon": "041 767 71 40",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "St. Martin",
+     "ort": "Baar",
+     "gottesdienste": "Sa 16:00"
+    },
+    {
+     "name": "St. Matthias",
+     "ort": "Steinhausen",
+     "gottesdienste": "So 10:15"
+    },
+    {
+     "name": "St. Jakob",
+     "ort": "Cham"
+    },
+    {
+     "name": "St. Johannes",
+     "ort": "Zug",
+     "gottesdienste": "Di 18:00"
+    },
+    {
+     "name": "Gut Hirt",
+     "ort": "Zug",
+     "gottesdienste": "Fr 09:00"
+    },
+    {
+     "name": "Pfarrkirche",
+     "ort": "Rotkreuz",
+     "gottesdienste": "Sa[1] 18:30"
+    },
+    {
+     "name": "Marienkirche",
+     "ort": "Unterägeri",
+     "gottesdienste": "Do 18:30"
+    }
+   ],
+   "quelleUrl": "https://www.missione-italiana-zug.ch/wp-content/uploads/2026/09/2026_Brochure-MCLI-Zug_30.06.2026-senza-suore-con-gruppo-pensionati-Herti-1.pdf"
+  },
+  {
+   "name": "Missione Cattolica di lingua Italiana di Innerschwyz",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "plz": "6440",
+   "ort": "Brunnen",
+   "kanton": "SZ",
+   "email": "mci.brunnen@bluewin.ch",
+   "sprache": "it",
+   "quelleUrl": "https://www.lemissioni.ch/index.php/diocesi-di-coira/"
+  },
+  {
+   "name": "Missione Cattolica Italiana Coira-Domat/Ems",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Via Sogn Pieder 9",
+   "plz": "7013",
+   "ort": "Domat/Ems",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 633 31 93",
+   "sprache": "it",
+   "quelleUrl": "https://www.lemissioni.ch/index.php/diocesi-di-coira/"
+  },
+  {
+   "name": "Missione Cattolica Italiana di St. Moritz",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Via Surtuor 19",
+   "plz": "7503",
+   "ort": "Samedan",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 852 41 68",
+   "sprache": "it",
+   "quelleUrl": "https://www.lemissioni.ch/index.php/diocesi-di-coira/"
+  },
+  {
+   "name": "Missione Cattolica Glarus",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Burgstrasse 36",
+   "plz": "8750",
+   "ort": "Glarus",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.missionecattolicaglarus.ch",
+   "email": "info@missionecattolicaglarus.ch",
+   "telefon": "055 640 39 10",
+   "sprache": "it,pt,es",
+   "quelleUrl": "https://www.missionecattolicaglarus.ch/"
+  },
+  {
+   "name": "Missione Cattolica Italiana (MCI) St. Gallen-Rorschach",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Rorschacherstrasse 105",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kathsg.ch/ueber-uns/standorte/sprachgemeinschaften/",
+   "email": "mcisg@outlook.com",
+   "telefon": "071 244 59 29",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Kirche St. Fiden",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-stgallen.ch/bistum/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Missione Cattolica Italiana (MCI) Rapperswil-Freienbach",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Herrenberg 51",
+   "plz": "8640",
+   "ort": "Rapperswil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.mcrapperswilfreienbach.ch",
+   "email": "segreteriaMCI.RF@krj.ch",
+   "telefon": "055 225 78 60",
+   "sprache": "it",
+   "quelleUrl": "https://www.bistum-stgallen.ch/bistum/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Missione Cattolica Italiana (MCI) Wil",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Lerchenfeldstrasse 5",
+   "plz": "9500",
+   "ort": "Wil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "email": "mciwil@bluewin.ch",
+   "sprache": "it",
+   "quelleUrl": "https://www.bistum-stgallen.ch/bistum/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Missione Cattolica Italiana (MCI) Marbach-Schaan",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Pfrundgutstrasse 5",
+   "plz": "9470",
+   "ort": "Buchs",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "email": "mci.schaan.marbach@gmail.com",
+   "sprache": "it",
+   "quelleUrl": "https://www.bistum-stgallen.ch/bistum/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Missione Cattolica Italiana di Ginevra (Communauté catholique italophone)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de la Mairie 15",
+   "plz": "1207",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": false,
+   "website": "https://www.missionecattolicaginevra.ch",
+   "email": "mci.geneve@bluewin.ch",
+   "telefon": "022 736 83 82",
+   "sprache": "it",
+   "quelleUrl": "https://www.missionecattolicaginevra.ch/orario-s-messe/"
+  },
+  {
+   "name": "Missione Cattolica di lingua Italiana Losanna (MCIL)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue Orient-Ville 16",
+   "plz": "1005",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.missionecattolicaitalianalosanna.ch",
+   "email": "mission.italienne.lausanne@cath-vd.ch",
+   "telefon": "021 351 22 90",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Redentore (Saint-Rédempteur)",
+     "ort": "Lausanne",
+     "gottesdienste": "Sa 17:30; So 10:00"
+    },
+    {
+     "name": "Basilica Notre-Dame du Valentin",
+     "ort": "Lausanne",
+     "gottesdienste": "So 12:00"
+    }
+   ],
+   "quelleUrl": "https://www.missionecattolicaitalianalosanna.ch/"
+  },
+  {
+   "name": "Mission de langue italienne de Renens",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue de l'Eglise-Catholique 2B",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/mission-de-langue-italienne-de-renens/",
+   "email": "paroisse.renens@cath-vd.ch",
+   "telefon": "021 634 01 44",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Paroisse catholique St-François",
+     "ort": "Renens"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/mission-de-langue-italienne-de-renens/"
+  },
+  {
+   "name": "Comunità italiana Morges",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue du Rond-Point 2",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-morges/",
+   "telefon": "021 811 40 10",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Paroisse catholique de Morges",
+     "strasse": "Rue du Rond-Point 2",
+     "plz": "1110",
+     "ort": "Morges",
+     "gottesdienste": "So 11:15"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-morges/"
+  },
+  {
+   "name": "Comunità italiana Nyon",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de la Colombière 18",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-nyon/",
+   "telefon": "022 365 45 80",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Notre-Dame-Immaculée",
+     "ort": "Nyon",
+     "gottesdienste": "Sa 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-nyon/"
+  },
+  {
+   "name": "Comunità italiana Vevey",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue des Chenevières 4",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-vevey/",
+   "email": "paroisse.vevey.notre-dame@cath-vd.ch",
+   "telefon": "021 944 14 14",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de l'Annonciation",
+     "ort": "Vevey"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-vevey/"
+  },
+  {
+   "name": "Comunità italiana Montreux",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue du Casino 30",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-montreux/",
+   "email": "mission.italienne.montreux@cath-vd.ch",
+   "telefon": "021 963 37 08",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Sacré-Coeur",
+     "ort": "Montreux"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-montreux/"
+  },
+  {
+   "name": "Comunità italiana Yverdon-les-Bains",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de la Maison Rouge 14",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-yverdon-les-bains/",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Saint-Pierre",
+     "ort": "Yverdon-les-Bains"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/unites-pastorales/comunita-italiana-yverdon-les-bains/"
+  },
+  {
+   "name": "Mission catholique de langue italienne Fribourg",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Boulevard de Pérolles 38",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-italienne/",
+   "telefon": "026 426 34 44",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Eglise Ste-Thérèse (Quartier du Jura)",
+     "ort": "Fribourg",
+     "gottesdienste": "So 09:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-italienne/"
+  },
+  {
+   "name": "Mission catholique italienne – Montagnes neuchâteloises",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Mission catholique italienne (Neuchâtel)",
+   "strasse": "Rue du Parc 47",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/mission-catholique-italienne/",
+   "email": "mci.cdf@cath-ne.ch",
+   "telefon": "032 535 53 53",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de la Paix",
+     "ort": "La Chaux-de-Fonds",
+     "gottesdienste": "Sa 17:30"
+    },
+    {
+     "name": "Chapelle de la Mission",
+     "strasse": "Rue du Parc 47",
+     "plz": "2300",
+     "ort": "La Chaux-de-Fonds",
+     "gottesdienste": "Di 18:00"
+    },
+    {
+     "name": "Le Locle",
+     "ort": "Le Locle",
+     "gottesdienste": "So 10:15"
+    },
+    {
+     "name": "Chapelle de la Mission (Le Locle)",
+     "strasse": "Rue de la Gare 20",
+     "plz": "2400",
+     "ort": "Le Locle"
+    }
+   ],
+   "quelleUrl": "https://cath-ne.ch/mission-catholique-italienne/"
+  },
+  {
+   "name": "Mission catholique italienne – Littoral",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Mission catholique italienne (Neuchâtel)",
+   "strasse": "Rue du Tertre 48",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/mission-catholique-italienne/",
+   "telefon": "032 725 79 45",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Saint-Marc (Serrières)",
+     "ort": "Neuchâtel",
+     "gottesdienste": "So[2,4] 10:15"
+    }
+   ],
+   "quelleUrl": "https://cath-ne.ch/mission-catholique-italienne/"
+  },
+  {
+   "name": "Missione cattolica italiana di Sierre",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "strasse": "Avenue Max Huber 10",
+   "plz": "3960",
+   "ort": "Sierre",
+   "kanton": "VS",
+   "adresseIstKirche": false,
+   "sprache": "it",
+   "quelleUrl": "https://www.lemissioni.ch/index.php/zona-diocesana-di-sion/"
+  },
+  {
+   "name": "Misión Católica de Lengua Española Aargau",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Feerstrasse 10",
+   "plz": "5000",
+   "ort": "Aarau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://ag.mcle.ch",
+   "email": "mcle@kathaargau.ch",
+   "telefon": "062 824 65 19",
+   "sprache": "es",
+   "quelleUrl": "https://www.kathaargau.ch/seelsorge-unterstuetzung/fuer-alle/fuer-anderssprachige/"
+  },
+  {
+   "name": "Misión Católica de Lengua Española de Basilea",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Bruderholzallee 140",
+   "plz": "4059",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.misiondebasilea.ch",
+   "email": "secretaria@mision-basel.ch",
+   "telefon": "061 311 83 56",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Bruder Klaus",
+     "strasse": "Bruderholzallee 140",
+     "plz": "4059",
+     "ort": "Basel",
+     "gottesdienste": "So 11:00; Fr 18:30"
+    },
+    {
+     "name": "San Pedro y San Pablo (St. Peter und Paul)",
+     "strasse": "Kirchgasse 5",
+     "plz": "4104",
+     "ort": "Oberwil",
+     "gottesdienste": "So 17:00"
+    },
+    {
+     "name": "Corazón de Jesús (Herz Jesu)",
+     "strasse": "Röschenzstrasse 39",
+     "plz": "4242",
+     "ort": "Laufen",
+     "gottesdienste": "Sa 17:00"
+    }
+   ],
+   "quelleUrl": "https://www.misiondebasilea.ch/"
+  },
+  {
+   "name": "Misión Católica Hispanohablante de Lucerna",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Weystrasse 8",
+   "plz": "6006",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://spaniermission.bplaced.net",
+   "email": "spaniermission@migrantenseelsorge-luzern.ch",
+   "telefon": "041 268 24 70",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Mariahilfkirche",
+     "ort": "Luzern",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Kreuzkapelle",
+     "ort": "Sursee",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Kapelle St. Anna",
+     "ort": "Baar",
+     "gottesdienste": "Sa[1,3] 18:00"
+    },
+    {
+     "name": "Gut Hirt",
+     "ort": "Zug",
+     "gottesdienste": "So[2,4] 18:30"
+    }
+   ],
+   "quelleUrl": "https://www.migrantenseelsorge-luzern.ch/missionen/spanien-mission/"
+  },
+  {
+   "name": "Misión Católica de Lengua Española Berna",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Sophiestrasse 5",
+   "plz": "3072",
+   "ort": "Ostermundigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "website": "https://www.kathbern.ch/mcle/",
+   "email": "mcle-berna@kathbern.ch",
+   "telefon": "031 932 16 55",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Iglesia Buen Pastor (Guthirt)",
+     "strasse": "Sophiestrasse 5",
+     "plz": "3072",
+     "ort": "Ostermundigen"
+    }
+   ],
+   "quelleUrl": "https://www.kathbern.ch/region-bern/mision-catolica-de-lengua-espanola-berna/qu%C3%A9-ofrecemos/iglesia-instalaciones"
+  },
+  {
+   "name": "Misión Católica de Lengua Española Bienne y región",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rue de Morat 48",
+   "plz": "2502",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/region-biel/mision-catolica-de-lengua-espanola-bienne-y-region",
+   "email": "mision.espanola@kathbielbienne.ch",
+   "telefon": "032 323 54 08",
+   "sprache": "es",
+   "quelleUrl": "https://www.kathbern.ch/region-biel/mision-catolica-de-lengua-espanola-bienne-y-region"
+  },
+  {
+   "name": "Mission catholique de langue espagnole Fribourg",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Boulevard de Pérolles 38",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-espagnole/",
+   "email": "mision.hispana@cath-fr.ch",
+   "telefon": "026 426 34 80",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Église Saint-Pierre",
+     "strasse": "Avenue Jean-Gambach 6",
+     "plz": "1700",
+     "ort": "Fribourg",
+     "gottesdienste": "So 11:00"
+    }
+   ],
+   "quelleUrl": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-espagnole/"
+  },
+  {
+   "name": "Parroquia Católica de Lengua Española – PCLE (Communauté catholique hispanophone)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue du Général-Dufour 18",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://pcle.ch",
+   "email": "communaute.hispanophone@cath-ge.ch",
+   "telefon": "022 328 80 60",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Église du Sacré-Cœur",
+     "strasse": "Rue du Général-Dufour 18",
+     "plz": "1204",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://www.eglisecatholique-ge.ch/messes-paroisses/paroisses/paroisse-catholique-de-langue-espagnole/"
+  },
+  {
+   "name": "Misión de lengua española Lausanne",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Chemin de Beau-Rivage 1",
+   "plz": "1006",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/mision-de-lengua-espanola-lausanne/",
+   "email": "mission.espagnole.lausanne@cath-vd.ch",
+   "telefon": "021 555 26 10",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Sacré-Cœur (Ouchy)",
+     "ort": "Lausanne",
+     "gottesdienste": "So 09:00; So 19:00; Do 18:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/mision-de-lengua-espanola-lausanne/"
+  },
+  {
+   "name": "Comunidad de lengua española Morges",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "UP La Venoge-L'Aubonne",
+   "strasse": "Rue Louis-de-Savoie 31",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.cath-vd.ch/paroisses/up-la-venoge-laubonne/comunidad-de-lengua-espanola-morges/",
+   "email": "paroisse.morges@cath-vd.ch",
+   "telefon": "021 811 40 10",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Saint-François de Sales",
+     "strasse": "Rue Louis-de-Savoie 31",
+     "plz": "1110",
+     "ort": "Morges",
+     "gottesdienste": "Sa 19:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/paroisses/up-la-venoge-laubonne/comunidad-de-lengua-espanola-morges/"
+  },
+  {
+   "name": "Comunidad de lengua española Nyon",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Unidad Pastoral Intercultural Nyon-Terre Sainte",
+   "strasse": "Rue de la Colombière 18",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/up-nyon-terre-sainte/comunidad-de-lengua-espanola-nyon/",
+   "email": "paroisse.nyon@cath-vd.ch",
+   "telefon": "022 365 45 80",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Notre-Dame-Immaculée",
+     "ort": "Nyon",
+     "gottesdienste": "So 09:00"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/paroisses/up-nyon-terre-sainte/comunidad-de-lengua-espanola-nyon/"
+  },
+  {
+   "name": "Comunidad de lengua española Renens",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "UP Renens-Bussigny",
+   "strasse": "Avenue de l'Eglise-Catholique 2B",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/up-renens-bussigny/comunidad-de-lengua-espanola-renens/",
+   "telefon": "021 634 01 44",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Saint-François d'Assise",
+     "ort": "Renens",
+     "gottesdienste": "So 11:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/paroisses/up-renens-bussigny/comunidad-de-lengua-espanola-renens/"
+  },
+  {
+   "name": "Comunidad de lengua española Vevey",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "UP Grand-Vevey",
+   "strasse": "Rue des Chenevières 4",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/up-grand-vevey/comunidad-de-lengua-espanola-vevey/",
+   "email": "paroisse.vevey.notre-dame@cath-vd.ch",
+   "telefon": "021 944 14 14",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de l'Annonciation",
+     "ort": "Vevey",
+     "gottesdienste": "So 17:00"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/paroisses/up-grand-vevey/comunidad-de-lengua-espanola-vevey/"
+  },
+  {
+   "name": "Missions catholiques espagnole du Jura (Misión Católica de Lengua Española Delémont)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rue Franche 37",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/groupe_mission/missions-catholiques-espagnole-du-jura/",
+   "email": "mission-espa.portu@jurapastoral.ch",
+   "sprache": "es",
+   "quelleUrl": "https://www.jurapastoral.ch/services/secretariat-missions-catholiques-espagnole-du-jura/"
+  },
+  {
+   "name": "Misión Católica de Lengua Española (Zürich)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Brandschenkestrasse 14",
+   "plz": "8001",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.misioncatolica.ch",
+   "email": "mcle@misioncatolica.ch",
+   "telefon": "044 281 06 06",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Capilla de la Misión",
+     "strasse": "Brandschenkestrasse 14",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Iglesia St. Peter & Paul",
+     "strasse": "Werdstrasse 26",
+     "plz": "8004",
+     "ort": "Zürich",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Cripta St. Gallus (Schwammendingen)",
+     "strasse": "Dübendorfstrasse 60",
+     "plz": "8051",
+     "ort": "Zürich",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Cripta – Iglesia St. Anton",
+     "strasse": "Neptunstrasse 70",
+     "plz": "8032",
+     "ort": "Zürich",
+     "gottesdienste": "So 19:30"
+    },
+    {
+     "name": "Capilla San Francisco",
+     "strasse": "Rosenweg 5",
+     "plz": "8302",
+     "ort": "Kloten",
+     "gottesdienste": "So 13:00; Fr[-1] 19:00"
+    },
+    {
+     "name": "Iglesia St. Peter & Paul",
+     "strasse": "Tellstrasse 7",
+     "plz": "8400",
+     "ort": "Winterthur",
+     "gottesdienste": "So 16:00; Fr[3] 19:00"
+    },
+    {
+     "name": "Iglesia Christophorus",
+     "strasse": "Dorfstrasse 25a",
+     "plz": "8155",
+     "ort": "Niederhasli",
+     "gottesdienste": "Sa 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.misioncatolica.ch/horarios-de-misas"
+  },
+  {
+   "name": "Misión Católica de Lengua Española St. Gallen (Misión Católica Hispanohablante de los Cantones de St. Gallen y Appenzell)",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Webergasse 9",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.mision-espanola-sg.ch",
+   "email": "mision.lengua.espanola@sg.kath.ch",
+   "telefon": "071 222 03 38",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Schutzengelkapelle",
+     "strasse": "Klosterhof 2",
+     "plz": "9000",
+     "ort": "St. Gallen",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Pfarrei St. Laurentius",
+     "strasse": "Enzenbühlstrasse 20",
+     "plz": "9230",
+     "ort": "Flawil",
+     "gottesdienste": "So[1,3,5] 09:30"
+    },
+    {
+     "name": "Bruder Klausen Pfarrei",
+     "strasse": "Kirchstrasse 4",
+     "plz": "9435",
+     "ort": "Heerbrugg",
+     "gottesdienste": "So[2,4] 09:30"
+    },
+    {
+     "name": "Pfarrkirche St. Johann",
+     "strasse": "Herrenberg 45",
+     "plz": "8640",
+     "ort": "Rapperswil",
+     "gottesdienste": "Sa[1] 17:00"
+    },
+    {
+     "name": "Liebfrauenkapelle (Pfarrei St. Peter)",
+     "strasse": "St. Peterstrasse 6",
+     "plz": "9500",
+     "ort": "Wil",
+     "gottesdienste": "So[4] 17:30"
+    },
+    {
+     "name": "Johannes-Kirche",
+     "strasse": "Stofel 2007",
+     "plz": "9053",
+     "ort": "Teufen",
+     "gottesdienste": "So[1] 17:30"
+    }
+   ],
+   "quelleUrl": "http://www.mision-espanola-sg.ch/horarios-misas.html"
+  },
+  {
+   "name": "Misión Católica de Lengua Española en Thurgau y Schaffhausen",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Freiestrasse 10",
+   "plz": "8570",
+   "ort": "Weinfelden",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.mcle-tg-sh.ch",
+   "email": "mcle@kath-tg.ch",
+   "telefon": "071 626 11 61",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "St. Stefan (Untergeschoss)",
+     "ort": "Amriswil"
+    },
+    {
+     "name": "St. Stefan",
+     "strasse": "Bernrainstrasse 10",
+     "plz": "8280",
+     "ort": "Kreuzlingen"
+    },
+    {
+     "name": "St. Maria",
+     "strasse": "Promenadenstrasse 23",
+     "plz": "8200",
+     "ort": "Schaffhausen"
+    }
+   ],
+   "quelleUrl": "https://www.mcle-tg-sh.ch/de/gottesdienste-4"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa da Suíça Central",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Weystrasse 8",
+   "plz": "6006",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.migrantenseelsorge-luzern.ch/missionen/portugiesen-mission/",
+   "email": "portugiesenmission@migrantenseelsorge-luzern.ch",
+   "telefon": "041 268 24 60",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "St. Martin",
+     "ort": "Baar",
+     "gottesdienste": "So 09:15"
+    },
+    {
+     "name": "St. Mauritius",
+     "ort": "Emmen",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Namen Jesu Kapelle",
+     "ort": "Schenkon",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "Jagdmattkapelle",
+     "ort": "Erstfeld"
+    },
+    {
+     "name": "St. Anton",
+     "ort": "Ibach",
+     "gottesdienste": "So[1] 17:00"
+    }
+   ],
+   "quelleUrl": "https://www.migrantenseelsorge-luzern.ch/missionen/portugiesen-mission/"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa – cantões de Bern e Solothurn",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Zähringerstrasse 25",
+   "plz": "3012",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/missao-catolica-de-lingua-portuguesa",
+   "email": "mclportuguesa@kathbern.ch",
+   "telefon": "031 533 54 40",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Pfarrei St. Marien",
+     "ort": "Bern",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Pfarrei St. Martin",
+     "ort": "Thun",
+     "gottesdienste": "Sa[1,3,5] 18:00; Sa[2,4] 18:30"
+    },
+    {
+     "name": "Pfarrei Heiliggeist",
+     "ort": "Interlaken",
+     "gottesdienste": "Sa[1,3,5] 20:00"
+    },
+    {
+     "name": "Pfarrei St. Maria",
+     "ort": "Biel/Bienne",
+     "gottesdienste": "So[1,3,4] 17:00"
+    },
+    {
+     "name": "Pfarrei St. Josef",
+     "ort": "Gstaad",
+     "gottesdienste": "So[2,5] 16:00"
+    },
+    {
+     "name": "Kathedrale St. Urs und Viktor",
+     "ort": "Solothurn",
+     "gottesdienste": "Sa[2,4] 16:00"
+    }
+   ],
+   "quelleUrl": "https://www.kathbern.ch/missao-catolica-de-lingua-portuguesa/noticias/projetos-pastorais"
+  },
+  {
+   "name": "Missão católica de língua portuguesa do cantão de Fribourg",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Boulevard de Pérolles 38",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-portugaise/",
+   "telefon": "026 426 34 40",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Église Saint-Pierre",
+     "ort": "Fribourg",
+     "gottesdienste": "Sa 18:00"
+    },
+    {
+     "name": "Église de Romont",
+     "ort": "Romont",
+     "gottesdienste": "So[1,3] 09:00"
+    },
+    {
+     "name": "Église de Remaufens (Châtel-St-Denis)",
+     "ort": "Remaufens",
+     "gottesdienste": "So[1,3] 11:00"
+    },
+    {
+     "name": "Église de Morat",
+     "ort": "Murten/Morat",
+     "gottesdienste": "So[2,4] 08:45"
+    },
+    {
+     "name": "Église de La Tour-de-Trême",
+     "ort": "La Tour-de-Trême",
+     "gottesdienste": "So[2,4] 11:15"
+    },
+    {
+     "name": "Église d'Estavayer-le-Lac",
+     "ort": "Estavayer-le-Lac",
+     "gottesdienste": "So[2,4] 16:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-fr.ch/region-diocesaine/mission-catholique-de-langue-portugaise/"
+  },
+  {
+   "name": "Comunidade Católica de Língua Portuguesa «Nossa Senhora de Fátima» Genebra (Communauté catholique lusophone)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue Sainte-Clotilde 14bis",
+   "plz": "1205",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": false,
+   "website": "https://cclp.ch",
+   "email": "info@cclp.ch",
+   "telefon": "022 708 01 90",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Église Sainte-Clotilde",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://www.eglisecatholique-ge.ch/messes-paroisses/paroisses/communaute-catholique-de-langue-portugaise/"
+  },
+  {
+   "name": "Missão de língua portuguesa Lausanne",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue de Chailly 38",
+   "plz": "1012",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/missao-de-lingua-portuguesa-lausanne/",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Saint-Nicolas de Flüe",
+     "strasse": "Avenue de Chailly 40",
+     "plz": "1012",
+     "ort": "Lausanne",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Comunidade Moudon-Lucens",
+     "strasse": "Rue Champ-Min 1",
+     "plz": "1522",
+     "ort": "Lucens",
+     "gottesdienste": "So[2,4] 10:30"
+    },
+    {
+     "name": "Sacré-Cœur (Comunidade Montreux)",
+     "ort": "Montreux",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Chapelle La Longeraie (Comunidade Morges)",
+     "strasse": "Route de Tolochenaz 10",
+     "plz": "1110",
+     "ort": "Morges",
+     "gottesdienste": "So 10:30"
+    },
+    {
+     "name": "Notre-Dame Immaculée (Comunidade Payerne)",
+     "ort": "Payerne",
+     "gottesdienste": "So[1,3] 11:15"
+    },
+    {
+     "name": "Saint-François d'Assise (Comunidade Renens)",
+     "ort": "Renens",
+     "gottesdienste": "Sa 19:00"
+    },
+    {
+     "name": "Saint-Prothais (Comunidade Saint-Prex)",
+     "ort": "Saint-Prex",
+     "gottesdienste": "So 08:30"
+    },
+    {
+     "name": "Saints-Maurice & Nicolas de Flüe (Comunidade Aigle)",
+     "ort": "Aigle",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Notre-Dame-Immaculée (Comunidade Nyon)",
+     "ort": "Nyon"
+    },
+    {
+     "name": "Notre-Dame de Grâce (Comunidade Orbe)",
+     "ort": "Orbe",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Notre-Dame de l'Annonciation (Comunidade Vevey)",
+     "ort": "Vevey",
+     "gottesdienste": "Sa 18:30"
+    },
+    {
+     "name": "Saint-Pierre (Comunidade Yverdon-les-Bains)",
+     "ort": "Yverdon-les-Bains",
+     "gottesdienste": "Sa 18:45"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/missao-de-lingua-portuguesa-lausanne/"
+  },
+  {
+   "name": "Mission catholique de langue portugaise Neuchâtel (MCLP)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de Vieux-Châtel 4",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/mission-catholique-portugaise/",
+   "email": "comunidade.mclp.ne@gmail.com",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Église Notre-Dame (Communauté Littoral)",
+     "ort": "Neuchâtel",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "Église du Sacré-Cœur (Communauté Montagnes)",
+     "ort": "La Chaux-de-Fonds",
+     "gottesdienste": "So 11:15"
+    }
+   ],
+   "quelleUrl": "https://cath-ne.ch/mission-catholique-portugaise/"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa no Valais",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "strasse": "Avenue de France 32",
+   "plz": "3960",
+   "ort": "Sierre",
+   "kanton": "VS",
+   "adresseIstKirche": false,
+   "website": "https://missaocatolicanovalais.pt",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Igreja de Sainte-Croix",
+     "strasse": "Avenue de France 4",
+     "plz": "3960",
+     "ort": "Sierre"
+    },
+    {
+     "name": "Capela de Châteauneuf",
+     "strasse": "Chemin de la Chapelle 7",
+     "plz": "1950",
+     "ort": "Sion",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Igreja de Martigny-Bourg",
+     "strasse": "Rue de Rossettan 9",
+     "plz": "1920",
+     "ort": "Martigny",
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Capela de Closillon",
+     "strasse": "Chemin d'Arche 2",
+     "plz": "1870",
+     "ort": "Monthey",
+     "gottesdienste": "Sa[1] 20:00"
+    },
+    {
+     "name": "Chapelle St-Christophe",
+     "strasse": "Rue Centrale",
+     "plz": "3963",
+     "ort": "Crans-Montana",
+     "gottesdienste": "Fr 20:00"
+    },
+    {
+     "name": "Igreja de Leukerbad",
+     "strasse": "Kirchstrasse 39",
+     "plz": "3954",
+     "ort": "Leukerbad",
+     "gottesdienste": "Sa[-1] 15:30"
+    },
+    {
+     "name": "St. Martinskirche",
+     "strasse": "St. Martiniplatz 2",
+     "plz": "3930",
+     "ort": "Visp",
+     "gottesdienste": "So[1] 19:30"
+    },
+    {
+     "name": "Igreja de Täsch",
+     "strasse": "Bielmattweg 1",
+     "ort": "Täsch",
+     "gottesdienste": "So[-1] 18:00"
+    },
+    {
+     "name": "Igreja de San Maurizio",
+     "strasse": "Kirchplatz",
+     "plz": "3920",
+     "ort": "Zermatt",
+     "gottesdienste": "So 16:00"
+    }
+   ],
+   "quelleUrl": "https://missaocatolicanovalais.pt/contactos/"
+  },
+  {
+   "name": "Mission catholique portugaise du Jura",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rue Franche 37",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/groupe_mission/missions-catholiques-espagnole-et-portugaise-du-jura/",
+   "email": "mission-espa.portu@jurapastoral.ch",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Delémont",
+     "ort": "Delémont"
+    },
+    {
+     "name": "Moutier",
+     "ort": "Moutier"
+    },
+    {
+     "name": "Porrentruy",
+     "ort": "Porrentruy"
+    }
+   ],
+   "quelleUrl": "https://www.jurapastoral.ch/groupe_mission/missions-catholiques-espagnole-et-portugaise-du-jura/"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa no Cantão de Zurique",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Fellenbergstrasse 291",
+   "plz": "8047",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.missaocatolica.ch",
+   "email": "info@missaocatolica.ch",
+   "telefon": "044 242 06 40",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "St. Felix und Regula",
+     "strasse": "Hardstrasse 76",
+     "plz": "8004",
+     "ort": "Zürich",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Dreikönigen",
+     "strasse": "Schulhausstrasse 22",
+     "plz": "8002",
+     "ort": "Zürich",
+     "gottesdienste": "So 14:30"
+    },
+    {
+     "name": "St. Andreas",
+     "strasse": "Neuwiesenstrasse 17",
+     "plz": "8610",
+     "ort": "Uster",
+     "gottesdienste": "Sa 19:30"
+    },
+    {
+     "name": "St. Ulrich",
+     "strasse": "Seuzacherstrasse 1",
+     "plz": "8400",
+     "ort": "Winterthur",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "St. Peter",
+     "strasse": "Rümelbachstrasse 40",
+     "plz": "8153",
+     "ort": "Rümlang",
+     "gottesdienste": "So[1,3] 09:30"
+    }
+   ],
+   "quelleUrl": "https://www.missaocatolica.ch/quem-somos/comunidades"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa (Suíça Oriental)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Tuchgasse 2",
+   "plz": "9220",
+   "ort": "Bischofszell",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.mclp-suicaoriental.ch",
+   "email": "mclp@kath-tg.ch",
+   "telefon": "071 626 11 80",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "Laurentius Kirche",
+     "strasse": "Enzenbühlstrasse 20",
+     "plz": "9230",
+     "ort": "Flawil"
+    },
+    {
+     "name": "Klösterli",
+     "strasse": "Klösterliweg 7",
+     "plz": "8500",
+     "ort": "Frauenfeld"
+    },
+    {
+     "name": "Kirche Peter & Paul",
+     "strasse": "Gossauerstrasse 62a",
+     "plz": "9100",
+     "ort": "Herisau"
+    },
+    {
+     "name": "Kirche St. Stefan",
+     "strasse": "Bernrainstrasse 8",
+     "plz": "8280",
+     "ort": "Kreuzlingen"
+    },
+    {
+     "name": "Kirche St. Franziskus",
+     "strasse": "Rebhalde 3",
+     "plz": "8645",
+     "ort": "Kempraten-Jona"
+    },
+    {
+     "name": "Kirche St. Maria",
+     "strasse": "Promenadenstrasse 23",
+     "plz": "8200",
+     "ort": "Schaffhausen"
+    },
+    {
+     "name": "Pfarrkirche St. Jodokus",
+     "strasse": "Obergasse 44",
+     "plz": "8716",
+     "ort": "Schmerikon"
+    },
+    {
+     "name": "Kirche St. Maria Sitterdorf",
+     "strasse": "Zihlschlachterstrasse",
+     "plz": "8589",
+     "ort": "Zihlschlacht-Sitterdorf"
+    },
+    {
+     "name": "Kirche St. Georgen, Wiborada-Kapelle",
+     "strasse": "St. Georgenstrasse",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Maria Magdalena",
+     "strasse": "Spielbüelstrasse 10",
+     "plz": "9033",
+     "ort": "Untereggen"
+    }
+   ],
+   "quelleUrl": "https://www.mclp-suicaoriental.ch/de/comunidades"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa Aargau – Basel (Portugiesischsprachige Mission AG/BS/BL)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Grendelstrasse 25",
+   "plz": "5408",
+   "ort": "Ennetbaden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbl.ch/standorte/portugiesischsprachige-mission/",
+   "email": "mclportug@kathaargau.ch",
+   "telefon": "056 555 42 40",
+   "sprache": "pt",
+   "kirchen": [
+    {
+     "name": "St. Josef",
+     "ort": "Basel"
+    },
+    {
+     "name": "Sissach",
+     "ort": "Sissach"
+    }
+   ],
+   "quelleUrl": "https://www.kathaargau.ch/seelsorge-unterstuetzung/fuer-alle/fuer-anderssprachige/"
+  },
+  {
+   "name": "Missão Católica de Língua Portuguesa – Capelania Lusófona GR/SG (Portugiesenmission GR/SG)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Calandastrasse 12",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.gr.kath.ch/seelsorge/migrantenseelsorge/",
+   "email": "sekretariat@gr.kath.ch",
+   "sprache": "pt",
+   "quelleUrl": "https://www.bistum-stgallen.ch/bistum/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Česká katolická misie ve Švýcarsku",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Aemtlerstrasse 43",
+   "plz": "8003",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.czmisie.ch",
+   "sprache": "cs",
+   "kirchen": [
+    {
+     "name": "Kirche Herz Jesu Wiedikon (Unterkirche, Eingang Gertrudstrasse 59)",
+     "strasse": "Aemtlerstrasse 43",
+     "plz": "8003",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So[1,3] 19:00"
+    },
+    {
+     "name": "Kirche St. Peter und Paul (Kirchensaal)",
+     "strasse": "Poststrasse 15",
+     "plz": "5000",
+     "ort": "Aarau",
+     "kanton": "AG"
+    }
+   ],
+   "quelleUrl": "https://www.czmisie.ch/"
+  },
+  {
+   "name": "Hrvatska katolička misija Zürich",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Schlossgasse 32",
+   "plz": "8003",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.hkmzuerich.ch",
+   "email": "misija@hkmzuerich.ch",
+   "telefon": "044 455 80 60",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Röntgenstrasse 80",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So 08:00,12:15"
+    },
+    {
+     "name": "Kirche St. Felix und Regula",
+     "strasse": "Hardstrasse 76",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "Fr 19:30"
+    },
+    {
+     "name": "Missionskapelle",
+     "strasse": "Schlossgasse 32",
+     "plz": "8003",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "Mo-Sa 07:30"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Urdorferstrasse 44",
+     "ort": "Dietikon",
+     "kanton": "ZH",
+     "gottesdienste": "So 10:30"
+    },
+    {
+     "name": "Kirche St. Ulrich",
+     "strasse": "Seuzacherstrasse 1",
+     "ort": "Winterthur",
+     "kanton": "ZH",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Burghaldenstrasse 5",
+     "ort": "Horgen",
+     "kanton": "ZH",
+     "gottesdienste": "So 14:45"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Seewadelstrasse 13",
+     "ort": "Affoltern am Albis",
+     "kanton": "ZH",
+     "gottesdienste": "So[1,3] 17:00"
+    },
+    {
+     "name": "Kirche Dreifaltigkeit",
+     "strasse": "Scheuchzerstrasse 1",
+     "ort": "Bülach",
+     "kanton": "ZH",
+     "gottesdienste": "So[1,3] 17:00"
+    },
+    {
+     "name": "Kirche St. Andreas",
+     "strasse": "Neuwiesenstrasse 17",
+     "ort": "Uster",
+     "kanton": "ZH",
+     "gottesdienste": "So[2,4] 14:30"
+    },
+    {
+     "name": "Kirche St. Stephan",
+     "strasse": "Hasenackerstrasse 19",
+     "ort": "Männedorf",
+     "kanton": "ZH",
+     "gottesdienste": "Sa[1,3] 19:00"
+    },
+    {
+     "name": "Kirche St. Margaretha",
+     "strasse": "Rütistrasse 31",
+     "ort": "Wald ZH",
+     "kanton": "ZH",
+     "gottesdienste": "So[4] 17:00"
+    },
+    {
+     "name": "Kirche St. Fridolin",
+     "strasse": "Aegidius-Tschudi-Strasse 8",
+     "ort": "Glarus",
+     "kanton": "GL",
+     "gottesdienste": "Sa[2] 19:30"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-zuerich"
+  },
+  {
+   "name": "Hrvatska katolička misija Basel",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Allmendstrasse 36",
+   "plz": "4058",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.hkm-basel.ch",
+   "telefon": "061 692 76 40",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Kirche St. Michael",
+     "strasse": "Allmendstrasse 34",
+     "plz": "4058",
+     "ort": "Basel",
+     "kanton": "BS",
+     "gottesdienste": "So 11:00; Mo-Mi 06:30; Fr 06:30; Do 19:30"
+    },
+    {
+     "name": "Kirche Bruder Klaus",
+     "strasse": "Rheinstrasse 18",
+     "ort": "Liestal",
+     "kanton": "BL",
+     "gottesdienste": "So 13:00"
+    },
+    {
+     "name": "Église St-Pierre",
+     "strasse": "Rue de Prayé 6",
+     "ort": "Bassecourt",
+     "kanton": "JU",
+     "gottesdienste": "Sa[4] 16:30"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-basel"
+  },
+  {
+   "name": "Hrvatska katolička misija Bern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Zähringerstrasse 40",
+   "plz": "3012",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "http://hkm-bern.ch",
+   "email": "hkm.bern@kathbern.ch",
+   "telefon": "031 533 54 46",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Kirche Bethlehem",
+     "strasse": "Eymattstrasse 2b",
+     "plz": "3027",
+     "ort": "Bern",
+     "kanton": "BE",
+     "gottesdienste": "So 12:00"
+    },
+    {
+     "name": "Pfarrkirche Christ-König",
+     "strasse": "Geyisriedweg 31",
+     "ort": "Biel/Bienne",
+     "kanton": "BE",
+     "gottesdienste": "Sa[1,3] 18:15"
+    },
+    {
+     "name": "Kirche Maria Königin",
+     "strasse": "Schulhausstrasse 11a",
+     "ort": "Langenthal",
+     "kanton": "BE",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Kirche St. Marien",
+     "strasse": "Kapellenweg 9",
+     "ort": "Thun",
+     "kanton": "BE",
+     "gottesdienste": "So 14:30; Mi[-1] 19:30"
+    },
+    {
+     "name": "Kirche St. Mauritius",
+     "ort": "Bern",
+     "kanton": "BE",
+     "gottesdienste": "Fr[1] 19:00; Do[-1] 19:00"
+    },
+    {
+     "name": "Kirche Guthirt",
+     "strasse": "Hauptstrasse",
+     "ort": "Meiringen",
+     "kanton": "BE"
+    },
+    {
+     "name": "Pfarrkirche Heiliggeist",
+     "strasse": "Schlossstrasse 6",
+     "ort": "Interlaken",
+     "kanton": "BE",
+     "gottesdienste": "Mi[1,3] 19:30"
+    }
+   ],
+   "quelleUrl": "http://hkm-bern.ch/raspored-misa/"
+  },
+  {
+   "name": "Hrvatska katolička misija St. Gallen",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Paradiesstrasse 38",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "email": "info@hkm-sg.ch",
+   "telefon": "071 277 83 31",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Hl. Dreikönige",
+     "ort": "Balgach",
+     "kanton": "SG",
+     "gottesdienste": "Sa 18:30"
+    },
+    {
+     "name": "Kapuzinerkirche St. Antonius",
+     "ort": "Wil SG",
+     "kanton": "SG",
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Pfarrkirche St. Franziskus",
+     "ort": "Kempraten (Rapperswil-Jona)",
+     "kanton": "SG",
+     "gottesdienste": "So 12:00; Di 18:30"
+    },
+    {
+     "name": "Pfarrkirche St. Maria Neudorf",
+     "ort": "St. Gallen",
+     "kanton": "SG",
+     "gottesdienste": "So 18:00"
+    },
+    {
+     "name": "Wallfahrtskirche Heiligkreuz",
+     "ort": "St. Gallen",
+     "kanton": "SG",
+     "gottesdienste": "Do 18:00"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-stgallen"
+  },
+  {
+   "name": "Hrvatska katolička misija Luzern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Matthofring 2/4",
+   "plz": "6005",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.hkm-luzern.ch",
+   "email": "misija@hkm-luzern.ch",
+   "telefon": "041 360 04 47",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Kirche St. Karl",
+     "strasse": "St. Karlistrasse",
+     "ort": "Luzern",
+     "kanton": "LU",
+     "gottesdienste": "So 12:00"
+    },
+    {
+     "name": "Espenkapelle",
+     "ort": "Engelberg",
+     "kanton": "OW"
+    },
+    {
+     "name": "Marienkapelle",
+     "ort": "Hitzkirch",
+     "kanton": "LU",
+     "gottesdienste": "So[1,3] 09:00"
+    },
+    {
+     "name": "Dorfkapelle",
+     "ort": "Sarnen",
+     "kanton": "OW",
+     "gottesdienste": "So[2,4] 09:00"
+    },
+    {
+     "name": "Kapelle Namen Jesu",
+     "ort": "Schenkon",
+     "kanton": "LU",
+     "gottesdienste": "Fr[1,3] 19:00"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-luzern"
+  },
+  {
+   "name": "Hrvatska katolička misija Lausanne-Wallis",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "strasse": "Terbinerstrasse 51a",
+   "plz": "3930",
+   "ort": "Visp",
+   "kanton": "VS",
+   "adresseIstKirche": false,
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Église du Saint-Rédempteur",
+     "strasse": "Avenue de Rumine 33",
+     "ort": "Lausanne",
+     "kanton": "VD",
+     "gottesdienste": "So[1] 17:00"
+    },
+    {
+     "name": "Kapelle unter der Pfarrkirche St. Martin",
+     "ort": "Visp",
+     "kanton": "VS",
+     "gottesdienste": "So[2,4] 12:00"
+    },
+    {
+     "name": "Église catholique St-Pierre",
+     "ort": "Yverdon-les-Bains",
+     "kanton": "VD",
+     "gottesdienste": "So[3] 16:00"
+    },
+    {
+     "name": "Église Sainte-Thérèse",
+     "ort": "Clarens (Montreux)",
+     "kanton": "VD",
+     "gottesdienste": "So[3] 18:00"
+    },
+    {
+     "name": "Église St-Julien",
+     "strasse": "Rue Virginio-Malnati 3",
+     "ort": "Meyrin",
+     "kanton": "GE"
+    },
+    {
+     "name": "Couvent des Capucins / Franziskanerkloster",
+     "strasse": "Avenue St-François 18",
+     "ort": "Sion",
+     "kanton": "VS",
+     "gottesdienste": "So[2] 16:30"
+    },
+    {
+     "name": "Pfarrkirche",
+     "ort": "Täsch",
+     "kanton": "VS"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-lausanne-wallis"
+  },
+  {
+   "name": "Hrvatska katolička misija Graubünden",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Sardonastrasse 3",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.hkmgr.ch",
+   "email": "misija@hkmgr.ch",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Heiligkreuzkirche",
+     "strasse": "Masanserstrasse 161",
+     "plz": "7000",
+     "ort": "Chur",
+     "kanton": "GR",
+     "gottesdienste": "So 17:00"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Pfrundgutstrasse 5",
+     "plz": "9470",
+     "ort": "Buchs SG",
+     "kanton": "SG",
+     "gottesdienste": "So 12:15"
+    },
+    {
+     "name": "Kirche Heiligkreuz",
+     "strasse": "Staatsstrasse 111",
+     "plz": "8888",
+     "ort": "Heiligkreuz (Mels)",
+     "kanton": "SG",
+     "gottesdienste": "So 10:00"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Praviganweg",
+     "ort": "Davos",
+     "kanton": "GR",
+     "gottesdienste": "Fr[2] 20:00"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Via Maistra 43",
+     "ort": "St. Moritz",
+     "kanton": "GR"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Kantonsstrasse 20",
+     "plz": "7302",
+     "ort": "Landquart",
+     "kanton": "GR",
+     "gottesdienste": "Fr[1] 19:00"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-graubuenden"
+  },
+  {
+   "name": "Hrvatska katolička misija Frauenfeld",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Klösterliweg 7",
+   "plz": "8500",
+   "ort": "Frauenfeld",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.hkm-frauenfeld.ch",
+   "email": "kromission.frauenfeld@gmail.com",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Klösterlikirche",
+     "strasse": "Klösterliweg",
+     "ort": "Frauenfeld",
+     "kanton": "TG",
+     "gottesdienste": "So 12:00"
+    },
+    {
+     "name": "Kirche St. Peter",
+     "strasse": "St. Peter-Strasse",
+     "ort": "Schaffhausen",
+     "kanton": "SH",
+     "gottesdienste": "So 17:30"
+    },
+    {
+     "name": "Pfarrkirche St. Martin",
+     "ort": "Arbon",
+     "kanton": "TG",
+     "gottesdienste": "Sa[1,3] 19:00"
+    },
+    {
+     "name": "Bernrainkirche",
+     "ort": "Kreuzlingen",
+     "kanton": "TG",
+     "gottesdienste": "So[2,3,4,5] 10:00"
+    },
+    {
+     "name": "Klosterkirche",
+     "ort": "Münsterlingen",
+     "kanton": "TG",
+     "gottesdienste": "So[1] 09:30"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-frauenfeld"
+  },
+  {
+   "name": "Hrvatska katolička misija Aargau",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Bahnhofplatz 1",
+   "plz": "5400",
+   "ort": "Baden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "http://www.hkm-aargau.ch",
+   "email": "misija@hkm-aargau.ch",
+   "telefon": "062 822 04 74",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Kirche St. Johannes",
+     "strasse": "Bühlstrasse 8",
+     "ort": "Buchs AG",
+     "kanton": "AG",
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Kirche St. Anton",
+     "strasse": "Zentralstrasse 59",
+     "ort": "Wettingen",
+     "kanton": "AG",
+     "gottesdienste": "So 12:30; Do 19:30"
+    },
+    {
+     "name": "Kirche St. Anna",
+     "strasse": "Mühlebühlstrasse 5",
+     "ort": "Menziken",
+     "kanton": "AG",
+     "gottesdienste": "So[2,4] 16:00"
+    },
+    {
+     "name": "Kirche Christkönig",
+     "strasse": "Mühlethalstrasse 15",
+     "ort": "Zofingen",
+     "kanton": "AG",
+     "gottesdienste": "So[1,3,5] 16:00"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Hermann-Keller-Strasse 10",
+     "ort": "Rheinfelden",
+     "kanton": "AG",
+     "gottesdienste": "Sa[4] 17:45"
+    },
+    {
+     "name": "Kirche St. Verena",
+     "strasse": "Hauptstrasse 42",
+     "ort": "Bad Zurzach",
+     "kanton": "AG"
+    },
+    {
+     "name": "Kirche St. Martin",
+     "strasse": "Erlenweg 5",
+     "ort": "Oberentfelden",
+     "kanton": "AG",
+     "gottesdienste": "Fr 19:30"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-aargau"
+  },
+  {
+   "name": "Hrvatska katolička misija Zug",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Oberneuhofstrasse 3",
+   "plz": "6340",
+   "ort": "Baar",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "email": "hkm@zgkath.ch",
+   "telefon": "041 767 71 43",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Gut Hirt",
+     "strasse": "Baarerstrasse 62",
+     "ort": "Zug",
+     "kanton": "ZG",
+     "gottesdienste": "So 11:00"
+    },
+    {
+     "name": "Pfarrkirche",
+     "strasse": "Mühlematte 3",
+     "ort": "Pfäffikon SZ",
+     "kanton": "SZ",
+     "gottesdienste": "So[2,3,4,5] 14:00"
+    },
+    {
+     "name": "Pfarrkirche Maria Himmelfahrt",
+     "plz": "6467",
+     "ort": "Schattdorf",
+     "kanton": "UR"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Alte Gasse 19a",
+     "ort": "Seewen SZ",
+     "kanton": "SZ",
+     "gottesdienste": "Sa[2,3,4,5] 17:30"
+    },
+    {
+     "name": "Gottesdienstort Einsiedeln",
+     "ort": "Einsiedeln",
+     "kanton": "SZ",
+     "gottesdienste": "Sa[1] 18:30"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-zug"
+  },
+  {
+   "name": "Hrvatska katolička misija Ticino",
+   "art": "mission",
+   "verband": "diocesi-lugano",
+   "strasse": "Al Mai 18",
+   "plz": "6528",
+   "ort": "Camorino",
+   "kanton": "TI",
+   "adresseIstKirche": false,
+   "email": "hkmticino@gmail.com",
+   "telefon": "091 840 23 06",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Chiesa del Collegio Papio",
+     "ort": "Ascona",
+     "kanton": "TI",
+     "gottesdienste": "So 09:00"
+    },
+    {
+     "name": "Chiesa parrocchiale",
+     "ort": "Biasca",
+     "kanton": "TI",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Chiesa San Giobbe",
+     "ort": "Giubiasco",
+     "kanton": "TI",
+     "gottesdienste": "So 13:00; Fr[1] 19:00"
+    },
+    {
+     "name": "Chiesa Nuova",
+     "strasse": "Via Cittadella 17",
+     "ort": "Locarno",
+     "kanton": "TI",
+     "gottesdienste": "Do 19:00"
+    },
+    {
+     "name": "Chiesa Santa Lucia",
+     "ort": "Massagno",
+     "kanton": "TI",
+     "gottesdienste": "Sa 19:00"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-ticino"
+  },
+  {
+   "name": "Hrvatska katolička misija Solothurn",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Mittelgäustrasse 29",
+   "plz": "4616",
+   "ort": "Kappel SO",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.kroatenmission-solothurn.ch",
+   "email": "hkmsolothurn@gmail.com",
+   "sprache": "hr",
+   "kirchen": [
+    {
+     "name": "Heilig-Geist-Kirche (Kroatische Kirche)",
+     "ort": "Solothurn",
+     "kanton": "SO"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Kirchplatz 3",
+     "ort": "Hägendorf",
+     "kanton": "SO",
+     "gottesdienste": "So 12:00"
+    },
+    {
+     "name": "Kirche St. Marien",
+     "strasse": "Allmendstrasse 60",
+     "ort": "Solothurn",
+     "kanton": "SO",
+     "gottesdienste": "So 14:30"
+    },
+    {
+     "name": "Pfarrkirche",
+     "strasse": "St. Annagasse 2",
+     "ort": "Balsthal",
+     "kanton": "SO",
+     "gottesdienste": "So[1,3] 17:00"
+    }
+   ],
+   "quelleUrl": "https://hkm-movis.ch/misije/hkm-solothurn"
+  },
+  {
+   "name": "Magyar Katolikus Misszió Zürich (Ungarnmission Zürich)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Winterthurerstrasse 135",
+   "plz": "8057",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://magyar-misszio.ch",
+   "email": "buro@ungarn-mission.ch",
+   "telefon": "044 362 33 03",
+   "sprache": "hu",
+   "kirchen": [
+    {
+     "name": "Kirche Bruder Klaus",
+     "strasse": "Milchbuckstrasse 73",
+     "plz": "8057",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So 11:30"
+    },
+    {
+     "name": "Kirche St. Maria",
+     "strasse": "Promenadenstrasse 23",
+     "plz": "8200",
+     "ort": "Schaffhausen",
+     "kanton": "SH",
+     "gottesdienste": "So[-1] 16:30"
+    },
+    {
+     "name": "Klösterlikirche",
+     "strasse": "Klösterliweg",
+     "plz": "8500",
+     "ort": "Frauenfeld",
+     "kanton": "TG",
+     "gottesdienste": "So[2] 17:00"
+    }
+   ],
+   "quelleUrl": "https://magyar-misszio.ch/kontakt/"
+  },
+  {
+   "name": "Ungarnmission St. Elisabeth Basel",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Feierabendstrasse 68",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.ungarnmission.ch",
+   "gottesdienste": "So 15:00",
+   "sprache": "hu",
+   "kirchen": [
+    {
+     "name": "Kirche Sacré-Cœur",
+     "strasse": "Feierabendstrasse 68",
+     "ort": "Basel",
+     "kanton": "BS",
+     "gottesdienste": "So 15:00"
+    }
+   ],
+   "quelleUrl": "https://www.ungarnmission.ch/miserend.html"
+  },
+  {
+   "name": "Mission Catholique Hongroise de Genève (Genfi Magyar Katolikus Misszió)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Chemin du Ruisseau 36",
+   "plz": "1216",
+   "ort": "Cointrin",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://www.katolikus.ch",
+   "email": "genfimkm@gmail.com",
+   "sprache": "hu",
+   "kirchen": [
+    {
+     "name": "Chapelle Notre-Dame de Lorette",
+     "strasse": "Chemin du Ruisseau 36",
+     "plz": "1216",
+     "ort": "Cointrin",
+     "kanton": "GE",
+     "gottesdienste": "So[1,3] 10:30"
+    },
+    {
+     "name": "Chapelle du Servan",
+     "strasse": "Chemin Eugène-Grasset 12",
+     "ort": "Lausanne",
+     "kanton": "VD"
+    }
+   ],
+   "quelleUrl": "https://www.katolikus.ch/miserend"
+  },
+  {
+   "name": "Polska Misja Katolicka w Zurychu (dla kantonów Zurych i Glarus)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Aemtlerstrasse 43a",
+   "plz": "8003",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.zhkath.ch/polenmission",
+   "email": "misja.zurich.sekretariat@gmail.com",
+   "telefon": "044 461 47 10",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kirche Herz Jesu Wiedikon",
+     "strasse": "Aemtlerstrasse 43",
+     "plz": "8003",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So 12:15; Fr[1] 19:30; Sa[1] 11:00"
+    },
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Nagelseestrasse 46",
+     "plz": "8406",
+     "ort": "Winterthur",
+     "kanton": "ZH",
+     "gottesdienste": "So[2,3] 17:00"
+    }
+   ],
+   "quelleUrl": "https://www.zhkath.ch/polenmission/msze-swiete"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek duszpasterski w Bazylei",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Neubadstrasse 97",
+   "plz": "4054",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://pmkbazylea.ch",
+   "email": "mkbazylea@gmail.com",
+   "gottesdienste": "So 12:30; Fr[1] 18:00",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Allerheiligenkirche",
+     "strasse": "Neubadstrasse 97",
+     "plz": "4054",
+     "ort": "Basel",
+     "kanton": "BS",
+     "gottesdienste": "So 12:30; Fr[1] 18:00"
+    }
+   ],
+   "quelleUrl": "https://pmkbazylea.ch/"
+  },
+  {
+   "name": "Polska Misja Katolicka Berno",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Segantinistrasse 26a",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "website": "https://www.kathbern.ch/region-bern/pfarrei-bruder-klaus-bern/ueber-uns/anderssprachige-gemeinschaften/polska-misja-katolicka",
+   "telefon": "031 350 14 14",
+   "gottesdienste": "So 12:30",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kirche Bruder Klaus",
+     "strasse": "Segantinistrasse 26a",
+     "plz": "3006",
+     "ort": "Bern",
+     "kanton": "BE",
+     "gottesdienste": "So 12:30"
+    }
+   ],
+   "quelleUrl": "https://www.kathbern.ch/region-bern/pfarrei-bruder-klaus-bern/ueber-uns/anderssprachige-gemeinschaften/polska-misja-katolicka"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Biel/Bienne ▪ Lyss",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Alfred-Aebi-Strasse 86",
+   "plz": "2503",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/biel",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Gottesdienstort Biel/Bienne",
+     "strasse": "Alfred-Aebi-Strasse 86",
+     "plz": "2503",
+     "ort": "Biel/Bienne",
+     "kanton": "BE",
+     "gottesdienste": "So[2,3] 17:00"
+    },
+    {
+     "name": "Pfarrkirche Lyss",
+     "strasse": "Oberfeldweg 26",
+     "plz": "3250",
+     "ort": "Lyss",
+     "kanton": "BE",
+     "gottesdienste": "So[4] 17:00"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/biel"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Zuchwil",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Hauptstrasse 34",
+   "plz": "4528",
+   "ort": "Zuchwil",
+   "kanton": "SO",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/zuchwil",
+   "gottesdienste": "So[1] 17:00",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "strasse": "Hauptstrasse 34",
+     "plz": "4528",
+     "ort": "Zuchwil",
+     "kanton": "SO",
+     "gottesdienste": "So[1] 17:00"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/zuchwil"
+  },
+  {
+   "name": "Polska Misja Katolicka w kantonie Aargau (PMK Aargau)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Chileweg 1",
+   "plz": "5413",
+   "ort": "Birmenstorf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pmk-aargau.ch",
+   "email": "polenseelsorge@kathaargau.ch",
+   "telefon": "056 493 11 66",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kirche St. Leodegar",
+     "plz": "5413",
+     "ort": "Birmenstorf",
+     "kanton": "AG",
+     "gottesdienste": "So 13:00; Fr[1] 19:30"
+    }
+   ],
+   "quelleUrl": "https://pmk-aargau.ch/plan-nabozenstw/"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek Lucerna-Zug",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "St. Karlistrasse 23",
+   "plz": "6004",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/lucerna",
+   "telefon": "041 268 24 55",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kirche St. Karl",
+     "strasse": "St. Karlistrasse 23",
+     "plz": "6004",
+     "ort": "Luzern",
+     "kanton": "LU",
+     "gottesdienste": "So[2,3,4,5] 17:00"
+    },
+    {
+     "name": "Kirche St. Michael",
+     "strasse": "Kirchenstrasse 17",
+     "plz": "6300",
+     "ort": "Zug",
+     "kanton": "ZG",
+     "gottesdienste": "So[1] 17:00"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/lucerna"
+  },
+  {
+   "name": "Polska Misja Katolicka – Katholische Mission Ostschweiz (Missionshaus Untere Waid)",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Rorschacherstrasse 4",
+   "plz": "9402",
+   "ort": "Mörschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.polskamisja.ch/index.php/st-gallen",
+   "telefon": "071 868 79 83",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kapelle Missionshaus Untere Waid",
+     "strasse": "Rorschacherstrasse 4",
+     "plz": "9402",
+     "ort": "Mörschwil",
+     "kanton": "SG",
+     "gottesdienste": "So[1] 11:00"
+    },
+    {
+     "name": "Kirche St. Johannes",
+     "strasse": "Freiestrasse 13",
+     "plz": "8570",
+     "ort": "Weinfelden",
+     "kanton": "TG",
+     "gottesdienste": "So[2,3,4,5] 12:00"
+    },
+    {
+     "name": "Kirche Bruder Klaus",
+     "strasse": "Wiesenstrasse 6",
+     "plz": "8360",
+     "ort": "Eschlikon",
+     "kanton": "TG",
+     "gottesdienste": "So[1] 17:00"
+    }
+   ],
+   "quelleUrl": "https://www.kath-tg.ch/de/spezialseelsorge-0/anderssprachigenseelsorge"
+  },
+  {
+   "name": "Polska Misja Katolicka – Parafia Św. Teresy w Genewie",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Avenue Peschier 12B",
+   "plz": "1206",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": false,
+   "website": "https://parafiagenewa.ch",
+   "email": "pmgenewa@gmail.com",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Église Sainte-Thérèse",
+     "strasse": "Avenue Peschier 14",
+     "plz": "1206",
+     "ort": "Genève",
+     "kanton": "GE",
+     "gottesdienste": "So 12:30"
+    }
+   ],
+   "quelleUrl": "https://parafiagenewa.ch/"
+  },
+  {
+   "name": "Mission Catholique Polonaise pour le canton de Vaud (Ośrodek PMK w Lozannie)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Route d'Oron 10",
+   "plz": "1010",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/lozanna",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Église Saint-Étienne",
+     "strasse": "Route d'Oron 10",
+     "plz": "1010",
+     "ort": "Lausanne",
+     "kanton": "VD",
+     "gottesdienste": "So 08:45,18:00; Mi 19:00; Fr[1] 19:30"
+    },
+    {
+     "name": "Église du Sacré-Cœur",
+     "strasse": "Avenue de Byron 1",
+     "plz": "1844",
+     "ort": "Villeneuve",
+     "kanton": "VD",
+     "gottesdienste": "Sa 20:00; So 11:30"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/lozanna"
+  },
+  {
+   "name": "Mission Catholique Polonaise en Suisse – Ośrodek w Marly",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Chemin des Falaises 12",
+   "plz": "1723",
+   "ort": "Marly",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/marly",
+   "telefon": "026 436 44 59",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Kapelle der Polnischen Mission St. Johannes Kantius",
+     "strasse": "Chemin des Falaises 12",
+     "plz": "1723",
+     "ort": "Marly",
+     "kanton": "FR",
+     "gottesdienste": "So 09:30; Sa 19:30; Fr[1] 19:30"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/marly"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Estavayer-le-Lac",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Au Village 16",
+   "plz": "1483",
+   "ort": "Les Montets",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/estavayer-le-lac",
+   "gottesdienste": "So 16:30",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Église paroissiale de la Sainte-Trinité, Montet",
+     "strasse": "Au Village 16",
+     "plz": "1483",
+     "ort": "Les Montets",
+     "kanton": "FR",
+     "gottesdienste": "So 16:30"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Neuchâtel",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Faubourg de l'Hôpital 81",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/neuchatel",
+   "gottesdienste": "So[2,4] 11:00",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Chapelle de la Providence",
+     "strasse": "Faubourg de l'Hôpital 81",
+     "plz": "2000",
+     "ort": "Neuchâtel",
+     "kanton": "NE",
+     "gottesdienste": "So[2,4] 11:00"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/neuchatel"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Visp",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Kaplaneigasse 3",
+   "plz": "3930",
+   "ort": "Visp",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/visp",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Dreikönigskirche",
+     "strasse": "Kaplaneigasse 3",
+     "plz": "3930",
+     "ort": "Visp",
+     "kanton": "VS"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/visp"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Sion ▪ Chalais",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Rue de l'Église 4",
+   "plz": "3966",
+   "ort": "Chalais",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/sion",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Église paroissiale de Chalais",
+     "strasse": "Rue de l'Église 4",
+     "plz": "3966",
+     "ort": "Chalais",
+     "kanton": "VS"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/index.php/sion"
+  },
+  {
+   "name": "Polska Misja Katolicka – Ośrodek w Charrat",
+   "art": "mission",
+   "verband": "diocese-sion",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Rue de l'Église",
+   "plz": "1906",
+   "ort": "Charrat",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch/index.php/charrat",
+   "gottesdienste": "So 12:30",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Église St-Pierre-et-St-Paul",
+     "strasse": "Rue de l'Église",
+     "plz": "1906",
+     "ort": "Charrat",
+     "kanton": "VS",
+     "gottesdienste": "So 12:30"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/"
+  },
+  {
+   "name": "Polska Misja Katolicka – Msze św. w Ticino (Bellinzona, Lugano)",
+   "art": "mission",
+   "verband": "diocesi-lugano",
+   "uebergeordnet": "Polska Misja Katolicka w Szwajcarii",
+   "strasse": "Via Varrone 12",
+   "plz": "6500",
+   "ort": "Bellinzona",
+   "kanton": "TI",
+   "adresseIstKirche": true,
+   "website": "http://www.polskamisja.ch",
+   "sprache": "pl",
+   "kirchen": [
+    {
+     "name": "Chiesa del Sacro Cuore",
+     "strasse": "Via Varrone 12",
+     "plz": "6500",
+     "ort": "Bellinzona",
+     "kanton": "TI",
+     "gottesdienste": "So[1] 15:30"
+    },
+    {
+     "name": "Chiesa San Pietro, Pambio-Noranco",
+     "strasse": "Via San Pedru 4",
+     "plz": "6900",
+     "ort": "Lugano",
+     "kanton": "TI",
+     "gottesdienste": "So[3] 17:00"
+    }
+   ],
+   "quelleUrl": "http://www.polskamisja.ch/"
+  },
+  {
+   "name": "Slovenská katolícka misia vo Švajčiarsku (Katholische Slowakenmission in der Schweiz)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Murtengasse 6",
+   "plz": "1700",
+   "ort": "Freiburg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://skmisia.ch",
+   "email": "sekretariat@skmisia.ch",
+   "sprache": "sk",
+   "kirchen": [
+    {
+     "name": "Krypta Liebfrauenkirche",
+     "strasse": "Weinbergstrasse 34",
+     "plz": "8006",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So 09:30; Fr[1] 19:30"
+    },
+    {
+     "name": "Don-Bosco-Kirche",
+     "strasse": "Feldstrasse 109",
+     "plz": "8004",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "Do 19:00"
+    },
+    {
+     "name": "Kirche Allerheiligen",
+     "strasse": "Neubadstrasse 95",
+     "plz": "4054",
+     "ort": "Basel",
+     "kanton": "BS",
+     "gottesdienste": "So[1,3] 17:30"
+    },
+    {
+     "name": "Dreifaltigkeitskirche",
+     "strasse": "Taubenstrasse 6",
+     "plz": "3011",
+     "ort": "Bern",
+     "kanton": "BE",
+     "gottesdienste": "Sa[2,4] 17:00"
+    },
+    {
+     "name": "Wiborada-Kapelle, Kirche Herz Jesu St. Georgen",
+     "strasse": "St. Georgenstrasse",
+     "ort": "St. Gallen",
+     "kanton": "SG",
+     "gottesdienste": "Sa[1] 17:00"
+    },
+    {
+     "name": "Église catholique Notre-Dame",
+     "strasse": "Rue de la Colombière 18",
+     "plz": "1260",
+     "ort": "Nyon",
+     "kanton": "VD",
+     "gottesdienste": "So[2,4] 16:30"
+    },
+    {
+     "name": "Église des Cordeliers",
+     "strasse": "Rue de Morat 6",
+     "plz": "1700",
+     "ort": "Fribourg",
+     "kanton": "FR"
+    },
+    {
+     "name": "Chapelle du Servan",
+     "strasse": "Chemin Eugène-Grasset 12",
+     "ort": "Lausanne",
+     "kanton": "VD"
+    }
+   ],
+   "quelleUrl": "https://skmisia.ch/3_main/5_kontakt/"
+  },
+  {
+   "name": "Slovenska katoliška misija Švica – Slowenen-Mission",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Naglerwiesenstrasse 12",
+   "plz": "8049",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "http://www.slomisija.ch",
+   "email": "skm-svica@slomission.ch",
+   "telefon": "044 301 31 32",
+   "sprache": "sl",
+   "kirchen": [
+    {
+     "name": "Krypta Kirche Guthirt",
+     "strasse": "Guthirtstrasse 3",
+     "plz": "8037",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So[1,3] 17:00"
+    },
+    {
+     "name": "Pfarrkirche St. Peter und Paul",
+     "strasse": "Tellstrasse",
+     "plz": "8400",
+     "ort": "Winterthur",
+     "kanton": "ZH",
+     "gottesdienste": "Sa[4] 17:00"
+    },
+    {
+     "name": "Kirche Hl. Dreifaltigkeit",
+     "strasse": "Kirchenrainstrasse",
+     "plz": "8632",
+     "ort": "Tann (Rüti ZH)",
+     "kanton": "ZH",
+     "gottesdienste": "Sa[2] 18:00"
+    },
+    {
+     "name": "Pfarrkirche St. Stefan",
+     "strasse": "Alleestrasse",
+     "plz": "8580",
+     "ort": "Amriswil",
+     "kanton": "TG",
+     "gottesdienste": "So[1,3] 10:00"
+    },
+    {
+     "name": "Pauluskirche",
+     "strasse": "Wydenstrasse",
+     "plz": "5242",
+     "ort": "Birr-Lupfig",
+     "kanton": "AG",
+     "gottesdienste": "So[2] 09:15"
+    },
+    {
+     "name": "Kapuzinerkirche",
+     "strasse": "Klosterplatz",
+     "plz": "4600",
+     "ort": "Olten",
+     "kanton": "SO",
+     "gottesdienste": "Fr[4] 19:00"
+    },
+    {
+     "name": "Kapelle der Pfarrkirche St. Anton",
+     "strasse": "Kannenfeldstrasse",
+     "plz": "4056",
+     "ort": "Basel",
+     "kanton": "BS",
+     "gottesdienste": "Sa[3] 18:30"
+    },
+    {
+     "name": "Weinrebenkapelle",
+     "plz": "6331",
+     "ort": "Hünenberg",
+     "kanton": "ZG",
+     "gottesdienste": "Fr[2] 19:30"
+    },
+    {
+     "name": "Johanneszentrum",
+     "strasse": "Johanniterstrasse 30",
+     "plz": "3047",
+     "ort": "Bremgarten bei Bern",
+     "kanton": "BE",
+     "gottesdienste": "So[2] 17:00"
+    },
+    {
+     "name": "Chiesa San Pietro",
+     "strasse": "Via San Pedru 4",
+     "plz": "6915",
+     "ort": "Pambio-Noranco (Lugano)",
+     "kanton": "TI",
+     "gottesdienste": "Sa[1] 12:15"
+    },
+    {
+     "name": "Centre paroissial Jean XXIII (Petit-Saconnex)",
+     "strasse": "Chemin Docteur-Adolphe-Pasteur 35",
+     "plz": "1209",
+     "ort": "Genève",
+     "kanton": "GE",
+     "gottesdienste": "Fr[1] 19:00"
+    }
+   ],
+   "quelleUrl": "http://www.slomisija.ch/SLOMISIJA/slovenske-mase-2/"
+  },
+  {
+   "name": "Misioni Katolik Shqiptar «Nëna Tereze» Aarau",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Feerstrasse 2",
+   "plz": "5000",
+   "ort": "Aarau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.misioni-aarau.ch",
+   "email": "alba.mission@kathaargau.ch",
+   "telefon": "062 822 84 94",
+   "sprache": "sq",
+   "kirchen": [
+    {
+     "name": "Kirche St. Peter und Paul",
+     "strasse": "Laurenzenvorstadt 80",
+     "plz": "5000",
+     "ort": "Aarau",
+     "kanton": "AG"
+    },
+    {
+     "name": "Kirche Mariä Himmelfahrt",
+     "strasse": "Kirchplatz 15",
+     "plz": "5400",
+     "ort": "Baden",
+     "kanton": "AG"
+    },
+    {
+     "name": "Pfarrkirche St. Leonhard",
+     "strasse": "Chilegässli 2",
+     "plz": "5610",
+     "ort": "Wohlen AG",
+     "kanton": "AG"
+    },
+    {
+     "name": "Kirche Herz Jesu",
+     "strasse": "Hauptstrasse 51",
+     "plz": "4552",
+     "ort": "Derendingen",
+     "kanton": "SO"
+    },
+    {
+     "name": "Kirche St. Franziskus",
+     "strasse": "Stämpflistrasse 26",
+     "plz": "3052",
+     "ort": "Zollikofen",
+     "kanton": "BE"
+    },
+    {
+     "name": "Kirche St. Anton",
+     "strasse": "Muttenzerstrasse 15",
+     "plz": "4133",
+     "ort": "Pratteln",
+     "kanton": "BL"
+    },
+    {
+     "name": "Gottesdienstort Renens",
+     "ort": "Renens",
+     "kanton": "VD"
+    }
+   ],
+   "quelleUrl": "https://www.misioni-aarau.ch/kontakt/"
+  },
+  {
+   "name": "Albanische Katholische Mission Ostschweiz (Misioni Katolik Shqiptar Thurgau)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Fischingerstrasse 66",
+   "plz": "8370",
+   "ort": "Sirnach",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.misioni-tg.ch",
+   "email": "alb.mission@kath-tg.ch",
+   "telefon": "071 626 11 90",
+   "sprache": "sq",
+   "quelleUrl": "https://www.kath-tg.ch/de/spezialseelsorge-0/anderssprachigenseelsorge"
+  },
+  {
+   "name": "Misioni Katolik Shqiptar – Luzern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Rodteggstrasse 6",
+   "plz": "6005",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.misioni-lu.ch",
+   "email": "albanermission@migrantenseelsorge-luzern.ch",
+   "telefon": "041 268 24 00",
+   "sprache": "sq",
+   "kirchen": [
+    {
+     "name": "Kirche St. Michael",
+     "strasse": "Rodteggstrasse 6",
+     "plz": "6005",
+     "ort": "Luzern",
+     "kanton": "LU",
+     "gottesdienste": "Di-Fr 09:00; Sa 10:00; Fr[1] 18:30"
+    },
+    {
+     "name": "Katholische Kirche",
+     "strasse": "Gerliswilstrasse 73a",
+     "plz": "6020",
+     "ort": "Emmenbrücke",
+     "kanton": "LU",
+     "gottesdienste": "So[2,4] 13:30"
+    },
+    {
+     "name": "Pfarrkirche St. Georg",
+     "ort": "Sursee",
+     "kanton": "LU",
+     "gottesdienste": "So[1,3] 13:30"
+    },
+    {
+     "name": "Katholische Kirche",
+     "ort": "Willisau",
+     "kanton": "LU",
+     "gottesdienste": "So[2] 17:00"
+    },
+    {
+     "name": "Katholische Kirche",
+     "ort": "Menznau",
+     "kanton": "LU",
+     "gottesdienste": "So[4] 17:00"
+    },
+    {
+     "name": "Pfarrkirche",
+     "ort": "Goldau",
+     "kanton": "SZ",
+     "gottesdienste": "So[3] 10:30"
+    },
+    {
+     "name": "Kapuzinerkirche",
+     "ort": "Stans",
+     "kanton": "NW",
+     "gottesdienste": "So[3] 17:00"
+    },
+    {
+     "name": "Kirche St. Thomas",
+     "ort": "Inwil (Baar)",
+     "kanton": "ZG",
+     "gottesdienste": "So[1,4] 11:00"
+    },
+    {
+     "name": "Oratorio di San Carlo",
+     "ort": "Giornico",
+     "kanton": "TI",
+     "gottesdienste": "So[1] 18:00"
+    },
+    {
+     "name": "Église catholique",
+     "ort": "Vétroz",
+     "kanton": "VS"
+    }
+   ],
+   "quelleUrl": "https://www.misioni-lu.ch/index.php/kishat/"
+  },
+  {
+   "name": "Ukrainische Griechisch-Katholische Mission Zürich",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Zehnderweg 9",
+   "plz": "8006",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.forum-magazin.ch/ukrainische-mission/",
+   "gottesdienste": "So 14:00",
+   "sprache": "uk",
+   "kirchen": [
+    {
+     "name": "Krypta Liebfrauenkirche",
+     "strasse": "Weinbergstrasse 32",
+     "plz": "8006",
+     "ort": "Zürich",
+     "kanton": "ZH",
+     "gottesdienste": "So 14:00"
+    }
+   ],
+   "quelleUrl": "https://www.forum-magazin.ch/ukrainische-mission/"
+  },
+  {
+   "name": "Ukrainische Sprachgemeinschaft (byzantinischer Ritus) Bern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Taubenstrasse 4",
+   "plz": "3011",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "sprache": "uk",
+   "kirchen": [
+    {
+     "name": "Basilika Dreifaltigkeit (Krypta)",
+     "strasse": "Taubenstrasse 4",
+     "plz": "3011",
+     "ort": "Bern",
+     "kanton": "BE"
+    }
+   ],
+   "quelleUrl": "https://www.pfarrblattbern.ch/artikel/wir-brauchen-auch-seelischen-beistand"
+  },
+  {
+   "name": "Communauté catholique ukrainienne (rite byzantin) Lausanne",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "email": "lausanne.ugcc@gmail.com",
+   "sprache": "uk",
+   "kirchen": [
+    {
+     "name": "Église du Sacré-Cœur",
+     "ort": "Lausanne",
+     "kanton": "VD"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/autres-communautes-linguistiques/"
+  },
+  {
+   "name": "Ukrainische Seelsorgestelle des hl. Apostels Andreas (byzantinischer Ritus) – Münsterlingen",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "ort": "Münsterlingen",
+   "kanton": "TG",
+   "adresseIstKirche": true,
+   "sprache": "uk",
+   "kirchen": [
+    {
+     "name": "Klosterkirche St. Remigius",
+     "ort": "Münsterlingen",
+     "kanton": "TG"
+    },
+    {
+     "name": "Gottesdienstort Einsiedeln",
+     "ort": "Einsiedeln",
+     "kanton": "SZ"
+    }
+   ],
+   "quelleUrl": "https://www.kath-tg.ch/sites/default/files/2026-01/Gottesdienstplan%202026.pdf"
+  },
+  {
+   "name": "Tamilische Katholische Mission in der Schweiz (Swiss Tamil Catholic)",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Bederstrasse 76",
+   "plz": "8002",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://srctamil.ch/",
+   "telefon": "044 461 56 43",
+   "sprache": "ta",
+   "kirchen": [
+    {
+     "name": "Gottesdienstort Zürich",
+     "strasse": "Gertrudstrasse 59",
+     "plz": "8003",
+     "ort": "Zürich",
+     "kanton": "ZH"
+    },
+    {
+     "name": "Gottesdienstort Zürich-Seebach",
+     "strasse": "Seebacherstrasse 3",
+     "plz": "8052",
+     "ort": "Zürich-Seebach",
+     "kanton": "ZH"
+    },
+    {
+     "name": "Gottesdienstort Basel",
+     "strasse": "Kannenfeldstrasse 35",
+     "plz": "4056",
+     "ort": "Basel",
+     "kanton": "BS"
+    },
+    {
+     "name": "Gottesdienstort Binningen",
+     "strasse": "Margarethenstrasse 32",
+     "plz": "4102",
+     "ort": "Binningen",
+     "kanton": "BL"
+    },
+    {
+     "name": "Gottesdienstort Suhr",
+     "strasse": "Tramstrasse 38",
+     "plz": "5034",
+     "ort": "Suhr",
+     "kanton": "AG"
+    },
+    {
+     "name": "Gottesdienstort Wabern",
+     "strasse": "Gossetstrasse 8",
+     "plz": "3084",
+     "ort": "Wabern",
+     "kanton": "BE"
+    },
+    {
+     "name": "Gottesdienstort Köniz",
+     "strasse": "Stapfenstrasse 25",
+     "plz": "3098",
+     "ort": "Köniz",
+     "kanton": "BE"
+    },
+    {
+     "name": "Gottesdienstort Thun",
+     "strasse": "Martinstrasse 7",
+     "plz": "3607",
+     "ort": "Thun",
+     "kanton": "BE"
+    },
+    {
+     "name": "Gottesdienstort Lyss",
+     "strasse": "Oberfeldweg 26",
+     "plz": "3250",
+     "ort": "Lyss",
+     "kanton": "BE"
+    },
+    {
+     "name": "Gottesdienstort Langnau",
+     "strasse": "Oberfeldstrasse 6",
+     "plz": "3350",
+     "ort": "Langnau",
+     "kanton": "BE"
+    },
+    {
+     "name": "Gottesdienstort Mariastein",
+     "strasse": "Klosterplatz 2",
+     "plz": "4115",
+     "ort": "Mariastein",
+     "kanton": "SO"
+    },
+    {
+     "name": "Gottesdienstort Luterbach",
+     "strasse": "Hauptstrasse 2",
+     "plz": "4542",
+     "ort": "Luterbach",
+     "kanton": "SO"
+    },
+    {
+     "name": "Gottesdienstort Olten",
+     "strasse": "Engelbergstrasse 25",
+     "plz": "4600",
+     "ort": "Olten",
+     "kanton": "SO"
+    },
+    {
+     "name": "Gottesdienstort Luzern",
+     "strasse": "St. Karlistrasse 23",
+     "plz": "6004",
+     "ort": "Luzern",
+     "kanton": "LU"
+    },
+    {
+     "name": "Gottesdienstort Reiden",
+     "strasse": "Feldstrasse 2",
+     "plz": "6260",
+     "ort": "Reiden",
+     "kanton": "LU"
+    },
+    {
+     "name": "Gottesdienstort Zug",
+     "strasse": "Unter Altstadt 34",
+     "plz": "6300",
+     "ort": "Zug",
+     "kanton": "ZG"
+    },
+    {
+     "name": "Gottesdienstort Schaffhausen",
+     "strasse": "Promenadenstrasse 23",
+     "plz": "8200",
+     "ort": "Schaffhausen",
+     "kanton": "SH"
+    },
+    {
+     "name": "Gottesdienstort Romanshorn",
+     "strasse": "Schlossbergstrasse 24",
+     "plz": "8590",
+     "ort": "Romanshorn",
+     "kanton": "TG"
+    },
+    {
+     "name": "Gottesdienstort St. Gallen",
+     "strasse": "Grenzstrasse 10",
+     "plz": "9000",
+     "ort": "St. Gallen",
+     "kanton": "SG"
+    },
+    {
+     "name": "Gottesdienstort Rapperswil",
+     "strasse": "Herrenberg 45",
+     "plz": "8640",
+     "ort": "Rapperswil",
+     "kanton": "SG"
+    },
+    {
+     "name": "Gottesdienstort Benken",
+     "strasse": "Schulstrasse 7",
+     "plz": "8717",
+     "ort": "Benken",
+     "kanton": "SG"
+    },
+    {
+     "name": "Gottesdienstort Chur",
+     "strasse": "Tödistrasse 10",
+     "plz": "7000",
+     "ort": "Chur",
+     "kanton": "GR"
+    },
+    {
+     "name": "Gottesdienstort Genève",
+     "strasse": "Rue Ferrier 16",
+     "plz": "1202",
+     "ort": "Genève",
+     "kanton": "GE"
+    },
+    {
+     "name": "Gottesdienstort Lausanne",
+     "strasse": "Rue du Valentin 3",
+     "plz": "1004",
+     "ort": "Lausanne",
+     "kanton": "VD"
+    },
+    {
+     "name": "Gottesdienstort La Chaux-de-Fonds",
+     "strasse": "Rue du Commerce 73",
+     "plz": "2300",
+     "ort": "La Chaux-de-Fonds",
+     "kanton": "NE"
+    },
+    {
+     "name": "Gottesdienstort Sion",
+     "strasse": "Rue de Saint-Guérin 3",
+     "plz": "1950",
+     "ort": "Sion",
+     "kanton": "VS"
+    }
+   ],
+   "quelleUrl": "https://srctamil.ch/timetablefull"
+  },
+  {
+   "name": "Katholische Vietnamesen-Mission Schweiz (Mục Vụ Thụy Sĩ)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Kirchplatz 3",
+   "plz": "4614",
+   "ort": "Hägendorf",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://mucvu.ch/",
+   "email": "kath-vietnam-mission@mucvu.ch",
+   "sprache": "vi",
+   "kirchen": [
+    {
+     "name": "Röm.-kath. Kirche Hägendorf",
+     "strasse": "Kirchplatz 3",
+     "plz": "4614",
+     "ort": "Hägendorf",
+     "kanton": "SO"
+    },
+    {
+     "name": "Maria Königin",
+     "strasse": "Kirchweg 2",
+     "plz": "4653",
+     "ort": "Obergösgen",
+     "kanton": "SO"
+    },
+    {
+     "name": "St. Martin",
+     "strasse": "Grundstrasse 4",
+     "plz": "4600",
+     "ort": "Olten",
+     "kanton": "SO"
+    },
+    {
+     "name": "St. Martin",
+     "strasse": "Domherrenstrasse 1",
+     "plz": "4622",
+     "ort": "Egerkingen",
+     "kanton": "SO"
+    },
+    {
+     "name": "Hl. Johannes Maria Vianney",
+     "strasse": "Tramstrasse 55",
+     "plz": "4132",
+     "ort": "Muttenz",
+     "kanton": "BL"
+    },
+    {
+     "name": "Bruder Klaus",
+     "strasse": "Segantinistrasse 26",
+     "plz": "3006",
+     "ort": "Bern",
+     "kanton": "BE"
+    },
+    {
+     "name": "Hl. Antonius",
+     "strasse": "Burgunderstrasse 124",
+     "plz": "3018",
+     "ort": "Bern",
+     "kanton": "BE"
+    },
+    {
+     "name": "St. Maria",
+     "strasse": "Seetalstrasse 18",
+     "plz": "6020",
+     "ort": "Emmenbrücke",
+     "kanton": "LU"
+    },
+    {
+     "name": "Bruder Klaus",
+     "strasse": "Alpenstrasse 20",
+     "plz": "6010",
+     "ort": "Kriens",
+     "kanton": "LU"
+    },
+    {
+     "name": "St. Laurentius",
+     "strasse": "Untere Kirchstrasse 2",
+     "plz": "6252",
+     "ort": "Dagmersellen",
+     "kanton": "LU"
+    },
+    {
+     "name": "Bruder Klaus",
+     "strasse": "Feldstrasse 2",
+     "plz": "6260",
+     "ort": "Reiden",
+     "kanton": "LU"
+    },
+    {
+     "name": "Maria Frieden",
+     "strasse": "Neuhausstrasse 34",
+     "plz": "8600",
+     "ort": "Dübendorf",
+     "kanton": "ZH"
+    },
+    {
+     "name": "Hl. Katharina von Siena",
+     "strasse": "Sunnetalstrasse 4",
+     "plz": "8117",
+     "ort": "Fällanden",
+     "kanton": "ZH"
+    },
+    {
+     "name": "St. Josef",
+     "strasse": "Nägelseestrasse 46",
+     "plz": "8406",
+     "ort": "Winterthur",
+     "kanton": "ZH"
+    },
+    {
+     "name": "St. Meinrad",
+     "strasse": "Mühlematte 3",
+     "plz": "8808",
+     "ort": "Pfäffikon SZ",
+     "kanton": "SZ"
+    },
+    {
+     "name": "St. Otmar",
+     "strasse": "Grenzstrasse 10",
+     "plz": "9000",
+     "ort": "St. Gallen",
+     "kanton": "SG"
+    },
+    {
+     "name": "Santa Maria di Pazzalino",
+     "strasse": "Via alla Chiesa di Pazzalino 9a",
+     "plz": "6963",
+     "ort": "Pregassona (Lugano)",
+     "kanton": "TI"
+    },
+    {
+     "name": "Paroisse St-Joseph",
+     "strasse": "Avenue de Morges 66",
+     "plz": "1004",
+     "ort": "Lausanne",
+     "kanton": "VD"
+    }
+   ],
+   "quelleUrl": "https://mucvu.ch/de/tab-021/"
+  },
+  {
+   "name": "English Speaking Catholic Mission Zurich",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Neptunstrasse 60",
+   "plz": "8032",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.englishmission.ch",
+   "email": "info@englishmission.ch",
+   "gottesdienste": "Sa 18:00; So 11:15",
+   "sprache": "en",
+   "kirchen": [
+    {
+     "name": "Kirche St. Anton",
+     "strasse": "Neptunstrasse 60",
+     "plz": "8032",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://www.englishmission.ch"
+  },
+  {
+   "name": "English Speaking Catholic Community Basel",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pfarrei St. Clara Basel",
+   "ort": "Basel",
+   "kanton": "BS",
+   "website": "https://www.st-clara.ch/pfarrei/fremdsprachen-missionen/englisch-speaking-catholic-community",
+   "telefon": "061 685 94 56",
+   "gottesdienste": "So 12:30",
+   "sprache": "en",
+   "kirchen": [
+    {
+     "name": "Kirche St. Joseph",
+     "ort": "Basel",
+     "gottesdienste": "So 12:30"
+    }
+   ],
+   "quelleUrl": "https://www.st-clara.ch/pfarrei/fremdsprachen-missionen/englisch-speaking-catholic-community"
+  },
+  {
+   "name": "Catholic English Community Lucerne",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Weystrasse 8",
+   "plz": "6006",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.ceclu.ch",
+   "email": "info@ceclu.ch",
+   "telefon": "041 268 24 80",
+   "sprache": "en",
+   "kirchen": [
+    {
+     "name": "Kapelle St. Peter",
+     "ort": "Luzern",
+     "gottesdienste": "Sa 17:30"
+    }
+   ],
+   "quelleUrl": "https://www.migrantenseelsorge-luzern.ch/missionen/englischsprachigen-seelsorge-luzern-und-umgebung/"
+  },
+  {
+   "name": "English Mass in St. Gallen",
+   "art": "mission",
+   "verband": "bistum-stgallen",
+   "strasse": "Grenzstrasse 10",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "telefon": "071 224 06 13",
+   "sprache": "en",
+   "quelleUrl": "https://www.bistum-stgallen.ch/seelsorge/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "English Speaking Roman Catholic Community of Bern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "uebergeordnet": "Pfarrei Bruder Klaus Bern",
+   "strasse": "Segantinistrasse 26a",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "website": "https://www.kathbern.ch/region-bern/pfarrei-bruder-klaus-bern/ueber-uns/anderssprachige-gemeinschaften/english-speaking-community",
+   "telefon": "031 350 14 14",
+   "gottesdienste": "So 09:30",
+   "sprache": "en",
+   "quelleUrl": "https://www.kathbern.ch/region-bern/pfarrei-bruder-klaus-bern/ueber-uns/anderssprachige-gemeinschaften/english-speaking-community"
+  },
+  {
+   "name": "English Language Mission Lausanne",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue de Béthusy 54",
+   "plz": "1012",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.catholicchurchlausanne.org",
+   "email": "mission.anglophone@cath-vd.ch",
+   "telefon": "021 653 91 75",
+   "sprache": "en",
+   "kirchen": [
+    {
+     "name": "Chapelle du Collège Champittet",
+     "plz": "1009",
+     "ort": "Pully",
+     "gottesdienste": "So 10:30"
+    },
+    {
+     "name": "Chapelle Avenue de Béthusy 54",
+     "strasse": "Avenue de Béthusy 54",
+     "plz": "1012",
+     "ort": "Lausanne",
+     "gottesdienste": "Sa 17:30"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/english-language-mission/"
+  },
+  {
+   "name": "Mission Catholique de langue française de Zurich",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "strasse": "Hottingerstrasse 36",
+   "plz": "8032",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.mission-zurich.ch",
+   "email": "secretariat@missioncatholique.ch",
+   "telefon": "044 251 52 55",
+   "gottesdienste": "Di-Fr 18:15; Sa 18:00; So 11:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.mission-zurich.ch/messes-et-offices/"
+  },
+  {
+   "name": "Philippinische Katholische Mission Deutschschweiz",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Schlossbergstrasse 13",
+   "plz": "6312",
+   "ort": "Steinhausen",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "telefon": "041 749 47 47",
+   "sprache": "tl,en",
+   "kirchen": [
+    {
+     "name": "St. Marien",
+     "ort": "Winterthur-Oberwinterthur",
+     "kanton": "ZH"
+    },
+    {
+     "name": "Kirche St. Anton",
+     "strasse": "Kannenfeldstrasse 35",
+     "plz": "4056",
+     "ort": "Basel",
+     "kanton": "BS"
+    },
+    {
+     "name": "Kirche St. Joseph",
+     "ort": "Basel",
+     "kanton": "BS"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-stgallen.ch/seelsorge/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Mission catholique philippine en Suisse romande",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "kanton": "VD",
+   "sprache": "tl,en",
+   "kirchen": [
+    {
+     "name": "Paroisse St-Pierre",
+     "strasse": "Rue du Jura 14",
+     "plz": "1030",
+     "ort": "Bussigny"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/autres-communautes-linguistiques/"
+  },
+  {
+   "name": "Communauté catholique coréenne",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de la Colombière 18",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "sprache": "ko",
+   "kirchen": [
+    {
+     "name": "Paroisse Notre-Dame",
+     "strasse": "Rue de la Colombière 18",
+     "plz": "1260",
+     "ort": "Nyon"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/autres-communautes-linguistiques/"
+  },
+  {
+   "name": "Communauté catholique malgache",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Chemin du Bochet 33",
+   "plz": "1025",
+   "ort": "Saint-Sulpice",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "sprache": "mg",
+   "kirchen": [
+    {
+     "name": "Chapelle Ste-Claire",
+     "strasse": "Chemin du Bochet 33",
+     "plz": "1025",
+     "ort": "Saint-Sulpice"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/autres-communautes-linguistiques/"
+  },
+  {
+   "name": "Paroisse maronite Saints Charbel et Nimatullah",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue du Mail 14",
+   "plz": "1205",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://maronite.ch/",
+   "email": "info@maronite.ch",
+   "telefon": "078 222 88 27",
+   "sprache": "ar",
+   "kirchen": [
+    {
+     "name": "Église Saint-Boniface (Plainpalais)",
+     "strasse": "Avenue du Mail 14",
+     "plz": "1205",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://maronite.ch/"
+  },
+  {
+   "name": "Communauté chaldéenne catholique",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Avenue du Casino 30",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "sprache": "arc,fr",
+   "kirchen": [
+    {
+     "name": "Église du Sacré-Coeur",
+     "strasse": "Avenue du Casino 30",
+     "plz": "1820",
+     "ort": "Montreux"
+    }
+   ],
+   "quelleUrl": "https://www.cath-vd.ch/autres-communautes-linguistiques/"
+  },
+  {
+   "name": "Syro-Malabar Church Switzerland",
+   "art": "mission",
+   "verband": "bistum-chur",
+   "kanton": "ZH",
+   "website": "https://www.syromalabarswiss.com",
+   "sprache": "ml",
+   "kirchen": [
+    {
+     "name": "Pfarrei St. Anton (Syromalabarischer Ritus)",
+     "strasse": "Kannenfeldstrasse 35",
+     "plz": "4056",
+     "ort": "Basel",
+     "kanton": "BS"
+    }
+   ],
+   "quelleUrl": "https://www.zhkath.ch/engagement/migrantenseelsorge-und-integration"
+  },
+  {
+   "name": "Indische Gemeinschaft (Syro-Malankara-Ritus) Bern",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Stapfenstrasse 25",
+   "plz": "3098",
+   "ort": "Köniz",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "telefon": "031 970 05 70",
+   "sprache": "ml",
+   "kirchen": [
+    {
+     "name": "Kirche St. Josef",
+     "strasse": "Stapfenstrasse 25",
+     "plz": "3098",
+     "ort": "Köniz"
+    }
+   ],
+   "quelleUrl": "https://www.kathbern.ch/region-bern/seelsorgeraum-bern-sued/ueber-uns/anderssprachige-gemeinschaften/indische-gemeinschaft"
+  },
+  {
+   "name": "Eritreische katholische Gemeinschaft (Ge'ez-Ritus)",
+   "art": "mission",
+   "verband": "bistum-basel",
+   "strasse": "Engelbergstrasse 11",
+   "plz": "4600",
+   "ort": "Olten",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "sprache": "ti",
+   "kirchen": [
+    {
+     "name": "Kirche St. Michael",
+     "strasse": "Gossetstrasse 8",
+     "plz": "3084",
+     "ort": "Wabern",
+     "kanton": "BE"
+    },
+    {
+     "name": "Pfarrei St. Clara (Mission für Eritreischsprachige)",
+     "ort": "Basel",
+     "kanton": "BS"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-stgallen.ch/seelsorge/seelsorge-in-verschiedenen-sprachen/"
+  },
+  {
+   "name": "Communauté catholique anglophone (Genève)",
+   "art": "mission",
+   "verband": "diocese-lgf",
+   "strasse": "Rue de Montbrillant 57",
+   "plz": "1202",
+   "ort": "Genève",
+   "kanton": "GE",
+   "website": "https://www.eglisecatholique-ge.ch/messes-paroisses/paroisses/communaute-anglophone/",
+   "telefon": "022 733 04 83",
+   "sprache": "en",
+   "quelleUrl": "https://www.eglisecatholique-ge.ch/messes-paroisses/paroisses/communaute-anglophone/"
+  }
+ ]
+}

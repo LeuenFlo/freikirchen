@@ -1,0 +1,2855 @@
+{
+ "verband": {
+  "slug": "ref-zh",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Landeskirche des Kantons Zürich",
+  "kurzname": "Ref. Kirche Kanton Zürich",
+  "kuerzel": "ZH",
+  "website": "https://www.zhref.ch",
+  "farbe": "#2462AA",
+  "standortListeUrl": "https://www.zhref.ch/kirche/kirchgemeinden/verzeichnis-kirchgemeinden",
+  "logoQuelle": "https://www.zhref.ch/themes/custom/zhref/logo.svg",
+  "logoDatei": "logos/ref-zh.svg",
+  "bemerkung": "Grundlage: Verzeichnis der Kirchgemeinden auf zhref.ch (112 Einträge) und die Pfarrstellen-Statistik im Jahresbericht 2025 der Landeskirche (zhref.ch/media/5913: «107 Gemeinden» nach Bezirken, Stand 31.12.2025, dazu 3 fremdsprachige Kirchgemeinschaften). Das Verzeichnis enthält genau diese 107 Kirchgemeinden plus die drei fremdsprachigen Kirchgemeinschaften (französisch, italienisch/Waldenser, spanisch), die Gehörlosengemeinde und den Stadtverband Winterthur (Verband, kein Eintrag). Die seit 2019 fusionierte Kirchgemeinde Zürich ist in ihre 10 Kirchenkreise aufgeteilt (uebergeordnet «Reformierte Kirchgemeinde Zürich», Kirchen als Unterliste gemäss reformiert-zuerich.ch/kirchgemeinde/kirchen); Zürich Hirzenbach und Zürich Witikon sind weiterhin eigenständige Kirchgemeinden. Die sieben Winterthurer Kirchgemeinden sind eigenständig (uebergeordnet Stadtverband). Erfasst: 106 Kirchgemeinden + 10 Kirchenkreise + 3 fremdsprachige Gemeinden + Gehörlosengemeinde = 120 Einträge. Angekündigte Fusion: Kloten, Opfikon und Wallisellen zur Kirchgemeinde «An der Glatt» per 1.1.2028 – bis dahin drei Einträge. Adressen = Sekretariat/Verwaltung laut Website (adresseIstKirche false) oder, wo so angegeben, Kirche; private Adressen von Behördenmitgliedern und persönliche E-Mails/Mobilnummern weggelassen. Kirchen-Unterlisten nur, wo die Website sie mit Ort nennt (bei fusionierten Kirchgemeinden teils unvollständig)."
+ },
+ "gemeinden": [
+  {
+   "name": "Reformierte Kirchgemeinde Andelfingen",
+   "art": "kirchgemeinde",
+   "strasse": "Landstrasse 45",
+   "plz": "8450",
+   "ort": "Andelfingen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-andelfingen.ch/",
+   "email": "sekretariat.kirche@ref-andelfingen.ch",
+   "telefon": "052 317 26 45",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Adlikon",
+    "Andelfingen",
+    "Alten",
+    "Dätwil",
+    "Humlikon",
+    "Kleinandelfingen",
+    "Niederwil",
+    "Oerlingen"
+   ],
+   "quelleUrl": "https://www.ref-andelfingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bäretswil",
+   "art": "kirchgemeinde",
+   "strasse": "Schulhausstrasse 12",
+   "plz": "8344",
+   "ort": "Bäretswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirche-baeretswil.ch/",
+   "email": "sekretariat@refkirche-baeretswil.ch",
+   "telefon": "043 833 65 51",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bäretswil"
+   ],
+   "quelleUrl": "https://www.refkirche-baeretswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bauma-Sternenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Hörnlistrasse 7",
+   "plz": "8494",
+   "ort": "Bauma",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchebauma.ch/",
+   "email": "sekretariat@kirchebauma.ch",
+   "telefon": "052 386 38 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bauma",
+    "Sternenberg"
+   ],
+   "quelleUrl": "https://www.kirchebauma.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Birmensdorf-Aesch",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 10",
+   "plz": "8903",
+   "ort": "Birmensdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-birmensdorf-aesch.ch/",
+   "email": "sekretariat@kirche-birmensdorf-aesch.ch",
+   "telefon": "044 737 21 35",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Birmensdorf",
+    "Aesch"
+   ],
+   "quelleUrl": "https://www.kirche-birmensdorf-aesch.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Breite",
+   "art": "kirchgemeinde",
+   "strasse": "Lindauerstrasse 1",
+   "plz": "8309",
+   "ort": "Nürensdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://ref-breite.ch/",
+   "email": "sekretariat@ref-breite.ch",
+   "telefon": "044 555 40 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bassersdorf-Nürensdorf",
+    "Brütten",
+    "Lindau"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Bassersdorf",
+     "strasse": "Gerlisbergstrasse",
+     "ort": "Bassersdorf"
+    },
+    {
+     "name": "Kapelle St. Oswald Breite",
+     "ort": "Nürensdorf"
+    }
+   ],
+   "quelleUrl": "https://ref-breite.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Brüttiseller Kreuz",
+   "art": "kirchgemeinde",
+   "strasse": "Schüracherstrasse 10",
+   "plz": "8306",
+   "ort": "Brüttisellen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-bk.ch/",
+   "email": "info@ref-bk.ch",
+   "telefon": "044 542 68 48",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dietlikon",
+    "Wangen-Brüttisellen"
+   ],
+   "quelleUrl": "https://www.ref-bk.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bubikon",
+   "art": "kirchgemeinde",
+   "plz": "8633",
+   "ort": "Wolfhausen",
+   "kanton": "ZH",
+   "website": "https://www.refkirche-bubikon.ch",
+   "telefon": "055 263 13 84",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bubikon"
+   ],
+   "quelleUrl": "https://www.refkirche-bubikon.ch/index.php/kontakt"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bülach",
+   "art": "kirchgemeinde",
+   "strasse": "Grampenweg 5",
+   "plz": "8180",
+   "ort": "Bülach",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refbuelach.ch",
+   "email": "sekretariat@refkirchebuelach.ch",
+   "telefon": "043 411 41 41",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bülach"
+   ],
+   "quelleUrl": "https://refbuelach.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dägerlen",
+   "art": "kirchgemeinde",
+   "strasse": "Eichmühlestrasse 7",
+   "plz": "8471",
+   "ort": "Dägerlen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchedaegerlen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dägerlen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Dägerlen",
+     "strasse": "Eichmühlestrasse",
+     "plz": "8471",
+     "ort": "Dägerlen"
+    }
+   ],
+   "quelleUrl": "https://www.kirchedaegerlen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dättlikon-Pfungen",
+   "art": "kirchgemeinde",
+   "strasse": "Hinterdorfstrasse 8",
+   "plz": "8422",
+   "ort": "Pfungen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-daettlikon-pfungen.ch/",
+   "email": "sekretariat@ref-daettlikon-pfungen.ch",
+   "telefon": "052 315 14 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dättlikon",
+    "Pfungen"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Dättlikon",
+     "strasse": "Kirchgasse",
+     "plz": "8421",
+     "ort": "Dättlikon"
+    }
+   ],
+   "quelleUrl": "https://www.ref-daettlikon-pfungen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dielsdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Wehntalerstrasse 19",
+   "plz": "8157",
+   "ort": "Dielsdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-dielsdorf.ch/",
+   "telefon": "044 853 18 09",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dielsdorf"
+   ],
+   "quelleUrl": "https://www.kirche-dielsdorf.ch/kontakt-sekretariat"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dietikon",
+   "art": "kirchgemeinde",
+   "strasse": "Bremgartnerstrasse 47",
+   "plz": "8953",
+   "ort": "Dietikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-dietikon.ch/",
+   "email": "sekretariat@ref-dietikon.ch",
+   "telefon": "044 330 22 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dietikon"
+   ],
+   "quelleUrl": "https://www.ref-dietikon.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dorf",
+   "art": "kirchgemeinde",
+   "plz": "8458",
+   "ort": "Dorf",
+   "kanton": "ZH",
+   "website": "https://www.kirche-dorf.ch/",
+   "email": "praesidium@kirche-dorf.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Dorf",
+     "plz": "8458",
+     "ort": "Dorf"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-dorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dübendorf-Schwerzenbach",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 37",
+   "plz": "8600",
+   "ort": "Dübendorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.rez.ch/",
+   "telefon": "044 801 10 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dübendorf",
+    "Schwerzenbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche im Wil",
+     "strasse": "Fällandenstrasse 1",
+     "plz": "8600",
+     "ort": "Dübendorf"
+    },
+    {
+     "name": "Kirche Schwerzenbach",
+     "strasse": "Kirchstrasse",
+     "plz": "8603",
+     "ort": "Schwerzenbach"
+    }
+   ],
+   "quelleUrl": "https://www.rez.ch/kontaktadressen.htm"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dürnten",
+   "art": "kirchgemeinde",
+   "strasse": "Bubikonerstrasse 2",
+   "plz": "8635",
+   "ort": "Dürnten",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refduernten.ch",
+   "email": "sekretariat@refduernten.ch",
+   "telefon": "055 240 71 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dürnten"
+   ],
+   "quelleUrl": "https://www.refduernten.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Egg",
+   "art": "kirchgemeinde",
+   "strasse": "Forchstrasse 129",
+   "plz": "8132",
+   "ort": "Egg",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-egg.ch/",
+   "email": "sekretariat@ref-egg.ch",
+   "telefon": "043 277 20 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Egg"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Egg",
+     "strasse": "Dorfstrasse",
+     "plz": "8132",
+     "ort": "Egg"
+    }
+   ],
+   "quelleUrl": "https://www.ref-egg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Eglisau",
+   "art": "kirchgemeinde",
+   "strasse": "Chilengass 11",
+   "plz": "8193",
+   "ort": "Eglisau",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kircheeglisau.ch/",
+   "email": "sekretariat@kircheeglisau.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Eglisau"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Eglisau",
+     "strasse": "Chilengass 10",
+     "plz": "8193",
+     "ort": "Eglisau"
+    }
+   ],
+   "quelleUrl": "https://www.kircheeglisau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Embrach-Oberembrach-Lufingen",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrhausstrasse 2",
+   "plz": "8424",
+   "ort": "Embrach",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-embrach.ch/",
+   "email": "sekretariat@ref-embrach.ch",
+   "telefon": "044 865 12 66",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Embrach",
+    "Oberembrach",
+    "Lufingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Embrach",
+     "strasse": "Pfarrhausstrasse 2",
+     "plz": "8424",
+     "ort": "Embrach"
+    },
+    {
+     "name": "Kirche Lufingen",
+     "strasse": "Moosbrunnenstrasse 14",
+     "plz": "8426",
+     "ort": "Lufingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-embrach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Erlenbach",
+   "art": "kirchgemeinde",
+   "strasse": "Schulhausstrasse 40",
+   "plz": "8703",
+   "ort": "Erlenbach",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-erlenbach.ch/",
+   "email": "sekretariat@ref-erlenbach.ch",
+   "telefon": "044 911 03 83",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Erlenbach"
+   ],
+   "quelleUrl": "https://www.ref-erlenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Eulachtal",
+   "art": "kirchgemeinde",
+   "strasse": "Lindenplatz 1",
+   "plz": "8353",
+   "ort": "Elgg",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-eulachtal.ch/",
+   "email": "verwaltung@kirche-eulachtal.ch",
+   "telefon": "052 550 25 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Elgg",
+    "Elsau",
+    "Schlatt"
+   ],
+   "quelleUrl": "https://www.kirche-eulachtal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Fällanden",
+   "art": "kirchgemeinde",
+   "strasse": "Schwerzenbachstrasse 10",
+   "plz": "8117",
+   "ort": "Fällanden",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirchefaellanden.ch/",
+   "email": "sekretariat@refkirchefaellanden.ch",
+   "telefon": "044 887 04 04",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fällanden",
+    "Benglen",
+    "Pfaffhausen"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Fällanden",
+     "strasse": "Chilewäg 1",
+     "plz": "8117",
+     "ort": "Fällanden"
+    }
+   ],
+   "quelleUrl": "https://www.refkirchefaellanden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Fehraltorf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "8320",
+   "ort": "Fehraltorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://kirche-fehraltorf.ch/",
+   "email": "sekretariat@kirche-fehraltorf.ch",
+   "telefon": "044 956 50 70",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fehraltorf"
+   ],
+   "quelleUrl": "https://kirche-fehraltorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Feuerthalen",
+   "art": "kirchgemeinde",
+   "strasse": "Schulstrasse 11",
+   "plz": "8245",
+   "ort": "Feuerthalen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-feuerthalen.ch/",
+   "email": "sekretariat@ref-feuerthalen.ch",
+   "telefon": "052 659 26 21",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Feuerthalen"
+   ],
+   "quelleUrl": "https://www.ref-feuerthalen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Fischenthal",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 1",
+   "plz": "8497",
+   "ort": "Fischenthal",
+   "kanton": "ZH",
+   "website": "https://www.refkirchefischenthal.ch/",
+   "telefon": "055 245 11 65",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fischenthal"
+   ],
+   "quelleUrl": "https://www.refkirchefischenthal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Flaachtal",
+   "art": "kirchgemeinde",
+   "strasse": "Chloster 6",
+   "plz": "8415",
+   "ort": "Berg am Irchel",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-flaachtal.ch/",
+   "email": "sekretariat@ref-flaachtal.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Berg am Irchel",
+    "Buch am Irchel",
+    "Flaach",
+    "Volken"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Flaach",
+     "strasse": "Bergstrasse 10",
+     "plz": "8416",
+     "ort": "Flaach"
+    },
+    {
+     "name": "Kirche Berg a. I.",
+     "strasse": "Chileweg 2a",
+     "plz": "8415",
+     "ort": "Berg am Irchel"
+    },
+    {
+     "name": "Kirche Buch a. I.",
+     "strasse": "Kirchweg 15",
+     "plz": "8414",
+     "ort": "Buch am Irchel"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-flaachtal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Furttal",
+   "art": "kirchgemeinde",
+   "strasse": "Watterstrasse 18",
+   "plz": "8105",
+   "ort": "Regensdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://kirche-furttal.ch/",
+   "email": "info@kirche-furttal.ch",
+   "telefon": "044 520 44 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchs ZH",
+    "Dällikon",
+    "Regensdorf"
+   ],
+   "quelleUrl": "https://kirche-furttal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Glattfelden",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrgasse 4",
+   "plz": "8192",
+   "ort": "Glattfelden",
+   "kanton": "ZH",
+   "website": "https://kircheglattfelden.ch/",
+   "email": "sekretariat@kircheglattfelden.ch",
+   "telefon": "044 867 20 36",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Glattfelden"
+   ],
+   "quelleUrl": "https://kircheglattfelden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gossau",
+   "art": "kirchgemeinde",
+   "strasse": "Bergstrasse 31",
+   "plz": "8625",
+   "ort": "Gossau ZH",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refgossau.ch",
+   "email": "info@refgossau.ch",
+   "telefon": "044 975 30 68",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gossau ZH"
+   ],
+   "quelleUrl": "https://www.refgossau.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Greifensee",
+   "art": "kirchgemeinde",
+   "strasse": "Im Städtli 2",
+   "plz": "8606",
+   "ort": "Greifensee",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-greifensee.ch",
+   "email": "info@ref-greifensee.ch",
+   "telefon": "044 941 55 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Greifensee"
+   ],
+   "quelleUrl": "https://www.ref-greifensee.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grüningen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgass 5",
+   "plz": "8627",
+   "ort": "Grüningen",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.kirchegrueningen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grüningen"
+   ],
+   "kirchen": [
+    {
+     "name": "Schlosskirche Grüningen",
+     "strasse": "Kirchgass 5",
+     "plz": "8627",
+     "ort": "Grüningen"
+    }
+   ],
+   "quelleUrl": "https://www.kirchegrueningen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Henggart",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 15",
+   "plz": "8444",
+   "ort": "Henggart",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-henggart.ch/",
+   "email": "sekretariat@kirche-henggart.ch",
+   "telefon": "052 316 12 12",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Henggart"
+   ],
+   "quelleUrl": "https://www.kirche-henggart.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Herrliberg",
+   "art": "kirchgemeinde",
+   "strasse": "Schulhausstrasse 40",
+   "plz": "8704",
+   "ort": "Herrliberg",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-herrliberg.ch/",
+   "email": "sekretariat@ref-herrliberg.ch",
+   "telefon": "044 915 15 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Herrliberg"
+   ],
+   "quelleUrl": "https://www.ref-herrliberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hettlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchsteig 7",
+   "plz": "8442",
+   "ort": "Hettlingen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-hettlingen.ch/",
+   "email": "ref-hettlingen@ref-hettlingen.ch",
+   "telefon": "052 301 12 81",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hettlingen"
+   ],
+   "quelleUrl": "https://www.ref-hettlingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hinwil",
+   "art": "kirchgemeinde",
+   "strasse": "Felsenhofstrasse 9",
+   "plz": "8340",
+   "ort": "Hinwil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-hinwil.ch",
+   "email": "info@ref-hinwil.ch",
+   "telefon": "044 937 14 37",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hinwil"
+   ],
+   "quelleUrl": "https://www.ref-hinwil.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hittnau",
+   "art": "kirchgemeinde",
+   "strasse": "Dürstelenstrasse 6",
+   "plz": "8335",
+   "ort": "Hittnau",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchehittnau.ch/",
+   "telefon": "044 950 17 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hittnau"
+   ],
+   "quelleUrl": "https://www.kirchehittnau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Horgen",
+   "art": "kirchgemeinde",
+   "strasse": "Kelliweg 21",
+   "plz": "8810",
+   "ort": "Horgen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refhorgen.ch/",
+   "email": "sekretariat@refhorgen.ch",
+   "telefon": "044 727 47 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Horgen"
+   ],
+   "quelleUrl": "https://refhorgen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Illnau-Effretikon",
+   "art": "kirchgemeinde",
+   "strasse": "Rebbuckstrasse 1",
+   "plz": "8307",
+   "ort": "Effretikon",
+   "kanton": "ZH",
+   "website": "https://www.refilef.ch",
+   "email": "sekretariat@refilef.ch",
+   "telefon": "052 343 21 17",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Illnau-Effretikon",
+    "Kyburg"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Effretikon",
+     "strasse": "Rebbuckstrasse 1",
+     "plz": "8307",
+     "ort": "Effretikon"
+    },
+    {
+     "name": "Kirche Illnau",
+     "strasse": "Chilerain",
+     "plz": "8308",
+     "ort": "Illnau"
+    },
+    {
+     "name": "Kapelle Rikon",
+     "strasse": "Dorfstrasse",
+     "plz": "8307",
+     "ort": "Effretikon"
+    },
+    {
+     "name": "Kirche Kyburg",
+     "strasse": "Dorfstrasse 20",
+     "plz": "8314",
+     "ort": "Kyburg"
+    }
+   ],
+   "quelleUrl": "https://www.refilef.ch/lageplan"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kappel am Albis",
+   "art": "kirchgemeinde",
+   "plz": "8926",
+   "ort": "Kappel am Albis",
+   "kanton": "ZH",
+   "website": "https://www.kirchekappel.ch/",
+   "telefon": "044 764 12 59",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kappel am Albis"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Kappel (Klosterkirche)",
+     "strasse": "Kappelerhof",
+     "plz": "8926",
+     "ort": "Kappel am Albis"
+    }
+   ],
+   "quelleUrl": "https://www.kirchekappel.ch/ueber_uns/kontakte/pfarramt/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kilchberg",
+   "art": "kirchgemeinde",
+   "strasse": "Stockenstrasse 150",
+   "plz": "8802",
+   "ort": "Kilchberg",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkilch.ch",
+   "email": "info@refkilch.ch",
+   "telefon": "044 715 56 51",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kilchberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Kilchberg",
+     "strasse": "Dorfstrasse 117",
+     "plz": "8802",
+     "ort": "Kilchberg"
+    }
+   ],
+   "quelleUrl": "https://refkilch.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kloten",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 30",
+   "plz": "8302",
+   "ort": "Kloten",
+   "kanton": "ZH",
+   "website": "https://www.ref-kloten.ch/",
+   "email": "sekretariat@ref-kloten.ch",
+   "telefon": "044 815 50 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kloten"
+   ],
+   "quelleUrl": "https://www.ref-kloten.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Knonau",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorfstrasse 2",
+   "plz": "8934",
+   "ort": "Knonau",
+   "kanton": "ZH",
+   "website": "https://www.kircheknonau.ch/",
+   "email": "sekretariat@kircheknonau.ch",
+   "telefon": "043 530 02 66",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Knonau"
+   ],
+   "quelleUrl": "https://www.kircheknonau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Knonauer Amt",
+   "art": "kirchgemeinde",
+   "strasse": "Zürichstrasse 94",
+   "plz": "8910",
+   "ort": "Affoltern am Albis",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-knonaueramt.ch/",
+   "email": "kirche@ref-knonaueramt.ch",
+   "telefon": "044 552 73 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aeugst",
+    "Affoltern",
+    "Bonstetten",
+    "Hausen",
+    "Hedingen",
+    "Maschwanden",
+    "Mettmenstetten",
+    "Ottenbach",
+    "Rifferswil"
+   ],
+   "quelleUrl": "https://www.ref-knonaueramt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Küsnacht",
+   "art": "kirchgemeinde",
+   "strasse": "Untere Heslibachstrasse 2",
+   "plz": "8700",
+   "ort": "Küsnacht",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.rkk.ch/",
+   "email": "ref.admin@kuesnacht.ch",
+   "telefon": "044 914 20 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Küsnacht"
+   ],
+   "quelleUrl": "https://www.rkk.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Laufen am Rheinfall",
+   "art": "kirchgemeinde",
+   "strasse": "Laufen am Rheinfall 7",
+   "plz": "8447",
+   "ort": "Dachsen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kircheamrheinfall.ch/",
+   "telefon": "052 659 66 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dachsen",
+    "Flurlingen",
+    "Laufen am Rheinfall",
+    "Uhwiesen"
+   ],
+   "quelleUrl": "https://www.kircheamrheinfall.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Männedorf",
+   "art": "kirchgemeinde",
+   "strasse": "Alte Landstrasse 254",
+   "plz": "8708",
+   "ort": "Männedorf",
+   "kanton": "ZH",
+   "website": "https://www.ref-maennedorf.ch",
+   "telefon": "044 921 50 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Männedorf"
+   ],
+   "quelleUrl": "https://www.ref-maennedorf.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Maur",
+   "art": "kirchgemeinde",
+   "strasse": "Leeacherstrasse 31",
+   "plz": "8123",
+   "ort": "Ebmatingen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://kirche-maur.ch",
+   "email": "sekretariat@kirchemaur.ch",
+   "telefon": "044 980 03 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Maur",
+    "Ebmatingen",
+    "Binz",
+    "Forch",
+    "Scheuren",
+    "Aesch"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Maur",
+     "strasse": "Kirchrain",
+     "plz": "8124",
+     "ort": "Maur"
+    }
+   ],
+   "quelleUrl": "https://kirche-maur.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Meilen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 2",
+   "plz": "8706",
+   "ort": "Meilen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-meilen.ch/",
+   "email": "sekretariat@ref-meilen.ch",
+   "telefon": "044 923 13 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Meilen"
+   ],
+   "quelleUrl": "https://www.ref-meilen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Mönchaltorf",
+   "art": "kirchgemeinde",
+   "strasse": "Chilenrain 11",
+   "plz": "8618",
+   "ort": "Oetwil am See",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchemoenchaltorf.ch/",
+   "email": "sekretariat@ref-moenchaltorf-oetwil.ch",
+   "telefon": "043 844 96 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Mönchaltorf"
+   ],
+   "quelleUrl": "https://www.kirchemoenchaltorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Neftenbach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 1",
+   "plz": "8413",
+   "ort": "Neftenbach",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-neftenbach.ch/",
+   "email": "sekretariat@kirche-neftenbach.ch",
+   "telefon": "052 315 14 43",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Neftenbach"
+   ],
+   "quelleUrl": "https://www.kirche-neftenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Niederhasli-Niederglatt",
+   "art": "kirchgemeinde",
+   "strasse": "Nöschikonerstrasse 3",
+   "plz": "8155",
+   "ort": "Niederhasli",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkinini.ch/",
+   "email": "sekretariat@refkinini.ch",
+   "telefon": "044 850 72 14",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Niederhasli",
+    "Niederglatt"
+   ],
+   "quelleUrl": "https://refkinini.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberglatt",
+   "art": "kirchgemeinde",
+   "strasse": "Rümlangstrasse 5",
+   "plz": "8154",
+   "ort": "Oberglatt",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kircheoberglatt.ch/",
+   "email": "sekretariat@kircheoberglatt.ch",
+   "telefon": "044 850 20 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberglatt"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberglatt",
+     "strasse": "Rümlangstrasse 7",
+     "plz": "8154",
+     "ort": "Oberglatt"
+    }
+   ],
+   "quelleUrl": "https://www.kircheoberglatt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberrieden",
+   "art": "kirchgemeinde",
+   "strasse": "Alte Landstrasse 36a",
+   "plz": "8942",
+   "ort": "Oberrieden",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-oberrieden.ch/",
+   "email": "info@refkioberrieden.ch",
+   "telefon": "044 720 49 63",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberrieden"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Oberrieden",
+     "strasse": "Kirchstrasse 5",
+     "plz": "8942",
+     "ort": "Oberrieden"
+    }
+   ],
+   "quelleUrl": "https://www.ref-oberrieden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Obfelden",
+   "art": "kirchgemeinde",
+   "strasse": "Chileweg 12",
+   "plz": "8912",
+   "ort": "Obfelden",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.kircheobfelden.ch/",
+   "email": "sekretariat@kircheobfelden.ch",
+   "telefon": "043 817 10 11",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Obfelden"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Obfelden",
+     "strasse": "Chileweg 12",
+     "plz": "8912",
+     "ort": "Obfelden"
+    }
+   ],
+   "quelleUrl": "https://www.kircheobfelden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oetwil am See",
+   "art": "kirchgemeinde",
+   "strasse": "Chilenrain 11",
+   "plz": "8618",
+   "ort": "Oetwil am See",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-oetwil.ch/",
+   "email": "sekretariat@ref-moenchaltorf-oetwil.ch",
+   "telefon": "043 844 96 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oetwil am See"
+   ],
+   "quelleUrl": "https://www.kirche-oetwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Opfikon",
+   "art": "kirchgemeinde",
+   "strasse": "Oberhauserstrasse 71",
+   "plz": "8152",
+   "ort": "Glattbrugg",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-opfikon.ch/",
+   "email": "sekretariat@ref-opfikon.ch",
+   "telefon": "044 828 15 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Opfikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Opfikon",
+     "strasse": "Oberhauserstrasse 71",
+     "plz": "8152",
+     "ort": "Glattbrugg"
+    }
+   ],
+   "quelleUrl": "https://www.ref-opfikon.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Otelfingen-Boppelsen-Hüttikon",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrhausweg 1",
+   "plz": "8112",
+   "ort": "Otelfingen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-otelfingen.ch/",
+   "email": "sekretariat@kirche-otelfingen.ch",
+   "telefon": "044 844 23 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Otelfingen",
+    "Boppelsen",
+    "Hüttikon"
+   ],
+   "quelleUrl": "https://www.kirche-otelfingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Pfäffikon",
+   "art": "kirchgemeinde",
+   "strasse": "Seestrasse 45",
+   "plz": "8330",
+   "ort": "Pfäffikon ZH",
+   "kanton": "ZH",
+   "website": "https://www.refkirchepfaeffikon.ch",
+   "email": "sekretariat@refkirchepfaeffikon.ch",
+   "telefon": "044 950 02 65",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Pfäffikon ZH"
+   ],
+   "quelleUrl": "https://www.refkirchepfaeffikon.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rafz",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 9",
+   "plz": "8197",
+   "ort": "Rafz",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirche-rafz.ch/",
+   "email": "sekretariat@refkirche-rafz.ch",
+   "telefon": "043 433 53 16",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rafz"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Rafz",
+     "strasse": "Chilegass",
+     "plz": "8197",
+     "ort": "Rafz"
+    }
+   ],
+   "quelleUrl": "https://www.refkirche-rafz.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Regensberg",
+   "art": "kirchgemeinde",
+   "strasse": "Oberburg 19",
+   "plz": "8158",
+   "ort": "Regensberg",
+   "kanton": "ZH",
+   "website": "https://www.kirche-regensberg.ch/",
+   "telefon": "044 853 12 62",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Regensberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Regensberg",
+     "strasse": "Oberburg 19",
+     "plz": "8158",
+     "ort": "Regensberg"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-regensberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Richterswil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 75",
+   "plz": "8805",
+   "ort": "Richterswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refrichterswil.ch/",
+   "email": "info@refrichterswil.ch",
+   "telefon": "044 784 14 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Richterswil"
+   ],
+   "quelleUrl": "https://www.refrichterswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rorbas-Freienstein-Teufen",
+   "art": "kirchgemeinde",
+   "strasse": "Irchelstrasse 12",
+   "plz": "8427",
+   "ort": "Freienstein",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-rft.ch/",
+   "email": "sekretariat@kirche-rft.ch",
+   "telefon": "044 865 60 68",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rorbas",
+    "Freienstein-Teufen"
+   ],
+   "quelleUrl": "https://www.kirche-rft.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rümlang",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 11",
+   "plz": "8153",
+   "ort": "Rümlang",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refkircheruemlang.ch/",
+   "email": "sekretariat@refkircheruemlang.ch",
+   "telefon": "044 500 27 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rümlang"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Rümlang",
+     "strasse": "Kirchstrasse",
+     "plz": "8153",
+     "ort": "Rümlang"
+    }
+   ],
+   "quelleUrl": "https://www.refkircheruemlang.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüschlikon",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 41",
+   "plz": "8803",
+   "ort": "Rüschlikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-rueschlikon.ch/",
+   "email": "sekretariat@refrueschlikon.ch",
+   "telefon": "044 724 16 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rüschlikon"
+   ],
+   "quelleUrl": "https://www.ref-rueschlikon.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Russikon",
+   "art": "kirchgemeinde",
+   "strasse": "Im Berg 2",
+   "plz": "8332",
+   "ort": "Russikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kircherussikon.ch/",
+   "email": "sekretariat@kircherussikon.ch",
+   "telefon": "044 954 24 52",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Russikon"
+   ],
+   "quelleUrl": "https://www.kircherussikon.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüti",
+   "art": "kirchgemeinde",
+   "strasse": "Amthofstrasse 12",
+   "plz": "8630",
+   "ort": "Rüti ZH",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refrueti.ch",
+   "email": "info@refrueti.ch",
+   "telefon": "055 240 25 37",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rüti ZH"
+   ],
+   "quelleUrl": "https://refrueti.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schlieren",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 5",
+   "plz": "8952",
+   "ort": "Schlieren",
+   "kanton": "ZH",
+   "website": "https://www.ref-schlieren.ch/",
+   "email": "sekretariat@ref-schlieren.ch",
+   "telefon": "044 330 22 01",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schlieren"
+   ],
+   "quelleUrl": "https://www.ref-schlieren.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schönenberg-Hütten",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 3",
+   "plz": "8825",
+   "ort": "Hütten",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-schoenenberg-huetten.ch/",
+   "email": "sekretariat@ref-schoenenberg-huetten.ch",
+   "telefon": "043 888 51 44",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schönenberg",
+    "Hütten"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Schönenberg",
+     "strasse": "Höhenweg",
+     "plz": "8824",
+     "ort": "Schönenberg"
+    },
+    {
+     "name": "Ref. Kirche Hütten",
+     "strasse": "Dorfstrasse",
+     "plz": "8825",
+     "ort": "Hütten"
+    }
+   ],
+   "quelleUrl": "https://www.ref-schoenenberg-huetten.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Seegräben",
+   "art": "kirchgemeinde",
+   "strasse": "Aathalstrasse 15",
+   "plz": "8607",
+   "ort": "Aathal-Seegräben",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-seegraeben.ch",
+   "telefon": "044 932 33 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Seegräben"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Seegräben",
+     "ort": "Seegräben"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-seegraeben.ch/die-menschen/pfarrer"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Seuzach-Thurtal",
+   "art": "kirchgemeinde",
+   "strasse": "Stationsstrasse 34",
+   "plz": "8472",
+   "ort": "Seuzach",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.reformiert-seuzach-thurtal.ch/",
+   "telefon": "052 335 31 39",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Altikon",
+    "Dinhard",
+    "Ellikon",
+    "Seuzach",
+    "Rickenbach",
+    "Thalheim"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Seuzach",
+     "strasse": "Kirchgasse 27",
+     "plz": "8472",
+     "ort": "Seuzach"
+    },
+    {
+     "name": "Kirche Altikon",
+     "strasse": "Kirchrain 7a",
+     "plz": "8479",
+     "ort": "Altikon"
+    },
+    {
+     "name": "Kirche Dinhard",
+     "strasse": "Chileweg 1",
+     "plz": "8474",
+     "ort": "Dinhard"
+    },
+    {
+     "name": "Kirche Ellikon",
+     "strasse": "Bergstrasse 8",
+     "plz": "8548",
+     "ort": "Ellikon an der Thur"
+    },
+    {
+     "name": "Kirche Rickenbach",
+     "strasse": "Austrasse 7",
+     "plz": "8545",
+     "ort": "Rickenbach"
+    },
+    {
+     "name": "Kirche Thalheim",
+     "strasse": "Thurtalstrasse 20",
+     "plz": "8478",
+     "ort": "Thalheim an der Thur"
+    }
+   ],
+   "quelleUrl": "https://www.reformiert-seuzach-thurtal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sihltal",
+   "art": "kirchgemeinde",
+   "strasse": "Webereistrasse 31",
+   "plz": "8134",
+   "ort": "Adliswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refsihltal.ch",
+   "email": "verwaltung@refsihltal.ch",
+   "telefon": "043 377 19 99",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Adliswil",
+    "Langnau am Albis"
+   ],
+   "quelleUrl": "https://www.refsihltal.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sitzberg",
+   "art": "kirchgemeinde",
+   "plz": "8495",
+   "ort": "Schmidrüti",
+   "kanton": "ZH",
+   "website": "https://www.kirche-sitzberg.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sitzberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Sitzberg",
+     "plz": "8495",
+     "ort": "Schmidrüti"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-sitzberg.ch/html/impressum.html"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Stadlerberg",
+   "art": "kirchgemeinde",
+   "strasse": "Chilenweg 5",
+   "plz": "8174",
+   "ort": "Stadel",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-stadlerberg.ch/",
+   "email": "sekretariat@kirche-stadlerberg.ch",
+   "telefon": "043 433 08 78",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stadel",
+    "Bachs"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Stadel",
+     "strasse": "Chilenweg",
+     "plz": "8174",
+     "ort": "Stadel"
+    },
+    {
+     "name": "Kirche Bachs",
+     "plz": "8164",
+     "ort": "Bachs"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-stadlerberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Stäfa-Hombrechtikon",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnweg 6",
+   "plz": "8634",
+   "ort": "Hombrechtikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-staefa-hombrechtikon.ch/",
+   "email": "sekretariat@ref-staefa-hombrechtikon.ch",
+   "telefon": "043 543 96 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stäfa",
+    "Hombrechtikon"
+   ],
+   "quelleUrl": "https://www.ref-staefa-hombrechtikon.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Stallikon-Wettswil",
+   "art": "kirchgemeinde",
+   "strasse": "Husächerstrasse 12",
+   "plz": "8907",
+   "ort": "Wettswil",
+   "kanton": "ZH",
+   "website": "https://kirche-stallikon-wettswil.ch/",
+   "email": "ref@stawet.ch",
+   "telefon": "044 700 20 44",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stallikon",
+    "Wettswil am Albis"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Stallikon",
+     "strasse": "Chilegass",
+     "plz": "8143",
+     "ort": "Stallikon"
+    },
+    {
+     "name": "Reformierte Kirche Wettswil",
+     "strasse": "Husächerstrasse 12",
+     "plz": "8907",
+     "ort": "Wettswil"
+    }
+   ],
+   "quelleUrl": "https://kirche-stallikon-wettswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Stammheim",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorf 13",
+   "plz": "8476",
+   "ort": "Unterstammheim",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-stammheim.ch/",
+   "email": "sekretariat@kirche-stammheim.ch",
+   "telefon": "052 745 11 59",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Stammheim"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Unterstammheim",
+     "strasse": "Oberdorf 13",
+     "plz": "8476",
+     "ort": "Unterstammheim"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-stammheim.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Steinmaur-Neerach",
+   "art": "kirchgemeinde",
+   "strasse": "Schulwiesstrasse 7",
+   "plz": "8162",
+   "ort": "Steinmaur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refsteinmaur-neerach.ch/",
+   "email": "sekretariat@refsteinmaur-neerach.ch",
+   "telefon": "044 854 07 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Steinmaur",
+    "Neerach"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Steinmaur-Neerach",
+     "strasse": "Hauptstrasse 58",
+     "plz": "8162",
+     "ort": "Steinmaur"
+    }
+   ],
+   "quelleUrl": "https://www.refsteinmaur-neerach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thalwil",
+   "art": "kirchgemeinde",
+   "strasse": "Alte Landstrasse 93",
+   "plz": "8800",
+   "ort": "Thalwil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-thalwil.ch/",
+   "email": "info@kirche-thalwil.ch",
+   "telefon": "044 720 84 90",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thalwil"
+   ],
+   "quelleUrl": "https://www.kirche-thalwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Turbenthal-Wila",
+   "art": "kirchgemeinde",
+   "strasse": "Landenbergweg 1",
+   "plz": "8488",
+   "ort": "Turbenthal",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-turbenthal-wila.ch/",
+   "email": "sekretariat@ref-turbenthal-wila.ch",
+   "telefon": "052 385 15 22",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Turbenthal",
+    "Wila"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Turbenthal",
+     "plz": "8488",
+     "ort": "Turbenthal"
+    },
+    {
+     "name": "Kirche Wila",
+     "plz": "8492",
+     "ort": "Wila"
+    }
+   ],
+   "quelleUrl": "https://www.ref-turbenthal-wila.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Uetikon am See",
+   "art": "kirchgemeinde",
+   "strasse": "Bergstrasse 107",
+   "plz": "8707",
+   "ort": "Uetikon am See",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-uetikon.ch/",
+   "email": "sekretariat@ref-uetikon.ch",
+   "telefon": "044 920 58 91",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uetikon am See"
+   ],
+   "quelleUrl": "https://www.ref-uetikon.ch/sekretariat"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Uitikon",
+   "art": "kirchgemeinde",
+   "strasse": "Zürcherstrasse 61",
+   "plz": "8142",
+   "ort": "Uitikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirche-uitikon.ch",
+   "telefon": "044 244 39 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uitikon"
+   ],
+   "quelleUrl": "https://www.refkirche-uitikon.ch/content/e12/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Urdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Weihermattstrasse 40",
+   "plz": "8902",
+   "ort": "Urdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-urdorf.ch/",
+   "email": "info@kirche-urdorf.ch",
+   "telefon": "044 585 74 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Urdorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Neue ref. Kirche Urdorf",
+     "strasse": "Weihermattstrasse 40",
+     "plz": "8902",
+     "ort": "Urdorf"
+    }
+   ],
+   "quelleUrl": "https://www.ref-urdorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Uster",
+   "art": "kirchgemeinde",
+   "strasse": "Zentralstrasse 40",
+   "plz": "8610",
+   "ort": "Uster",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refuster.ch/",
+   "email": "kirche@refuster.ch",
+   "telefon": "044 943 15 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uster"
+   ],
+   "quelleUrl": "https://www.refuster.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Volketswil",
+   "art": "kirchgemeinde",
+   "strasse": "Zentralstrasse 1",
+   "plz": "8604",
+   "ort": "Volketswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-volketswil.ch/",
+   "email": "sekretariat@ref-volketswil.ch",
+   "telefon": "043 399 41 11",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Volketswil"
+   ],
+   "quelleUrl": "https://www.ref-volketswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wädenswil",
+   "art": "kirchgemeinde",
+   "strasse": "Gessnerweg 5",
+   "plz": "8820",
+   "ort": "Wädenswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-waedenswil.ch/",
+   "email": "sekretariat@kirche-waedenswil.ch",
+   "telefon": "044 783 00 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wädenswil"
+   ],
+   "quelleUrl": "https://www.kirche-waedenswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wald",
+   "art": "kirchgemeinde",
+   "strasse": "Sanatoriumstrasse 20",
+   "plz": "8636",
+   "ort": "Wald ZH",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wald.ch/",
+   "email": "info@ref-wald.ch",
+   "telefon": "055 246 51 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wald ZH"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wald",
+     "strasse": "Tösstalstrasse 6",
+     "plz": "8636",
+     "ort": "Wald ZH"
+    }
+   ],
+   "quelleUrl": "https://www.ref-wald.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wallisellen",
+   "art": "kirchgemeinde",
+   "strasse": "Zentralstrasse 10",
+   "plz": "8304",
+   "ort": "Wallisellen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wallisellen.ch/",
+   "email": "info@ref-wallisellen.ch",
+   "telefon": "044 830 35 83",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wallisellen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wallisellen",
+     "strasse": "Säntisstrasse 1",
+     "plz": "8304",
+     "ort": "Wallisellen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-wallisellen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wehntal",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorfstrasse 4",
+   "plz": "8165",
+   "ort": "Schöfflisdorf",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-wehntal.ch/",
+   "email": "sekretariat@kirche-wehntal.ch",
+   "telefon": "044 856 03 07",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Niederweningen",
+    "Oberweningen",
+    "Schleinikon",
+    "Schöfflisdorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Schöfflisdorf",
+     "strasse": "Chilegass",
+     "plz": "8165",
+     "ort": "Schöfflisdorf"
+    },
+    {
+     "name": "Kirche Niederweningen",
+     "strasse": "Breitstrasse",
+     "plz": "8166",
+     "ort": "Niederweningen"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-wehntal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Weiach",
+   "art": "kirchgemeinde",
+   "strasse": "Büelstrasse 19",
+   "plz": "8187",
+   "ort": "Weiach",
+   "kanton": "ZH",
+   "website": "https://www.kirche-weiach.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Weiach"
+   ],
+   "quelleUrl": "https://www.kirche-weiach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Weiningen",
+   "art": "kirchgemeinde",
+   "strasse": "Poststrasse 7b",
+   "plz": "8954",
+   "ort": "Geroldswil",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-weiningen.ch/",
+   "email": "sekretariat@kirche-weiningen.ch",
+   "telefon": "044 330 22 02",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Weiningen",
+    "Geroldswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Weiningen",
+     "strasse": "Regensdorferstrasse 12",
+     "plz": "8104",
+     "ort": "Weiningen"
+    },
+    {
+     "name": "Kirche Geroldswil",
+     "strasse": "Poststrasse 7b",
+     "plz": "8954",
+     "ort": "Geroldswil"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-weiningen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Weinland Mitte",
+   "art": "kirchgemeinde",
+   "strasse": "Poststrasse 6",
+   "plz": "8462",
+   "ort": "Rheinau",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-wm.ch",
+   "email": "sekretariat@kirche-wm.ch",
+   "telefon": "052 681 56 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Benken",
+    "Ellikon",
+    "Ossingen",
+    "Marthalen",
+    "Rheinau",
+    "Rudolfingen",
+    "Trüllikon",
+    "Truttikon"
+   ],
+   "quelleUrl": "https://www.kirche-wm.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Weisslingen",
+   "art": "kirchgemeinde",
+   "strasse": "Dettenriederstrasse 27",
+   "plz": "8484",
+   "ort": "Weisslingen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kircheweisslingen.ch/",
+   "email": "sekretariat@kircheweisslingen.ch",
+   "telefon": "052 384 00 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Weisslingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Weisslingen",
+     "strasse": "Dettenriederstrasse",
+     "plz": "8484",
+     "ort": "Weisslingen"
+    }
+   ],
+   "quelleUrl": "https://www.kircheweisslingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wetzikon",
+   "art": "kirchgemeinde",
+   "strasse": "Usterstrasse 8",
+   "plz": "8620",
+   "ort": "Wetzikon",
+   "kanton": "ZH",
+   "website": "https://www.wetzikonref.ch",
+   "telefon": "044 933 01 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wetzikon"
+   ],
+   "quelleUrl": "https://www.wetzikonref.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wiesendangen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 6",
+   "plz": "8542",
+   "ort": "Wiesendangen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchewiesendangen.ch/",
+   "email": "sekretariat@kirchewiesendangen.ch",
+   "telefon": "052 337 29 08",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wiesendangen"
+   ],
+   "quelleUrl": "https://www.kirchewiesendangen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wil-Hüntwangen-Wasterkingen",
+   "art": "kirchgemeinde",
+   "strasse": "Vorderer Kirchweg 10",
+   "plz": "8194",
+   "ort": "Hüntwangen",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refwil-zh.ch/",
+   "email": "sekretariat.kirchgemeinde@refwil-zh.ch",
+   "telefon": "043 433 50 62",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wil ZH",
+    "Hüntwangen",
+    "Wasterkingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Wil",
+     "plz": "8196",
+     "ort": "Wil ZH"
+    },
+    {
+     "name": "Ref. Kirche Wasterkingen",
+     "plz": "8195",
+     "ort": "Wasterkingen"
+    }
+   ],
+   "quelleUrl": "https://www.refwil-zh.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wildberg",
+   "art": "kirchgemeinde",
+   "strasse": "Luegetenstrasse 5",
+   "plz": "8489",
+   "ort": "Wildberg",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://ref-wildberg.ch",
+   "email": "sekretariat@ref-wildberg.ch",
+   "telefon": "052 385 44 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wildberg"
+   ],
+   "quelleUrl": "https://ref-wildberg.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Mattenbach",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Unterer Deutweg 13",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkirchemattenbach.ch/",
+   "email": "sekretariat.mattenbach@reformiert-winterthur.ch",
+   "telefon": "052 235 10 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Mattenbach"
+   ],
+   "quelleUrl": "https://refkirchemattenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Oberwinterthur",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Hohlandstrasse 7",
+   "plz": "8404",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkircheoberi.ch/",
+   "email": "kirche.oberi@reformiert-winterthur.ch",
+   "telefon": "052 242 28 81",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Oberwinterthur"
+   ],
+   "quelleUrl": "https://refkircheoberi.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Seen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Kanzleistrasse 37",
+   "plz": "8405",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkircheseen.ch/",
+   "email": "seen@reformiert-winterthur.ch",
+   "telefon": "058 717 54 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Seen"
+   ],
+   "quelleUrl": "https://refkircheseen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Stadt",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Pfarrgasse 1",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.refwinterthurstadt.ch/",
+   "email": "sekretariat-stadt@reformiert-winterthur.ch",
+   "telefon": "052 212 89 07",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Stadt"
+   ],
+   "kirchen": [
+    {
+     "name": "Stadtkirche Winterthur",
+     "strasse": "Kirchplatz",
+     "plz": "8400",
+     "ort": "Winterthur"
+    }
+   ],
+   "quelleUrl": "https://www.refwinterthurstadt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Töss",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Stationsstrasse 3a",
+   "plz": "8406",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkirchetoess.ch/",
+   "email": "kirche.toess@reformiert-winterthur.ch",
+   "telefon": "052 202 62 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Töss"
+   ],
+   "quelleUrl": "https://refkirchetoess.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Veltheim",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Feldstrasse 6",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refkircheveltheim.ch/",
+   "email": "veltheim@reformiert-winterthur.ch",
+   "telefon": "052 267 00 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Veltheim"
+   ],
+   "quelleUrl": "https://refkircheveltheim.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Winterthur-Wülflingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchen Winterthur (Stadtverband)",
+   "strasse": "Lindenplatz 14",
+   "plz": "8408",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://refwuelflingen.ch/",
+   "telefon": "052 223 17 77",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Winterthur-Wülflingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Wülflingen",
+     "strasse": "Lindenplatz 12",
+     "plz": "8408",
+     "ort": "Winterthur"
+    }
+   ],
+   "quelleUrl": "https://refwuelflingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zell",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 2",
+   "plz": "8483",
+   "ort": "Kollbrunn",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeindezell.ch/",
+   "email": "ref.kirche@kirchgemeindezell.ch",
+   "telefon": "052 383 11 52",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kollbrunn",
+    "Langenhard",
+    "Rikon",
+    "Rämismühle",
+    "Zell"
+   ],
+   "quelleUrl": "https://www.kirchgemeindezell.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zollikon-Zumikon",
+   "art": "kirchgemeinde",
+   "strasse": "Rösslirain 2",
+   "plz": "8702",
+   "ort": "Zollikon",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-zozu.ch/",
+   "email": "verwaltung@ref-zozu.ch",
+   "telefon": "044 391 46 82",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zollikon",
+    "Zollikerberg",
+    "Zumikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Zollikon",
+     "strasse": "Rösslirain",
+     "plz": "8702",
+     "ort": "Zollikon"
+    },
+    {
+     "name": "Reformierte Kirche Zollikerberg",
+     "strasse": "Hohfurenstrasse",
+     "plz": "8125",
+     "ort": "Zollikerberg"
+    },
+    {
+     "name": "Reformierte Kirche Zumikon",
+     "strasse": "Dorfplatz",
+     "plz": "8126",
+     "ort": "Zumikon"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zozu.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zürich Hirzenbach",
+   "art": "kirchgemeinde",
+   "strasse": "Altwiesenstrasse 170",
+   "plz": "8051",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.stefanskirche.ch",
+   "email": "sekretariat@stefanskirche.ch",
+   "telefon": "044 322 26 49",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zürich-Hirzenbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Stefanskirche",
+     "strasse": "Altwiesenstrasse 170",
+     "plz": "8051",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://www.stefanskirche.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zürich Witikon",
+   "art": "kirchgemeinde",
+   "strasse": "Witikonerstrasse 286",
+   "plz": "8053",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-witikon.ch/",
+   "email": "sekretariat@ref-witikon.ch",
+   "telefon": "044 381 00 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zürich-Witikon"
+   ],
+   "quelleUrl": "https://www.ref-witikon.ch/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis eins",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "St. Peter-Hofstatt 6",
+   "plz": "8001",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/eins/",
+   "email": "sekretariat.kk.eins@reformiert-zuerich.ch",
+   "telefon": "044 250 66 33",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zürich Kreis 1 (Altstadt)"
+   ],
+   "kirchen": [
+    {
+     "name": "Grossmünster",
+     "strasse": "Zwingliplatz 7",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Fraumünster",
+     "strasse": "Münsterhof 2",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Predigerkirche",
+     "strasse": "Predigerplatz",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "St. Peter",
+     "strasse": "St.-Peter-Hofstatt 1",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Wasserkirche",
+     "strasse": "Limmatquai 31",
+     "plz": "8001",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/eins/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis zwei",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Kilchbergstrasse 21",
+   "plz": "8038",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/zwei/",
+   "email": "kk.zwei@reformiert-zuerich.ch",
+   "telefon": "044 485 40 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Enge",
+    "Wollishofen",
+    "Leimbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Enge",
+     "strasse": "Bürglistrasse 15",
+     "plz": "8002",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Alte Kirche Wollishofen",
+     "strasse": "Kilchbergstrasse 13",
+     "plz": "8038",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Auf der Egg",
+     "strasse": "Auf der Egg 11",
+     "plz": "8038",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Leimbach",
+     "strasse": "Wegackerstrasse 42",
+     "plz": "8041",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/zwei/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis drei",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Burstwiesenstrasse 44",
+   "plz": "8055",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/drei/",
+   "email": "administration.kk.drei@reformiert-zuerich.ch",
+   "telefon": "044 465 45 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wiedikon",
+    "Friesenberg",
+    "Sihlfeld"
+   ],
+   "kirchen": [
+    {
+     "name": "Thomaskirche",
+     "strasse": "Burstwiesenstrasse 44",
+     "plz": "8055",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Bühl",
+     "strasse": "Goldbrunnenstrasse 54",
+     "plz": "8055",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Friesenberg",
+     "strasse": "Borrweg 71",
+     "plz": "8055",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/drei/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis vier fünf",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Bullingerstrasse 8",
+   "plz": "8004",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/vier-fuenf/",
+   "email": "administration.kk.vierfuenf@reformiert-zuerich.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zürich Kreis 4 (Aussersihl)",
+    "Zürich Kreis 5 (Industriequartier)"
+   ],
+   "kirchen": [
+    {
+     "name": "Citykirche Offener St. Jakob",
+     "strasse": "Stauffacherstrasse 34",
+     "plz": "8004",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Johanneskirche",
+     "strasse": "Limmatstrasse 114",
+     "plz": "8005",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Bullingerhaus",
+     "strasse": "Bullingerstrasse 8",
+     "plz": "8004",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/vier-fuenf/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis sechs",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Milchbuckstrasse 57",
+   "plz": "8057",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/sechs/",
+   "email": "sekretariat.kk.sechs@reformiert-zuerich.ch",
+   "telefon": "044 253 62 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberstrass",
+    "Unterstrass"
+   ],
+   "kirchen": [
+    {
+     "name": "Pauluskirche",
+     "strasse": "Milchbuckstrasse 61",
+     "plz": "8057",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Matthäuskirche",
+     "strasse": "Hoffeld 4",
+     "plz": "8057",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Oberstrass",
+     "strasse": "Stapferstrasse 58",
+     "plz": "8006",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Unterstrass",
+     "strasse": "Turnerstrasse 47",
+     "plz": "8006",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Letten",
+     "strasse": "Imfeldstrasse 51",
+     "plz": "8037",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/sechs/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis sieben acht",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Zollikerstrasse 74",
+   "plz": "8008",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/sieben-acht/",
+   "email": "kk.siebenacht@reformiert-zuerich.ch",
+   "telefon": "044 383 48 24",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fluntern",
+    "Hottingen",
+    "Hirslanden",
+    "Riesbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Neumünster",
+     "strasse": "Neumünsterstrasse 10",
+     "plz": "8008",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Grosse Kirche Fluntern",
+     "strasse": "Gellertstrasse 1",
+     "plz": "8044",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Alte Kirche Fluntern",
+     "strasse": "Gloriastrasse 98",
+     "plz": "8044",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kreuzkirche",
+     "strasse": "Dolderstrasse 60",
+     "plz": "8032",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Balgrist",
+     "strasse": "Lenggstrasse 75",
+     "plz": "8008",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/sieben-acht/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis neun",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Ginsterstrasse 54",
+   "plz": "8047",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/neun/",
+   "email": "kk.neun@reformiert-zuerich.ch",
+   "telefon": "044 431 12 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Albisrieden",
+    "Altstetten"
+   ],
+   "kirchen": [
+    {
+     "name": "Neue Kirche Albisrieden",
+     "strasse": "Ginsterstrasse 48",
+     "plz": "8047",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Alte Kirche Albisrieden",
+     "strasse": "Albisriederstrasse 391",
+     "plz": "8047",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Grosse Kirche Altstetten",
+     "strasse": "Pfarrhausstrasse 19",
+     "plz": "8048",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Alte Kirche Altstetten",
+     "strasse": "Pfarrhausstrasse 17",
+     "plz": "8048",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Chilehuus Grüenau",
+     "strasse": "Bändlistrasse 15",
+     "plz": "8064",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/neun/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis zehn",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Ackersteinstrasse 190",
+   "plz": "8049",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/zehn/",
+   "email": "administration.kk.zehn@reformiert-zuerich.ch",
+   "telefon": "043 311 40 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Höngg",
+    "Wipkingen",
+    "Oberengstringen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Höngg",
+     "strasse": "Am Wettingertobel 40",
+     "plz": "8049",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Oberengstringen",
+     "strasse": "Goldschmiedstrasse 7",
+     "plz": "8102",
+     "ort": "Oberengstringen"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/zehn/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis elf",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Riedenhaldenstrasse 1",
+   "plz": "8046",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/elf/",
+   "email": "sekretariat.kk.elf@reformiert-zuerich.ch",
+   "telefon": "044 377 62 62",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Affoltern",
+    "Seebach"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Glaubten",
+     "strasse": "Riedenhaldenstrasse 3",
+     "plz": "8046",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Unterdorf",
+     "strasse": "Zehntenhausstrasse 94",
+     "plz": "8046",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Markuskirche",
+     "strasse": "Höhenring 56",
+     "plz": "8052",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Niklauskirche",
+     "strasse": "Buhnrain 1",
+     "plz": "8052",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/elf/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Zürich – Kirchenkreis zwölf",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Zürich",
+   "strasse": "Stettbachstrasse 58",
+   "plz": "8051",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://reformiert-zuerich.ch/kirchenkreise/zwoelf/",
+   "email": "administration.kk.zwoelf@reformiert-zuerich.ch",
+   "telefon": "044 321 60 70",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schwamendingen",
+    "Oerlikon",
+    "Saatlen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Schwamendingen",
+     "strasse": "Stettbachstrasse 58",
+     "plz": "8051",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Alte Kirche St. Niklaus",
+     "strasse": "Stettbachstrasse 57",
+     "plz": "8051",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Oerlikon",
+     "strasse": "Oerlikonerstrasse 99",
+     "plz": "8057",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirchenzentrum Saatlen",
+     "strasse": "Saatlenstrasse 240",
+     "plz": "8050",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://reformiert-zuerich.ch/kirchenkreise/zwoelf/"
+  },
+  {
+   "name": "Eglise évangélique réformée zurichoise de langue française",
+   "art": "kirchgemeinde",
+   "strasse": "Schanzengasse 25",
+   "plz": "8001",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.erfz.ch",
+   "email": "eglise@erfz.ch",
+   "telefon": "044 251 25 18",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église française de Zurich",
+     "strasse": "Schanzengasse 25",
+     "plz": "8001",
+     "ort": "Zürich"
+    },
+    {
+     "name": "Kirche Winterthur-Wülflingen",
+     "strasse": "Lindenplatz 14",
+     "plz": "8408",
+     "ort": "Winterthur"
+    }
+   ],
+   "quelleUrl": "https://www.erfz.ch/"
+  },
+  {
+   "name": "Chiesa evangelica di lingua italiana di Zurigo – Waldenser",
+   "art": "kirchgemeinde",
+   "strasse": "Aemtlerstrasse 23",
+   "plz": "8003",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.chiesavaldese.ch",
+   "email": "info@chiesavaldese.ch",
+   "telefon": "044 462 04 11",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Zwinglikirche Zürich",
+     "strasse": "Aemtlerstrasse 23",
+     "plz": "8003",
+     "ort": "Zürich"
+    }
+   ],
+   "quelleUrl": "https://www.chiesavaldese.ch/"
+  },
+  {
+   "name": "Iglesia Evangélica Hispana del Cantón de Zúrich",
+   "art": "kirchgemeinde",
+   "strasse": "Zwinglistrasse 2",
+   "plz": "8400",
+   "ort": "Winterthur",
+   "kanton": "ZH",
+   "adresseIstKirche": true,
+   "website": "https://www.iglesiaevangelicahispana.ch",
+   "telefon": "052 345 05 27",
+   "gottesdienste": "So 11:00",
+   "sprache": "es",
+   "kirchen": [
+    {
+     "name": "Zwinglikirche Winterthur",
+     "strasse": "Zwinglistrasse 2",
+     "plz": "8400",
+     "ort": "Winterthur"
+    }
+   ],
+   "quelleUrl": "https://www.iglesiaevangelicahispana.ch/"
+  },
+  {
+   "name": "Gehörlosengemeinde Zürich",
+   "art": "kirchgemeinde",
+   "strasse": "Oerlikonerstrasse 98",
+   "plz": "8057",
+   "ort": "Zürich",
+   "kanton": "ZH",
+   "adresseIstKirche": false,
+   "website": "https://www.gehoerlosengemeindezh.ch",
+   "email": "gehoerlosengemeinde@zhref.ch",
+   "telefon": "044 311 90 80",
+   "sprache": "de",
+   "quelleUrl": "https://www.gehoerlosengemeindezh.ch/kontakt/so_erreichen_sie_uns/"
+  }
+ ]
+}

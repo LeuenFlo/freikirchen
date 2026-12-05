@@ -1,0 +1,707 @@
+{
+ "verband": {
+  "slug": "ref-ge",
+  "konfession": "ref",
+  "name": "Église protestante de Genève",
+  "kurzname": "Église protestante GE",
+  "kuerzel": "GE",
+  "website": "https://epg.ch",
+  "farbe": "#687082",
+  "standortListeUrl": "https://epg.ch/paroisses-et-espaces/",
+  "logoQuelle": "https://epg.ch/",
+  "logoDatei": "logos/ref-ge.svg",
+  "bemerkung": "25 Paroisses/Communautés aus «Paroisses et espaces» (epg.ch, 7 Régions): 23 Paroisses inkl. deutschsprachiger Kirchgemeinde (ref-genf.ch) + 2 ökumenische Gemeinschaften (COPH, COSMG), die die EPG unter «Paroisses» führt; dazu Espace Saint-Gervais als gottesdienstort (monatliche Kantaten-Gottesdienste). Offizielle Zahl: «24 paroisses» (epg.ch/à propos) – Differenz vermutlich, weil COPH/COSMG unterschiedlich gezählt werden. «Céligny – Terre Sainte» steht in der EPG-Liste, gehört aber zur EERV (Paroisse de Terre Sainte – Céligny in ref-vd.json). Champagne und Bernex-Confignon teilen seit 2026 eine gemeinsame Website (Fusion in Vorbereitung), hier noch getrennt. Gottesdienstorte aus den Paroisse-Websites und der EPG-Agenda; Espaces Fusterie (Temple bis 2028 geschlossen), Madeleine und Montbrillant ohne eigenen Eintrag (Madeleine = Kirche der deutschsprachigen Gemeinde, Montbrillant bei Rive droite)."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse protestante d'Anières-Vésenaz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Arve et Lac",
+   "strasse": "Route d'Hermance 312",
+   "plz": "1247",
+   "ort": "Anières",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://anieres-vesenaz.epg.ch/",
+   "email": "secretariat.anieres.vesenaz@protestant.ch",
+   "telefon": "022 752 16 30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle d'Anières",
+     "strasse": "Route d'Hermance 312",
+     "plz": "1247",
+     "ort": "Anières"
+    },
+    {
+     "name": "Chapelle de Vésenaz",
+     "strasse": "Route de Thonon 76",
+     "plz": "1222",
+     "ort": "Vésenaz"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Chêne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Arve et Lac",
+   "strasse": "Route de Chêne 151",
+   "plz": "1224",
+   "ort": "Chêne-Bougeries",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://chene.epg.ch/",
+   "email": "secretariat.chene@protestant.ch",
+   "telefon": "022 348 93 56",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Chêne-Bougeries",
+     "strasse": "Route de Chêne 151",
+     "plz": "1224",
+     "ort": "Chêne-Bougeries"
+    },
+    {
+     "name": "Centre paroissial de Chêne-Bourg",
+     "strasse": "Rue de Genève 77",
+     "plz": "1225",
+     "ort": "Chêne-Bourg"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Cologny-Vandœuvres-Choulex",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Arve et Lac",
+   "plz": "1223",
+   "ort": "Cologny",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://colvancho.epg.ch/",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Cologny",
+     "plz": "1223",
+     "ort": "Cologny"
+    },
+    {
+     "name": "Temple de Vandœuvres",
+     "plz": "1253",
+     "ort": "Vandœuvres"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante Jussy-Gy-Meinier-Presinge-Puplinge",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Arve et Lac",
+   "strasse": "Route de Jussy 315",
+   "plz": "1254",
+   "ort": "Jussy",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://jussy.epg.ch/",
+   "email": "jussy@protestant.ch",
+   "telefon": "022 759 14 88",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Jussy",
+     "strasse": "Route de Jussy 315",
+     "plz": "1254",
+     "ort": "Jussy"
+    },
+    {
+     "name": "Temple de Gy",
+     "plz": "1251",
+     "ort": "Gy"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante Rive droite",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive droite",
+   "strasse": "Rue des Terreaux-du-Temple 12",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://rive-droite.epg.ch/",
+   "email": "rive.droite@protestant.ch",
+   "telefon": "022 345 23 11",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Saint-Gervais",
+     "strasse": "Rue des Terreaux-du-Temple 12",
+     "plz": "1201",
+     "ort": "Genève"
+    },
+    {
+     "name": "Temple de Montbrillant",
+     "strasse": "Rue Baulacre 16",
+     "plz": "1202",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Communauté œcuménique des personnes handicapées et de leurs familles (COPH)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive droite",
+   "strasse": "Rue Elisabeth-Baulacre 16",
+   "plz": "1202",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://coph.epg.ch/",
+   "email": "coph.ge@gmail.com",
+   "telefon": "022 512 00 40",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Montbrillant",
+     "strasse": "Rue Elisabeth-Baulacre 16",
+     "plz": "1202",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Communauté œcuménique des sourds et malentendants de Genève (COSMG)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive droite",
+   "strasse": "Rue Elisabeth-Baulacre 16",
+   "plz": "1202",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://cosmg.epg.ch/",
+   "email": "cosmg.ge@gmail.com",
+   "telefon": "022 512 00 40",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Montbrillant",
+     "strasse": "Rue Elisabeth-Baulacre 16",
+     "plz": "1202",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante Rive gauche",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive gauche",
+   "strasse": "Plateau de Champel 26",
+   "plz": "1206",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://rive-gauche.epg.ch/",
+   "email": "rive.gauche@protestant.ch",
+   "telefon": "022 346 69 53",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Champel",
+     "strasse": "Plateau de Champel 26",
+     "plz": "1206",
+     "ort": "Genève"
+    },
+    {
+     "name": "Temple de Malagnou",
+     "strasse": "Chemin Rieu 3",
+     "plz": "1208",
+     "ort": "Genève"
+    },
+    {
+     "name": "Temple des Eaux-Vives",
+     "strasse": "Place de Jargonnant 7",
+     "plz": "1207",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse Saint-Pierre",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive gauche",
+   "strasse": "Cour de Saint-Pierre 8",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://saint-pierre.epg.ch/",
+   "email": "paroisse@saintpierre-geneve.ch",
+   "telefon": "022 319 71 90",
+   "gottesdienste": "So 10:00; Do 12:30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Cathédrale Saint-Pierre",
+     "strasse": "Cour de Saint-Pierre 8",
+     "plz": "1204",
+     "ort": "Genève"
+    },
+    {
+     "name": "Chapelle des Macchabées",
+     "strasse": "Cour de Saint-Pierre",
+     "plz": "1204",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Deutschschweizer reformierte Kirchgemeinde Genf (Paroisse réformée suisse-allemande)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Centre-ville rive gauche",
+   "strasse": "Rue de la Madeleine 15",
+   "plz": "1204",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://ref-genf.ch",
+   "telefon": "022 310 47 29",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Temple de la Madeleine",
+     "strasse": "Rue de la Madeleine 15",
+     "plz": "1204",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante des 5 Communes (Genthod, Bellevue, Collex-Bossy, Pregny-Chambésy, Grand-Saconnex)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Jura-Lac",
+   "strasse": "Chemin des Crêts-de-Pregny 9",
+   "plz": "1218",
+   "ort": "Le Grand-Saconnex",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://5communes.epg.ch/",
+   "email": "gd-sac@protestant.ch",
+   "telefon": "022 798 07 97",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle des Crêts",
+     "strasse": "Chemin des Crêts-de-Pregny 9",
+     "plz": "1218",
+     "ort": "Le Grand-Saconnex"
+    },
+    {
+     "name": "Temple de Genthod",
+     "strasse": "Route de Rennex 2",
+     "plz": "1294",
+     "ort": "Genthod"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante du Petit-Saconnex",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Jura-Lac",
+   "strasse": "Place du Petit-Saconnex 1",
+   "plz": "1209",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://petit-saconnex.epg.ch/",
+   "email": "paroissepetitsac@protestant.ch",
+   "telefon": "022 734 62 21",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple du Petit-Saconnex",
+     "strasse": "Place du Petit-Saconnex 1",
+     "plz": "1209",
+     "ort": "Genève"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Versoix",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Jura-Lac",
+   "strasse": "Route de Sauverny 9",
+   "plz": "1290",
+   "ort": "Versoix",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://versoix.epg.ch/",
+   "email": "versoix@protestant.ch",
+   "telefon": "022 755 27 57",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Versoix",
+     "strasse": "Route de Sauverny 9",
+     "plz": "1290",
+     "ort": "Versoix"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Bernex-Confignon",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Plateau-Champagne",
+   "strasse": "Chemin de Sur-Beauvent 20",
+   "plz": "1233",
+   "ort": "Bernex",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://bernex-confignon.epg.ch/",
+   "email": "bernexconfignon@protestant.ch",
+   "telefon": "022 757 10 71",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle et centre paroissial de Bernex-Confignon",
+     "strasse": "Chemin de Sur-Beauvent 20",
+     "plz": "1233",
+     "ort": "Bernex"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Champagne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Plateau-Champagne",
+   "strasse": "Rue du Temple 23",
+   "plz": "1236",
+   "ort": "Cartigny",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://champagne.epg.ch/",
+   "email": "secretariat@paroisse-champagne.ch",
+   "telefon": "022 756 10 80",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Cartigny",
+     "strasse": "Rue du Temple 23",
+     "plz": "1236",
+     "ort": "Cartigny"
+    },
+    {
+     "name": "Temple d'Avully",
+     "strasse": "Route du Moulin-Roget 12",
+     "plz": "1237",
+     "ort": "Avully"
+    },
+    {
+     "name": "Temple de Chancy",
+     "strasse": "Route de Bellegarde 69",
+     "plz": "1284",
+     "ort": "Chancy"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante d'Onex",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Plateau-Champagne",
+   "strasse": "Route de Chancy 124",
+   "plz": "1213",
+   "ort": "Onex",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://onex.epg.ch/",
+   "email": "secretariat.onex@protestant.ch",
+   "telefon": "022 792 72 89",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple d'Onex",
+     "strasse": "Route de Chancy 124",
+     "plz": "1213",
+     "ort": "Onex"
+    },
+    {
+     "name": "Chapelle d'Onex-Village",
+     "strasse": "Rue Gaudy-Le-Fort 17",
+     "plz": "1213",
+     "ort": "Onex"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Petit-Lancy – Saint-Luc",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Plateau-Champagne",
+   "strasse": "Route de Chancy 20",
+   "plz": "1213",
+   "ort": "Lancy",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://petit-lancy-st-luc.epg.ch/",
+   "email": "secretariat.petit-lancy@protestant.ch",
+   "telefon": "022 792 51 19",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle du Petit-Lancy",
+     "strasse": "Route de Chancy 20",
+     "plz": "1213",
+     "ort": "Lancy"
+    },
+    {
+     "name": "Espace Saint-Luc",
+     "strasse": "Rue de la Calle 15",
+     "plz": "1213",
+     "ort": "Onex"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante d'Aïre-Le Lignon",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Rhône-Mandement",
+   "strasse": "Place du Lignon 34",
+   "plz": "1219",
+   "ort": "Vernier",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://aire-le-lignon.epg.ch/",
+   "email": "aire-lelignon@protestant.ch",
+   "telefon": "022 796 72 11",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple du Lignon",
+     "strasse": "Place du Lignon 34",
+     "plz": "1219",
+     "ort": "Vernier"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Châtelaine-Cointrin-Avanchets",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Rhône-Mandement",
+   "strasse": "Avenue de Châtelaine 86",
+   "plz": "1219",
+   "ort": "Vernier",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://chatelaine.epg.ch/",
+   "telefon": "022 796 10 55",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Châtelaine",
+     "strasse": "Avenue de Châtelaine 86",
+     "plz": "1219",
+     "ort": "Vernier"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante du Mandement",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Rhône-Mandement",
+   "plz": "1242",
+   "ort": "Satigny",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://mandement.epg.ch/",
+   "email": "secretariat.mandement@protestant.ch",
+   "telefon": "022 753 16 30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Satigny",
+     "plz": "1242",
+     "ort": "Satigny"
+    },
+    {
+     "name": "Temple de Dardagny",
+     "plz": "1283",
+     "ort": "Dardagny"
+    },
+    {
+     "name": "Temple de Russin",
+     "strasse": "Chemin des Christophes 10",
+     "plz": "1281",
+     "ort": "Russin"
+    },
+    {
+     "name": "Chapelle de Peney",
+     "plz": "1242",
+     "ort": "Satigny"
+    },
+    {
+     "name": "Chapelle de Malval",
+     "plz": "1283",
+     "ort": "Dardagny"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Meyrin",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Rhône-Mandement",
+   "strasse": "Rue De-Livron 20",
+   "plz": "1217",
+   "ort": "Meyrin",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://meyrin.epg.ch/",
+   "email": "secretariat.meyrin@protestant.ch",
+   "telefon": "022 782 01 42",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Centre paroissial œcuménique de Meyrin",
+     "strasse": "Rue De-Livron 20",
+     "plz": "1217",
+     "ort": "Meyrin"
+    },
+    {
+     "name": "Chapelle protestante de Meyrin-Village",
+     "plz": "1217",
+     "ort": "Meyrin"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Vernier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Rhône-Mandement",
+   "strasse": "Chemin De-Sales 3",
+   "plz": "1214",
+   "ort": "Vernier",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://vernier.epg.ch/",
+   "email": "secretariat.vernier@protestant.ch",
+   "telefon": "022 341 04 42",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Vernier",
+     "strasse": "Chemin De-Sales 3",
+     "plz": "1214",
+     "ort": "Vernier"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Carouge",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Salève",
+   "strasse": "Place du Temple 13",
+   "plz": "1227",
+   "ort": "Carouge",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://carouge.epg.ch/",
+   "email": "secretariat.carouge@protestant.ch",
+   "telefon": "022 343 17 40",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Carouge",
+     "strasse": "Place du Temple 13",
+     "plz": "1227",
+     "ort": "Carouge"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Plan-les-Ouates",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Salève",
+   "strasse": "Route de Saint-Julien 173",
+   "plz": "1228",
+   "ort": "Plan-les-Ouates",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://plan-les-ouates.epg.ch/",
+   "email": "info.plo@protestant.ch",
+   "telefon": "022 771 15 43",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Plan-les-Ouates",
+     "strasse": "Route de Saint-Julien 173",
+     "plz": "1228",
+     "ort": "Plan-les-Ouates"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Paroisse protestante de Troinex-Veyrier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Salève",
+   "strasse": "Chemin de Saussac 30",
+   "plz": "1256",
+   "ort": "Troinex",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://troinex-veyrier.epg.ch/",
+   "email": "secretariat.troinex-veyrier@protestant.ch",
+   "telefon": "022 784 31 65",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Troinex",
+     "strasse": "Chemin de Saussac 30",
+     "plz": "1256",
+     "ort": "Troinex"
+    },
+    {
+     "name": "Chapelle de Veyrier",
+     "strasse": "Chemin du Petit-Veyrier 1",
+     "plz": "1255",
+     "ort": "Veyrier"
+    }
+   ],
+   "quelleUrl": "https://epg.ch/paroisses-et-espaces/"
+  },
+  {
+   "name": "Espace Saint-Gervais (Temple de Saint-Gervais)",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Région Centre-ville rive droite",
+   "strasse": "Rue des Terreaux-du-Temple 12",
+   "plz": "1201",
+   "ort": "Genève",
+   "kanton": "GE",
+   "adresseIstKirche": true,
+   "website": "https://espace-saint-gervais.epg.ch/",
+   "sprache": "fr",
+   "quelleUrl": "https://espace-saint-gervais.epg.ch/activites/cultes-cantates/"
+  }
+ ]
+}

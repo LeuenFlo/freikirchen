@@ -36,6 +36,8 @@ export function osmZuGemeinde(el: OsmElement, quelle: Gemeinde['quelle'] = 'open
     },
     rollstuhl,
     beschreibung: t['description'],
+    // Landeskirchen: Kapellen sind standardmässig ausgeblendet (siehe landeskirchen.ts)
+    ...(t['building'] === 'chapel' ? { gebaeude: 'kapelle' as const } : {}),
     quelle,
     selbstgepflegt: false,
   };

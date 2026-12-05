@@ -1,0 +1,791 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Pfarrei Aadorf-Tänikon, St. Aurelia",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Hinterthurgau",
+   "strasse": "Kirchplatz 4a",
+   "plz": "8355",
+   "ort": "Aadorf",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://aadorf-taenikon.kath-tg.ch",
+   "email": "sekretariat@kath-aadorf.ch",
+   "telefon": "052 551 01 91",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-15-hinterthurgau"
+  },
+  {
+   "name": "Pfarrei Altnau, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Altnau",
+   "ort": "Altnau",
+   "kanton": "TG",
+   "website": "https://pra.kath-tg.ch/de",
+   "email": "sekretariat.pra@kath.ch",
+   "telefon": "071 695 14 39",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-03-region-altnau"
+  },
+  {
+   "name": "Pfarrei Amriswil, St. Stefan",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Alleestrasse 17",
+   "plz": "8580",
+   "ort": "Amriswil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-amriswil.ch",
+   "email": "sekretariat@kath-amriswil.ch",
+   "telefon": "071 414 14 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Arbon, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Promenadenstrasse 5",
+   "plz": "9320",
+   "ort": "Arbon",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-arbon.ch",
+   "email": "pfarramt.stmartin@kath-arbon.ch",
+   "telefon": "071 446 31 03",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Basadingen, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "ort": "Basadingen",
+   "kanton": "TG",
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.diessenhofen@kath-amseeundrhy.ch",
+   "telefon": "052 657 10 46",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Basadingen",
+    "Schlattingen",
+    "Willisdorf",
+    "Dickihof"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin (paritätisch)",
+     "ort": "Basadingen"
+    },
+    {
+     "name": "Kapelle St. Sebastian",
+     "ort": "Willisdorf"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Berg, St. Mauritius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurgau Mitte",
+   "strasse": "Hauptstrasse 37a",
+   "plz": "8572",
+   "ort": "Berg",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-berg.ch",
+   "email": "sekretariat@kath-berg.ch",
+   "telefon": "071 636 15 07",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-05-thurgau-mitte"
+  },
+  {
+   "name": "Pfarrei Bettwiesen, St. Urban",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Kirchstrasse 7",
+   "plz": "9553",
+   "ort": "Bettwiesen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-06-nollen-lauchetal-thur"
+  },
+  {
+   "name": "Pfarrei Bischofszell, St. Pelagius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bischofsberg",
+   "strasse": "Schottengasse 7",
+   "plz": "9220",
+   "ort": "Bischofszell",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-bischofsberg.ch",
+   "email": "sekretariat.bischofszell@pastoralraum-bischofsberg.ch",
+   "telefon": "071 422 15 80",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-07-bischofsberg"
+  },
+  {
+   "name": "Pfarrei Bussnang, St. Josef",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "ort": "Bussnang",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Josef, Bussnang",
+     "ort": "Bussnang"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-06-nollen-lauchetal-thur"
+  },
+  {
+   "name": "Pfarrei Diessenhofen, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "strasse": "Schulstrasse 16",
+   "plz": "8253",
+   "ort": "Diessenhofen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.diessenhofen@kath-amseeundrhy.ch",
+   "telefon": "052 657 10 46",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Diessenhofen",
+     "ort": "Diessenhofen"
+    },
+    {
+     "name": "Kirche St. Katharinental",
+     "ort": "Diessenhofen"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Ermatingen, St. Albin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Regio Kreuzlingen",
+   "strasse": "Poststrasse 12",
+   "plz": "8272",
+   "ort": "Ermatingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-ermatingen.ch",
+   "email": "sekretariat@kath-ermatingen.ch",
+   "telefon": "071 664 30 05",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-02-regio-kreuzlingen"
+  },
+  {
+   "name": "Pfarrei Eschenz, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "strasse": "Frauenfelderstrasse 11",
+   "plz": "8264",
+   "ort": "Eschenz",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.eschenz@kath-amseeundrhy.ch",
+   "telefon": "052 741 49 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Maria Himmelfahrt",
+     "ort": "Eschenz"
+    },
+    {
+     "name": "Kapelle St. Otmar, Insel Werd",
+     "ort": "Eschenz"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Fischingen, St. Idda",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Hinterthurgau",
+   "strasse": "Kurhausstrasse 29a",
+   "plz": "8374",
+   "ort": "Dussnang",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-fischingen.ch",
+   "email": "sekretariat@kath-fischingen.ch",
+   "telefon": "071 977 13 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-15-hinterthurgau"
+  },
+  {
+   "name": "Pfarrei Frauenfeld, St. Anna",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Frauenfeld",
+   "strasse": "St. Gallerstrasse 24",
+   "plz": "8500",
+   "ort": "Frauenfeld",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-frauenfeldplus.ch",
+   "email": "pfarramt@kath-frauenfeldplus.ch",
+   "telefon": "052 725 02 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Frauenfeld",
+    "Gachnang",
+    "Uesslingen",
+    "Hüttwilen",
+    "Herdern",
+    "Warth"
+   ],
+   "kirchen": [
+    {
+     "name": "Stadtkirche St. Nikolaus",
+     "ort": "Frauenfeld"
+    },
+    {
+     "name": "St. Anna Kapelle",
+     "ort": "Frauenfeld"
+    },
+    {
+     "name": "Kirche St. Laurentius Oberkirch",
+     "ort": "Frauenfeld"
+    },
+    {
+     "name": "Bruderklausen-Kapelle",
+     "ort": "Frauenfeld"
+    }
+   ],
+   "quelleUrl": "https://www.kath-frauenfeldplus.ch/pfarreigeschichte"
+  },
+  {
+   "name": "Pfarrei Gündelhart, St. Mauritius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurtal-Seerücken-Untersee",
+   "ort": "Gündelhart",
+   "kanton": "TG",
+   "website": "https://www.homburg.kath-tg.ch",
+   "email": "sekretariat.kath-homburg@bluewin.ch",
+   "telefon": "052 765 11 75",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-13-thurtal-seeruecken-untersee"
+  },
+  {
+   "name": "Pfarrei Güttingen, St. Stephan",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Altnau",
+   "strasse": "Sommeristrasse 8",
+   "plz": "8594",
+   "ort": "Güttingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://pra.kath-tg.ch/de",
+   "email": "sekretariat.pra@kath.ch",
+   "telefon": "071 695 16 31",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-03-region-altnau"
+  },
+  {
+   "name": "Pfarrei Hagenwil, Johannes der Täufer",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Hofwiesstrasse 1",
+   "plz": "8580",
+   "ort": "Hagenwil bei Amriswil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-hagenwil.ch",
+   "telefon": "071 411 34 57",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Heiligkreuz, St. Johannes Nepomuk",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Heiligkreuz 6",
+   "plz": "9515",
+   "ort": "Hosenruck",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/heiligkreuz-st-johannes-nepomuk"
+  },
+  {
+   "name": "Pfarrei Homburg, Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurtal-Seerücken-Untersee",
+   "ort": "Homburg",
+   "kanton": "TG",
+   "website": "https://homburg.kath-tg.ch",
+   "email": "sekretariat.kath-homburg@bluewin.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-13-thurtal-seeruecken-untersee"
+  },
+  {
+   "name": "Pfarrei Horn, Franz Xaver",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Kirchstrasse 7",
+   "plz": "9326",
+   "ort": "Horn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-horn.ch",
+   "email": "sekretariat@kath-horn.ch",
+   "telefon": "071 841 22 63",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Klingenzell, Maria Schmerzensmutter",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "ort": "Klingenzell",
+   "kanton": "TG",
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.eschenz@kath-amseeundrhy.ch",
+   "telefon": "052 741 49 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Kreuzlingen, St. Ulrich und Afra",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Regio Kreuzlingen",
+   "strasse": "Gaissbergstrasse 1",
+   "plz": "8280",
+   "ort": "Kreuzlingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kreuzlingen.ch",
+   "email": "sekretariat@kath-kreuzlingen.ch",
+   "telefon": "071 552 85 50",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-02-regio-kreuzlingen"
+  },
+  {
+   "name": "Pfarrei Kreuzlingen-Emmishofen, St. Stefan",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Regio Kreuzlingen",
+   "strasse": "Gaissbergstrasse 1",
+   "plz": "8280",
+   "ort": "Kreuzlingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kreuzlingen.ch",
+   "email": "sekretariat@kath-kreuzlingen.ch",
+   "telefon": "071 552 85 50",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-02-regio-kreuzlingen"
+  },
+  {
+   "name": "Pfarrei Leutmerken, St. Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Neuhofstrasse 1",
+   "plz": "8514",
+   "ort": "Amlikon-Bissegg",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/leutmerken-st-peter-und-paul"
+  },
+  {
+   "name": "Pfarrei Lommis, St. Jakobus d. Ä.",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9506",
+   "ort": "Lommis",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/lommis-st-jakobus-der-aeltere"
+  },
+  {
+   "name": "Pfarrei Mammern, St. Blasius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "ort": "Mammern",
+   "kanton": "TG",
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.eschenz@kath-amseeundrhy.ch",
+   "telefon": "052 741 49 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Blasius, Mammern",
+     "ort": "Mammern"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Müllheim, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurtal-Seerücken-Untersee",
+   "strasse": "Storenberg 4",
+   "plz": "8555",
+   "ort": "Müllheim-Dorf",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-muellheim.ch",
+   "email": "kathpfarrei.muellheim@bluewin.ch",
+   "telefon": "052 763 18 79",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-13-thurtal-seeruecken-untersee"
+  },
+  {
+   "name": "Pfarrei Münsterlingen, St. Remigius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Altnau",
+   "ort": "Münsterlingen",
+   "kanton": "TG",
+   "website": "https://pra.kath-tg.ch/de",
+   "email": "sekretariat.pra@kath.ch",
+   "telefon": "071 695 14 39",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-03-region-altnau"
+  },
+  {
+   "name": "Pfarrei Paradies, St. Michael",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am See und Rhy",
+   "ort": "Paradies",
+   "kanton": "TG",
+   "website": "https://www.kath-amseeundrhy.ch",
+   "email": "sekretariat.diessenhofen@kath-amseeundrhy.ch",
+   "telefon": "052 657 10 46",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Paradies (Pfarrkirche St. Michael)",
+     "ort": "Paradies"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-11-am-see-und-rhy"
+  },
+  {
+   "name": "Pfarrei Pfyn, St. Bartholomäus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurtal-Seerücken-Untersee",
+   "strasse": "Städtli 20",
+   "plz": "8505",
+   "ort": "Pfyn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-pfyn.ch",
+   "email": "pfarrei.pfyn@bluewin.ch",
+   "telefon": "052 765 11 75",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-13-thurtal-seeruecken-untersee"
+  },
+  {
+   "name": "Pfarrei Rickenbach, St. Verena",
+   "art": "pfarrei",
+   "uebergeordnet": "Katholische Kirchgemeinde Wil",
+   "strasse": "Kirchstrasse 19",
+   "plz": "9532",
+   "ort": "Rickenbach bei Wil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://kathwil.ch/kirchen-orte/rickenbach",
+   "telefon": "071 923 01 51",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Verena",
+     "ort": "Rickenbach bei Wil"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Romanshorn, Johannes der Täufer",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Schlossbergstrasse 24",
+   "plz": "8590",
+   "ort": "Romanshorn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathromanshorn.ch",
+   "email": "sekretariat@kathromanshorn.ch",
+   "telefon": "071 466 00 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Schönholzerswilen, St. Markus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Kirchstrasse 3",
+   "plz": "8577",
+   "ort": "Schönholzerswilen",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/schoenholzerswilen-st-markus"
+  },
+  {
+   "name": "Pfarrei Sirnach, St. Antonius von Padua",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Hinterthurgau",
+   "strasse": "Wilerstrasse 1",
+   "plz": "8370",
+   "ort": "Sirnach",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-hinterthurgau.ch",
+   "email": "sekretariat@prhtg.ch",
+   "telefon": "071 966 11 77",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-15-hinterthurgau"
+  },
+  {
+   "name": "Pfarrei Sitterdorf, Maria Königin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bischofsberg",
+   "ort": "Sitterdorf",
+   "kanton": "TG",
+   "website": "https://www.pastoralraum-bischofsberg.ch",
+   "email": "sekretariat.bischofszell@pastoralraum-bischofsberg.ch",
+   "telefon": "071 422 15 80",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-07-bischofsberg"
+  },
+  {
+   "name": "Pfarrei Sommeri, St. Mauritius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Hefenhoferstrasse 2",
+   "plz": "8580",
+   "ort": "Sommeri",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-sommeri.ch",
+   "email": "sekretariat@kath-sommeri.ch",
+   "telefon": "071 411 19 17",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei St. Pelagiberg, Maria Geburt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bischofsberg",
+   "ort": "St. Pelagiberg",
+   "kanton": "TG",
+   "website": "https://www.pastoralraum-bischofsberg.ch",
+   "email": "sekretariat.bischofszell@pastoralraum-bischofsberg.ch",
+   "telefon": "071 422 15 80",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-07-bischofsberg"
+  },
+  {
+   "name": "Pfarrei Steckborn, St. Jakobus d. Ä.",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurtal-Seerücken-Untersee",
+   "strasse": "Zelgistrasse 24",
+   "plz": "8266",
+   "ort": "Steckborn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-steckborn.ch",
+   "email": "sekretariat@kath-steckborn.ch",
+   "telefon": "052 761 12 00",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-13-thurtal-seeruecken-untersee"
+  },
+  {
+   "name": "Pfarrei Steinebrunn, St. Gallus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberthurgau",
+   "strasse": "Winzelnbergstrasse 15",
+   "plz": "9314",
+   "ort": "Steinebrunn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-steinebrunn.ch",
+   "email": "kath.steinebrunn-egnach@bluewin.ch",
+   "telefon": "071 477 11 70",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-14-oberthurgau"
+  },
+  {
+   "name": "Pfarrei Sulgen, Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurgau Mitte",
+   "strasse": "Rebbergstrasse 11",
+   "plz": "8583",
+   "ort": "Sulgen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathsulgen.ch",
+   "email": "kath.pfarr.sulgen@bluewin.ch",
+   "telefon": "071 642 12 19",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-05-thurgau-mitte"
+  },
+  {
+   "name": "Pfarrei Tobel, Johannes der Täufer und Johannes Evangelist",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Kirchstrasse 1",
+   "plz": "9555",
+   "ort": "Tobel",
+   "kanton": "TG",
+   "adresseIstKirche": true,
+   "website": "https://www.nollen-lauchetal-thur.ch",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Affeltrangen",
+    "Braunau",
+    "Buch",
+    "Märwil",
+    "Tägerschen",
+    "Tobel",
+    "Zezikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Tobel",
+     "strasse": "Kirchstrasse 1",
+     "plz": "9555",
+     "ort": "Tobel"
+    },
+    {
+     "name": "Kapelle St. Mauritius",
+     "ort": "Affeltrangen"
+    },
+    {
+     "name": "Kapelle St. Michael",
+     "ort": "Braunau"
+    },
+    {
+     "name": "Kapelle St. Jakob",
+     "ort": "Kaltenbrunnen"
+    }
+   ],
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/tobel-st-johannes-der-taeufer-und-st-johannes-der-evangelist"
+  },
+  {
+   "name": "Pfarrei Weinfelden, Johannes der Täufer",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Thurgau Mitte",
+   "strasse": "Freiestrasse 13",
+   "plz": "8570",
+   "ort": "Weinfelden",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.katholischweinfelden.ch",
+   "email": "pfarramt@katholischweinfelden.ch",
+   "telefon": "071 626 52 10",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-05-thurgau-mitte"
+  },
+  {
+   "name": "Pfarrei Welfensberg, St. Laurentius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Welfensberg 16",
+   "plz": "9515",
+   "ort": "Hosenruck",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/welfensberg-st-laurentius"
+  },
+  {
+   "name": "Pfarrei Wertbühl, St. Verena",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Wertbühl 17",
+   "plz": "8575",
+   "ort": "Istighofen",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/wertbuehl-st-verena"
+  },
+  {
+   "name": "Pfarrei Wuppenau, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Nollen-Lauchetal-Thur",
+   "strasse": "Nollenstrasse 7",
+   "plz": "9514",
+   "ort": "Wuppenau",
+   "kanton": "TG",
+   "website": "https://www.nollen-lauchetal-thur.ch/de",
+   "email": "sekretariat@pastoralraum.ch",
+   "telefon": "071 622 53 01",
+   "sprache": "de",
+   "quelleUrl": "https://www.nollen-lauchetal-thur.ch/de/pfarreien-hauptrubrik/wuppenau-st-martin"
+  },
+  {
+   "name": "Pfarrei Wängi, Johannes der Täufer",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Hinterthurgau",
+   "strasse": "Froheggstrasse 13",
+   "plz": "9545",
+   "ort": "Wängi",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "website": "https://www.katholisch-waengi.ch",
+   "email": "sekretariat@kathwaengi.ch",
+   "telefon": "052 378 11 75",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/thurgau/tg-15-hinterthurgau"
+  },
+  {
+   "name": "Benediktinerkloster Fischingen (Klosterkirche)",
+   "art": "gottesdienstort",
+   "plz": "8376",
+   "ort": "Fischingen",
+   "kanton": "TG",
+   "website": "https://klosterfischingen.ch",
+   "email": "benediktiner@klosterfischingen.ch",
+   "telefon": "071 978 72 20",
+   "gottesdienste": "So 10:30",
+   "sprache": "de",
+   "quelleUrl": "https://klosterfischingen.ch/aktuelles/gottesdienste/"
+  },
+  {
+   "name": "Franziskaner-Konvent St. Otmar im Werd (Kapelle St. Otmar, Insel Werd)",
+   "art": "gottesdienstort",
+   "plz": "8264",
+   "ort": "Eschenz",
+   "kanton": "TG",
+   "email": "eschenz@franziskaner.ch",
+   "telefon": "052 741 26 62",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-amseeundrhy.ch/de/pfarreien-und-kirchen/pfarrei-eschenz"
+  }
+ ]
+}

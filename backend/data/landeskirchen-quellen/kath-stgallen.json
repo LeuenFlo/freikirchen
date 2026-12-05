@@ -1,0 +1,3080 @@
+{
+ "verband": {
+  "slug": "bistum-stgallen",
+  "konfession": "kath",
+  "name": "Bistum St. Gallen",
+  "kurzname": "Bistum St. Gallen",
+  "kuerzel": "SG",
+  "website": "https://www.bistum-stgallen.ch",
+  "farbe": "#9B1889",
+  "standortListeUrl": "https://www.bistum-stgallen.ch/bistum/se-/-pfarreien-/-dekanate/",
+  "logoQuelle": "https://www.bistum-stgallen.ch/fileadmin/templates/img/logo_bistum_stgallen_violett.svg",
+  "logoDatei": "logos/bistum-stgallen.svg",
+  "bemerkung": "Kantone SG, AR, AI. Pfarreiliste und Zuordnung zu den Seelsorgeeinheiten aus den offenen Geodaten des Kantons St. Gallen «Pfarreien (WFS)» (AREG / Katholischer Konfessionsteil und Bistum SG, Mutationen bis 26.08.2026: 142 Pfarreien, 31 Seelsorgeeinheiten, 8 Dekanate), abgeglichen mit der Dekanatsliste auf bistum-stgallen.ch (ebenfalls 142 Pfarreien in 31 SE; der Einleitungssatz derselben Seite nennt noch die veraltete Zahl «33 Seelsorgeeinheiten mit 143 Pfarreien»). Erfasst 141 Pfarreien: die Pfarrei Rickenbach bei Wil (TG) fehlt bewusst, weil sie kirchenrechtlich zum Bistum Basel gehört (nur pastoral von Wil betreut) und in kath-basel-tg.json steht. Adressen, Websites und Sekretariatskontakte von den Websites der Seelsorgeeinheiten/Pfarreien; wo eine SE ein zentrales Sekretariat führt, tragen alle ihre Pfarreien dessen Adresse (adresseIstKirche false). Dazu 12 Klöster und Wallfahrtsorte mit nachgewiesenem regelmässigem öffentlichem Gottesdienst als Gottesdienstorte. Anderssprachige Missionen bewusst weggelassen (separate Datei)."
+ },
+ "gemeinden": [
+  {
+   "name": "Pfarrei Abtwil-St. Josefen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Kirchweg 5",
+   "plz": "9030",
+   "ort": "Abtwil",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/abtwil-st-josefen/",
+   "email": "pfarreisekretariat@kath-abtwil.ch",
+   "telefon": "071 311 17 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Abtwil",
+     "strasse": "Kirchweg 5",
+     "plz": "9030",
+     "ort": "Abtwil"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/abtwil-st-josefen/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Bruggen (St. Martin)",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Zürcher Strasse 253",
+   "plz": "9014",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/bruggen/",
+   "email": "pfarramt.bruggen@kathsg.ch",
+   "telefon": "071 224 05 90",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Martin",
+     "strasse": "Zürcher Strasse 253",
+     "plz": "9014",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/bruggen/kontakt-und-team/"
+  },
+  {
+   "name": "Dompfarrei St. Gallen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Klosterhof",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/kathedrale/",
+   "email": "pfarramt.dom@kathsg.ch",
+   "telefon": "071 224 05 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kathedrale St. Gallen",
+     "strasse": "Klosterhof",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/kathedrale/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei Engelburg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "St.Gallerstrasse 1",
+   "plz": "9032",
+   "ort": "Engelburg",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/engelburg/",
+   "email": "sekretariat@pfarrei-engelburg.ch",
+   "telefon": "071 278 13 23",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Schutzengelkirche Engelburg",
+     "strasse": "St.Gallerstrasse 1",
+     "plz": "9032",
+     "ort": "Engelburg"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/engelburg/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Halden",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Oberhaldenstrasse 25",
+   "plz": "9016",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/halden/",
+   "email": "pfarramt.halden@kathsg.ch",
+   "telefon": "071 224 07 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Halden (Ökumenische Gemeinde Halden)",
+     "strasse": "Oberhaldenstrasse 25",
+     "plz": "9016",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/halden/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Heiligkreuz",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Iddastrasse 31",
+   "plz": "9008",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/heiligkreuz/",
+   "email": "pfarramt.heiligkreuz@kathsg.ch",
+   "telefon": "071 224 07 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Dreifaltigkeitskirche Heiligkreuz",
+     "strasse": "Iddastrasse 31",
+     "plz": "9008",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Wallfahrtskirche Heiligkreuz",
+     "strasse": "Sonnenhaldenstrasse 2",
+     "plz": "9008",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/heiligkreuz/kontakt-team-heiligkreuz/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Neudorf (St. Maria)",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Rorschacherstrasse 259",
+   "plz": "9016",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/neudorf/",
+   "email": "pfarramt.st.maria@kathsg.ch",
+   "telefon": "071 224 06 90",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Maria Neudorf",
+     "strasse": "Rorschacherstrasse 259",
+     "plz": "9016",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/neudorf/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Riethüsli",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Gerhardtstrasse 11",
+   "plz": "9012",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/riethuesli/",
+   "email": "pfarramt.riethuesli@kathsg.ch",
+   "telefon": "071 224 06 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Riethüsli",
+     "strasse": "Gerhardtstrasse 11",
+     "plz": "9012",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/riethuesli/kontakt-team-riethuesli/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Rotmonten",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Waldgutstrasse 16",
+   "plz": "9010",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/rotmonten/",
+   "email": "pfarramt.rotmonten@kathsg.ch",
+   "telefon": "071 224 07 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Peter & Paul Rotmonten",
+     "strasse": "Waldgutstrasse 16",
+     "plz": "9010",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/rotmonten/kontakt-team-rotmonten/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-St. Fiden",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Greithstrasse 5",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/st-fiden/",
+   "email": "pfarramt.st.fiden@kathsg.ch",
+   "telefon": "071 224 06 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Fiden",
+     "strasse": "Greithstrasse 5",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/st-fiden/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-St. Georgen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "St.Georgenstrasse 89",
+   "plz": "9011",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/st-georgen/",
+   "email": "pfarramt.st.georgen@kathsg.ch",
+   "telefon": "071 224 06 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Georgen",
+     "strasse": "St.Georgenstrasse 89",
+     "plz": "9011",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/st-georgen/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-St. Otmar",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Vonwilstrasse 10",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/st-otmar/",
+   "email": "pfarramt.st.otmar@kathsg.ch",
+   "telefon": "071 224 06 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Otmar",
+     "strasse": "Vonwilstrasse 10",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/st-otmar/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei St. Gallen-Winkeln (Bruder Klaus)",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit St.Gallen-Gaiserwald",
+   "strasse": "Herisauer Strasse 77",
+   "plz": "9015",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kathsg.ch/ueber-uns/standorte/winkeln/",
+   "email": "pfarramt.winkeln@kathsg.ch",
+   "telefon": "071 224 05 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Bruder Klaus Winkeln",
+     "strasse": "Herisauer Strasse 77",
+     "plz": "9015",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://kathsg.ch/ueber-uns/standorte/winkeln/kontakt-und-team/"
+  },
+  {
+   "name": "Pfarrei Häggenschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alte Konstanzerstrasse",
+   "strasse": "Kirchweg 2",
+   "plz": "9312",
+   "ort": "Häggenschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.altkon.ch/haeggenschwil",
+   "email": "pfarramt.haeggenschwil@altkon.ch",
+   "telefon": "071 298 51 33",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Notker",
+     "plz": "9312",
+     "ort": "Häggenschwil"
+    },
+    {
+     "name": "Marienkapelle Ruggisberg",
+     "plz": "9312",
+     "ort": "Häggenschwil"
+    }
+   ],
+   "quelleUrl": "https://www.altkon.ch/pfarreisekretariate"
+  },
+  {
+   "name": "Pfarrei Muolen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alte Konstanzerstrasse",
+   "strasse": "Karlshusen 279",
+   "plz": "9313",
+   "ort": "Muolen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.altkon.ch/muolen",
+   "email": "pfarramt.muolen@altkon.ch",
+   "telefon": "071 411 22 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Josef",
+     "plz": "9313",
+     "ort": "Muolen"
+    }
+   ],
+   "quelleUrl": "https://www.altkon.ch/pfarreisekretariate"
+  },
+  {
+   "name": "Pfarrei Wittenbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alte Konstanzerstrasse",
+   "strasse": "Dorfstrasse 24",
+   "plz": "9300",
+   "ort": "Wittenbach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.altkon.ch/wittenbach",
+   "email": "pfarramt.wittenbach@altkon.ch",
+   "telefon": "071 298 30 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Ulrich",
+     "plz": "9300",
+     "ort": "Wittenbach"
+    },
+    {
+     "name": "Kirche St. Konrad Kronbühl",
+     "plz": "9300",
+     "ort": "Wittenbach"
+    }
+   ],
+   "quelleUrl": "https://www.altkon.ch/pfarreisekretariate"
+  },
+  {
+   "name": "Pfarrei St. Kolumban Rorschach-Rorschacherberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Region Rorschach",
+   "strasse": "Mariabergstrasse 18",
+   "plz": "9400",
+   "ort": "Rorschach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kkrr.ch/besuchen/st-kolumban-rorschach-rorschacherberg",
+   "email": "info@kkrr.ch",
+   "telefon": "071 844 70 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Kolumban und Konstantius",
+     "plz": "9400",
+     "ort": "Rorschach"
+    }
+   ],
+   "quelleUrl": "https://kkrr.ch/besuchen/st-kolumban-rorschach-rorschacherberg/pfarramt"
+  },
+  {
+   "name": "Pfarrei St. Mauritius Goldach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Region Rorschach",
+   "strasse": "Untereggerstrasse 4",
+   "plz": "9403",
+   "ort": "Goldach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kkrr.ch/besuchen/st-mauritius-goldach",
+   "telefon": "071 844 70 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Mauritius",
+     "plz": "9403",
+     "ort": "Goldach"
+    }
+   ],
+   "quelleUrl": "https://kkrr.ch/besuchen/st-mauritius-goldach/pfarramt"
+  },
+  {
+   "name": "Pfarrei St. Maria Magdalena Untereggen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Region Rorschach",
+   "strasse": "Untereggerstrasse 4",
+   "plz": "9403",
+   "ort": "Goldach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kkrr.ch/besuchen/st-maria-magdalena-untereggen",
+   "telefon": "071 844 70 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Maria Magdalena",
+     "plz": "9033",
+     "ort": "Untereggen"
+    }
+   ],
+   "quelleUrl": "https://kkrr.ch/besuchen/st-maria-magdalena-untereggen/pfarramt"
+  },
+  {
+   "name": "Katholische Pfarrei Altenrhein",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Buechberg",
+   "strasse": "Wartbüchel 2a",
+   "plz": "9422",
+   "ort": "Staad",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-altenrhein.ch",
+   "email": "sekretariat@kath-altenrhein.ch",
+   "telefon": "071 886 61 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-buechberg.ch/kontakt"
+  },
+  {
+   "name": "Katholische Pfarrei Buechen-Staad",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Buechberg",
+   "strasse": "Wartbüchel 2a",
+   "plz": "9422",
+   "ort": "Staad",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-buechenstaad.ch",
+   "email": "sekretariat@kath-buechenstaad.ch",
+   "telefon": "071 886 61 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-buechberg.ch/kontakt"
+  },
+  {
+   "name": "Katholische Pfarrei Thal",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Buechberg",
+   "strasse": "Rheineckerstrasse 1",
+   "plz": "9425",
+   "ort": "Thal",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-thal.ch",
+   "email": "sekretariat@kath-thal.ch",
+   "telefon": "071 886 61 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-buechberg.ch/kontakt"
+  },
+  {
+   "name": "Katholische Pfarrei Rheineck",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Buechberg",
+   "strasse": "Grüenaustrasse 2",
+   "plz": "9424",
+   "ort": "Rheineck",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-rheineck.ch",
+   "email": "sekretariat@kath-rheineck.ch",
+   "telefon": "071 886 61 35",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-buechberg.ch/kontakt"
+  },
+  {
+   "name": "Katholische Pfarrei St. Margrethen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Buechberg",
+   "strasse": "Kaplaneistrasse 3",
+   "plz": "9430",
+   "ort": "St. Margrethen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-stmargrethen.ch",
+   "email": "sekretariat@kath-stmargrethen.ch",
+   "telefon": "071 744 61 69",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-buechberg.ch/kontakt"
+  },
+  {
+   "name": "Pfarrei Berg-Freidorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Steinerburg",
+   "strasse": "Wiedenhubstrasse 1",
+   "plz": "9305",
+   "ort": "Berg SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-berg-freidorf.ch",
+   "email": "sekretariat@pfarrei-berg-freidorf.ch",
+   "telefon": "071 455 11 19",
+   "sprache": "de",
+   "quelleUrl": "http://www.pfarrei-berg-freidorf.ch/"
+  },
+  {
+   "name": "Pfarrei Mörschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Steinerburg",
+   "strasse": "Schulstrasse 6",
+   "plz": "9402",
+   "ort": "Mörschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-moerschwil.ch",
+   "email": "pfarramt@pfarrei-moerschwil.ch",
+   "telefon": "071 866 12 65",
+   "sprache": "de",
+   "quelleUrl": "https://pfarrei-moerschwil.ch/"
+  },
+  {
+   "name": "Pfarrei Steinach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Steinerburg",
+   "strasse": "Hauptstrasse 36",
+   "plz": "9323",
+   "ort": "Steinach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-steinach.ch",
+   "email": "sekretariat@pfarrei-steinach.ch",
+   "telefon": "071 446 17 27",
+   "sprache": "de",
+   "quelleUrl": "https://pfarrei-steinach.ch/"
+  },
+  {
+   "name": "Pfarrei Tübach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Steinerburg",
+   "strasse": "Kirchstrasse 17",
+   "plz": "9327",
+   "ort": "Tübach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-tuebach.ch",
+   "email": "pfarramt@pfarrei-tuebach.ch",
+   "telefon": "071 841 25 36",
+   "sprache": "de",
+   "quelleUrl": "http://www.xn--pfarrei-tbach-4ob.ch/"
+  },
+  {
+   "name": "Pfarrei Altstätten",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Altstätten",
+   "strasse": "Kirchplatz 2",
+   "plz": "9450",
+   "ort": "Altstätten",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-altstaetten.ch",
+   "email": "sekretariat@kath-altstaetten.ch",
+   "telefon": "071 757 87 42",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Nikolaus",
+     "plz": "9450",
+     "ort": "Altstätten"
+    },
+    {
+     "name": "Forstkapelle",
+     "plz": "9450",
+     "ort": "Altstätten"
+    }
+   ],
+   "quelleUrl": "https://www.kath-altstaetten.ch/kontakte/"
+  },
+  {
+   "name": "Pfarrei Hinterforst-Eichberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Altstätten",
+   "strasse": "Kirchplatz 2",
+   "plz": "9450",
+   "ort": "Altstätten",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-altstaetten.ch/gebäude-1/kirche-bruder-klaus-hinterforst/",
+   "email": "sekretariat@kath-altstaetten.ch",
+   "telefon": "071 757 87 42",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bruder Klaus Hinterforst",
+     "plz": "9452",
+     "ort": "Hinterforst"
+    }
+   ],
+   "quelleUrl": "https://www.kath-altstaetten.ch/kontakte/"
+  },
+  {
+   "name": "Pfarrei Lüchingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Altstätten",
+   "strasse": "Kirchweg 7a",
+   "plz": "9450",
+   "ort": "Lüchingen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-luechingen.ch",
+   "email": "sekretariat@kirche-luechingen.ch",
+   "telefon": "071 755 50 58",
+   "sprache": "de",
+   "quelleUrl": "http://www.kirche-luechingen.ch/"
+  },
+  {
+   "name": "Pfarrei Marbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Altstätten",
+   "strasse": "Hintergasse 8",
+   "plz": "9437",
+   "ort": "Marbach SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kirche-marbach.ch",
+   "telefon": "071 755 50 58",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Georgskirche",
+     "plz": "9437",
+     "ort": "Marbach SG"
+    }
+   ],
+   "quelleUrl": "http://www.kirche-marbach.ch/"
+  },
+  {
+   "name": "Pfarrei Rebstein",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Altstätten",
+   "strasse": "Burgstrasse 6",
+   "plz": "9445",
+   "ort": "Rebstein",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathrebstein.ch",
+   "email": "sekretariat@kathrebstein.ch",
+   "telefon": "071 777 11 81",
+   "sprache": "de",
+   "quelleUrl": "https://www.kathrebstein.ch/kontakt/sekretariat/"
+  },
+  {
+   "name": "Katholische Pfarrei Au SG",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Au-Berneck-Heerbrugg",
+   "strasse": "Kirchweg 10",
+   "plz": "9434",
+   "ort": "Au SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-au.ch",
+   "email": "sekretariat@kath-au.ch",
+   "telefon": "071 744 54 20",
+   "sprache": "de",
+   "quelleUrl": "http://www.kath-au.ch/"
+  },
+  {
+   "name": "Katholische Pfarrei Berneck",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Au-Berneck-Heerbrugg",
+   "strasse": "Rathausplatz 4a",
+   "plz": "9442",
+   "ort": "Berneck",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-berneck.ch",
+   "email": "sekretariat@kath-berneck.ch",
+   "telefon": "071 740 12 92",
+   "sprache": "de",
+   "quelleUrl": "https://kath-berneck.ch/"
+  },
+  {
+   "name": "Katholische Pfarrei Heerbrugg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Au-Berneck-Heerbrugg",
+   "strasse": "Kirchstrasse 4",
+   "plz": "9435",
+   "ort": "Heerbrugg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-heerbrugg.ch",
+   "email": "sekretariat@kath-heerbrugg.ch",
+   "telefon": "071 511 55 11",
+   "sprache": "de",
+   "quelleUrl": "https://kath-heerbrugg.ch/"
+  },
+  {
+   "name": "Pfarrei Kobelwald",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Blattenberg",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9463",
+   "ort": "Oberriet SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.se-blattenberg.ch/de/kobelwald/home",
+   "email": "sekretariat@se-blattenberg.ch",
+   "telefon": "071 761 11 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Kobelwald",
+     "plz": "9464",
+     "ort": "Kobelwald"
+    }
+   ],
+   "quelleUrl": "https://www.se-blattenberg.ch/de/seelsorgeeinheit-blattenberg/kirchliche-raeume"
+  },
+  {
+   "name": "Pfarrei Kriessern",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Blattenberg",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9463",
+   "ort": "Oberriet SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.se-blattenberg.ch/de/kriessern/home",
+   "email": "sekretariat@se-blattenberg.ch",
+   "telefon": "071 761 11 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Kriessern",
+     "plz": "9451",
+     "ort": "Kriessern"
+    }
+   ],
+   "quelleUrl": "https://www.se-blattenberg.ch/de/seelsorgeeinheit-blattenberg/kirchliche-raeume"
+  },
+  {
+   "name": "Pfarrei Montlingen-Eichenwies",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Blattenberg",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9463",
+   "ort": "Oberriet SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.se-blattenberg.ch/de/montlingen-eichenwies/home",
+   "email": "sekretariat@se-blattenberg.ch",
+   "telefon": "071 761 11 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Montlingen",
+     "plz": "9462",
+     "ort": "Montlingen"
+    },
+    {
+     "name": "Kirche Eichenwies",
+     "plz": "9462",
+     "ort": "Montlingen"
+    }
+   ],
+   "quelleUrl": "https://www.se-blattenberg.ch/de/seelsorgeeinheit-blattenberg/kirchliche-raeume"
+  },
+  {
+   "name": "Pfarrei Oberriet",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Blattenberg",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9463",
+   "ort": "Oberriet SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.se-blattenberg.ch/de/oberriet/home",
+   "email": "sekretariat@se-blattenberg.ch",
+   "telefon": "071 761 11 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Oberriet",
+     "plz": "9463",
+     "ort": "Oberriet SG"
+    }
+   ],
+   "quelleUrl": "https://www.se-blattenberg.ch/de/seelsorgeeinheit-blattenberg/kirchliche-raeume"
+  },
+  {
+   "name": "Pfarrei Rüthi-Lienz",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Blattenberg",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9463",
+   "ort": "Oberriet SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.se-blattenberg.ch/de/ruethi-lienz/home",
+   "email": "sekretariat@se-blattenberg.ch",
+   "telefon": "071 761 11 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Rüthi",
+     "plz": "9464",
+     "ort": "Rüthi (Rheintal)"
+    },
+    {
+     "name": "Kirche Lienz",
+     "plz": "9464",
+     "ort": "Lienz"
+    },
+    {
+     "name": "Antoniuskapelle Plona",
+     "plz": "9464",
+     "ort": "Rüthi (Rheintal)"
+    }
+   ],
+   "quelleUrl": "https://www.se-blattenberg.ch/de/seelsorgeeinheit-blattenberg/kirchliche-raeume"
+  },
+  {
+   "name": "Pfarrei Balgach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Widnau-Balgach-Diepoldsau/Schmitter",
+   "strasse": "Hauptstrasse 35",
+   "plz": "9436",
+   "ort": "Balgach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-balgach.ch",
+   "email": "sekretariat@kath-balgach.ch",
+   "telefon": "071 552 81 00",
+   "sprache": "de",
+   "quelleUrl": "http://www.kath-balgach.ch/"
+  },
+  {
+   "name": "Pfarrei Diepoldsau-Schmitter",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Widnau-Balgach-Diepoldsau/Schmitter",
+   "strasse": "Kapellweg 1a",
+   "plz": "9444",
+   "ort": "Diepoldsau",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-diepoldsau.ch",
+   "email": "info@kath-diepoldsau.ch",
+   "telefon": "071 552 13 13",
+   "sprache": "de",
+   "quelleUrl": "http://www.kath-diepoldsau.ch/"
+  },
+  {
+   "name": "Pfarrei Widnau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Widnau-Balgach-Diepoldsau/Schmitter",
+   "strasse": "Rütistrasse 17",
+   "plz": "9443",
+   "ort": "Widnau",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-widnau.ch",
+   "email": "sekretariat@kath-widnau.ch",
+   "telefon": "071 726 11 22",
+   "sprache": "de",
+   "quelleUrl": "http://www.kath-widnau.ch/"
+  },
+  {
+   "name": "Pfarrei Bad Ragaz",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Bad Ragaz-Taminatal",
+   "strasse": "Sarganserstrasse 4",
+   "plz": "7310",
+   "ort": "Bad Ragaz",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.setamina.ch/kontakt-badragaz.html",
+   "email": "badragaz@setamina.ch",
+   "telefon": "081 302 11 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Maria Himmelfahrt",
+     "plz": "7310",
+     "ort": "Bad Ragaz"
+    },
+    {
+     "name": "Kapelle St. Leonhard",
+     "plz": "7310",
+     "ort": "Bad Ragaz"
+    },
+    {
+     "name": "Kapelle St. Anna",
+     "plz": "7310",
+     "ort": "Bad Ragaz"
+    }
+   ],
+   "quelleUrl": "https://www.setamina.ch/kontakt-badragaz.html"
+  },
+  {
+   "name": "Pfarrei Pfäfers",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Bad Ragaz-Taminatal",
+   "strasse": "Pavillonstrasse 2",
+   "plz": "7312",
+   "ort": "Pfäfers",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.setamina.ch/kontakt-pfaefers.html",
+   "email": "pfaefers@setamina.ch",
+   "telefon": "081 302 60 91",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarr- und Klosterkirche Maria Himmelfahrt",
+     "plz": "7312",
+     "ort": "Pfäfers"
+    },
+    {
+     "name": "Kapelle Bad Pfäfers",
+     "plz": "7312",
+     "ort": "Pfäfers"
+    },
+    {
+     "name": "Burächilchli St. Evort",
+     "plz": "7312",
+     "ort": "Pfäfers"
+    }
+   ],
+   "quelleUrl": "https://www.setamina.ch/kontakt-pfaefers.html"
+  },
+  {
+   "name": "Pfarrei Valens",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Bad Ragaz-Taminatal",
+   "strasse": "Pavillonstrasse 2",
+   "plz": "7312",
+   "ort": "Pfäfers",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.setamina.ch/kontakt-valens.html",
+   "email": "pfaefers@setamina.ch",
+   "telefon": "081 302 60 91",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Philippus und Jakobus",
+     "plz": "7311",
+     "ort": "Valens"
+    },
+    {
+     "name": "Schrepferkapelle",
+     "plz": "7311",
+     "ort": "Valens"
+    }
+   ],
+   "quelleUrl": "https://www.setamina.ch/kontakt-valens.html"
+  },
+  {
+   "name": "Pfarrei Vättis",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Bad Ragaz-Taminatal",
+   "strasse": "Pavillonstrasse 2",
+   "plz": "7312",
+   "ort": "Pfäfers",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.setamina.ch/kontakt-vaettis.html",
+   "email": "pfaefers@setamina.ch",
+   "telefon": "081 302 60 91",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Anian",
+     "plz": "7315",
+     "ort": "Vättis"
+    }
+   ],
+   "quelleUrl": "https://www.setamina.ch/kontakt-vaettis.html"
+  },
+  {
+   "name": "Pfarrei Heiligkreuz (Mels)",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "strasse": "Staatsstrasse 111",
+   "plz": "8888",
+   "ort": "Heiligkreuz (Mels)",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-msl.ch/kirchgemeinde-heiligkreuz/",
+   "email": "sekretariat.heiligkreuz@kath-msl.ch",
+   "telefon": "081 723 13 74",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Heiligkreuz",
+     "plz": "8888",
+     "ort": "Heiligkreuz (Mels)"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-heiligkreuz/"
+  },
+  {
+   "name": "Pfarrei Mels",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "strasse": "Kirchweg 13",
+   "plz": "8887",
+   "ort": "Mels",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-msl.ch/kirchgemeinde-mels/",
+   "email": "sekretariat.mels@kath-msl.ch",
+   "telefon": "081 723 12 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Mels",
+     "plz": "8887",
+     "ort": "Mels"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-mels/"
+  },
+  {
+   "name": "Pfarrei Sargans",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "strasse": "Städtchenstrasse 66",
+   "plz": "7320",
+   "ort": "Sargans",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-msl.ch/kirchgemeinde-sargans/",
+   "email": "sekretariat.sargans@kath-msl.ch",
+   "telefon": "081 723 11 12",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Sargans",
+     "plz": "7320",
+     "ort": "Sargans"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-sargans/"
+  },
+  {
+   "name": "Pfarrei Vilters",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "strasse": "Sonnenbergstrasse 12",
+   "plz": "7324",
+   "ort": "Vilters",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-msl.ch/kirchgemeinde-vilters/",
+   "email": "sekretariat.vilters@kath-msl.ch",
+   "telefon": "081 723 12 18",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Vilters",
+     "plz": "7324",
+     "ort": "Vilters"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-vilters/"
+  },
+  {
+   "name": "Pfarrei Wangs",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "strasse": "Schiggstrasse 21",
+   "plz": "7323",
+   "ort": "Wangs",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-msl.ch/kirchgemeinde-wangs/",
+   "email": "sekretariat.wangs@kath-msl.ch",
+   "telefon": "081 723 85 66",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Wangs",
+     "plz": "7323",
+     "ort": "Wangs"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-wangs/"
+  },
+  {
+   "name": "Pfarrei Weisstannen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Sarganserland",
+   "plz": "7326",
+   "ort": "Weisstannen",
+   "kanton": "SG",
+   "website": "https://www.kath-msl.ch/kirchgemeinde-weisstannen/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Johannes Baptist & St. Antonius",
+     "plz": "7326",
+     "ort": "Weisstannen"
+    },
+    {
+     "name": "Kapelle Maria Himmelfahrt Schwendi",
+     "plz": "7325",
+     "ort": "Schwendi im Weisstannental"
+    }
+   ],
+   "quelleUrl": "https://www.kath-msl.ch/kirchgemeinde-weisstannen/kirchen-gebaeude-weisstannen/"
+  },
+  {
+   "name": "Pfarrei Berschis-Tscherlach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Schulhausstrasse 4",
+   "plz": "8892",
+   "ort": "Berschis",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/berschis-tscherlach/",
+   "email": "pfarramt.berschis-tscherlach@sesowa.ch",
+   "telefon": "081 733 26 26",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Dorfkirche St. Eusebius",
+     "plz": "8892",
+     "ort": "Berschis"
+    },
+    {
+     "name": "Dorfkirche St. Johannes",
+     "plz": "8881",
+     "ort": "Tscherlach"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/berschis-tscherlach/kontakte/"
+  },
+  {
+   "name": "Pfarrei Flums",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Marktstrasse 23",
+   "plz": "8890",
+   "ort": "Flums",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/flums/",
+   "email": "pfarramt.flums@sesowa.ch",
+   "telefon": "081 733 11 62",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Laurentiuskirche (Pfarrkirche)",
+     "plz": "8890",
+     "ort": "Flums"
+    },
+    {
+     "name": "St. Justuskirche",
+     "plz": "8890",
+     "ort": "Flums"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/flums/kontakte/"
+  },
+  {
+   "name": "Pfarrei Mols",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Alte Staatsstrasse 5",
+   "plz": "8877",
+   "ort": "Murg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/mols-murg-quarten/",
+   "email": "pfarramt.mmq@sesowa.ch",
+   "telefon": "081 710 30 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Antonius von Padua",
+     "plz": "8885",
+     "ort": "Mols"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/mols-murg-quarten/kontakte/"
+  },
+  {
+   "name": "Pfarrei Murg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Alte Staatsstrasse 5",
+   "plz": "8877",
+   "ort": "Murg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/mols-murg-quarten/",
+   "email": "pfarramt.mmq@sesowa.ch",
+   "telefon": "081 710 30 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Johannes der Täufer",
+     "plz": "8877",
+     "ort": "Murg"
+    },
+    {
+     "name": "Kapelle St. Bernhard in Quinten",
+     "plz": "8878",
+     "ort": "Quinten"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/mols-murg-quarten/kontakte/"
+  },
+  {
+   "name": "Pfarrei Quarten",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Alte Staatsstrasse 5",
+   "plz": "8877",
+   "ort": "Murg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/mols-murg-quarten/",
+   "email": "pfarramt.mmq@sesowa.ch",
+   "telefon": "081 710 30 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Gallus",
+     "plz": "8883",
+     "ort": "Quarten"
+    },
+    {
+     "name": "Kapelle St. Anna in Oberterzen",
+     "plz": "8884",
+     "ort": "Oberterzen"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/mols-murg-quarten/kontakte/"
+  },
+  {
+   "name": "Pfarrei Walenstadt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Walensee",
+   "strasse": "Herrengasse 12",
+   "plz": "8880",
+   "ort": "Walenstadt",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.sesowa.ch/walenstadt/",
+   "email": "pfarramt.walenstadt@sesowa.ch",
+   "telefon": "081 735 34 74",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Luzius und Florin",
+     "plz": "8880",
+     "ort": "Walenstadt"
+    },
+    {
+     "name": "Kapelle Bruder Klaus Walenstadtberg",
+     "plz": "8881",
+     "ort": "Walenstadtberg"
+    }
+   ],
+   "quelleUrl": "https://www.sesowa.ch/walenstadt/kontakte/"
+  },
+  {
+   "name": "Herz-Jesu-Pfarrei Buchs-Grabs",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Werdenberg",
+   "strasse": "Pfrundgutstrasse 5",
+   "plz": "9470",
+   "ort": "Buchs SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwerdenberg.ch/buchs-grabs",
+   "email": "pfarramt.buchs@kathbuchs.ch",
+   "telefon": "081 750 60 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Herz-Jesu-Kirche Buchs",
+     "plz": "9470",
+     "ort": "Buchs SG"
+    },
+    {
+     "name": "Katholische Kirche Grabs",
+     "plz": "9472",
+     "ort": "Grabs"
+    }
+   ],
+   "quelleUrl": "https://www.kathwerdenberg.ch/kath-kirche-im-werdenberg/kontakte/sekretariat"
+  },
+  {
+   "name": "Pfarrei Gams",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Werdenberg",
+   "strasse": "Bsetzi 4",
+   "plz": "9473",
+   "ort": "Gams",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwerdenberg.ch/gams",
+   "telefon": "081 771 11 44",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Michael",
+     "plz": "9473",
+     "ort": "Gams"
+    }
+   ],
+   "quelleUrl": "https://www.kathwerdenberg.ch/gams/pfarrei/kontakt"
+  },
+  {
+   "name": "Pfarrei Sennwald",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Werdenberg",
+   "strasse": "Dornen 24A",
+   "plz": "9466",
+   "ort": "Sennwald",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwerdenberg.ch/sennwald",
+   "email": "pfarrbuero@kath-sennwald.ch",
+   "telefon": "081 771 11 44",
+   "sprache": "de",
+   "quelleUrl": "https://www.kathwerdenberg.ch/sennwald/pfarrei/kontakt"
+  },
+  {
+   "name": "Pfarrei Sevelen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Werdenberg",
+   "strasse": "Bahnhofstrasse 32",
+   "plz": "9475",
+   "ort": "Sevelen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwerdenberg.ch/sevelen",
+   "email": "pfarramt.buchs@kathbuchs.ch",
+   "telefon": "081 750 60 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bruder Klaus",
+     "plz": "9475",
+     "ort": "Sevelen"
+    }
+   ],
+   "quelleUrl": "https://www.kathwerdenberg.ch/sevelen/pfarrei/kontakt"
+  },
+  {
+   "name": "Pfarrei Azmoos-Wartau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Werdenberg",
+   "strasse": "Pfrundgutstrasse 5",
+   "plz": "9470",
+   "ort": "Buchs SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwerdenberg.ch/wartau",
+   "telefon": "081 750 60 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kath. Kirche Azmoos",
+     "plz": "9478",
+     "ort": "Azmoos"
+    }
+   ],
+   "quelleUrl": "https://www.kathwerdenberg.ch/wartau"
+  },
+  {
+   "name": "Pfarrei Eschenbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Eschenbach",
+   "strasse": "Kirchweg 4",
+   "plz": "8733",
+   "ort": "Eschenbach SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-eschenbach.ch/pfarrei-eschenbach/",
+   "email": "info@se-eschenbach.ch",
+   "telefon": "055 282 37 08",
+   "sprache": "de",
+   "quelleUrl": "https://kath-eschenbach.ch/pfarrei-eschenbach/"
+  },
+  {
+   "name": "Pfarrei Goldingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Eschenbach",
+   "strasse": "Kirchweg 4",
+   "plz": "8733",
+   "ort": "Eschenbach SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-eschenbach.ch/pfarrei-goldingen/",
+   "email": "info@se-eschenbach.ch",
+   "telefon": "055 282 37 08",
+   "sprache": "de",
+   "quelleUrl": "https://kath-eschenbach.ch/pfarrei-goldingen/"
+  },
+  {
+   "name": "Pfarrei St. Gallenkappel",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Eschenbach",
+   "strasse": "Kirchweg 4",
+   "plz": "8733",
+   "ort": "Eschenbach SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-eschenbach.ch/pfarrei-st-gallenkappel/",
+   "email": "info@se-eschenbach.ch",
+   "telefon": "055 282 37 08",
+   "sprache": "de",
+   "quelleUrl": "https://kath-eschenbach.ch/pfarrei-st-gallenkappel/"
+  },
+  {
+   "name": "Pfarrei Walde",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Eschenbach",
+   "strasse": "Kirchweg 4",
+   "plz": "8733",
+   "ort": "Eschenbach SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-eschenbach.ch/pfarrei-walde/",
+   "email": "info@se-eschenbach.ch",
+   "telefon": "055 282 37 08",
+   "sprache": "de",
+   "quelleUrl": "https://kath-eschenbach.ch/pfarrei-walde/"
+  },
+  {
+   "name": "Pfarrei Amden",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Kirchstrasse 10",
+   "plz": "8873",
+   "ort": "Amden",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://kath-gaster.ch/amden/pfarrei/",
+   "email": "sekretariat.amden@kath-gaster.ch",
+   "telefon": "055 611 21 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Gallus",
+     "strasse": "Kirchstrasse 10",
+     "plz": "8873",
+     "ort": "Amden"
+    },
+    {
+     "name": "Kirche St. Anna",
+     "plz": "8873",
+     "ort": "Amden"
+    },
+    {
+     "name": "Kapelle Betlis",
+     "plz": "8873",
+     "ort": "Amden"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/amden/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Benken",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Schulstrasse 7",
+   "plz": "8717",
+   "ort": "Benken SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-gaster.ch/benken/pfarrei/",
+   "email": "sekretariat.benken@kath-gaster.ch",
+   "telefon": "055 283 11 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Peter und Paul",
+     "plz": "8717",
+     "ort": "Benken SG"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/benken/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Kaltbrunn",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Dorfstrasse 21",
+   "plz": "8722",
+   "ort": "Kaltbrunn",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-gaster.ch/kaltbrunn/pfarrei/",
+   "email": "sekretariat.kaltbrunn@kath-gaster.ch",
+   "telefon": "055 293 21 41",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Georg",
+     "plz": "8722",
+     "ort": "Kaltbrunn"
+    },
+    {
+     "name": "Kapelle Hof Oberkirch",
+     "plz": "8722",
+     "ort": "Kaltbrunn"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/kaltbrunn/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Schänis",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Rathausplatz 16",
+   "plz": "8718",
+   "ort": "Schänis",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-gaster.ch/schaenis/pfarrei/",
+   "email": "sekretariat.schaenis@kath-gaster.ch",
+   "telefon": "055 615 11 28",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Sebastian",
+     "plz": "8718",
+     "ort": "Schänis"
+    },
+    {
+     "name": "Kapelle St. Leonhard",
+     "plz": "8723",
+     "ort": "Rufi"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/schaenis/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Maseltrangen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Rathausplatz 16",
+   "plz": "8718",
+   "ort": "Schänis",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-gaster.ch/schaenis/pfarrei/",
+   "email": "sekretariat.schaenis@kath-gaster.ch",
+   "telefon": "055 615 11 28",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Nepomuk",
+     "plz": "8723",
+     "ort": "Maseltrangen"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/schaenis/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Weesen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gaster",
+   "strasse": "Hofstrasse 2",
+   "plz": "8872",
+   "ort": "Weesen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-gaster.ch/weesen/pfarrei/",
+   "email": "sekretariat.weesen@kath-gaster.ch",
+   "telefon": "055 616 11 87",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "strasse": "Hofstrasse",
+     "plz": "8872",
+     "ort": "Weesen"
+    },
+    {
+     "name": "Hl. Kreuzkirche auf dem Bühl",
+     "plz": "8872",
+     "ort": "Weesen"
+    }
+   ],
+   "quelleUrl": "https://kath-gaster.ch/weesen/pfarreisekretariat/"
+  },
+  {
+   "name": "Pfarrei Ernetschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Obersee",
+   "strasse": "Dorfplatz 12",
+   "plz": "8737",
+   "ort": "Gommiswald",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-obersee.ch/pfarreien/pfarrei-ernetschwil/",
+   "email": "pfarreisekretariat.gommiswald@kath-obersee.ch",
+   "telefon": "055 536 11 13",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-obersee.ch/fileadmin/kundendaten/dateien/00_seelsorgeeinheit/Forum_2025/82610109_Pfarreiforum_Obersee_0526_GzD.pdf"
+  },
+  {
+   "name": "Pfarrei Gommiswald",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Obersee",
+   "strasse": "Dorfplatz 12",
+   "plz": "8737",
+   "ort": "Gommiswald",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-obersee.ch/pfarreien/pfarrei-gommiswald/",
+   "email": "pfarreisekretariat.gommiswald@kath-obersee.ch",
+   "telefon": "055 536 11 13",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-obersee.ch/fileadmin/kundendaten/dateien/00_seelsorgeeinheit/Forum_2025/82610109_Pfarreiforum_Obersee_0526_GzD.pdf"
+  },
+  {
+   "name": "Pfarrei Rieden",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Obersee",
+   "strasse": "Dorfplatz 12",
+   "plz": "8737",
+   "ort": "Gommiswald",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-obersee.ch/pfarreien/pfarrei-rieden/",
+   "email": "pfarreisekretariat.gommiswald@kath-obersee.ch",
+   "telefon": "055 536 11 13",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-obersee.ch/fileadmin/kundendaten/dateien/00_seelsorgeeinheit/Forum_2025/82610109_Pfarreiforum_Obersee_0526_GzD.pdf"
+  },
+  {
+   "name": "Pfarrei Schmerikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Obersee",
+   "strasse": "Obergasse 44",
+   "plz": "8716",
+   "ort": "Schmerikon",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-obersee.ch/pfarreien/pfarrei-schmerikon/",
+   "email": "pfarreisekretariat.schmerikon@kath-obersee.ch",
+   "telefon": "055 536 11 12",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-obersee.ch/fileadmin/kundendaten/dateien/00_seelsorgeeinheit/Forum_2025/82610109_Pfarreiforum_Obersee_0526_GzD.pdf"
+  },
+  {
+   "name": "Pfarrei Uznach",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Obersee",
+   "strasse": "Städtchen 27",
+   "plz": "8730",
+   "ort": "Uznach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-obersee.ch/pfarreien/pfarrei-uznach/",
+   "email": "pfarreisekretariat.uznach@kath-obersee.ch",
+   "telefon": "055 536 11 11",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-obersee.ch/fileadmin/kundendaten/dateien/00_seelsorgeeinheit/Forum_2025/82610109_Pfarreiforum_Obersee_0526_GzD.pdf"
+  },
+  {
+   "name": "Pfarrei Maria Himmelfahrt Jona",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Rapperswil-Jona",
+   "strasse": "Friedhofstrasse 2",
+   "plz": "8645",
+   "ort": "Jona",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://krj.ch/jona/",
+   "email": "sekretariat@krj.ch",
+   "telefon": "055 225 78 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Maria Himmelfahrt",
+     "plz": "8645",
+     "ort": "Jona"
+    },
+    {
+     "name": "Kirche Bollingen",
+     "plz": "8715",
+     "ort": "Bollingen"
+    }
+   ],
+   "quelleUrl": "https://krj.ch/jona/"
+  },
+  {
+   "name": "Pfarrei St. Franziskus Kempraten",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Rapperswil-Jona",
+   "strasse": "Rebhalde 3",
+   "plz": "8645",
+   "ort": "Jona",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://krj.ch/kempraten/",
+   "email": "sekretariat@krj.ch",
+   "telefon": "055 225 78 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Franziskus",
+     "plz": "8645",
+     "ort": "Kempraten"
+    }
+   ],
+   "quelleUrl": "https://krj.ch/kempraten/"
+  },
+  {
+   "name": "Pfarrei St. Johann Rapperswil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Rapperswil-Jona",
+   "strasse": "Herrenberg 45",
+   "plz": "8640",
+   "ort": "Rapperswil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://krj.ch/rapperswil/",
+   "email": "sekretariat@krj.ch",
+   "telefon": "055 225 78 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stadtpfarrkirche St. Johann",
+     "plz": "8640",
+     "ort": "Rapperswil SG"
+    }
+   ],
+   "quelleUrl": "https://krj.ch/rapperswil/"
+  },
+  {
+   "name": "Pfarrei Bazenheid",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alttoggenburg",
+   "strasse": "Kirchgasse 11",
+   "plz": "9602",
+   "ort": "Bazenheid",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-alttoggenburg.ch/pfarreien-bazenheid",
+   "email": "sekretariat.bazenheid@kath-alttoggenburg.ch",
+   "telefon": "071 552 90 50",
+   "sprache": "de",
+   "quelleUrl": "https://kath-alttoggenburg.ch/kontakt"
+  },
+  {
+   "name": "Pfarrei Gähwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alttoggenburg",
+   "strasse": "Husenstrasse 5",
+   "plz": "9533",
+   "ort": "Kirchberg SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-alttoggenburg.ch/pfarreien-gaehwil",
+   "email": "sekretariat.kirchberg@kath-alttoggenburg.ch",
+   "telefon": "071 552 90 51",
+   "sprache": "de",
+   "quelleUrl": "https://kath-alttoggenburg.ch/pfarreien-gaehwil"
+  },
+  {
+   "name": "Pfarrei Kirchberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Alttoggenburg",
+   "strasse": "Husenstrasse 5",
+   "plz": "9533",
+   "ort": "Kirchberg SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kath-alttoggenburg.ch/pfarreien-kirchberg",
+   "email": "sekretariat.kirchberg@kath-alttoggenburg.ch",
+   "telefon": "071 552 90 51",
+   "sprache": "de",
+   "quelleUrl": "https://kath-alttoggenburg.ch/kontakt"
+  },
+  {
+   "name": "Pfarrei Hemberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Lichtensteig",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Mogelsberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Oberhelfenschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Ricken",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei St. Peterzell",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Wattwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Neutoggenburg",
+   "strasse": "Grüenauweg 8",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://neutoggenburg.ch",
+   "email": "sekretariat@neutoggenburg.ch",
+   "telefon": "071 988 10 70",
+   "sprache": "de",
+   "quelleUrl": "https://neutoggenburg.ch/ueber-uns/kontakte/"
+  },
+  {
+   "name": "Pfarrei Alt St. Johann",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberes Toggenburg",
+   "strasse": "Johanneumstrasse 1",
+   "plz": "9652",
+   "ort": "Neu St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.seotog.ch/de/Seelsorgeeinheit/Seelsorgeeinheit/Pfarrei-Alt-St-Johann.6.html",
+   "email": "sekretariat@seotog.ch",
+   "telefon": "071 994 90 28",
+   "sprache": "de",
+   "quelleUrl": "http://www.seotog.ch/de/Seelsorgeeinheit/Kontakte/Sekretariate.14.html"
+  },
+  {
+   "name": "Pfarrei Ebnat-Kappel",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberes Toggenburg",
+   "strasse": "Johanneumstrasse 1",
+   "plz": "9652",
+   "ort": "Neu St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.seotog.ch/de/Seelsorgeeinheit/Seelsorgeeinheit/Pfarrei-Ebnat-Kappel.3.html",
+   "email": "sekretariat@seotog.ch",
+   "telefon": "071 994 90 28",
+   "sprache": "de",
+   "quelleUrl": "http://www.seotog.ch/de/Seelsorgeeinheit/Kontakte/Sekretariate.14.html"
+  },
+  {
+   "name": "Pfarrei Neu St. Johann",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberes Toggenburg",
+   "strasse": "Johanneumstrasse 1",
+   "plz": "9652",
+   "ort": "Neu St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.seotog.ch/de/Seelsorgeeinheit/Seelsorgeeinheit/Pfarrei-Neu-St-Johann.4.html",
+   "email": "sekretariat@seotog.ch",
+   "telefon": "071 994 90 28",
+   "sprache": "de",
+   "quelleUrl": "http://www.seotog.ch/de/Seelsorgeeinheit/Kontakte/Sekretariate.14.html"
+  },
+  {
+   "name": "Pfarrei Stein (Toggenburg)",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberes Toggenburg",
+   "strasse": "Johanneumstrasse 1",
+   "plz": "9652",
+   "ort": "Neu St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.seotog.ch/de/Seelsorgeeinheit/Seelsorgeeinheit/Pfarrei-Stein.5.html",
+   "email": "sekretariat@seotog.ch",
+   "telefon": "071 994 90 28",
+   "sprache": "de",
+   "quelleUrl": "http://www.seotog.ch/de/Seelsorgeeinheit/Kontakte/Sekretariate.14.html"
+  },
+  {
+   "name": "Pfarrei Wildhaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberes Toggenburg",
+   "strasse": "Johanneumstrasse 1",
+   "plz": "9652",
+   "ort": "Neu St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.seotog.ch/de/Seelsorgeeinheit/Seelsorgeeinheit/Pfarrei-Wildhaus.7.html",
+   "email": "sekretariat@seotog.ch",
+   "telefon": "071 994 90 28",
+   "sprache": "de",
+   "quelleUrl": "http://www.seotog.ch/de/Seelsorgeeinheit/Kontakte/Sekretariate.14.html"
+  },
+  {
+   "name": "Pfarrei St. Kilian Bütschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Kirchplatz 6",
+   "plz": "9606",
+   "ort": "Bütschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/buetschwil/",
+   "email": "sekretariat.buetschwil@seut.ch",
+   "telefon": "071 983 17 85",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/buetschwil/"
+  },
+  {
+   "name": "Pfarrei Ganterschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Kirchstrasse 1",
+   "plz": "9608",
+   "ort": "Ganterschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/ganterschwil/",
+   "email": "sekretariat.buetschwil@seut.ch",
+   "telefon": "071 983 17 85",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/ganterschwil/"
+  },
+  {
+   "name": "Pfarrei Libingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Kirchplatz 1",
+   "plz": "9607",
+   "ort": "Mosnang",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/libingen/",
+   "email": "sekretariat.mosnang@seut.ch",
+   "telefon": "071 983 12 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/libingen/"
+  },
+  {
+   "name": "Pfarrei Lütisburg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Flawilerstrasse 36",
+   "plz": "9604",
+   "ort": "Lütisburg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/luetisburg/",
+   "email": "sekretariat.buetschwil@seut.ch",
+   "telefon": "071 983 17 85",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/luetisburg/"
+  },
+  {
+   "name": "Pfarrei Mosnang",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Kirchplatz 1",
+   "plz": "9607",
+   "ort": "Mosnang",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/mosnang/",
+   "email": "sekretariat.mosnang@seut.ch",
+   "telefon": "071 983 12 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/mosnang/"
+  },
+  {
+   "name": "Pfarrei Mühlrüti",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Unteres Toggenburg",
+   "strasse": "Kirchplatz 1",
+   "plz": "9607",
+   "ort": "Mosnang",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seut.ch/muehlrueti/",
+   "email": "sekretariat.mosnang@seut.ch",
+   "telefon": "071 983 12 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.seut.ch/muehlrueti/"
+  },
+  {
+   "name": "Katholische Pfarrei Wil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Wil",
+   "strasse": "Lerchenfeldstrasse 3",
+   "plz": "9500",
+   "ort": "Wil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://kathwil.ch",
+   "email": "info@kathwil.ch",
+   "telefon": "071 914 88 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Nikolaus",
+     "plz": "9500",
+     "ort": "Wil SG"
+    },
+    {
+     "name": "Kirche St. Peter",
+     "plz": "9500",
+     "ort": "Wil SG"
+    },
+    {
+     "name": "Kapelle Gärtensberg",
+     "plz": "9500",
+     "ort": "Wil SG"
+    }
+   ],
+   "quelleUrl": "https://kathwil.ch/kirchen-orte/wil/"
+  },
+  {
+   "name": "Otmar Pfarrei Andwil-Arnegg",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gossau",
+   "strasse": "Arneggerstrasse 3",
+   "plz": "9204",
+   "ort": "Andwil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathandwilarnegg.ch",
+   "email": "sekretariat@kathandwilarnegg.ch",
+   "telefon": "071 385 16 14",
+   "sprache": "de",
+   "quelleUrl": "https://www.kathandwilarnegg.ch/"
+  },
+  {
+   "name": "Pfarrei St. Johannes Baptist Bernhardzell",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gossau",
+   "strasse": "Kirchstrasse 19",
+   "plz": "9304",
+   "ort": "Bernhardzell",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbernhardzell.ch",
+   "email": "sekretariat@kathbernhardzell.ch",
+   "telefon": "071 433 13 29",
+   "sprache": "de",
+   "quelleUrl": "https://www.kathbernhardzell.ch/"
+  },
+  {
+   "name": "Andreaspfarrei Gossau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gossau",
+   "strasse": "Herisauerstrasse 5",
+   "plz": "9200",
+   "ort": "Gossau SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathgossau.ch",
+   "email": "pfarramt@kathgossau.ch",
+   "telefon": "071 388 18 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Andreaskirche",
+     "plz": "9200",
+     "ort": "Gossau SG"
+    }
+   ],
+   "quelleUrl": "http://www.kathgossau.ch/"
+  },
+  {
+   "name": "Pauluspfarrei Gossau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gossau",
+   "strasse": "Herisauerstrasse 5",
+   "plz": "9200",
+   "ort": "Gossau SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathgossau.ch",
+   "email": "pfarramt@kathgossau.ch",
+   "telefon": "071 388 18 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pauluskirche",
+     "plz": "9200",
+     "ort": "Gossau SG"
+    }
+   ],
+   "quelleUrl": "http://www.kathgossau.ch/"
+  },
+  {
+   "name": "Pfarrei St. Blasius Waldkirch",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gossau",
+   "strasse": "Dorfstrasse 24",
+   "plz": "9205",
+   "ort": "Waldkirch",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathwaldkirch.ch",
+   "email": "pfarramt.st.blasius@kathwaldkirch.ch",
+   "telefon": "071 433 11 21",
+   "sprache": "de",
+   "quelleUrl": "http://www.kathwaldkirch.ch/"
+  },
+  {
+   "name": "Pfarrei St. Jakobus Degersheim",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Magdenau",
+   "strasse": "Friedbergstrasse 2",
+   "plz": "9113",
+   "ort": "Degersheim",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.se-ma.ch/pfarrei-st-jakobus-degersheim/pfarrei-neu",
+   "email": "sekretariat-degersheim@se-ma.ch",
+   "telefon": "071 371 10 17",
+   "sprache": "de",
+   "quelleUrl": "http://www.se-ma.ch/pfarrei-felixregula-niederglatt/"
+  },
+  {
+   "name": "Pfarrei St. Laurentius Flawil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Magdenau",
+   "strasse": "Enzenbühlstrasse 20",
+   "plz": "9230",
+   "ort": "Flawil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.se-ma.ch/ueber-sema/ueber-uns/pfarrei-st-laurentius-flawil/",
+   "email": "sekretariat-flawil@se-ma.ch",
+   "telefon": "071 393 45 45",
+   "sprache": "de",
+   "quelleUrl": "http://www.se-ma.ch/pfarrei-felixregula-niederglatt/"
+  },
+  {
+   "name": "Pfarrei Felix + Regula Niederglatt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Magdenau",
+   "strasse": "Enzenbühlstrasse 20",
+   "plz": "9230",
+   "ort": "Flawil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.se-ma.ch/pfarrei-felixregula-niederglatt/",
+   "email": "sekretariat-niederglatt@se-ma.ch",
+   "telefon": "071 393 45 45",
+   "sprache": "de",
+   "quelleUrl": "http://www.se-ma.ch/pfarrei-felixregula-niederglatt/"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Wolfertswil-Magdenau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Magdenau",
+   "strasse": "Friedbergstrasse 2",
+   "plz": "9113",
+   "ort": "Degersheim",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "http://www.se-ma.ch/pfarrei-bruder-klaus-wolfertswil-magdenau/",
+   "email": "sekretariat-wolfertswil@se-ma.ch",
+   "telefon": "071 393 18 63",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Verena Kirche Magdenau",
+     "plz": "9115",
+     "ort": "Magdenau"
+    }
+   ],
+   "quelleUrl": "http://www.se-ma.ch/pfarrei-felixregula-niederglatt/"
+  },
+  {
+   "name": "Pfarrei Lenggenwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Fürstenland",
+   "strasse": "Kirchstrasse 34",
+   "plz": "9524",
+   "ort": "Zuzwil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.semf.ch/lenggenwil-32.html",
+   "email": "info@semf.ch",
+   "telefon": "071 944 15 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Lenggenwil",
+     "plz": "9525",
+     "ort": "Lenggenwil"
+    }
+   ],
+   "quelleUrl": "https://www.semf.ch/kontakt.html"
+  },
+  {
+   "name": "Pfarrei Niederhelfenschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Fürstenland",
+   "strasse": "Kirchstrasse 34",
+   "plz": "9524",
+   "ort": "Zuzwil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.semf.ch/niederhelfenschwil.html",
+   "email": "info@semf.ch",
+   "telefon": "071 944 15 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Johannes Baptist",
+     "plz": "9527",
+     "ort": "Niederhelfenschwil"
+    },
+    {
+     "name": "Kirche Zuckenriet",
+     "plz": "9526",
+     "ort": "Zuckenriet"
+    }
+   ],
+   "quelleUrl": "https://www.semf.ch/kontakt.html"
+  },
+  {
+   "name": "Pfarrei Züberwangen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Fürstenland",
+   "strasse": "Kirchstrasse 34",
+   "plz": "9524",
+   "ort": "Zuzwil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.semf.ch/zueberwangen.html",
+   "email": "info@semf.ch",
+   "telefon": "071 944 15 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Maria Magdalena",
+     "plz": "9523",
+     "ort": "Züberwangen"
+    }
+   ],
+   "quelleUrl": "https://www.semf.ch/kontakt.html"
+  },
+  {
+   "name": "Pfarrei Zuzwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Mittleres Fürstenland",
+   "strasse": "Kirchstrasse 34",
+   "plz": "9524",
+   "ort": "Zuzwil SG",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.semf.ch/zuzwil.html",
+   "email": "info@semf.ch",
+   "telefon": "071 944 15 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Josef",
+     "plz": "9524",
+     "ort": "Zuzwil SG"
+    }
+   ],
+   "quelleUrl": "https://www.semf.ch/kontakt.html"
+  },
+  {
+   "name": "Pfarrei Niederbüren",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberbüren-Niederbüren-Niederwil",
+   "strasse": "Gossauerstrasse 18",
+   "plz": "9246",
+   "ort": "Niederbüren",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeeinheit-onn.ch/pfarrei/niederbueren/",
+   "email": "pfarramt@seelsorgeeinheit-onn.ch",
+   "telefon": "071 422 13 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Michaelskirche",
+     "plz": "9246",
+     "ort": "Niederbüren"
+    }
+   ],
+   "quelleUrl": "https://www.seelsorgeeinheit-onn.ch/pfarrei/niederbueren/"
+  },
+  {
+   "name": "Pfarrei Niederwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberbüren-Niederbüren-Niederwil",
+   "strasse": "Gossauerstrasse 18",
+   "plz": "9246",
+   "ort": "Niederbüren",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeeinheit-onn.ch/pfarrei/niederwil/",
+   "email": "pfarramt@seelsorgeeinheit-onn.ch",
+   "telefon": "071 422 13 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Eusebiuskirche",
+     "plz": "9203",
+     "ort": "Niederwil SG"
+    }
+   ],
+   "quelleUrl": "https://www.seelsorgeeinheit-onn.ch/pfarrei/niederwil/"
+  },
+  {
+   "name": "Pfarrei Oberbüren",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Oberbüren-Niederbüren-Niederwil",
+   "strasse": "Gossauerstrasse 18",
+   "plz": "9246",
+   "ort": "Niederbüren",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeeinheit-onn.ch/pfarrei/oberbueren/ulrichkirche",
+   "email": "pfarramt@seelsorgeeinheit-onn.ch",
+   "telefon": "071 422 13 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Ulrichkirche",
+     "plz": "9245",
+     "ort": "Oberbüren"
+    }
+   ],
+   "quelleUrl": "https://www.seelsorgeeinheit-onn.ch/pfarrei/oberbueren/ulrichkirche"
+  },
+  {
+   "name": "Pfarrei Bichwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Uzwil und Umgebung",
+   "strasse": "Kirchstrasse 5",
+   "plz": "9248",
+   "ort": "Bichwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-uzwil.ch/pfarreien/bichwil/kirche-bi",
+   "email": "pfarramt.bichwil@kath-uzwil.ch",
+   "telefon": "071 951 53 87",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Dorfkirche Bichwil",
+     "strasse": "Kirchstrasse",
+     "plz": "9248",
+     "ort": "Bichwil"
+    }
+   ],
+   "quelleUrl": "https://www.kath-uzwil.ch/kontakte/pfarreisekretariate/pfarreisekretariat-bi"
+  },
+  {
+   "name": "Pfarrei Henau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Uzwil und Umgebung",
+   "strasse": "Felseggstrasse 10",
+   "plz": "9247",
+   "ort": "Henau",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-uzwil.ch/pfarreien/henau/kirche-he",
+   "email": "pfarramt.niederuzwil@kath-uzwil.ch",
+   "telefon": "071 955 99 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Katholische Kirche Henau",
+     "strasse": "Felseggstrasse 10",
+     "plz": "9247",
+     "ort": "Henau"
+    }
+   ],
+   "quelleUrl": "https://www.kath-uzwil.ch/kontakte/pfarreisekretariate/pfarreisekretariat-he-nu"
+  },
+  {
+   "name": "Pfarrei St. Martin Jonschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Uzwil und Umgebung",
+   "strasse": "Kirchstrasse 3",
+   "plz": "9243",
+   "ort": "Jonschwil",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-uzwil.ch/pfarreien/jonschwil/kirche-jo",
+   "email": "pfarramt.jonschwil@kath-uzwil.ch",
+   "telefon": "071 923 42 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Jonschwil",
+    "Schwarzenbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Martin",
+     "strasse": "Kirchstrasse 3",
+     "plz": "9243",
+     "ort": "Jonschwil"
+    }
+   ],
+   "quelleUrl": "https://www.kath-uzwil.ch/kontakte/pfarreisekretariate/pfarreisekretariat-jo"
+  },
+  {
+   "name": "Pfarrei Niederuzwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Uzwil und Umgebung",
+   "strasse": "Bahnhofstrasse 124",
+   "plz": "9244",
+   "ort": "Niederuzwil",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-uzwil.ch/pfarreien/niederuzwil/kirche-nu",
+   "email": "pfarramt.niederuzwil@kath-uzwil.ch",
+   "telefon": "071 955 99 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kath. Kirche Niederuzwil",
+     "strasse": "Bahnhofstrasse 124",
+     "plz": "9244",
+     "ort": "Niederuzwil"
+    }
+   ],
+   "quelleUrl": "https://www.kath-uzwil.ch/kontakte/pfarreisekretariate/pfarreisekretariat-he-nu"
+  },
+  {
+   "name": "Pfarrei St. Gallus Oberuzwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Uzwil und Umgebung",
+   "strasse": "Neugasse 14",
+   "plz": "9242",
+   "ort": "Oberuzwil",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-uzwil.ch/pfarreien/oberuzwil/kirche-ou",
+   "email": "pfarramt.oberuzwil@kath-uzwil.ch",
+   "telefon": "071 951 31 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Gallus",
+     "strasse": "Neugasse 14",
+     "plz": "9242",
+     "ort": "Oberuzwil"
+    }
+   ],
+   "quelleUrl": "https://www.kath-uzwil.ch/kontakte/pfarreisekretariate/pfarreisekretariat-ou"
+  },
+  {
+   "name": "Pfarrei Appenzell-Eggerstanden-Schlatt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzell",
+   "strasse": "Marktgasse 4",
+   "plz": "9050",
+   "ort": "Appenzell",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://kath-appenzell.ch",
+   "email": "info@kath-appenzell.ch",
+   "telefon": "071 787 14 91",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Mauritius",
+     "plz": "9050",
+     "ort": "Appenzell"
+    },
+    {
+     "name": "Kapuzinerkirche",
+     "plz": "9050",
+     "ort": "Appenzell"
+    }
+   ],
+   "quelleUrl": "https://kath-appenzell.ch/"
+  },
+  {
+   "name": "Pfarrei St. Sebastian Brülisau",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzell",
+   "plz": "9058",
+   "ort": "Brülisau",
+   "kanton": "AI",
+   "website": "https://kath-bruelisau.ch",
+   "email": "info@kath-bruelisau.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Sebastian",
+     "plz": "9058",
+     "ort": "Brülisau"
+    }
+   ],
+   "quelleUrl": "https://kath-bruelisau.ch/"
+  },
+  {
+   "name": "Pfarrei St. Verena Gonten",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzell",
+   "strasse": "Dorfstrasse 45",
+   "plz": "9108",
+   "ort": "Gonten",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://kath-gonten.ch",
+   "email": "info@kath-gonten.ch",
+   "sprache": "de",
+   "quelleUrl": "https://kath-gonten.ch/"
+  },
+  {
+   "name": "Pfarrei Maria Hilf Haslen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzell",
+   "strasse": "Dorfstrasse 53",
+   "plz": "9054",
+   "ort": "Haslen AI",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://kath-haslen.ch",
+   "email": "info@kath-haslen.ch",
+   "telefon": "071 333 42 71",
+   "sprache": "de",
+   "quelleUrl": "https://kath-haslen.ch/"
+  },
+  {
+   "name": "Pfarrei St. Martin Schwende",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzell",
+   "strasse": "Schulhausstrasse 12",
+   "plz": "9057",
+   "ort": "Schwende",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://kath-schwende.ch",
+   "email": "info@kath-schwende.ch",
+   "sprache": "de",
+   "quelleUrl": "https://kath-schwende.ch/"
+  },
+  {
+   "name": "Katholische Pfarrei Peter und Paul Herisau-Waldstatt-Schwellbrunn",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzeller Hinterland",
+   "strasse": "Gossauerstrasse 62a",
+   "plz": "9100",
+   "ort": "Herisau",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-herisau.ch",
+   "email": "sekretariat@kath-herisau.ch",
+   "telefon": "071 351 55 82",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Katholische Kirche Peter und Paul",
+     "plz": "9100",
+     "ort": "Herisau"
+    }
+   ],
+   "quelleUrl": "http://www.kath-herisau.ch/"
+  },
+  {
+   "name": "Katholische Pfarrei Urnäsch-Hundwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Appenzeller Hinterland",
+   "strasse": "Furt 1026",
+   "plz": "9107",
+   "ort": "Urnäsch",
+   "kanton": "AR",
+   "adresseIstKirche": true,
+   "website": "https://www.kathkirche-urnaesch.ch",
+   "email": "sekretariat@kathkirche-urnaesch.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Zürchersmühle",
+     "strasse": "Furt 1026",
+     "plz": "9107",
+     "ort": "Urnäsch"
+    }
+   ],
+   "quelleUrl": "http://www.kathkirche-urnaesch.ch/"
+  },
+  {
+   "name": "Pfarrei Gais",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gäbris",
+   "strasse": "Langgasse 15",
+   "plz": "9056",
+   "ort": "Gais",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://kath-rotbachtal.ch/unsere-kirche/pfarrei-gais",
+   "email": "sekretariat@kath-gais.ch",
+   "telefon": "071 793 11 82",
+   "sprache": "de",
+   "quelleUrl": "https://kath-rotbachtal.ch/"
+  },
+  {
+   "name": "Pfarrei Teufen-Bühler-Stein",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gäbris",
+   "strasse": "Stofelweid 1b",
+   "plz": "9053",
+   "ort": "Teufen AR",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://kath-rotbachtal.ch",
+   "email": "sekretariat@kath-teufen.ch",
+   "telefon": "071 333 13 52",
+   "sprache": "de",
+   "quelleUrl": "https://kath-rotbachtal.ch/"
+  },
+  {
+   "name": "Pauluspfarrei Speicher Trogen Wald",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Gäbris",
+   "strasse": "Bruggmoos 29",
+   "plz": "9042",
+   "ort": "Speicher",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://www.pauluspfarrei.ch",
+   "email": "info@pauluspfarrei.ch",
+   "telefon": "071 344 12 10",
+   "sprache": "de",
+   "quelleUrl": "http://www.pauluspfarrei.ch/"
+  },
+  {
+   "name": "Pfarrei Eggersriet",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Über dem Bodensee",
+   "strasse": "St. Gallerstrasse 3",
+   "plz": "9034",
+   "ort": "Eggersriet",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://se-ueb.ch/pfarreien/eggersriet/",
+   "email": "info.kath-eggersriet@se-ueb.ch",
+   "telefon": "071 877 11 73",
+   "sprache": "de",
+   "quelleUrl": "https://se-ueb.ch/pfarreien/eggersriet/"
+  },
+  {
+   "name": "Pfarrei Grub SG",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Über dem Bodensee",
+   "strasse": "St. Gallerstrasse 3",
+   "plz": "9034",
+   "ort": "Eggersriet",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://se-ueb.ch/pfarreien/eggersriet/",
+   "email": "info.kath-eggersriet@se-ueb.ch",
+   "telefon": "071 877 11 73",
+   "sprache": "de",
+   "quelleUrl": "https://se-ueb.ch/pfarreien/eggersriet/"
+  },
+  {
+   "name": "Pfarrei Heiden-Rehetobel",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Über dem Bodensee",
+   "strasse": "Rosenweg 3",
+   "plz": "9410",
+   "ort": "Heiden",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://se-ueb.ch/pfarreien/heiden/",
+   "email": "info.kath-heiden@se-ueb.ch",
+   "telefon": "071 891 17 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Heiden",
+    "Rehetobel",
+    "Grub AR",
+    "Wolfhalden (südlicher Teil)"
+   ],
+   "quelleUrl": "https://se-ueb.ch/pfarreien/heiden/"
+  },
+  {
+   "name": "Pfarrei Oberegg-Reute",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Über dem Bodensee",
+   "strasse": "Kirchplatz 10",
+   "plz": "9413",
+   "ort": "Oberegg",
+   "kanton": "AI",
+   "adresseIstKirche": false,
+   "website": "https://se-ueb.ch/pfarreien/oberegg-reute/",
+   "email": "kath.oberegg@bluewin.ch",
+   "telefon": "071 891 18 05",
+   "sprache": "de",
+   "quelleUrl": "https://se-ueb.ch/pfarreien/oberegg-reute/"
+  },
+  {
+   "name": "Pfarrei Walzenhausen",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeeinheit Über dem Bodensee",
+   "strasse": "Platz 249",
+   "plz": "9428",
+   "ort": "Walzenhausen",
+   "kanton": "AR",
+   "adresseIstKirche": false,
+   "website": "https://se-ueb.ch/pfarreien/walzenhausen/",
+   "email": "info.kath-walzenhausen@se-ueb.ch",
+   "telefon": "071 888 11 88",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Grimmenstein (Kloster St. Ottilia)",
+     "strasse": "Grimmenstein 2",
+     "plz": "9428",
+     "ort": "Walzenhausen"
+    }
+   ],
+   "quelleUrl": "https://se-ueb.ch/pfarreien/walzenhausen/"
+  },
+  {
+   "name": "Abtei St. Otmarsberg (Benediktiner), Abteikirche",
+   "art": "gottesdienstort",
+   "strasse": "St. Otmarsberg 1",
+   "plz": "8730",
+   "ort": "Uznach",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.abtei-uznach.ch/de/",
+   "email": "abtei@otmarsberg.ch",
+   "telefon": "055 285 81 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Abteikirche St. Otmarsberg",
+     "strasse": "St. Otmarsberg 1",
+     "plz": "8730",
+     "ort": "Uznach"
+    }
+   ],
+   "quelleUrl": "https://www.abtei-uznach.ch/de/pages/mitfeiern/tagzeiten.php"
+  },
+  {
+   "name": "Kapuzinerkloster Mels",
+   "art": "gottesdienstort",
+   "strasse": "Klosterweg 6",
+   "plz": "8887",
+   "ort": "Mels",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.klostermels.ch/",
+   "email": "mels@kapuziner.org",
+   "telefon": "081 725 50 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Kapuzinerkloster Mels",
+     "strasse": "Klosterweg 6",
+     "plz": "8887",
+     "ort": "Mels"
+    }
+   ],
+   "quelleUrl": "https://www.klostermels.ch/angebote/gottesdienste"
+  },
+  {
+   "name": "Kapuzinerkloster Rapperswil",
+   "art": "gottesdienstort",
+   "strasse": "Endingerstrasse 9",
+   "plz": "8640",
+   "ort": "Rapperswil SG",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.klosterrapperswil.ch/",
+   "email": "rapperswil@kapuziner.org",
+   "telefon": "055 220 53 10",
+   "gottesdienste": "So 09:45; Di 09:00; Fr 19:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Kapuzinerkloster Rapperswil",
+     "strasse": "Endingerstrasse 9",
+     "plz": "8640",
+     "ort": "Rapperswil SG"
+    }
+   ],
+   "quelleUrl": "https://www.klosterrapperswil.ch/angebote/gottesdienste"
+  },
+  {
+   "name": "Kapuzinerkloster Wil",
+   "art": "gottesdienstort",
+   "strasse": "Konstanzerstrasse 45",
+   "plz": "9500",
+   "ort": "Wil SG",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kapuzinerwil.ch/",
+   "email": "wil@kapuziner.org",
+   "telefon": "071 911 15 22",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Kapuzinerkloster Wil",
+     "strasse": "Konstanzerstrasse 45",
+     "plz": "9500",
+     "ort": "Wil SG"
+    }
+   ],
+   "quelleUrl": "https://www.kapuzinerwil.ch/eucharistiefeiern"
+  },
+  {
+   "name": "Kloster Maria vom Guten Rat Notkersegg (Kapuzinerinnen)",
+   "art": "gottesdienstort",
+   "strasse": "Speicherstrasse 112",
+   "plz": "9011",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-notkersegg.ch/",
+   "telefon": "071 250 04 74",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Notkersegg",
+     "strasse": "Speicherstrasse 112",
+     "plz": "9011",
+     "ort": "St. Gallen"
+    }
+   ],
+   "quelleUrl": "https://www.kloster-notkersegg.ch/gottesdienste/"
+  },
+  {
+   "name": "Kloster St. Katharina Wil (Dominikanerinnen)",
+   "art": "gottesdienstort",
+   "strasse": "Klosterweg 7",
+   "plz": "9500",
+   "ort": "Wil SG",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "http://www.klosterwil.ch",
+   "email": "info@klosterwil.ch",
+   "telefon": "071 911 46 47",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche St. Katharina",
+     "strasse": "Klosterweg 7",
+     "plz": "9500",
+     "ort": "Wil SG"
+    }
+   ],
+   "quelleUrl": "http://www.klosterwil.ch/Angebote/Gottesdienste/"
+  },
+  {
+   "name": "Kloster Leiden Christi Jakobsbad (Kapuzinerinnen)",
+   "art": "gottesdienstort",
+   "strasse": "Klosterstrasse 1",
+   "plz": "9108",
+   "ort": "Jakobsbad",
+   "kanton": "AI",
+   "adresseIstKirche": true,
+   "website": "https://klosterleidenchristi.ch/",
+   "email": "kloster@klosterleidenchristi.ch",
+   "telefon": "071 794 11 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Leiden Christi",
+     "strasse": "Klosterstrasse 1",
+     "plz": "9108",
+     "ort": "Jakobsbad"
+    }
+   ],
+   "quelleUrl": "https://klosterleidenchristi.ch/gottesdienste/"
+  },
+  {
+   "name": "Kloster Magdenau (Zisterzienserinnen)",
+   "art": "gottesdienstort",
+   "plz": "9116",
+   "ort": "Wolfertswil",
+   "kanton": "SG",
+   "website": "http://www.kloster-magdenau.ch",
+   "telefon": "071 393 23 55",
+   "gottesdienste": "So 09:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Magdenau",
+     "plz": "9116",
+     "ort": "Wolfertswil"
+    }
+   ],
+   "quelleUrl": "http://www.kloster-magdenau.ch"
+  },
+  {
+   "name": "Kloster Mariazell Wurmsbach (Zisterzienserinnen)",
+   "art": "gottesdienstort",
+   "plz": "8645",
+   "ort": "Rapperswil-Jona",
+   "kanton": "SG",
+   "website": "https://www.klostermariazell.ch/DE/home.html",
+   "email": "info@wurmsbach.ch",
+   "telefon": "055 225 49 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Mariazell Wurmsbach",
+     "plz": "8645",
+     "ort": "Rapperswil-Jona"
+    }
+   ],
+   "quelleUrl": "https://www.klostermariazell.ch/DE/gottesdienste-klosterkirche.html"
+  },
+  {
+   "name": "Wallfahrtskirche St. Iddaburg",
+   "art": "gottesdienstort",
+   "plz": "9534",
+   "ort": "Gähwil",
+   "kanton": "SG",
+   "website": "http://www.iddaburg.ch/",
+   "gottesdienste": "Sa 16:00; So 10:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Wallfahrtskirche St. Iddaburg",
+     "plz": "9534",
+     "ort": "Gähwil"
+    }
+   ],
+   "quelleUrl": "http://www.iddaburg.ch/"
+  },
+  {
+   "name": "Wallfahrtsort Maria Bildstein",
+   "art": "gottesdienstort",
+   "plz": "8717",
+   "ort": "Benken SG",
+   "kanton": "SG",
+   "website": "http://www.mariabildstein.ch/de/index.php",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Wallfahrtsort Maria Bildstein",
+     "plz": "8717",
+     "ort": "Benken SG"
+    }
+   ],
+   "quelleUrl": "http://www.mariabildstein.ch/de/pages/gottesdienste.php"
+  },
+  {
+   "name": "Wallfahrtskirche Maria Dreibrunnen",
+   "art": "gottesdienstort",
+   "plz": "9552",
+   "ort": "Bronschhofen",
+   "kanton": "SG",
+   "website": "https://kathwil.ch/kirchen-orte/maria-dreibrunnen/",
+   "email": "info@kathwil.ch",
+   "telefon": "071 914 88 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Wallfahrtskirche Maria Dreibrunnen",
+     "plz": "9552",
+     "ort": "Bronschhofen"
+    }
+   ],
+   "quelleUrl": "https://kathwil.ch/kirchen-orte/maria-dreibrunnen/"
+  }
+ ]
+}

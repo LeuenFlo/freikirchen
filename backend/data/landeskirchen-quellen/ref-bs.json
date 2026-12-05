@@ -1,0 +1,341 @@
+{
+ "verband": {
+  "slug": "ref-bs",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Kirche des Kantons Basel-Stadt",
+  "kurzname": "Ref. Kirche Basel-Stadt",
+  "kuerzel": "BS",
+  "website": "https://www.erk-bs.ch",
+  "farbe": "#D32B8D",
+  "standortListeUrl": "https://www.erk-bs.ch/kirchgemeinden",
+  "logoQuelle": "https://www.erk-bs.ch/bilder/favicon/apple-touch-icon.png",
+  "logoDatei": "logos/ref-bs.png",
+  "bemerkung": "Offiziell 7 Kirchgemeinden (erk-bs.ch/kirchgemeinden: «besteht aus sieben Kirchgemeinden»): sechs Territorialgemeinden (Münstergemeinde, Gundeldingen-Bruderholz, Basel West, Thomas, Kleinbasel, Riehen-Bettingen) und die Personalgemeinde Eglise française; dazu die italienischsprachige Chiesa evangelica (Waldenser). Erfasst sind die öffentlich als Gemeinde auftretenden Einheiten mit eigener Kirche: Münstergemeinde = Münster, Gellert, St. Jakob («drei selbständige Kirchen … aktive Gemeinden»); Gundeldingen-Bruderholz = Gemeindekreise Zwingli und Titus; Riehen-Bettingen = Gemeindekreise Riehen-Dorf, Kornfeld-Andreas, Bettingen; Basel West, Thomas und Kleinbasel je als ein Eintrag mit Kirchen-Unterliste (Basel West: «eine Gemeinde, drei Standorte»). Total 13 Einträge. Offene Kirche Elisabethen (ökumenische Citykirche) und Gastgemeinden im Münster (Anglican Church, ungarische protestantische Gemeinde) nicht aufgenommen. Logo: Signet (apple-touch-icon, 180 px), da die Wortbildmarke auf der Website nur 286×107 px hat. E-Mail-Adressen sind auf den Kirchenweb-Seiten nur über Formulare/Spamschutz erreichbar und fehlen deshalb meist."
+ },
+ "gemeinden": [
+  {
+   "name": "Gemeinde am Münster (Basler Münster)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Münstergemeinde",
+   "strasse": "Rittergasse 3",
+   "plz": "4051",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.baslermuenster.ch",
+   "telefon": "061 277 45 59",
+   "gottesdienste": "So 10:00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Basler Münster",
+     "strasse": "Münsterplatz",
+     "ort": "Basel"
+    },
+    {
+     "name": "Niklauskapelle (im Münster)",
+     "strasse": "Münsterplatz",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.baslermuenster.ch/kirchliches-leben/muenstergemeinde"
+  },
+  {
+   "name": "Gellertkirche Basel",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Münstergemeinde",
+   "strasse": "Christoph Merian-Platz 5",
+   "plz": "4052",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://gellertkirche.ch",
+   "telefon": "061 316 30 40",
+   "gottesdienste": "So 10:00; So 19:07",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Gellertkirche",
+     "strasse": "Christoph Merian-Platz 5",
+     "plz": "4052",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://gellertkirche.ch/kontakt/"
+  },
+  {
+   "name": "Gemeinde St. Jakob",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Münstergemeinde",
+   "strasse": "St. Jakobs-Strasse 375",
+   "plz": "4052",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.st.jakobskirche.ch",
+   "telefon": "061 312 10 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Jakobskirche",
+     "strasse": "St. Jakobs-Strasse 375",
+     "plz": "4052",
+     "ort": "Basel"
+    },
+    {
+     "name": "Gemeindezentrum St. Jakobskirche",
+     "strasse": "Farnsburgerstrasse 58",
+     "plz": "4052",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.st.jakobskirche.ch/kontakt/standort"
+  },
+  {
+   "name": "Gemeindekreis Zwingli (Zwinglihaus)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Gundeldingen-Bruderholz",
+   "strasse": "Gundeldingerstrasse 370",
+   "plz": "4053",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.erk-bs.ch/kg/gundeldingen-bruderholz/",
+   "telefon": "061 336 30 31",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Zwinglihaus",
+     "strasse": "Gundeldingerstrasse 370",
+     "plz": "4053",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/gundeldingen-bruderholz/administration"
+  },
+  {
+   "name": "Gemeindekreis Titus (Tituskirche)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchgemeinde Gundeldingen-Bruderholz",
+   "strasse": "Im tiefen Boden 75",
+   "plz": "4059",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": true,
+   "website": "https://www.erk-bs.ch/kg/gundeldingen-bruderholz/",
+   "telefon": "061 336 30 33",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Tituskirche",
+     "strasse": "Im tiefen Boden 75",
+     "plz": "4059",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/gundeldingen-bruderholz/administration"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Basel West",
+   "art": "kirchgemeinde",
+   "strasse": "Metzerstrasse 52",
+   "plz": "4056",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.erk-bs.ch/kg/baselwest/",
+   "telefon": "061 205 32 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Peterskirche",
+     "strasse": "Peterskirchplatz 7",
+     "plz": "4051",
+     "ort": "Basel"
+    },
+    {
+     "name": "Johanneskirche (Zentrum Johannes)",
+     "strasse": "Mülhauserstrasse 145",
+     "plz": "4056",
+     "ort": "Basel"
+    },
+    {
+     "name": "Gemeindehaus Stephanus",
+     "strasse": "Furkastrasse 12",
+     "plz": "4054",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/baselwest/baselwest-orte"
+  },
+  {
+   "name": "Kirchgemeinde Thomas",
+   "art": "kirchgemeinde",
+   "strasse": "Hegenheimerstrasse 229",
+   "plz": "4055",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.thomaskirche.ch",
+   "email": "thomas@erk-bs.ch",
+   "telefon": "061 386 92 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Thomaskirche",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.thomaskirche.ch"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Kleinbasel",
+   "art": "kirchgemeinde",
+   "strasse": "Rebgasse 30",
+   "plz": "4058",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.erk-bs.ch/kg/kleinbasel/",
+   "telefon": "061 681 37 88",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Theodorskirche",
+     "ort": "Basel"
+    },
+    {
+     "name": "Matthäuskirche",
+     "ort": "Basel"
+    },
+    {
+     "name": "Dorfkirche Kleinhüningen",
+     "ort": "Basel"
+    },
+    {
+     "name": "Begegnungszentrum Hirzbrunnen – Allmendhaus",
+     "strasse": "Allmendstrasse 36",
+     "plz": "4058",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/kleinbasel/kleinbasel-sekretariat"
+  },
+  {
+   "name": "Gemeindekreis Riehen-Dorf (Dorfkirche Riehen)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Riehen-Bettingen",
+   "strasse": "Kirchplatz 7",
+   "plz": "4125",
+   "ort": "Riehen",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.erk-bs.ch/kg/riehen-bettingen/riehen-dorf",
+   "telefon": "061 641 11 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Dorfkirche Riehen",
+     "strasse": "Kirchplatz",
+     "plz": "4125",
+     "ort": "Riehen"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/riehen-bettingen/riehen-bettingen-sigristen"
+  },
+  {
+   "name": "Gemeindekreis Kornfeld-Andreas (Kornfeldkirche)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Riehen-Bettingen",
+   "strasse": "Kornfeldstrasse 51",
+   "plz": "4125",
+   "ort": "Riehen",
+   "kanton": "BS",
+   "website": "https://www.erk-bs.ch/kg/riehen-bettingen/kornfeld-andreas",
+   "telefon": "061 641 11 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kornfeldkirche",
+     "strasse": "Kornfeldstrasse 51",
+     "plz": "4125",
+     "ort": "Riehen"
+    },
+    {
+     "name": "Andreashaus",
+     "ort": "Riehen"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/riehen-bettingen/riehen-bettingen-sigristen"
+  },
+  {
+   "name": "Gemeindekreis Bettingen (Kirche Bettingen)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Riehen-Bettingen",
+   "plz": "4126",
+   "ort": "Bettingen",
+   "kanton": "BS",
+   "website": "https://www.erk-bs.ch/kg/riehen-bettingen/bettingen",
+   "telefon": "061 641 11 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bettingen",
+     "plz": "4126",
+     "ort": "Bettingen"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/riehen-bettingen/bettingen"
+  },
+  {
+   "name": "Eglise française réformée évangélique de Bâle",
+   "art": "kirchgemeinde",
+   "strasse": "Leonhardskirchplatz 11",
+   "plz": "4051",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.erk-bs.ch/kg/eglise/",
+   "telefon": "061 270 96 66",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Region Basel"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Saint-Léonard (Leonhardskirche, Krypta/Chor)",
+     "strasse": "Leonhardskirchplatz",
+     "plz": "4051",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.erk-bs.ch/kg/eglise/cultes"
+  },
+  {
+   "name": "Chiesa evangelica di lingua italiana di Basilea",
+   "art": "kirchgemeinde",
+   "strasse": "Am Krayenrain 24",
+   "ort": "Basel",
+   "kanton": "BS",
+   "adresseIstKirche": false,
+   "website": "https://www.erk-bs.ch/chiesa-grundinfo",
+   "telefon": "061 322 20 62",
+   "gottesdienste": "So 10:00",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Niklauskapelle (Cappella di San Nicola) am Münster",
+     "strasse": "Münsterplatz",
+     "ort": "Basel"
+    },
+    {
+     "name": "Pestalozzi-Stube im Kirchgemeindehaus St. Johannes",
+     "strasse": "Am Krayenrain 24",
+     "ort": "Basel"
+    }
+   ],
+   "quelleUrl": "https://www.baslermuenster.ch/kirchliches-leben/gemeinde-feiert/fremdsprachige-gemeinden"
+  }
+ ]
+}

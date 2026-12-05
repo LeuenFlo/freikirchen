@@ -1,0 +1,443 @@
+{
+ "verband": {
+  "slug": "ref-lu",
+  "konfession": "ref",
+  "name": "Evangelisch-Reformierte Landeskirche des Kantons Luzern",
+  "kurzname": "Ref. Kirche Kanton Luzern",
+  "kuerzel": "LU",
+  "website": "https://www.reflu.ch",
+  "farbe": "#FF6E08",
+  "standortListeUrl": "https://www.reflu.ch/",
+  "logoQuelle": "https://www.reflu.ch/landeskirche/logo/Logo_Kanton-Luzern_sw_neg.png",
+  "logoDatei": "logos/ref-lu.png",
+  "bemerkung": "Offiziell 10 Kirchgemeinden; die Kirchgemeinde Luzern besteht aus 8 Teilkirchgemeinden (Visitationsbericht 2024, Stand 31.12.2023: Dagmersellen, Escholzmatt, Hochdorf, Horw, Luzern, Meggen-Adligenswil-Udligenswil, Reiden und Umgebung, Sursee, Willisau-Hüswil, Wolhusen; Teilkirchgemeinden Buchrain-Root, Ebikon, Emmen-Rothenburg, Kriens, Littau-Reussbühl, Malters, Rigi Südseite, Stadt Luzern). Erfasst: 9 Kirchgemeinden + 8 Teilkirchgemeinden (uebergeordnet = Kirchgemeinde Luzern) = 17 Einträge; die Gesamtkirchgemeinde Luzern (Morgartenstrasse 16) selbst nicht als eigener Eintrag. Kontakte aus den Fusszeilen der Teilseiten auf reflu.ch, Kirchen aus den Seiten «Gebäude»/«Kirchen & Gebäude». Logo: auf der Website nur als Negativ-Variante (sw_neg, Teil «reformierte» weiss) vorhanden; Farbe = Akzentfarbe der Website."
+ },
+ "gemeinden": [
+  {
+   "name": "Reformierte Kirchgemeinde Dagmersellen",
+   "art": "kirchgemeinde",
+   "strasse": "Kapellenstrasse 3",
+   "plz": "6244",
+   "ort": "Nebikon",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/dagmersellen",
+   "email": "sekretariat.dagmersellen@reflu.ch",
+   "telefon": "062 756 46 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Dagmersellen",
+     "strasse": "Altishoferstrasse 19",
+     "plz": "6252",
+     "ort": "Dagmersellen"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/dagmersellen/ueber-uns/gebaeude-und-raeume"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Escholzmatt",
+   "art": "kirchgemeinde",
+   "strasse": "Sunnematte 9",
+   "plz": "6182",
+   "ort": "Escholzmatt",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "https://www.reflu.ch/escholzmatt",
+   "telefon": "041 486 12 28",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Escholzmatt",
+     "strasse": "Sunnematte 9",
+     "plz": "6182",
+     "ort": "Escholzmatt"
+    },
+    {
+     "name": "Reformierte Kirche Schüpfheim",
+     "strasse": "Industriestrasse 13",
+     "plz": "6170",
+     "ort": "Schüpfheim"
+    },
+    {
+     "name": "Reformierte Kirche Wiggen",
+     "ort": "Wiggen"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/escholzmatt/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hochdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Luzernstrasse 14",
+   "plz": "6280",
+   "ort": "Hochdorf",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/hochdorf",
+   "email": "sekretariat.hochdorf@reflu.ch",
+   "telefon": "041 910 44 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchgemeindezentrum der Reformierten Kirche Hochdorf",
+     "ort": "Hochdorf"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/hochdorf/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Kirche Horw",
+   "art": "kirchgemeinde",
+   "strasse": "Schöneggstrasse 10",
+   "plz": "6048",
+   "ort": "Horw",
+   "kanton": "LU",
+   "website": "https://www.refhorw.ch/",
+   "email": "sekretariat.horw@reflu.ch",
+   "telefon": "041 340 76 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Horw",
+     "strasse": "Schöneggstrasse 10",
+     "plz": "6048",
+     "ort": "Horw"
+    }
+   ],
+   "quelleUrl": "https://www.refhorw.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Meggen-Adligenswil-Udligenswil",
+   "art": "kirchgemeinde",
+   "strasse": "Adligenswilerstrasse 10",
+   "plz": "6045",
+   "ort": "Meggen",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/meggen-adligenswil-udligenswil",
+   "email": "sekretariat.meggen@reflu.ch",
+   "telefon": "041 377 32 69",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Meggen",
+    "Adligenswil",
+    "Udligenswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Meggen",
+     "ort": "Meggen"
+    },
+    {
+     "name": "Thomaskirche Adligenswil",
+     "ort": "Adligenswil"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/meggen-adligenswil-udligenswil/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Reiden und Umgebung",
+   "art": "kirchgemeinde",
+   "strasse": "Reidmattstrasse 7",
+   "plz": "6260",
+   "ort": "Reiden",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/reiden",
+   "email": "sekretariat.reiden@reflu.ch",
+   "telefon": "062 758 11 73",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Reiden",
+    "Wikon",
+    "Pfaffnau",
+    "Roggliswil"
+   ],
+   "quelleUrl": "https://www.reflu.ch/reiden/ueber-uns/wir-ueber-uns"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sursee",
+   "art": "kirchgemeinde",
+   "strasse": "Dägersteinstrasse 3",
+   "plz": "6210",
+   "ort": "Sursee",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/sursee",
+   "email": "sekretariat.sursee@reflu.ch",
+   "telefon": "041 921 11 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Sursee",
+     "ort": "Sursee"
+    },
+    {
+     "name": "Kirchenzentrum Sempach",
+     "ort": "Sempach"
+    },
+    {
+     "name": "Kirchenzentrum Michelsamt",
+     "ort": "Gunzwil"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/sursee/ueber-uns/wo-sind-wir"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Willisau-Hüswil",
+   "art": "kirchgemeinde",
+   "strasse": "Adlermatte 14",
+   "plz": "6130",
+   "ort": "Willisau",
+   "kanton": "LU",
+   "website": "https://www.reflu.ch/willisau-hueswil",
+   "email": "kirchgemeinde.willisau-hueswil@reflu.ch",
+   "telefon": "041 970 17 35",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchenzentrum Adlermatte",
+     "strasse": "Adlermatte 14",
+     "plz": "6130",
+     "ort": "Willisau"
+    },
+    {
+     "name": "Reformierte Kirche Hüswil",
+     "ort": "Hüswil"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/willisau-hueswil/ueber-uns/liegenschaften-raumvermietung"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wolhusen",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 22",
+   "plz": "6110",
+   "ort": "Wolhusen",
+   "kanton": "LU",
+   "website": "https://www.reflu.ch/wolhusen",
+   "email": "pfarramt.wolhusen@reflu.ch",
+   "telefon": "041 490 01 93",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wolhusen",
+     "ort": "Wolhusen"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/wolhusen"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Stadt Luzern",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Morgartenstrasse 16",
+   "plz": "6003",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/luzern-stadt",
+   "email": "sekretariat.stadtluzern@reflu.ch",
+   "telefon": "041 227 83 21",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Lukaskirche",
+     "ort": "Luzern"
+    },
+    {
+     "name": "Matthäuskirche",
+     "ort": "Luzern"
+    },
+    {
+     "name": "Kirche Weinbergli",
+     "ort": "Luzern"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/luzern-stadt/ueber-uns/gebaeude-und-raeume"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Littau-Reussbühl",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Ritterstrasse 59",
+   "plz": "6014",
+   "ort": "Luzern",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "https://www.reflu.ch/littau-reussbuehl",
+   "email": "sekretariat.littau@reflu.ch",
+   "telefon": "041 250 45 18",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformiertes Kirchenzentrum Littau-Reussbühl",
+     "strasse": "Ritterstrasse 59",
+     "plz": "6014",
+     "ort": "Luzern"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/littau-reussbuehl/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Kriens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Horwerstrasse 23",
+   "plz": "6010",
+   "ort": "Kriens",
+   "kanton": "LU",
+   "website": "https://www.reflu.ch/kriens",
+   "email": "sekretariat.kriens@reflu.ch",
+   "telefon": "041 310 64 06",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Johanneskirche (Kirchenzentrum Johannes)",
+     "ort": "Kriens"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/kriens/ueber-uns/wir-ueber-uns"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Emmen-Rothenburg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Erlenstrasse 31",
+   "plz": "6020",
+   "ort": "Emmenbrücke",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/emmen-rothenburg",
+   "email": "sekretariat.emmen-rothenburg@reflu.ch",
+   "telefon": "041 280 15 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Emmen",
+    "Rothenburg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gerliswil",
+     "ort": "Emmenbrücke"
+    },
+    {
+     "name": "Reformierte Kirche Meierhöfli",
+     "ort": "Emmenbrücke"
+    },
+    {
+     "name": "Reformierte Kirche Bertiswil",
+     "ort": "Rothenburg"
+    },
+    {
+     "name": "Begegnungszentrum Burghügel",
+     "ort": "Rothenburg"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/emmen-rothenburg/ueber-uns/kirchen-und-gebaeude"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Buchrain-Root",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Ronmatte 10",
+   "plz": "6033",
+   "ort": "Buchrain",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "https://www.reflu.ch/buchrain-root",
+   "email": "sekretariat.buchrain@reflu.ch",
+   "telefon": "041 440 63 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchrain",
+    "Root"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformiertes Begegnungszentrum Buchrain",
+     "strasse": "Ronmatte 10",
+     "plz": "6033",
+     "ort": "Buchrain"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/buchrain-root/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Ebikon",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Kaspar Kopp-Strasse 22c",
+   "plz": "6030",
+   "ort": "Ebikon",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "https://www.reflu.ch/ebikon",
+   "email": "sekretariat.ebikon@reflu.ch",
+   "telefon": "041 440 60 43",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Jakobuskirche Ebikon",
+     "strasse": "Kaspar Kopp-Strasse 22c",
+     "plz": "6030",
+     "ort": "Ebikon"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/ebikon/ueber-uns/gebaeude"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Malters",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Mühlering 2",
+   "plz": "6102",
+   "ort": "Malters",
+   "kanton": "LU",
+   "adresseIstKirche": true,
+   "website": "https://www.reflu.ch/malters",
+   "email": "sekretariat.malters@reflu.ch",
+   "telefon": "041 497 01 51",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Mirjamkirche Malters",
+     "strasse": "Mühlering 2",
+     "plz": "6102",
+     "ort": "Malters"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/malters"
+  },
+  {
+   "name": "Reformierte Teilkirchgemeinde Rigi Südseite",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Luzern",
+   "strasse": "Seestrasse 17",
+   "plz": "6353",
+   "ort": "Weggis",
+   "kanton": "LU",
+   "adresseIstKirche": false,
+   "website": "https://www.reflu.ch/rigi-suedseite",
+   "email": "sekretariat.rigi-suedseite@reflu.ch",
+   "telefon": "041 390 14 26",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Weggis",
+     "ort": "Weggis"
+    },
+    {
+     "name": "Markuskirche Vitznau",
+     "ort": "Vitznau"
+    },
+    {
+     "name": "Bergkirche Rigi Kaltbad",
+     "ort": "Rigi Kaltbad"
+    }
+   ],
+   "quelleUrl": "https://www.reflu.ch/rigi-suedseite/ueber-uns/kirchen-und-gebaeude"
+  }
+ ]
+}

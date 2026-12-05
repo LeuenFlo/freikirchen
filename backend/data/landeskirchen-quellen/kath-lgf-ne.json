@@ -1,0 +1,345 @@
+{
+ "verband": "diocese-lgf",
+ "gemeinden": [
+  {
+   "name": "Paroisse Eau-Vive du Val-de-Travers",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Ouest",
+   "strasse": "Rue de l’Hôpital 3",
+   "plz": "2114",
+   "ort": "Fleurier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisse-du-val-de-travers/",
+   "email": "cure.val-de-travers@cath-ne.ch",
+   "telefon": "032 861 10 71",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église catholique de Couvet",
+     "strasse": "Rue de la Chapelle 2",
+     "plz": "2108",
+     "ort": "Couvet"
+    },
+    {
+     "name": "Église catholique de Fleurier",
+     "strasse": "Rue de l'Hôpital 3",
+     "plz": "2114",
+     "ort": "Fleurier"
+    },
+    {
+     "name": "Église catholique de Travers",
+     "strasse": "Rue de la Gare 7",
+     "plz": "2105",
+     "ort": "Travers"
+    },
+    {
+     "name": "Chapelle Saint-Nicolas de Flüe",
+     "ort": "Les Verrières"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=257"
+  },
+  {
+   "name": "Paroisse Notre-Dame de l'Assomption",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel-Ville",
+   "strasse": "Faubourg de l'Hôpital 91",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisses-de-neuchatel-ville/",
+   "email": "cure.neuchatel@cath-ne.ch",
+   "telefon": "032 725 19 89",
+   "gottesdienste": "So 10:00; So 18:00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Basilique Notre-Dame de l'Assomption",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Saint-Norbert",
+     "ort": "Neuchâtel (La Coudre)"
+    },
+    {
+     "name": "Saint-Nicolas",
+     "ort": "Neuchâtel (Vauseyon)"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=2834"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-Compassion de Peseux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel-Ville",
+   "strasse": "Faubourg de l’Hôpital 91",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisse-de-peseux/",
+   "email": "cure.neuchatel@cath-ne.ch",
+   "telefon": "032 725 19 89",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église Notre-Dame de Compassion",
+     "strasse": "Rue Ernest-Roulet 8",
+     "plz": "2034",
+     "ort": "Peseux"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=254"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption du Locle",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Montagnes neuchâteloises",
+   "strasse": "Rue de la Gare 20",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=248",
+   "email": "cure.lelocle@cath-ne.ch",
+   "telefon": "032 931 11 86",
+   "sprache": "fr",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=248"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-la-Visitation du Cerneux-Péquignot",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Montagnes neuchâteloises",
+   "strasse": "Rue de la Gare 20",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=247",
+   "email": "cure.lelocle@cath-ne.ch",
+   "telefon": "032 931 11 86",
+   "sprache": "fr",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=247"
+  },
+  {
+   "name": "Paroisse Saint-Blaise de Saint-Blaise",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Est",
+   "strasse": "Rue du Port 3",
+   "plz": "2072",
+   "ort": "Saint-Blaise",
+   "kanton": "NE",
+   "website": "https://cath-ne.ch/paroisse-de-saint-blaise/",
+   "email": "cure.st-blaise@cath-ne.ch",
+   "telefon": "032 757 11 86",
+   "gottesdienste": "So 10:30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église catholique Saint-Blaise",
+     "strasse": "Rue du Port 3",
+     "plz": "2072",
+     "ort": "Saint-Blaise"
+    },
+    {
+     "name": "Chapelle d'Hauterive",
+     "ort": "Hauterive NE"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=251"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Colombier",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Ouest",
+   "strasse": "Rue du Château 7",
+   "plz": "2013",
+   "ort": "Colombier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisse-de-colombier/",
+   "email": "cure.colombier@cath-ne.ch",
+   "telefon": "032 841 22 75",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église Saint-Étienne",
+     "strasse": "Rue du Château 7",
+     "plz": "2013",
+     "ort": "Colombier"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=256"
+  },
+  {
+   "name": "Paroisse Saint-Marc de Neuchâtel",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel-Ville",
+   "strasse": "Faubourg de l'Hôpital 91",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisses-de-neuchatel-ville/",
+   "email": "cure.neuchatel@cath-ne.ch",
+   "telefon": "032 725 19 89",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Marc",
+     "ort": "Neuchâtel (Serrières)"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=260"
+  },
+  {
+   "name": "Paroisse Saint-Martin de Cressier-Cornaux-Enges",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Est",
+   "strasse": "Rue de l'Eglise 1",
+   "plz": "2088",
+   "ort": "Cressier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://cath-ne.ch/paroisses-littoral-est/",
+   "email": "cure.cressier@cath-ne.ch",
+   "telefon": "032 757 11 86",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église Saint-Martin",
+     "strasse": "Rue de l'Eglise 1",
+     "plz": "2088",
+     "ort": "Cressier"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=252"
+  },
+  {
+   "name": "Paroisse Saint-Maurice du Landeron-Lignières",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Est",
+   "strasse": "Rue de l'Eglise 1",
+   "plz": "2088",
+   "ort": "Cressier",
+   "kanton": "NE",
+   "website": "https://cath-ne.ch/paroisses-littoral-est/",
+   "email": "cure.cressier@cath-ne.ch",
+   "telefon": "032 757 11 86",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église Saint-Maurice",
+     "strasse": "Rue Saint-Maurice 3",
+     "plz": "2525",
+     "ort": "Le Landeron"
+    },
+    {
+     "name": "Chapelle des Dix-Mille-Martyrs",
+     "ort": "Le Landeron"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=253"
+  },
+  {
+   "name": "Paroisse Saint-Paul du Littoral Ouest Neuchâtelois (Boudry-Cortaillod et La Béroche-Bevaix)",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Ouest",
+   "strasse": "Rue Oscar-Huguenin 39",
+   "plz": "2017",
+   "ort": "Boudry",
+   "kanton": "NE",
+   "website": "https://cath-ne.ch/paroisse-de-boudry/",
+   "email": "cure.boudry@cath-ne.ch",
+   "telefon": "032 835 14 13",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église Saint-Paul",
+     "strasse": "Rue des Lières 10",
+     "plz": "2017",
+     "ort": "Boudry"
+    },
+    {
+     "name": "Église catholique de Gorgier",
+     "strasse": "Rue de la Gare 32",
+     "plz": "2025",
+     "ort": "Gorgier"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=258"
+  },
+  {
+   "name": "Paroisse de la Sainte Famille de la Chaux-de-Fonds",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Montagnes neuchâteloises",
+   "strasse": "Rue du Commerce 73",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://cath-ne.ch/paroisses-de-la-chaux-de-fonds/",
+   "email": "cure.lachauxdefonds@cath-ne.ch",
+   "telefon": "032 927 33 03",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de la Paix",
+     "ort": "La Chaux-de-Fonds"
+    },
+    {
+     "name": "Sacré-Cœur",
+     "ort": "La Chaux-de-Fonds"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=2102"
+  },
+  {
+   "name": "Paroisse du Rectorat des Brenets, église du Sacré-Coeur",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Montagnes neuchâteloises",
+   "strasse": "Rue de la Gare 20",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=249",
+   "email": "cure.lelocle@cath-ne.ch",
+   "telefon": "032 931 11 86",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église du Sacré-Coeur",
+     "ort": "Les Brenets"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=249"
+  },
+  {
+   "name": "Paroisse du Val-de-Ruz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Neuchâtel Est",
+   "strasse": "Rue des Pierres Grises 3",
+   "plz": "2053",
+   "ort": "Cernier",
+   "kanton": "NE",
+   "website": "https://cath-ne.ch/paroisse-du-val-de-ruz/",
+   "email": "cure.val-de-ruz@cath-ne.ch",
+   "telefon": "032 853 37 44",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de l'Assomption",
+     "strasse": "Rue des Pierres Grises 3",
+     "plz": "2053",
+     "ort": "Cernier"
+    },
+    {
+     "name": "Bon-Pasteur",
+     "strasse": "Rue du 1er Mars 2",
+     "plz": "2206",
+     "ort": "Les Geneveys-sur-Coffrane"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=250"
+  }
+ ]
+}

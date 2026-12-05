@@ -1,0 +1,1848 @@
+{
+ "verband": "diocese-lgf",
+ "gemeinden": [
+  {
+   "name": "Paroisse Notre-Dame de Montagny-Tours",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Route du Pavement 26",
+   "plz": "1774",
+   "ort": "Montagny-les-Monts",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.montagny@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Montagny"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=321"
+  },
+  {
+   "name": "Paroisse Notre-Dame de l'Épine de Mézières",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Route de Villaraboud 7",
+   "plz": "1684",
+   "ort": "Mézières",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 15 84",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Mézières"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=165"
+  },
+  {
+   "name": "Paroisse Notre-Dame des Champs de Chapelle-Gillarens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "plz": "1673",
+   "ort": "Gillarens",
+   "kanton": "FR",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=332",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 909 50 37",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Rue"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=332"
+  },
+  {
+   "name": "Paroisse Notre-Dame du Belmont",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Vers l'Eglise 2",
+   "plz": "1563",
+   "ort": "Dompierre",
+   "kanton": "FR",
+   "website": "https://upnotredamedetours.ch/",
+   "email": "paroisse@ndbelmont.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Belmont-Broye"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=320"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption d'Attalens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "plz": "1616",
+   "ort": "Attalens",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 947 48 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Granges (Veveyse)",
+    "Bossonnens",
+    "Attalens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=156"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption d'Echarlens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Route des Églises 8",
+   "plz": "1646",
+   "ort": "Echarlens",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 913 96 01",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Echarlens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=177"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption d'Ecuvillens-Posieux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "strasse": "Route de Posieux 1",
+   "plz": "1730",
+   "ort": "Ecuvillens",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "info@up-st-protais.ch",
+   "telefon": "026 411 30 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Hauterive"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=214"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption de La Roche",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Rte de Villaret 10",
+   "plz": "1634",
+   "ort": "La Roche",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 413 36 89",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "La Roche"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=178"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption de Romont",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Rue du Château 126",
+   "plz": "1680",
+   "ort": "Romont",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 20 56",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Romont"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=164"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption de Sommentier",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1688",
+   "ort": "Sommentier",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vuisternens-devant-Romont"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=163"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption de Wallenried",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Esprit",
+   "plz": "1784",
+   "ort": "Wallenried",
+   "kanton": "FR",
+   "website": "https://upsaintesprit.ch/",
+   "email": "secretariat@upsaintesprit.ch",
+   "sprache": "fr,de",
+   "einzugsgebiet": [
+    "Courtepin"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=220"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Immaculée-Conception de Neyruz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "strasse": "Place de l’Église 2",
+   "plz": "1740",
+   "ort": "Neyruz",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 401 00 90",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Neyruz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=199"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-la-Nativité de Pont-la-Ville",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Impasse de Thusy 89",
+   "plz": "1649",
+   "ort": "Pont-La-Ville",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 413 34 37",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Pont-la-Ville"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=176"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-la-Nativité de Surpierre",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Barnabé",
+   "strasse": "Au village 36",
+   "plz": "1528",
+   "ort": "Surpierre",
+   "kanton": "FR",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=327",
+   "email": "paroisse.surpierre@bluewin.ch",
+   "telefon": "026 668 20 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Surpierre"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=327"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-la-Nativité de Vuisternens-La Joux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1685",
+   "ort": "Villariaz",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vuisternens-devant-Romont"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=168"
+  },
+  {
+   "name": "Paroisse Saint-Albin de Saint-Aubin",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Chemin des Rittes 2",
+   "plz": "1566",
+   "ort": "Saint-Aubin FR",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.montagny@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Saint-Aubin"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=323"
+  },
+  {
+   "name": "Paroisse Saint-André et Saints-Pierre-et-Paul de La Brillaz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "strasse": "Route de la Cure 18",
+   "plz": "1745",
+   "ort": "Lentigny",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 401 00 90",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "La Brillaz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=201"
+  },
+  {
+   "name": "Paroisse Saint-Bernard et Saint-Maurice du Châtelard",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Impasse sur la roche 1",
+   "plz": "1689",
+   "ort": "Le Châtelard",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Grangettes",
+    "Massonnens",
+    "Le Châtelard"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=166"
+  },
+  {
+   "name": "Paroisse Saint-Claude de Botterens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue de l'Eglise 18",
+   "plz": "1663",
+   "ort": "Gruyères",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Botterens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=193"
+  },
+  {
+   "name": "Paroisse Saint-Clément et Saint-Michel du Glèbe",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "plz": "1726",
+   "ort": "Farvagny",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "info@up-st-protais.ch",
+   "telefon": "026 411 48 45",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gibloux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=215"
+  },
+  {
+   "name": "Paroisse Saint-Denis de Châtel-Saint-Denis",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "strasse": "Chemin de l'Eglise 38",
+   "plz": "1618",
+   "ort": "Châtel-Saint-Denis",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 15",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Châtel-Saint-Denis"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=157"
+  },
+  {
+   "name": "Paroisse Saint-Etienne d'Ependes",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Claire",
+   "strasse": "Route du Chevalier 9",
+   "plz": "1723",
+   "ort": "Marly",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.paroisse.ch/",
+   "email": "secretariat.marly@paroisse.ch",
+   "telefon": "026 436 27 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Ferpicloz",
+    "Bois-d'Amont"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=207"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Belfaux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Trinité",
+   "strasse": "Route de l'Église 12",
+   "plz": "1782",
+   "ort": "Belfaux",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.upsaintetrinite.ch/",
+   "email": "paroisse-belfaux@bluewin.ch",
+   "telefon": "026 475 11 40",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Belfaux",
+    "La Sonnaz",
+    "Corminboeuf"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=211"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Sâles",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "plz": "1625",
+   "ort": "Sâles",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 917 09 79",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Sâles"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=180"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Villarepos",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "plz": "1583",
+   "ort": "Villarepos",
+   "kanton": "FR",
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.domdidier@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Courtepin"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=324"
+  },
+  {
+   "name": "Paroisse Saint-François d'Assise de Crésuz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Chemin du Forny 8",
+   "plz": "1637",
+   "ort": "Charmey",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Châtel-sur-Montsalvens",
+    "Crésuz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=194"
+  },
+  {
+   "name": "Paroisse Saint-François d'Orsens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Chemin des Rittes 2",
+   "plz": "1774",
+   "ort": "Montagny-les-Monts",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.montagny@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vallon",
+    "Gletterens",
+    "Delley-Portalban"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=325"
+  },
+  {
+   "name": "Paroisse Saint-Gorgon de Porsel",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "strasse": "Route d’Oron 3",
+   "plz": "1699",
+   "ort": "Porsel",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 23",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Flon"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=158"
+  },
+  {
+   "name": "Paroisse Saint-Grat de Morlon",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Route de Bulle 3",
+   "plz": "1638",
+   "ort": "Morlon",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Morlon"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=181"
+  },
+  {
+   "name": "Paroisse Saint-Jacques-le-Majeur d'Arconciel",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Claire",
+   "strasse": "Route d'Ependes 37",
+   "plz": "1732",
+   "ort": "Arconciel",
+   "kanton": "FR",
+   "website": "https://www.paroisse.ch/",
+   "email": "secretariat.marly@paroisse.ch",
+   "telefon": "026 436 27 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bois-d'Amont"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=208"
+  },
+  {
+   "name": "Paroisse Saint-Jacques-le-Majeur de Grandvillard",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "plz": "1663",
+   "ort": "Gruyères",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Grandvillard"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=195"
+  },
+  {
+   "name": "Paroisse Saint-Jean-Baptiste de Corpataux-Magnedens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "strasse": "Rte d'Illens 62",
+   "plz": "1727",
+   "ort": "Corpataux-Magnedens",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "paroisse@paroisse-corpataux-magnedens.ch",
+   "telefon": "026 411 37 50",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gibloux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=217"
+  },
+  {
+   "name": "Paroisse Saint-Jean-Baptiste de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Planche-Supérieure 1",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "stjean@fri-cath.ch",
+   "telefon": "026 322 37 50",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=153"
+  },
+  {
+   "name": "Paroisse Saint-Jean-Baptiste de Grolley",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Trinité",
+   "strasse": "Place de l'Eglise 2",
+   "plz": "1772",
+   "ort": "Grolley",
+   "kanton": "FR",
+   "website": "https://www.upsaintetrinite.ch/",
+   "email": "secretariat@paroisse-grolley.ch",
+   "telefon": "026 475 12 34",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Grolley-Ponthaux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=212"
+  },
+  {
+   "name": "Paroisse Saint-Jean-l'Évangéliste de Cressier-sur-Morat",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Esprit",
+   "strasse": "Chemin de Bouley 1",
+   "plz": "1785",
+   "ort": "Cressier",
+   "kanton": "FR",
+   "website": "https://upsaintesprit.ch/",
+   "email": "secretariat@upsaintesprit.ch",
+   "telefon": "026 674 13 73",
+   "sprache": "fr,de",
+   "einzugsgebiet": [
+    "Cressier"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=221"
+  },
+  {
+   "name": "Paroisse Saint-Jean-l'Évangéliste de Vuisternens-en-Ogoz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "plz": "1696",
+   "ort": "Vuisternens-en-Ogoz",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "paroisse-vuisternensogoz@bluewin.ch",
+   "telefon": "026 411 30 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gibloux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=216"
+  },
+  {
+   "name": "Paroisse Saint-Joseph de Rossens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "plz": "1728",
+   "ort": "Rossens",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "info@up-st-protais.ch",
+   "telefon": "026 411 30 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gibloux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=218"
+  },
+  {
+   "name": "Paroisse Saint-Julien de Matran-Avry",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "strasse": "Route de l'Eglise 3",
+   "plz": "1753",
+   "ort": "Matran",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 401 11 24",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Avry",
+    "Matran"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=202"
+  },
+  {
+   "name": "Paroisse Saint-Laurent Estavayer",
+   "art": "pfarrei",
+   "strasse": "Rue Saint-Laurent 9",
+   "plz": "1470",
+   "ort": "Estavayer-le-Lac",
+   "kanton": "FR",
+   "website": "https://paroisse-st-laurent-estavayer.ch/",
+   "email": "ep@psle.ch",
+   "uebergeordnet": "UP Saint-Laurent",
+   "telefon": "026 663 81 18",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Châtillon",
+    "Lully",
+    "Sévaz",
+    "Cugy",
+    "Nuvilly",
+    "Prévondavaux",
+    "Les Montets",
+    "Estavayer",
+    "Cheyres-Châbles"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=223"
+  },
+  {
+   "name": "Paroisse Saint-Laurent de Givisiez-Granges-Paccot",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Chemin Saint-Laurent 1",
+   "plz": "1762",
+   "ort": "Givisiez",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "stlaurent@fri-cath.ch",
+   "telefon": "026 466 25 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Givisiez",
+    "Granges-Paccot"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=149"
+  },
+  {
+   "name": "Paroisse Saint-Laurent du Mouret",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Claire",
+   "strasse": "Route de la Voos 4",
+   "plz": "1724",
+   "ort": "Praroman-le-Mouret",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.paroisse.ch/",
+   "email": "secretariat.marly@paroisse.ch",
+   "telefon": "026 436 27 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Mouret"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=206"
+  },
+  {
+   "name": "Paroisse Saint-Loup et Saint-Barthélémy du Crêt-Progens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "strasse": "Rue de l’Église 39",
+   "plz": "1611",
+   "ort": "Le Crêt",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 23",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vuisternens-devant-Romont",
+    "La Verrerie"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=159"
+  },
+  {
+   "name": "Paroisse Saint-Marcel de Courtion",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Trinité",
+   "plz": "1721",
+   "ort": "Misery",
+   "kanton": "FR",
+   "website": "https://www.upsaintetrinite.ch/",
+   "email": "CourtionParoisse@outlook.com",
+   "telefon": "026 475 11 40",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Misery-Courtion"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=213"
+  },
+  {
+   "name": "Paroisse Saint-Martin d'Avry-devant-Pont",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Au Crêt 1",
+   "plz": "1643",
+   "ort": "Gumefens",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Pont-en-Ogoz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=182"
+  },
+  {
+   "name": "Paroisse Saint-Martin d'Haut-Intyamon",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue du Stand 5",
+   "plz": "1669",
+   "ort": "Albeuve",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Haut-Intyamon"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=190"
+  },
+  {
+   "name": "Paroisse Saint-Martin de Cottens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "plz": "1741",
+   "ort": "Cottens",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 401 00 90",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Cottens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=203"
+  },
+  {
+   "name": "Paroisse Saint-Martin de Saint-Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "plz": "1609",
+   "ort": "Saint-Martin",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 23",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Saint-Martin"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=160"
+  },
+  {
+   "name": "Paroisse Saint-Martin de Torny-le-Petit",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Route de Payerne 51",
+   "plz": "1749",
+   "ort": "Middes",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 658 13 45",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Torny"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=169"
+  },
+  {
+   "name": "Paroisse Saint-Maurice d'Autigny-Chénens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "plz": "1742",
+   "ort": "Autigny",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 477 04 03",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Autigny",
+    "Chénens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=204"
+  },
+  {
+   "name": "Paroisse Saint-Maurice d'Ursy",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Rue de l'Église 17",
+   "plz": "1670",
+   "ort": "Ursy",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://diocese-lgf.ch/annuaire/?institution=335",
+   "email": "paroisse.ursy@bluewin.ch",
+   "telefon": "021 909 43 61",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Ursy"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=335"
+  },
+  {
+   "name": "Paroisse Saint-Maurice de Billens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Route de l'Eglise 5",
+   "plz": "1681",
+   "ort": "Billens",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Billens-Hennens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=170"
+  },
+  {
+   "name": "Paroisse Saint-Maurice de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Rue de la Lenda 1",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "secretariat@stmaurice-fribourg.ch",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=154"
+  },
+  {
+   "name": "Paroisse Saint-Maurice de Ponthaux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Trinité",
+   "plz": "1772",
+   "ort": "Ponthaux",
+   "kanton": "FR",
+   "website": "https://www.upsaintetrinite.ch/",
+   "email": "secretariat@upsaintetrinite.ch",
+   "telefon": "026 475 11 40",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Grolley-Ponthaux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=205"
+  },
+  {
+   "name": "Paroisse Saint-Maurice de Remaufens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "plz": "1617",
+   "ort": "Remaufens",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 23",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Remaufens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=161"
+  },
+  {
+   "name": "Paroisse Saint-Maurice et Notre-Dame du Rosaire de Barberêche-Courtepin-Courtaman",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Esprit",
+   "plz": "1784",
+   "ort": "Courtepin",
+   "kanton": "FR",
+   "website": "https://upsaintesprit.ch/",
+   "email": "secretariat@barbereche-courtepin.ch",
+   "sprache": "fr,de",
+   "einzugsgebiet": [
+    "Courtepin"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=222"
+  },
+  {
+   "name": "Paroisse Saint-Michel Archange de Riaz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Rue de Champy 18",
+   "plz": "1632",
+   "ort": "Riaz",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 912 45 43",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Riaz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=183"
+  },
+  {
+   "name": "Paroisse Saint-Michel Archange de Sorens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Rue du Marché 32",
+   "plz": "1630",
+   "ort": "Bulle",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Sorens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=184"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas de Semsales",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Denis",
+   "strasse": "Grand-Rue 22",
+   "plz": "1623",
+   "ort": "Semsales",
+   "kanton": "FR",
+   "website": "https://www.upstdenis.ch/",
+   "email": "secretariat@upstdenis.ch",
+   "telefon": "021 948 73 23",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Semsales"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=162"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas et Saint-Paul de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Rue des Chanoines 3",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "stnicolas@fri-cath.ch",
+   "telefon": "026 347 10 40",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=155"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas-de-Flue et Sainte-Marie-Madeleine, Saints-Simon-et-Jude, Bas-Intyamon",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue de l'Église 18",
+   "plz": "1663",
+   "ort": "Gruyères",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bas-Intyamon"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=196"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas-de-Myre de Rue",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Rue du Casino 21",
+   "plz": "1673",
+   "ort": "Rue",
+   "kanton": "FR",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=336",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 909 50 37",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Rue"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=336"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas-de-Myre de Torny-le-Grand",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1748",
+   "ort": "Torny-le-Grand",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Torny"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=171"
+  },
+  {
+   "name": "Paroisse Saint-Othmar de Broc",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue des Écoles 7",
+   "plz": "1636",
+   "ort": "Broc",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "paroissebroc@bluewin.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Broc"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=191"
+  },
+  {
+   "name": "Paroisse Saint-Pierre de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Avenue Jean-Gambach 4",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "stpierre@fri-cath.ch",
+   "telefon": "026 422 01 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=150"
+  },
+  {
+   "name": "Paroisse Saint-Pierre-aux-Liens et Saint-Joseph de Bulle-La Tour",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Rue de la Promenade 44",
+   "plz": "1630",
+   "ort": "Bulle",
+   "kanton": "FR",
+   "website": "https://paroisse-bulle-latour.ch/",
+   "email": "secretariat@paroisse-bulle-latour.ch",
+   "telefon": "026 912 47 24",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bulle"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=185"
+  },
+  {
+   "name": "Paroisse Saint-Sulpice de Vuippens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "plz": "1633",
+   "ort": "Vuippens",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Marsens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=187"
+  },
+  {
+   "name": "Paroisse Saint-Sulpice du Solitou",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Route de la Gruyère 118",
+   "plz": "1648",
+   "ort": "Hauteville",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 915 38 78",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Corbières",
+    "Hauteville"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=186"
+  },
+  {
+   "name": "Paroisse Saint-Sylvestre de Vuadens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "strasse": "Route des Colombettes 217",
+   "plz": "1628",
+   "ort": "Vuadens",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat.paroissevuadens@gmail.com",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vuadens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=188"
+  },
+  {
+   "name": "Paroisse Saint-Théodule de Gruyères",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "plz": "1663",
+   "ort": "Gruyères",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gruyères"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=197"
+  },
+  {
+   "name": "Paroisse Saint-Théodule de Villarsiviriaux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1694",
+   "ort": "Villarsiviriaux",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Villorsonnens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=175"
+  },
+  {
+   "name": "Paroisse Saint-Théodule du Pâquier",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue de l'Église 18",
+   "plz": "1663",
+   "ort": "Gruyères",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Pâquier"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=198"
+  },
+  {
+   "name": "Paroisse Saint-Vincent de Farvagny",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Protais",
+   "strasse": "Impasse du Château 3",
+   "plz": "1726",
+   "ort": "Farvagny",
+   "kanton": "FR",
+   "website": "https://up-st-protais.ch/",
+   "email": "paroisse-st-vincent@bluewin.ch",
+   "telefon": "026 411 30 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Gibloux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=219"
+  },
+  {
+   "name": "Paroisse Sainte-Anne de Châtonnaye",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1553",
+   "ort": "Châtonnaye",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 658 10 25",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Châtonnaye"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=167"
+  },
+  {
+   "name": "Paroisse Sainte-Marguerite Bays de Prez",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de la Brillaz",
+   "strasse": "Route de Fribourg 20",
+   "plz": "1746",
+   "ort": "Prez-vers-Noréaz",
+   "kanton": "FR",
+   "website": "https://upndlabrillaz.ch/",
+   "email": "info@upndlabrillaz.ch",
+   "telefon": "026 401 00 90",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Prez"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=200"
+  },
+  {
+   "name": "Paroisse Sainte-Marguerite de Siviriez-Villaraboud",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1678",
+   "ort": "Siviriez",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Siviriez"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=174"
+  },
+  {
+   "name": "Paroisse Sainte-Marguerite de Vaulruz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Compassion",
+   "plz": "1627",
+   "ort": "Vaulruz",
+   "kanton": "FR",
+   "website": "https://upcompassion.ch/",
+   "email": "secretariat@upcompassion.ch",
+   "telefon": "026 919 61 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Vaulruz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=179"
+  },
+  {
+   "name": "Paroisse Sainte-Marie-Madeleine et Saint-Hilaire de Fétigny-Ménières",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Barnabé",
+   "strasse": "Le Village 191",
+   "plz": "1532",
+   "ort": "Fétigny",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://diocese-lgf.ch/annuaire/?institution=330",
+   "email": "paroisse@saint-hilaire.ch",
+   "telefon": "026 660 10 06",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fétigny-Ménières"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=330"
+  },
+  {
+   "name": "Paroisse Sainte-Thérèse-de-Lisieux de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Route Sainte-Thérèse 5A",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "stetherese@fri-cath.ch",
+   "telefon": "026 460 84 20",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=148"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul d'Orsonnens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "plz": "1693",
+   "ort": "Orsonnens",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Villorsonnens"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=172"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Marly",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Claire",
+   "strasse": "Route du Chevalier 9",
+   "plz": "1723",
+   "ort": "Marly",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.paroisse.ch/",
+   "email": "secretariat.marly@paroisse.ch",
+   "telefon": "026 436 27 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Villarsel-sur-Marly",
+    "Marly",
+    "Pierrafortscha"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=209"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Promasens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Route d'Oron 94",
+   "plz": "1673",
+   "ort": "Promasens",
+   "kanton": "FR",
+   "website": "https://diocese-lgf.ch/annuaire/?institution=337",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 909 50 37",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Rue"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=337"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Treyvaux-Essert",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte-Claire",
+   "strasse": "Route de l'Essert 21",
+   "plz": "1733",
+   "ort": "Treyvaux",
+   "kanton": "FR",
+   "website": "https://www.paroisse.ch/",
+   "email": "secretariat.marly@paroisse.ch",
+   "telefon": "026 436 27 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Mouret",
+    "Treyvaux"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=210"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Villars-sur-Glâne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Route de l'Église 8",
+   "plz": "1752",
+   "ort": "Villars-sur-Glâne",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "villars@fri-cath.ch",
+   "telefon": "026 401 10 67",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Villars-sur-Glâne"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=151"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Villaz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Sainte Marguerite Bays",
+   "strasse": "Route de la Gare 3",
+   "plz": "1690",
+   "ort": "Villaz-Saint-Pierre",
+   "kanton": "FR",
+   "website": "https://www.upglane.ch/",
+   "email": "secretariat@upglane.ch",
+   "telefon": "026 652 21 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Romont",
+    "Villorsonnens",
+    "Villaz"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=173"
+  },
+  {
+   "name": "Paroisse du Christ-Roi de Fribourg",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Décanat de Fribourg",
+   "strasse": "Route du Comptoir 2",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "website": "https://up-decanat-fribourg.ch/",
+   "email": "christ-roi@fri-cath.ch",
+   "telefon": "026 425 42 00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fribourg"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=152"
+  },
+  {
+   "name": "Paroisse du Sacré-Coeur de Mannens-Grandsivaz",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Rte des Grandseys 1",
+   "plz": "1564",
+   "ort": "Domdidier",
+   "kanton": "FR",
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.montagny@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Montagny"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=318"
+  },
+  {
+   "name": "Paroisse du Val-de-Charmey",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Rue du Centre 17",
+   "plz": "1637",
+   "ort": "Charmey",
+   "kanton": "FR",
+   "website": "https://upndevi.ch/",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Val-de-Charmey"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=189"
+  },
+  {
+   "name": "Pfarrei Mariä Geburt von Plaffeien",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Oberland",
+   "strasse": "Kirchstrasse 9",
+   "plz": "1716",
+   "ort": "Plaffeien",
+   "kanton": "FR",
+   "website": "https://seelsorgeeinheit-senseoberland.ch/",
+   "email": "pfarrei.plaffeien@sensemail.ch",
+   "telefon": "026 419 11 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Brünisried",
+    "Plaffeien"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=231"
+  },
+  {
+   "name": "Pfarrei Mariä Unbefleckte Empfängnis von Plasselb",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Oberland",
+   "plz": "1737",
+   "ort": "Plasselb",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-plasselb.ch/",
+   "email": "pfarramt@pfarrei-plasselb.ch",
+   "telefon": "026 419 15 79",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Plasselb"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=232"
+  },
+  {
+   "name": "Pfarrei Mariä Verkündigung von Wünnewil-Flamatt",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Untere Sense",
+   "strasse": "Kürgässli 2",
+   "plz": "3184",
+   "ort": "Wünnewil",
+   "kanton": "FR",
+   "website": "https://pfarrei-wuefla.ch/",
+   "email": "pfarramt@pfarrei-wuefla.ch",
+   "telefon": "026 496 11 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wünnewil-Flamatt"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=236"
+  },
+  {
+   "name": "Pfarrei St. Antonius der Einsiedler von St. Antoni",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Mitte",
+   "strasse": "Antoniusweg 32",
+   "plz": "1713",
+   "ort": "St. Antoni",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-stantoni.ch/",
+   "email": "pfarramt@pfarrei-stantoni.ch",
+   "telefon": "026 495 11 31",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tafers",
+    "Heitenried",
+    "Schmitten"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=226"
+  },
+  {
+   "name": "Pfarrei St. German von Gurmels",
+   "art": "pfarrei",
+   "uebergeordnet": "SE St. Urban / UP Saint-Urbain",
+   "strasse": "St. Germanstrasse 17",
+   "plz": "3212",
+   "ort": "Gurmels",
+   "kanton": "FR",
+   "website": "http://www.pfarreigurmels.ch/",
+   "email": "sekretariat@pfarreigurmels.ch",
+   "telefon": "026 674 12 52",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gurmels",
+    "Kleinbösingen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=239"
+  },
+  {
+   "name": "Pfarrei St. German von Rechthalten-Brünisried",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Oberland",
+   "strasse": "Im Dorf 2",
+   "plz": "1718",
+   "ort": "Rechthalten",
+   "kanton": "FR",
+   "website": "https://seelsorgeeinheit-senseoberland.ch/",
+   "email": "kath.pfarramt.rechthalten@sensemail.ch",
+   "telefon": "026 418 11 29",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Brünisried",
+    "Rechthalten",
+    "St. Ursen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=233"
+  },
+  {
+   "name": "Pfarrei St. Jakob von Bösingen-Laupen",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Düdingen - Bösingen/Laupen",
+   "strasse": "Dorfplatz 16",
+   "plz": "3178",
+   "ort": "Bösingen",
+   "kanton": "FR",
+   "website": "https://pfarrei-boesingen.ch/",
+   "email": "pfarramt@pfarrei-boesingen.ch",
+   "telefon": "031 747 72 26",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bösingen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=224"
+  },
+  {
+   "name": "Pfarrei St. Johannes der Täufer von Überstorf",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Untere Sense",
+   "strasse": "Kurgässli 12",
+   "plz": "3182",
+   "ort": "Ueberstorf",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-ueberstorf.ch/",
+   "email": "pfarramt@pfarrei-ueberstorf.ch",
+   "telefon": "031 741 02 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ueberstorf",
+    "Tafers"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=237"
+  },
+  {
+   "name": "Pfarrei St. Joseph von Schmitten",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Untere Sense",
+   "strasse": "Gwattstrasse 3",
+   "plz": "3185",
+   "ort": "Schmitten",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-schmitten.ch/",
+   "email": "sekretariat@pfarrei-schmitten.ch",
+   "telefon": "026 496 11 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tafers",
+    "Bösingen",
+    "Schmitten"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=238"
+  },
+  {
+   "name": "Pfarrei St. Martin von Tafers",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Mitte",
+   "strasse": "Kirchweg 4",
+   "plz": "1712",
+   "ort": "Tafers",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-tafers.ch/",
+   "email": "pfarramt@pfarrei-tafers.ch",
+   "telefon": "026 495 11 31",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tafers",
+    "Düdingen",
+    "Schmitten"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=227"
+  },
+  {
+   "name": "Pfarrei St. Mauritius von Murten",
+   "art": "pfarrei",
+   "uebergeordnet": "SE St. Urban / UP Saint-Urbain",
+   "strasse": "Stadtgraben 28",
+   "plz": "3280",
+   "ort": "Murten",
+   "kanton": "FR",
+   "website": "http://pfarrei-murten.ch/",
+   "email": "sekretariat@pfarrei-murten.ch",
+   "telefon": "026 672 90 20",
+   "sprache": "de,fr",
+   "einzugsgebiet": [
+    "Fräschels",
+    "Greng",
+    "Meyriez",
+    "Ried bei Kerzers",
+    "Courgevaux",
+    "Gurmels",
+    "Murten",
+    "Kerzers",
+    "Muntelier",
+    "Mont-Vully"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=240"
+  },
+  {
+   "name": "Pfarrei St. Michael von Heitenried",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Mitte",
+   "strasse": "Dorfstrasse 40",
+   "plz": "1714",
+   "ort": "Heitenried",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-heitenried.ch/",
+   "email": "pfarramt@pfarrei-heitenried.ch",
+   "telefon": "026 495 11 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tafers",
+    "Heitenried"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=228"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus von Alterswil",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Mitte",
+   "strasse": "Unterdorfstrasse 7",
+   "plz": "1715",
+   "ort": "Alterswil",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-alterswil.ch/",
+   "email": "pfarramt@pfarrei-alterswil.ch",
+   "telefon": "026 494 12 02",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Ursen",
+    "Tafers"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=229"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul von Düdingen",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Düdingen - Bösingen/Laupen",
+   "strasse": "Duenstrasse 2",
+   "plz": "3186",
+   "ort": "Düdingen",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-duedingen.ch/",
+   "email": "kath.pfarramt@pfarrei-duedingen.ch",
+   "telefon": "026 492 96 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Düdingen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=225"
+  },
+  {
+   "name": "Pfarrei St. Silvester von St. Silvester",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Oberland",
+   "strasse": "Kirchweg 6",
+   "plz": "1735",
+   "ort": "Giffers",
+   "kanton": "FR",
+   "website": "https://seelsorgeeinheit-senseoberland.ch/",
+   "email": "pfarrei@stsilvester.ch",
+   "telefon": "026 419 11 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Silvester"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=234"
+  },
+  {
+   "name": "Pfarrei St. Stephan von Jaun",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de l'Évi",
+   "strasse": "Dorfstrasse 3",
+   "plz": "1656",
+   "ort": "Jaun",
+   "kanton": "FR",
+   "website": "https://www.jaun.ch/pfarrei/default.htm",
+   "email": "secretariat@upndevi.ch",
+   "telefon": "026 921 21 09",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Jaun"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=192"
+  },
+  {
+   "name": "Pfarrei St. Tiburtius von Giffers-Tentlingen",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Oberland",
+   "strasse": "Kirchweg 6",
+   "plz": "1735",
+   "ort": "Giffers",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-giffers-tentlingen.ch/",
+   "email": "pfarramt.giffers@bluewin.ch",
+   "telefon": "026 418 11 28",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Giffers",
+    "Tentlingen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=235"
+  },
+  {
+   "name": "Pfarrei St. Urs und Viktor von St. Ursen",
+   "art": "pfarrei",
+   "uebergeordnet": "SE Sense Mitte",
+   "strasse": "Kirchstrasse 12",
+   "plz": "1717",
+   "ort": "St. Ursen",
+   "kanton": "FR",
+   "website": "https://www.pfarrei-stursen.ch/",
+   "email": "pfarramt@pfarrei-stursen.ch",
+   "telefon": "026 494 12 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Ursen"
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=230"
+  },
+  {
+   "name": "Katholische Pfarreiseelsorge Stadt Freiburg und Umgebung (deutschsprachig)",
+   "art": "pfarrei",
+   "strasse": "Murtengasse 8",
+   "plz": "1700",
+   "ort": "Freiburg",
+   "kanton": "FR",
+   "website": "http://www.pfarrei-freiburg.ch/",
+   "email": "kontakt@pfarrei-freiburg.ch",
+   "telefon": "026 425 45 25",
+   "sprache": "de",
+   "quelleUrl": "https://www.cath-fr.ch/de/ressources-de/pfarreien-und-seelsorgeeinheiten/",
+   "uebergeordnet": "SE Stadt Freiburg und Umgebung",
+   "einzugsgebiet": [
+    "Fribourg",
+    "Givisiez",
+    "Granges-Paccot",
+    "Marly",
+    "Villars-sur-Glâne"
+   ]
+  }
+ ]
+}

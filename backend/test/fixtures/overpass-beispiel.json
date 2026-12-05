@@ -15,6 +15,7 @@
     {"type":"node","id":1007,"lat":47.4970,"lon":8.7320,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"jehovahs_witness","name":"Königreichssaal (Testdaten)"}},
     {"type":"node","id":1008,"lat":47.4975,"lon":8.7210,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"roman_catholic"}},
     {"type":"node","id":1009,"lat":47.4985,"lon":8.7230,"tags":{"amenity":"place_of_worship","religion":"christian","place_of_worship":"wayside_shrine","name":"Wegkreuz (Testdaten)"}},
-    {"type":"node","id":1011,"lat":47.6000,"lon":8.9000,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"reformed","name":"Weit entfernte Kirche (Testdaten)","service_times":"Su 10:00"}}
+    {"type":"node","id":1011,"lat":47.6000,"lon":8.9000,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"reformed","name":"Weit entfernte Kirche (Testdaten)","service_times":"Su 10:00"}},
+    {"type":"node","id":1013,"lat":47.4965,"lon":8.7195,"tags":{"amenity":"place_of_worship","religion":"christian","denomination":"roman_catholic","name":"Kapelle St. Anna (Testdaten)","building":"chapel"}}
   ]
 }

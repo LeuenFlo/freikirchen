@@ -1,0 +1,1247 @@
+{
+ "verband": {
+  "slug": "ref-tg",
+  "konfession": "ref",
+  "name": "Evangelische Landeskirche des Kantons Thurgau",
+  "kurzname": "Evang. Landeskirche Thurgau",
+  "kuerzel": "TG",
+  "website": "https://www.evang-tg.ch",
+  "farbe": "#AA1919",
+  "standortListeUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden",
+  "logoQuelle": "https://www.evang-tg.ch/_assets/8f6f7aab5b906c69153a3508b90beca4/Images/logo.svg",
+  "logoDatei": "logos/ref-tg.svg",
+  "bemerkung": "Erfasst aus der Kirchgemeinde-Karte der Landeskirche (JSON-Schnittstelle https://www.evang-tg.ch/de/api/nezzochurchmap, Abruf Dezember 2026): 59 Einträge = offizielle Zahl «59 Kirchgemeinden (Stand: 1. Januar 2025)» auf der Seite Kirchgemeinden. Abgleich mit der Verordnung über die Dekanatskreise (RB 187.151, Stand 2018: 63 Kirchgemeinden) und den seither erfolgten Fusionen (Affeltrangen+Braunau+Märwil 2021, Dussnang+Bichelsee 2025, Andwil+Erlen 2025; Alterswilen-Hugelshofen heisst heute Kemmental) ergibt ebenfalls 59. Adresse und Koordinaten = Kontaktadresse (Sekretariat/Pfarramt) laut Karte, nicht die Kirche. Persönliche E-Mail-Adressen und Mobilnummern aus der Karte weggelassen (teils durch Sekretariatsadresse von der Website der Kirchgemeinde ersetzt). Kirchen und Einzugsgebiete nur dort, wo die Beschreibung der Landeskirche sie nennt. Kirchgemeinde Burg: Kirche und Adresse in Stein am Rhein (SH), Website wird über ref-sh.ch geführt. Keine fremdsprachigen reformierten Gemeinden im Kanton gefunden."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelische Kirchgemeinde Aadorf-Aawangen",
+   "art": "kirchgemeinde",
+   "strasse": "Wiesentalstrasse 16",
+   "plz": "8355",
+   "ort": "Aadorf",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.492454,
+   "lon": 8.898209,
+   "website": "https://www.evang-aadorf.ch",
+   "email": "sekretariat@evang-aadorf.ch",
+   "telefon": "052 365 23 46",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aadorf",
+    "Aawangen",
+    "Gunterhausen",
+    "Maischhausen",
+    "Ettenhausen",
+    "Wittenwil",
+    "Weieren",
+    "Häuslenen"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Aadorf",
+     "ort": "Aadorf"
+    },
+    {
+     "name": "Kapelle Aawangen",
+     "ort": "Aawangen"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Affeltrangen-Braunau-Märwil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 15",
+   "plz": "9556",
+   "ort": "Affeltrangen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.52656,
+   "lon": 9.029436,
+   "website": "https://www.evang-a-b-m.ch",
+   "email": "sekretariat@evang-a-b-m.ch",
+   "telefon": "071 917 10 03",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Affeltrangen",
+    "Braunau",
+    "Tobel-Tägerschen",
+    "Bettwiesen",
+    "Märwil",
+    "Alber (Wuppenau)",
+    "Eutenberg (Amlikon-Bissegg)"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Affeltrangen",
+     "ort": "Affeltrangen"
+    },
+    {
+     "name": "Evangelische Kirche Braunau",
+     "ort": "Braunau"
+    },
+    {
+     "name": "Evangelische Kirche Märwil",
+     "ort": "Märwil"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Altnau",
+   "art": "kirchgemeinde",
+   "strasse": "Lothalde 20",
+   "plz": "8595",
+   "ort": "Altnau",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.608398,
+   "lon": 9.257792,
+   "website": "https://www.evang-altnau.ch",
+   "email": "sekretariat@evang-altnau.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Altnau",
+    "Schönenbaumgarten",
+    "Zuben",
+    "Herrenhof",
+    "Landschlacht"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Altnau",
+     "ort": "Altnau"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Amriswil-Sommeri",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 3",
+   "plz": "8580",
+   "ort": "Amriswil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.555307,
+   "lon": 9.266955,
+   "website": "https://www.evang-amriswil.ch",
+   "telefon": "071 566 54 54",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Amriswil",
+    "Sommeri",
+    "Hagenwil",
+    "Räuchlisberg",
+    "Schocherswil",
+    "Biessenhofen",
+    "Oberaach",
+    "Hefenhofen",
+    "Auenhofen",
+    "Kümmertshausen",
+    "Engishofen"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Amriswil",
+     "ort": "Amriswil"
+    },
+    {
+     "name": "Evangelische Kirche Oberaach",
+     "ort": "Oberaach"
+    },
+    {
+     "name": "Paritätische Kirche Sommeri",
+     "ort": "Sommeri"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Andwil-Erlen",
+   "art": "kirchgemeinde",
+   "strasse": "Poststrasse 20",
+   "plz": "8586",
+   "ort": "Erlen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.549195,
+   "lon": 9.231484,
+   "website": "https://www.kirche-andwil-erlen.ch",
+   "email": "sekretariat@kirche-andwil-erlen.ch",
+   "telefon": "071 511 03 90",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Erlen",
+    "Buchackern",
+    "Ennetaach",
+    "Riedt bei Erlen",
+    "Andwil",
+    "Buch bei Kümmertshausen"
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Arbon",
+   "art": "kirchgemeinde",
+   "strasse": "Römerstrasse 5",
+   "plz": "9320",
+   "ort": "Arbon",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.515703,
+   "lon": 9.429523,
+   "website": "https://evang-arbon.ch",
+   "email": "sekretariat@evang-arbon.ch",
+   "telefon": "071 446 25 09",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Arbon",
+    "Frasnacht",
+    "Stachen"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Arbon",
+     "ort": "Arbon"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Basadingen-Schlattingen-Willisdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 8",
+   "plz": "8254",
+   "ort": "Basadingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.67171,
+   "lon": 8.749672,
+   "website": "https://www.evang-baschlawi.ch",
+   "email": "sekretariat@evang-baschlawi.ch",
+   "telefon": "052 657 21 34",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Berg",
+   "art": "kirchgemeinde",
+   "strasse": "Dörflistrasse 11a",
+   "plz": "8572",
+   "ort": "Berg",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.581334,
+   "lon": 9.164612,
+   "website": "https://www.evang-berg.ch",
+   "sprache": "de",
+   "gottesdienste": "So 09:30",
+   "einzugsgebiet": [
+    "Berg",
+    "Mauren",
+    "Guntershausen bei Berg",
+    "Ast",
+    "Beckelswilen",
+    "Höggershard",
+    "Opfershofen (Teil)"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Berg",
+     "ort": "Berg"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Berlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Seestrasse 16",
+   "plz": "8267",
+   "ort": "Berlingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.673558,
+   "lon": 9.015705,
+   "website": "https://www.evang-berlingen.ch",
+   "email": "pfarramt@evang-berlingen.ch",
+   "telefon": "052 761 13 22",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Bischofszell-Hauptwil",
+   "art": "kirchgemeinde",
+   "strasse": "Alte Niederbürerstrasse 6",
+   "plz": "9220",
+   "ort": "Bischofszell",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.492374,
+   "lon": 9.239939,
+   "website": "https://internetkirche.ch",
+   "email": "sekretariat@internetkirche.ch",
+   "telefon": "071 422 28 18",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bischofszell",
+    "Hauptwil-Gottshaus",
+    "Halden",
+    "Wilen",
+    "St. Pelagiberg",
+    "Niederbüren (SG)",
+    "Waldkirch (SG)"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Bischofszell",
+     "ort": "Bischofszell"
+    },
+    {
+     "name": "Evangelische Kirche Hauptwil",
+     "ort": "Hauptwil"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Bussnang-Leutmerken",
+   "art": "kirchgemeinde",
+   "strasse": "Puregass 1",
+   "plz": "9565",
+   "ort": "Bussnang",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.558037,
+   "lon": 9.08207,
+   "website": "https://www.evang-bussnang-leutmerken.ch",
+   "email": "sekretariat@evang-bussnang-leutmerken.ch",
+   "telefon": "071 622 59 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bussnang",
+    "Leutmerken",
+    "Amlikon",
+    "Bissegg",
+    "Friltschen",
+    "Lanterswil",
+    "Rothenhausen",
+    "Werthbühl",
+    "Toos",
+    "Häusern",
+    "Azenwilen"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Bussnang",
+     "ort": "Bussnang"
+    },
+    {
+     "name": "Paritätische Kirche Leutmerken",
+     "ort": "Leutmerken"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Bürglen",
+   "art": "kirchgemeinde",
+   "strasse": "Friedhofstrasse 6 a",
+   "plz": "8575",
+   "ort": "Bürglen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.547219,
+   "lon": 9.155587,
+   "website": "https://www.evang-buerglen.ch",
+   "email": "sekretariat@evang-buerglen.ch",
+   "telefon": "071 633 11 26",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Diessenhofen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 1",
+   "plz": "8253",
+   "ort": "Diessenhofen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.689429,
+   "lon": 8.748756,
+   "website": "https://evang-diessenhofen.ch",
+   "email": "info@evang-diessenhofen.ch",
+   "telefon": "052 657 45 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Dussnang-Bichelsee",
+   "art": "kirchgemeinde",
+   "strasse": "Frohsinnstrasse 2a",
+   "plz": "8374",
+   "ort": "Dussnang",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.429071,
+   "lon": 8.961872,
+   "website": "https://www.evang-dussnang-bichelsee.ch",
+   "email": "sekretariat@evang-dussnang-bichelsee.ch",
+   "telefon": "071 977 19 63",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fischingen",
+    "Bichelsee-Balterswil",
+    "Schönau (SG)",
+    "Seelmatten (ZH)"
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Egnach",
+   "art": "kirchgemeinde",
+   "strasse": "Amriswilerstrasse 3",
+   "plz": "9315",
+   "ort": "Neukirch-Egnach",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.528952,
+   "lon": 9.368986,
+   "website": "https://www.kirche-egnach.ch",
+   "email": "sekretariat@kirche-egnach.ch",
+   "telefon": "071 477 19 46",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Ermatingen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 87",
+   "plz": "8272",
+   "ort": "Ermatingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.669747,
+   "lon": 9.080898,
+   "website": "https://www.evang-ermatingen.ch",
+   "email": "ev.sekretariat@evang-ermatingen.ch",
+   "telefon": "071 660 09 64",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Felben",
+   "art": "kirchgemeinde",
+   "strasse": "Wiesenstrasse 48",
+   "plz": "8552",
+   "ort": "Felben-Wellhausen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.578754,
+   "lon": 8.943244,
+   "website": "https://www.evang-felben.ch",
+   "email": "sekretariatfelben@evang-felben.ch",
+   "telefon": "071 622 80 12",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Frauenfeld",
+   "art": "kirchgemeinde",
+   "strasse": "Freiestrasse 10",
+   "plz": "8500",
+   "ort": "Frauenfeld",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.556301,
+   "lon": 8.898247,
+   "website": "https://www.evang-frauenfeld.ch",
+   "telefon": "052 723 22 44",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Gachnang",
+   "art": "kirchgemeinde",
+   "strasse": "Strehlgasse 2",
+   "plz": "8547",
+   "ort": "Gachnang",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.538593,
+   "lon": 8.85124,
+   "website": "https://www.ref-gachnang.ch",
+   "email": "sekretariat@ref-gachnang.ch",
+   "telefon": "052 375 16 75",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Güttingen",
+   "art": "kirchgemeinde",
+   "strasse": "Sommeristrasse 11",
+   "plz": "8594",
+   "ort": "Güttingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.602251,
+   "lon": 9.285485,
+   "website": "https://evang-guettingen.ch",
+   "email": "pfarramt@evang-guettingen.ch",
+   "telefon": "071 695 16 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Güttingen",
+    "Rutishausen",
+    "Dünnershaus"
+   ],
+   "kirchen": [
+    {
+     "name": "Paritätische Kirche Güttingen",
+     "ort": "Güttingen"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Horn",
+   "art": "kirchgemeinde",
+   "strasse": "Tübacherstrasse 26",
+   "plz": "9326",
+   "ort": "Horn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.492881,
+   "lon": 9.459046,
+   "website": "https://evang-horn.ch",
+   "email": "sekretariat@evang-horn.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Hüttlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 29",
+   "plz": "8553",
+   "ort": "Hüttlingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.577516,
+   "lon": 8.980203,
+   "website": "https://www.evang-huettlingen.ch",
+   "email": "pfarramt@evang-huettlingen.ch",
+   "telefon": "052 765 11 85",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Hüttwilen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 9",
+   "plz": "8536",
+   "ort": "Hüttwilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.608846,
+   "lon": 8.870741,
+   "website": "https://www.ref-huettwilen-nussbaumen.ch",
+   "email": "info@ref-huettwilen-nussbaumen.ch",
+   "telefon": "052 747 11 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Kemmental",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 2",
+   "plz": "8573",
+   "ort": "Alterswilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.60947,
+   "lon": 9.155328,
+   "website": "https://www.evang-kemmental.ch",
+   "email": "sekretariat@evang-kemmental.ch",
+   "telefon": "071 697 01 62",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Alterswilen",
+    "Hugelshofen",
+    "Altishausen",
+    "Siegershausen",
+    "Bätershausen",
+    "Ellighausen",
+    "Neuwilen",
+    "Lippoldswilen",
+    "Dotnacht",
+    "Engelswilen",
+    "Graltshausen"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Alterswilen",
+     "ort": "Alterswilen"
+    },
+    {
+     "name": "Evangelische Kirche Hugelshofen",
+     "ort": "Hugelshofen"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Kesswil-Dozwil",
+   "art": "kirchgemeinde",
+   "strasse": "Uferweg 9",
+   "plz": "8592",
+   "ort": "Uttwil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.586845,
+   "lon": 9.34091,
+   "website": "https://www.evang-kirche-kesswil-dozwil.ch",
+   "email": "sekretariat@evang-kirche-kesswil-dozwil.ch",
+   "telefon": "071 460 00 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kesswil",
+    "Dozwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Kesswil",
+     "ort": "Kesswil"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Kreuzlingen",
+   "art": "kirchgemeinde",
+   "strasse": "Bärenstrasse 25",
+   "plz": "8280",
+   "ort": "Kreuzlingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.645491,
+   "lon": 9.17443,
+   "website": "https://www.evang-kreuzlingen.ch",
+   "telefon": "071 672 67 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Langrickenbach-Birwinken",
+   "art": "kirchgemeinde",
+   "strasse": "Mattwilerstrasse 11",
+   "plz": "8585",
+   "ort": "Langrickenbach",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.592291,
+   "lon": 9.243432,
+   "website": "https://www.evang-labi.ch",
+   "email": "pfarramt@evang-labi.ch",
+   "telefon": "071 695 19 03",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Lengwil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 6",
+   "plz": "8574",
+   "ort": "Oberhofen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.618905,
+   "lon": 9.19578,
+   "website": "https://www.kirche-lengwil.ch",
+   "email": "kirche-lengwil@bluewin.ch",
+   "telefon": "071 688 20 77",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Lipperswil-Wäldi",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 2",
+   "plz": "8564",
+   "ort": "Lipperswil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.617187,
+   "lon": 9.053664,
+   "website": "https://www.kirche-lipperswil-waeldi.ch",
+   "email": "pfarrer@kirche-lipperswil-waeldi.ch",
+   "telefon": "052 763 12 72",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lipperswil",
+    "Wäldi",
+    "Engwilen",
+    "Gunterswilen",
+    "Hattenhausen",
+    "Hefenhausen",
+    "Sonterswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Lipperswil",
+     "ort": "Lipperswil"
+    },
+    {
+     "name": "Evangelische Kirche Wäldi",
+     "ort": "Wäldi"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Lommis",
+   "art": "kirchgemeinde",
+   "strasse": "Banneggstrasse 23",
+   "plz": "9506",
+   "ort": "Lommis",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.514426,
+   "lon": 8.993573,
+   "website": "https://evklommis.ch",
+   "email": "praesidium@evklommis.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Mammern",
+   "art": "kirchgemeinde",
+   "strasse": "Störenbergstrasse 2",
+   "plz": "8265",
+   "ort": "Mammern",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.645486,
+   "lon": 8.915189,
+   "website": "https://www.evang-mammern.ch",
+   "email": "ev.kirchemammern@bluewin.ch",
+   "telefon": "052 741 10 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Matzingen",
+   "art": "kirchgemeinde",
+   "strasse": "Weiherweg 12a",
+   "plz": "9548",
+   "ort": "Matzingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.516989,
+   "lon": 8.932216,
+   "website": "https://www.evang-matzingen.ch",
+   "email": "sekretariat@evang-matzingen.ch",
+   "telefon": "052 366 37 05",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Märstetten",
+   "art": "kirchgemeinde",
+   "strasse": "Kehlhofstrasse 3",
+   "plz": "8560",
+   "ort": "Märstetten",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.593999,
+   "lon": 9.068795,
+   "website": "https://evang-maerstetten.ch",
+   "email": "sekretariat@evang-maerstetten.ch",
+   "telefon": "071 530 06 04",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Müllheim",
+   "art": "kirchgemeinde",
+   "strasse": "Kreuzlingerstrasse 47",
+   "plz": "8555",
+   "ort": "Müllheim",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.604959,
+   "lon": 9.009216,
+   "website": "https://www.evang-muellheim.ch",
+   "telefon": "052 763 47 68",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Münchwilen-Eschlikon",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 2",
+   "plz": "9542",
+   "ort": "Münchwilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.47799,
+   "lon": 8.996498,
+   "website": "https://www.evang-muenchwilen-eschlikon.ch",
+   "telefon": "071 966 42 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Neukirch an der Thur",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 8",
+   "plz": "9217",
+   "ort": "Neukirch an der Thur",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.510556,
+   "lon": 9.17037,
+   "website": "https://www.neukirch.ch",
+   "email": "sekretariat@neukirch.ch",
+   "telefon": "071 642 32 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Neukirch an der Thur",
+    "Buhwil",
+    "Schweizerholz",
+    "Niederhelfenschwil (SG)",
+    "Zuckenriet (SG)"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Neukirch an der Thur",
+     "ort": "Neukirch an der Thur"
+    },
+    {
+     "name": "Katholische Kapelle Zuckenriet (regelmässige evangelische Gottesdienste)",
+     "ort": "Zuckenriet"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Neunforn",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4b",
+   "plz": "8526",
+   "ort": "Oberneunforn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.606199,
+   "lon": 8.766301,
+   "website": "https://evang-neunforn.ch",
+   "email": "sekretariat@evang-neunforn.ch",
+   "telefon": "052 740 29 56",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Nussbaumen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 9",
+   "plz": "8536",
+   "ort": "Hüttwilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.609337,
+   "lon": 8.870648,
+   "website": "https://www.ref-huettwilen-nussbaumen.ch",
+   "email": "info@ref-huettwilen-nussbaumen.ch",
+   "telefon": "052 747 11 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Pfyn",
+   "art": "kirchgemeinde",
+   "strasse": "Städtli 10",
+   "plz": "8505",
+   "ort": "Pfyn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.594264,
+   "lon": 8.960104,
+   "website": "https://evang-pfyn.ch",
+   "email": "sekretariat@evang-pfyn.ch",
+   "telefon": "052 765 11 68",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Roggwil",
+   "art": "kirchgemeinde",
+   "strasse": "St. Gallerstrasse 55",
+   "plz": "9325",
+   "ort": "Roggwil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.500619,
+   "lon": 9.396265,
+   "website": "https://www.evang-roggwil.ch",
+   "telefon": "071 455 16 44",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Romanshorn-Salmsach",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 48",
+   "plz": "8590",
+   "ort": "Romanshorn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.565532,
+   "lon": 9.37028,
+   "website": "https://evang-romanshorn.ch",
+   "email": "info@evang-romanshorn.ch",
+   "telefon": "071 466 00 00",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Scherzingen-Bottighofen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 10",
+   "plz": "8596",
+   "ort": "Scherzingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.630984,
+   "lon": 9.225254,
+   "website": "https://www.kircheamsee.ch",
+   "email": "sekretariat@kircheamsee.ch",
+   "telefon": "071 688 43 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Schlatt bei Diessenhofen",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrhausstrasse 12",
+   "plz": "8252",
+   "ort": "Schlatt bei Diessenhofen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.658858,
+   "lon": 8.706132,
+   "website": "https://www.evang-schlatt.ch",
+   "email": "pfarramt.schlatt@bluewin.ch",
+   "telefon": "052 657 30 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Schönholzerswilen",
+   "art": "kirchgemeinde",
+   "strasse": "Mettlenstrasse 12",
+   "plz": "8577",
+   "ort": "Schönholzerswilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.518376,
+   "lon": 9.139019,
+   "website": "https://www.kirche-schoenholzerswilen.ch",
+   "email": "sekretariat@kirche-schoenholzerswilen.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Sirnach",
+   "art": "kirchgemeinde",
+   "strasse": "Hochwachtstrasse 4",
+   "plz": "8370",
+   "ort": "Sirnach",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.459847,
+   "lon": 8.996571,
+   "website": "https://evang-ref-sirnach.ch",
+   "email": "sekretariat@evang-ref-sirnach.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sirnach",
+    "Busswil",
+    "Littenheid",
+    "Wiezikon",
+    "Horben"
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Sitterdorf-Zihlschlacht",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 61",
+   "plz": "8589",
+   "ort": "Zihlschlacht",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.52367,
+   "lon": 9.259733,
+   "website": "https://www.evangzihlschlacht.ch",
+   "telefon": "071 422 58 77",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sitterdorf",
+    "Zihlschlacht",
+    "Hohentannen",
+    "Wilen",
+    "Riet",
+    "Blidegg",
+    "Oberegg (SG)",
+    "Unteregg (SG)",
+    "Rotzenwil (SG)"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Sitterdorf",
+     "ort": "Sitterdorf"
+    },
+    {
+     "name": "Evangelische Kirche Zihlschlacht",
+     "ort": "Zihlschlacht"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Steckborn",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 29",
+   "plz": "8266",
+   "ort": "Steckborn",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.667032,
+   "lon": 8.983042,
+   "website": "https://www.evang-steckborn.ch",
+   "email": "sekretariat@evang-steckborn.ch",
+   "telefon": "052 761 36 84",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Stettfurt",
+   "art": "kirchgemeinde",
+   "strasse": "Unterdorfstrasse 7a",
+   "plz": "9507",
+   "ort": "Stettfurt",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.523352,
+   "lon": 8.954597,
+   "website": "https://www.evang-stettfurt.ch",
+   "email": "sekretariat@evang-stettfurt.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Sulgen-Kradolf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 21",
+   "plz": "8583",
+   "ort": "Sulgen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.543387,
+   "lon": 9.184113,
+   "website": "https://www.evang-sulgen.ch",
+   "email": "sekretariat@evang-sulgen.ch",
+   "telefon": "071 642 29 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sulgen",
+    "Kradolf",
+    "Schönenberg",
+    "Heldswil",
+    "Götighofen",
+    "Hessenreuti",
+    "Donzhausen",
+    "Opfershofen",
+    "Leimbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Sulgen",
+     "ort": "Sulgen"
+    },
+    {
+     "name": "Kirchenzentrum Kradolf",
+     "ort": "Kradolf"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Thunbachtal",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrhausweg 1",
+   "plz": "8512",
+   "ort": "Thundorf",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.549633,
+   "lon": 8.957388,
+   "website": "https://www.kirche-thunbachtal.ch",
+   "email": "pfarramt@kirche-thunbachtal.ch",
+   "telefon": "052 376 31 43",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thundorf",
+    "Lustdorf",
+    "Strohwilen",
+    "Wolfikon",
+    "Wetzikon TG"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Thundorf-Kirchberg",
+     "ort": "Thundorf"
+    },
+    {
+     "name": "Evangelische Kirche Lustdorf",
+     "ort": "Lustdorf"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Tägerwilen-Gottlieben",
+   "art": "kirchgemeinde",
+   "strasse": "Pflanzbergstrasse 6",
+   "plz": "8274",
+   "ort": "Tägerwilen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.655297,
+   "lon": 9.136801,
+   "website": "https://www.evang-taegerwilen.ch",
+   "email": "sekretariat@evang-taegerwilen.ch",
+   "telefon": "071 669 21 76",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Uesslingen",
+   "art": "kirchgemeinde",
+   "strasse": "Breitwies 4",
+   "plz": "8532",
+   "ort": "Warth",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.583236,
+   "lon": 8.875953,
+   "website": "https://www.evang-warth-weiningen.ch",
+   "email": "sekretariat@evang-uesslingen.ch",
+   "telefon": "052 747 25 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Uesslingen",
+     "ort": "Uesslingen"
+    }
+   ],
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Uttwil",
+   "art": "kirchgemeinde",
+   "strasse": "Uferweg 9",
+   "plz": "8592",
+   "ort": "Uttwil",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.586831,
+   "lon": 9.340953,
+   "website": "https://www.kguttwil.ch",
+   "email": "sekretariat@kguttwil.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Wagenhausen",
+   "art": "kirchgemeinde",
+   "strasse": "Störenbergstrasse 2",
+   "plz": "8265",
+   "ort": "Mammern",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.645479,
+   "lon": 8.915125,
+   "website": "https://www.evang-wagenhausen.ch",
+   "email": "ev.kirchemammern@bluewin.ch",
+   "telefon": "052 741 10 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Warth-Weiningen",
+   "art": "kirchgemeinde",
+   "strasse": "Breitwies 4",
+   "plz": "8532",
+   "ort": "Warth",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.583149,
+   "lon": 8.876039,
+   "website": "https://www.evang-warth-weiningen.ch",
+   "email": "sekretariat@evang-warth-weiningen.ch",
+   "telefon": "052 747 25 00",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Weinfelden",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 2",
+   "plz": "8570",
+   "ort": "Weinfelden",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.568272,
+   "lon": 9.111198,
+   "website": "https://evang-weinfelden.ch",
+   "email": "sekretariat@evang-weinfelden.ch",
+   "telefon": "071 622 54 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Wigoltingen-Raperswilen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 1",
+   "plz": "8556",
+   "ort": "Wigoltingen",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.595772,
+   "lon": 9.030323,
+   "website": "https://www.kirchgemeinde-wira.ch",
+   "email": "sekretariat@kirchgemeinde-wira.ch",
+   "telefon": "052 763 20 62",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Wängi",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 2",
+   "plz": "9545",
+   "ort": "Wängi",
+   "kanton": "TG",
+   "adresseIstKirche": false,
+   "lat": 47.501006,
+   "lon": 8.953962,
+   "website": "https://www.evang-waengi.ch",
+   "email": "sekretariat@evang-waengi.ch",
+   "telefon": "052 366 43 30",
+   "sprache": "de",
+   "quelleUrl": "https://www.evang-tg.ch/de/mitwirkung/kirchgemeinden"
+  }
+ ]
+}

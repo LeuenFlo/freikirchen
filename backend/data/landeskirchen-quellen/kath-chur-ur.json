@@ -1,0 +1,454 @@
+{
+ "verband": "bistum-chur",
+ "gemeinden": [
+  {
+   "name": "Altdorf, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Altdorf",
+   "strasse": "Kirchplatz 7",
+   "plz": "6460",
+   "ort": "Altdorf",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.kg-altdorf.ch",
+   "email": "info@kg-altdorf.ch",
+   "telefon": "041 874 70 44",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=2935"
+  },
+  {
+   "name": "Altdorf, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Altdorf",
+   "strasse": "Kirchplatz 7",
+   "plz": "6460",
+   "ort": "Altdorf",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.kg-altdorf.ch",
+   "email": "info@kg-altdorf.ch",
+   "telefon": "041 874 70 44",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=33"
+  },
+  {
+   "name": "Amsteg, Heilig Kreuz",
+   "art": "pfarrei",
+   "strasse": "Gotthardstrasse 79",
+   "plz": "6474",
+   "ort": "Amsteg",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien-ambrisi.ch",
+   "email": "pfarramt.amsteg@bluewin.ch",
+   "telefon": "041 883 11 39",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=45"
+  },
+  {
+   "name": "Andermatt, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Kirchgasse 7",
+   "plz": "6490",
+   "ort": "Andermatt",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://seelsorgeursern.ch",
+   "email": "sekretariat@seelsorgeursern.ch",
+   "telefon": "041 887 11 81",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=47"
+  },
+  {
+   "name": "Attinghausen, Hl. Andreas",
+   "art": "pfarrei",
+   "plz": "6468",
+   "ort": "Attinghausen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.attinghausen.ch/index.php/pfarrei/willkommen",
+   "email": "sekretariat@kath-attinghausen.ch",
+   "telefon": "041 870 12 42",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=79"
+  },
+  {
+   "name": "Bauen, Hl. Idda",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Seedorf-Bauen-Isenthal",
+   "plz": "6466",
+   "ort": "Bauen UR",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://sebais.ch",
+   "email": "pfarrei@sebais.ch",
+   "telefon": "041 870 13 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=128"
+  },
+  {
+   "name": "Bristen, Maria v. Guten Rat",
+   "art": "pfarrei",
+   "strasse": "Dorf 23",
+   "plz": "6475",
+   "ort": "Bristen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien-ambrisi.ch",
+   "email": "info@pfarramtbristen.ch",
+   "telefon": "041 883 12 50",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=253"
+  },
+  {
+   "name": "Bürglen, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Klausenstrasse 141",
+   "plz": "6463",
+   "ort": "Bürglen UR",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-buerglen.ch",
+   "email": "info@pfarrei-buerglen.ch",
+   "telefon": "041 870 12 61",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=283"
+  },
+  {
+   "name": "Erstfeld, Hl. Ambrosius",
+   "art": "pfarrei",
+   "strasse": "Kirchstrasse 10",
+   "plz": "6472",
+   "ort": "Erstfeld",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://kath-erstfeld.ch",
+   "email": "info@kath-erstfeld.ch",
+   "telefon": "041 881 00 00",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=529"
+  },
+  {
+   "name": "Flüelen, Hl. Herz-Jesu",
+   "art": "pfarrei",
+   "strasse": "Kirchstrasse 39",
+   "plz": "6454",
+   "ort": "Flüelen UR",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.flueelen.ch/kirche",
+   "email": "sekretariat@pfarramt-flueelen.ch",
+   "telefon": "041 870 11 50",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=561"
+  },
+  {
+   "name": "Gurtnellen-Dorf, Hl. Michael",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Urner Oberland",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien.ch",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Michael",
+     "ort": "Gurtnellen-Dorf"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=711"
+  },
+  {
+   "name": "Gurtnellen-Wiler, Hl. Josef",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Urner Oberland",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien.ch",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Josef",
+     "ort": "Gurtnellen-Wiler"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=712"
+  },
+  {
+   "name": "Göschenen, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Urner Oberland",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien.ch",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Maria Himmelfahrt",
+     "ort": "Göschenen"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=665"
+  },
+  {
+   "name": "Hospental, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "plz": "6490",
+   "ort": "Andermatt",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://seelsorgeursern.ch",
+   "email": "sekretariat@seelsorgeursern.ch",
+   "telefon": "041 887 11 81",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Maria Himmelfahrt",
+     "ort": "Hospental"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=769"
+  },
+  {
+   "name": "Isenthal, Hl. Theodul",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Seedorf-Bauen-Isenthal",
+   "plz": "6461",
+   "ort": "Isenthal",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://sebais.ch",
+   "email": "pfarrei@sebais.ch",
+   "telefon": "041 870 13 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=790"
+  },
+  {
+   "name": "Realp, Heilig Kreuz",
+   "art": "pfarrei",
+   "plz": "6490",
+   "ort": "Andermatt",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://seelsorgeursern.ch",
+   "email": "sekretariat@seelsorgeursern.ch",
+   "telefon": "041 887 11 81",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Heilig Kreuz",
+     "ort": "Realp"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1286"
+  },
+  {
+   "name": "Schattdorf, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "strasse": "Pfarrhofstrasse 2",
+   "plz": "6467",
+   "ort": "Schattdorf",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-schattdorf.ch",
+   "email": "pfarramt-schattdorf@bluewin.ch",
+   "telefon": "041 870 13 31",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1420"
+  },
+  {
+   "name": "Seedorf, Hl. Ulrich und Verena",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Seedorf-Bauen-Isenthal",
+   "strasse": "Dorfstrasse 116",
+   "plz": "6462",
+   "ort": "Seedorf UR",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://sebais.ch",
+   "email": "pfarrei@sebais.ch",
+   "telefon": "041 870 13 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1447"
+  },
+  {
+   "name": "Seelisberg, Hl. Michael",
+   "art": "pfarrei",
+   "plz": "6377",
+   "ort": "Seelisberg UR",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://kirche-seelisberg.ch",
+   "telefon": "041 820 12 88",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1448"
+  },
+  {
+   "name": "Silenen, Hl. Albin",
+   "art": "pfarrei",
+   "strasse": "Kirchstrasse 40",
+   "plz": "6473",
+   "ort": "Silenen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien-ambrisi.ch",
+   "email": "pfarramt.silenen@bluewin.ch",
+   "telefon": "041 883 11 26",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1479"
+  },
+  {
+   "name": "Sisikon, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Kirchenweg 4",
+   "plz": "6452",
+   "ort": "Sisikon",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.sisikon.ch/religionkirche",
+   "email": "kirche.sisikon@bluewin.ch",
+   "telefon": "041 820 10 30",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1492"
+  },
+  {
+   "name": "Spiringen, Hl. Michael",
+   "art": "pfarrei",
+   "plz": "6464",
+   "ort": "Spiringen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.kg-spiringen.ch",
+   "email": "pfarramt@kg-spiringen.ch",
+   "telefon": "041 879 11 15",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1518"
+  },
+  {
+   "name": "Unterschächen, Hl. Theodul",
+   "art": "pfarrei",
+   "strasse": "Kirchenstrasse 7",
+   "plz": "6465",
+   "ort": "Unterschächen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.unterschaechen.ch/leben/kirche",
+   "email": "pfarramt.unterschaechen@bluewin.ch",
+   "telefon": "041 879 11 14",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1687"
+  },
+  {
+   "name": "Wassen, Hl. Gallus",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Urner Oberland",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreien.ch",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Gallus",
+     "ort": "Wassen"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1800"
+  },
+  {
+   "name": "Benediktinerinnenkloster St. Lazarus, Seedorf",
+   "art": "gottesdienstort",
+   "strasse": "Klosterweg 2",
+   "plz": "6462",
+   "ort": "Seedorf",
+   "kanton": "UR",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-seedorf.ch",
+   "telefon": "041 870 15 82",
+   "gottesdienste": "Mo 08:00; Di 08:00; Mi 08:00; Do 08:00; Fr 08:00; Sa 08:00; So 08:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.kloster-seedorf.ch/gottesdienste/"
+  },
+  {
+   "name": "Göscheneralp, Schmerzhafte Mutter",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Göschenen, Maria Himmelfahrt",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://pfarreien.info",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Schmerzhafte Mutter",
+     "ort": "Göscheneralp"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=666"
+  },
+  {
+   "name": "Meien, Hl. Margaretha",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Wassen, Hl. Gallus",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6482",
+   "ort": "Gurtnellen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://pfarreien.info",
+   "email": "pfarreien.oberland@bluewin.ch",
+   "telefon": "041 885 00 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Margaretha",
+     "ort": "Meien"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1005"
+  },
+  {
+   "name": "Urnerboden, Hl. Erhard",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Spiringen, Hl. Michael",
+   "plz": "6464",
+   "ort": "Spiringen",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://www.kg-spiringen.ch",
+   "email": "pfarramt@kg-spiringen.ch",
+   "telefon": "041 879 11 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Erhard",
+     "ort": "Urnerboden"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1695"
+  }
+ ]
+}

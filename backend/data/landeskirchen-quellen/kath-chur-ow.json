@@ -1,0 +1,241 @@
+{
+ "verband": "bistum-chur",
+ "gemeinden": [
+  {
+   "name": "Alpnach, Hl. Maria Magdalena",
+   "art": "pfarrei",
+   "strasse": "Brünigstrasse 23",
+   "plz": "6055",
+   "ort": "Alpnach Dorf",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-alpnach.ch",
+   "email": "pfarramt@pfarrei-alpnach.ch",
+   "telefon": "041 670 11 32",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=30"
+  },
+  {
+   "name": "Engelberg, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "strasse": "Benediktinerkloster 1",
+   "plz": "6390",
+   "ort": "Engelberg",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://kloster-engelberg.ch/gottesdienste/",
+   "email": "pfarreisekretariat@kloster-engelberg.ch",
+   "telefon": "041 639 61 30",
+   "gottesdienste": "Sa 18:00; So 10:15; So 18:00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Engelberg",
+     "strasse": "Benediktinerkloster 1",
+     "plz": "6390",
+     "ort": "Engelberg"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=509"
+  },
+  {
+   "name": "Giswil, Hl. Laurentius",
+   "art": "pfarrei",
+   "strasse": "Kirchplatz 2",
+   "plz": "6074",
+   "ort": "Giswil",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "email": "sekretariat@pfarrei-giswil.ch",
+   "telefon": "041 675 11 25",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=640"
+  },
+  {
+   "name": "Grossteil, Hl. Antonius Erem.",
+   "art": "pfarrei",
+   "strasse": "Hauetistrasse 11",
+   "plz": "6074",
+   "ort": "Giswil",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "email": "pfarramt.giswil@bluewin.ch",
+   "telefon": "041 675 11 25",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Antonius Erem.",
+     "ort": "Grossteil"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3531"
+  },
+  {
+   "name": "Kerns, Hl. Gallus",
+   "art": "pfarrei",
+   "strasse": "Stanserstrasse 2",
+   "plz": "6064",
+   "ort": "Kerns",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-kerns.ch",
+   "email": "sekretariat@kirche-kerns.ch",
+   "telefon": "041 660 33 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=810"
+  },
+  {
+   "name": "Kägiswil, Mariä Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Sarnen",
+   "strasse": "Bergstrasse 3",
+   "plz": "6060",
+   "ort": "Sarnen",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeraum-sarnen.ch",
+   "email": "seelsorgeraum@kg-sarnen.ch",
+   "telefon": "041 662 40 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Mariä Himmelfahrt",
+     "ort": "Kägiswil"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=801"
+  },
+  {
+   "name": "Lungern, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "strasse": "Gräbliweg 2",
+   "plz": "6078",
+   "ort": "Lungern",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-lungern.ch",
+   "email": "sekretariat@pfarramt-lungern.ch",
+   "telefon": "041 678 11 55",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3639"
+  },
+  {
+   "name": "Melchtal, Maria Namen",
+   "art": "pfarrei",
+   "strasse": "Fruttstrasse 24",
+   "plz": "6067",
+   "ort": "Melchtal",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "email": "pfarrei.melchtal@bluewin.ch",
+   "telefon": "041 669 11 22",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1012"
+  },
+  {
+   "name": "Sachseln, Hl. Theodul",
+   "art": "pfarrei",
+   "strasse": "Pilatusstrasse 3",
+   "plz": "6072",
+   "ort": "Sachseln",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-sachseln.ch",
+   "email": "pfarramt@pfarrei-sachseln.ch",
+   "telefon": "041 660 14 24",
+   "gottesdienste": "Do 11:00 (Bruder-Klausen-Messe)",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarr- und Wallfahrtskirche Sachseln (Grab Bruder Klaus)",
+     "ort": "Sachseln"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1382"
+  },
+  {
+   "name": "Sarnen, Hl. Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Sarnen",
+   "strasse": "Bergstrasse 3",
+   "plz": "6060",
+   "ort": "Sarnen",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeraum-sarnen.ch",
+   "email": "seelsorgeraum@kg-sarnen.ch",
+   "telefon": "041 662 40 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=6906"
+  },
+  {
+   "name": "Schwendi OW, Maria Empfängnis",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Sarnen",
+   "strasse": "Bergstrasse 3",
+   "plz": "6060",
+   "ort": "Sarnen",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://www.seelsorgeraum-sarnen.ch",
+   "email": "seelsorgeraum@kg-sarnen.ch",
+   "telefon": "041 662 40 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Maria Empfängnis",
+     "ort": "Schwendi OW"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3532"
+  },
+  {
+   "name": "Bürglen, Hl. Wendelin",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Lungern, Hl. Herz Jesu",
+   "plz": "6078",
+   "ort": "Bürglen OW",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "telefon": "041 678 11 55",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=3638"
+  },
+  {
+   "name": "Flüeli-Ranft Hl. Karl Borromäus",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Sachseln, Hl. Theodul",
+   "strasse": "Herrenmattli 2",
+   "plz": "6073",
+   "ort": "Flüeli-Ranft",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "website": "https://bruderklaus.com",
+   "email": "kaplanei.flueli@bluewin.ch",
+   "telefon": "041 660 14 80",
+   "gottesdienste": "Fr 15:30 (Pilgermesse im Ranft, in der Regel Mai bis Oktober)",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Ranftkapellen (Wallfahrtsort Bruder Klaus)",
+     "ort": "Flüeli-Ranft"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=5001"
+  },
+  {
+   "name": "St. Niklausen",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Kerns, Hl. Gallus",
+   "strasse": "Stanserstrasse 2",
+   "plz": "6064",
+   "ort": "Kerns",
+   "kanton": "OW",
+   "adresseIstKirche": false,
+   "email": "sekretariat@kirche-kerns.ch",
+   "telefon": "041 660 12 27",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1567"
+  }
+ ]
+}

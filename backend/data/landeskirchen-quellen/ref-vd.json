@@ -1,0 +1,4460 @@
+{
+ "verband": {
+  "slug": "ref-vd",
+  "konfession": "ref",
+  "name": "Église évangélique réformée du canton de Vaud",
+  "kurzname": "Église réformée vaudoise",
+  "kuerzel": "VD",
+  "website": "https://www.eerv.ch",
+  "farbe": "#3A5BA7",
+  "standortListeUrl": "https://www.eerv.ch/annuaire-des-paroisses",
+  "logoQuelle": "https://www.eerv.ch/fileadmin/eerv/images/logo_eerv.svg",
+  "logoDatei": "logos/ref-vd.svg",
+  "bemerkung": "Paroisses aus dem «Annuaire des paroisses» (eerv.ch, Stand Dez. 2026): 82 französischsprachige Paroisses in 11 Régions plus 5 deutschsprachige Kirchgemeinden = 87 Einträge. Offizielle Zahl 88 Paroisses (vd.ch, Synode März 2025); das Annuaire führt zusätzlich «Baulmes – Vuiteboeuf (secteur paroissial)» – laut EERV ein Sektor der Paroisse Baulmes – Rances, hier dort eingerechnet. Gottesdienstorte (kirchen) und Koordinaten aus «Trouvez votre lieu de culte» (627 Orte), nur Kirchen/Temples/Kapellen/ökumenische Zentren; Säle, Cafés, Refuges, EMS, katholische und freikirchliche Gastorte weggelassen. Adresse des Eintrags = Hauptkirche. Telefon/E-Mail nur bei Sekretariats-/Paroisse-Adressen. Reform «Église 29»: bis 2029 Zusammenlegung auf 25–30 Paroisses geplant."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse d'Aigle",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Chablais vaudois",
+   "strasse": "Av. du Cloître 25",
+   "plz": "1860",
+   "ort": "Aigle",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.315933,
+   "lon": 6.973864,
+   "website": "https://www.eerv.ch/region/chablais-vaudois/aigle/accueil",
+   "email": "eerv-aigle@bluewin.ch",
+   "telefon": "024 466 58 09",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle Saint-Jean, Aigle",
+     "strasse": "Route d'Evian 20",
+     "plz": "1860",
+     "ort": "Aigle",
+     "lat": 46.318147,
+     "lon": 6.95761
+    },
+    {
+     "name": "Eglise du Cloître",
+     "strasse": "Av. du Cloître 25",
+     "plz": "1860",
+     "ort": "Aigle",
+     "lat": 46.315933,
+     "lon": 6.973864
+    },
+    {
+     "name": "Chapelle Annunciata",
+     "strasse": "Ch. de Plan d'Essert 23",
+     "plz": "1860",
+     "ort": "Aigle"
+    },
+    {
+     "name": "Eglise de Corbeyrier",
+     "strasse": "Route de Boveau 19",
+     "plz": "1856",
+     "ort": "Corbeyrier",
+     "lat": 46.350177,
+     "lon": 6.962465
+    },
+    {
+     "name": "Temple d'Yvorne",
+     "strasse": "Rue du Collège",
+     "plz": "1853",
+     "ort": "Yvorne",
+     "lat": 46.330932,
+     "lon": 6.96092
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/chablais-vaudois/aigle/accueil"
+  },
+  {
+   "name": "Paroisse des Avançons",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Chablais vaudois",
+   "strasse": "Rue du Midi 4-8",
+   "plz": "1880",
+   "ort": "Bex",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.251603,
+   "lon": 7.012321,
+   "website": "https://www.eerv.ch/region/chablais-vaudois/les-avancons/accueil",
+   "email": "paroisse.avancons@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle des Plans-sur-Bex",
+     "strasse": "Rue du Muveran",
+     "plz": "1880",
+     "ort": "Les Plans-sur-Bex",
+     "lat": 46.2552,
+     "lon": 7.0902
+    },
+    {
+     "name": "Chapelle des Posses",
+     "strasse": "Route des Posses-Dessous",
+     "plz": "1880",
+     "ort": "Les Posses-sur-Bex",
+     "lat": 46.27104,
+     "lon": 7.047558
+    },
+    {
+     "name": "Chapelle Nagelin",
+     "strasse": "Rue des Nagelin",
+     "plz": "1880",
+     "ort": "Bex"
+    },
+    {
+     "name": "Temple de Bex",
+     "strasse": "Rue du Midi 4-8",
+     "plz": "1880",
+     "ort": "Bex",
+     "lat": 46.251603,
+     "lon": 7.012321
+    },
+    {
+     "name": "Temple de Gryon",
+     "strasse": "Le Vieux Chemin",
+     "plz": "1882",
+     "ort": "Gryon",
+     "lat": 46.274096,
+     "lon": 7.064809
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/chablais-vaudois/les-avancons/accueil"
+  },
+  {
+   "name": "Paroisse d'Ollon – Villars",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Chablais vaudois",
+   "strasse": "Place du Cotterd",
+   "plz": "1867",
+   "ort": "Ollon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.29723,
+   "lon": 6.994798,
+   "website": "https://www.eerv.ch/region/chablais-vaudois/ollon-villars/accueil",
+   "email": "paroisse.ollon@bluewin.ch",
+   "telefon": "024 499 15 62",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple d'Ollon",
+     "strasse": "Place du Cotterd",
+     "plz": "1867",
+     "ort": "Ollon",
+     "lat": 46.29723,
+     "lon": 6.994798
+    },
+    {
+     "name": "Temple de Huémoz",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1884",
+     "ort": "Huméoz"
+    },
+    {
+     "name": "Temple de Villars",
+     "strasse": "Avenue Centrale",
+     "plz": "1884",
+     "ort": "Villars-sur-Ollon",
+     "lat": 46.300392,
+     "lon": 7.052166
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/chablais-vaudois/ollon-villars/accueil"
+  },
+  {
+   "name": "Paroisse d'Ormonts – Leysin",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Chablais vaudois",
+   "strasse": "Rue Louis Favez",
+   "plz": "1854",
+   "ort": "Leysin",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.341685,
+   "lon": 7.012616,
+   "website": "https://www.eerv.ch/region/chablais-vaudois/ormonts-leysin/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Cergnat",
+     "strasse": "Cergnat 2",
+     "plz": "1863",
+     "ort": "Ormont-Dessous",
+     "lat": 46.357923,
+     "lon": 7.044805
+    },
+    {
+     "name": "La Forclaz",
+     "strasse": "Chemin de la Pousaz",
+     "plz": "1866",
+     "ort": "La Forclaz"
+    },
+    {
+     "name": "Le Sepey",
+     "strasse": "Chemin de Cergnat",
+     "plz": "1863",
+     "ort": "Le Sepey"
+    },
+    {
+     "name": "Les Diablerets",
+     "strasse": "Chemin de la Chapelle",
+     "plz": "1865",
+     "ort": "Les Diablerets",
+     "lat": 46.34965,
+     "lon": 7.159231
+    },
+    {
+     "name": "Les Mosses",
+     "strasse": "Route du Col des Mosses",
+     "plz": "1862",
+     "ort": "Ormont-Dessous",
+     "lat": 46.390532,
+     "lon": 7.095225
+    },
+    {
+     "name": "Leysin",
+     "strasse": "Rue Louis Favez",
+     "plz": "1854",
+     "ort": "Leysin",
+     "lat": 46.341685,
+     "lon": 7.012616
+    },
+    {
+     "name": "Vers-l'Eglise",
+     "strasse": "Route de Vers-l'Eglise 2",
+     "plz": "1864",
+     "ort": "Vers-l'Eglise",
+     "lat": 46.353639,
+     "lon": 7.131747
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/chablais-vaudois/ormonts-leysin/accueil"
+  },
+  {
+   "name": "Paroisse de Villeneuve – Haut-Lac",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Chablais vaudois",
+   "strasse": "Place du Temple 1",
+   "plz": "1844",
+   "ort": "Villeneuve",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/chablais-vaudois/villeneuve-haut-lac/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Crêt",
+     "strasse": "Route de Valleyres 1a",
+     "plz": "1844",
+     "ort": "Villeneuve",
+     "lat": 46.400215,
+     "lon": 6.935867
+    },
+    {
+     "name": "Temple de Chessel",
+     "strasse": "Rue de l'Ouchettaz",
+     "plz": "1846",
+     "ort": "Chessel",
+     "lat": 46.349572,
+     "lon": 6.894239
+    },
+    {
+     "name": "Temple de Noville",
+     "strasse": "Place de la Cure 2",
+     "plz": "1845",
+     "ort": "Noville",
+     "lat": 46.380989,
+     "lon": 6.898633
+    },
+    {
+     "name": "Temple de Rennaz",
+     "strasse": "Route du Village",
+     "plz": "1847",
+     "ort": "Rennaz",
+     "lat": 46.374899,
+     "lon": 6.919203
+    },
+    {
+     "name": "Temple de Roche",
+     "strasse": "Rue des Salines 4",
+     "plz": "1852",
+     "ort": "Roche",
+     "lat": 46.361615,
+     "lon": 6.930479
+    },
+    {
+     "name": "Temple Saint Paul, Villeneuve",
+     "strasse": "Place du Temple 1",
+     "plz": "1844",
+     "ort": "Villeneuve"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/chablais-vaudois/villeneuve-haut-lac/accueil"
+  },
+  {
+   "name": "Paroisse de Cossonay – Grancy",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Place du Temple 1-3",
+   "plz": "1304",
+   "ort": "Cossonay",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.614245,
+   "lon": 6.509081,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/cossonay-grancy/accueil",
+   "email": "cossonay-grancy@bluewin.ch",
+   "telefon": "021 861 41 67",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Cossonay",
+     "strasse": "Place du Temple 1-3",
+     "plz": "1304",
+     "ort": "Cossonay",
+     "lat": 46.614245,
+     "lon": 6.509081
+    },
+    {
+     "name": "Eglise de Dizy",
+     "strasse": "Chemin du Mare 11B",
+     "plz": "1304",
+     "ort": "Dizy",
+     "lat": 46.6355,
+     "lon": 6.4965
+    },
+    {
+     "name": "La Chaux",
+     "strasse": "Vers-l'Eglise",
+     "plz": "1308",
+     "ort": "La Chaux",
+     "lat": 46.618,
+     "lon": 6.473
+    },
+    {
+     "name": "Lussery-Villars",
+     "strasse": "Route d'Eclepens 1",
+     "plz": "1307",
+     "ort": "Lussery-Villars",
+     "lat": 46.6329,
+     "lon": 6.526
+    },
+    {
+     "name": "Senarclens",
+     "strasse": "Route de l'Etraz 12",
+     "plz": "1304",
+     "ort": "Senarclens"
+    },
+    {
+     "name": "Temple de Gollion",
+     "strasse": "Place de L'Eglise 1",
+     "plz": "1124",
+     "ort": "Gollion",
+     "lat": 46.5853,
+     "lon": 6.5084
+    },
+    {
+     "name": "Temple de Grancy",
+     "strasse": "Route de Cottens 11",
+     "plz": "1117",
+     "ort": "Grancy",
+     "lat": 46.5917,
+     "lon": 6.4642
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/cossonay-grancy/accueil"
+  },
+  {
+   "name": "Paroisse d'Echallens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Place du Temple",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.640834,
+   "lon": 6.633977,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/echallens/accueil",
+   "email": "secretariat.echallens@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise Echallens",
+     "strasse": "Place du Temple",
+     "plz": "1040",
+     "ort": "Echallens",
+     "lat": 46.640834,
+     "lon": 6.633977
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/echallens/accueil"
+  },
+  {
+   "name": "Paroisse de Haute Menthue",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Route du Château",
+   "plz": "1041",
+   "ort": "Bottens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.6211,
+   "lon": 6.6571,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/haute-menthue/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Bottens",
+     "strasse": "Route du Château",
+     "plz": "1041",
+     "ort": "Bottens",
+     "lat": 46.6211,
+     "lon": 6.6571
+    },
+    {
+     "name": "Dommartin",
+     "strasse": "Route de Eglise 9-11",
+     "plz": "1041",
+     "ort": "Dommartin",
+     "lat": 46.650291,
+     "lon": 6.702539
+    },
+    {
+     "name": "Poliez-le-Grand",
+     "strasse": "Chemin de l'Eglise 5",
+     "plz": "1041",
+     "ort": "Poliez-le-Grand",
+     "lat": 46.638788,
+     "lon": 6.663772
+    },
+    {
+     "name": "Poliez-Pittet",
+     "strasse": "Chemin des Essinges 4",
+     "plz": "1041",
+     "ort": "Poliez-Pittet",
+     "lat": 46.6285,
+     "lon": 6.6834
+    },
+    {
+     "name": "Sugnens",
+     "strasse": "Chemin de la Lignée 2",
+     "plz": "1043",
+     "ort": "Sugnens",
+     "lat": 46.655399,
+     "lon": 6.670916
+    },
+    {
+     "name": "Villars-Tiercelin",
+     "strasse": "Rue des Fontaines 10",
+     "plz": "1058",
+     "ort": "Villars-Tiercelin",
+     "lat": 46.627017,
+     "lon": 6.704359
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/haute-menthue/accueil"
+  },
+  {
+   "name": "Paroisse de La Sarraz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Place du Temple 2",
+   "plz": "1315",
+   "ort": "La Sarraz",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.659494,
+   "lon": 6.514506,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/la-sarraz/accueil",
+   "email": "paroisse.la-sarraz@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Chevilly",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1316",
+     "ort": "Chevilly",
+     "lat": 46.642335,
+     "lon": 6.47696
+    },
+    {
+     "name": "Eglise de La Sarraz",
+     "strasse": "Place du Temple 2",
+     "plz": "1315",
+     "ort": "La Sarraz",
+     "lat": 46.659494,
+     "lon": 6.514506
+    },
+    {
+     "name": "Ferreyres",
+     "strasse": "Rue des Fontaines",
+     "plz": "1313",
+     "ort": "Ferreyres"
+    },
+    {
+     "name": "Temple d'Eclépens",
+     "strasse": "Au Moulin 18",
+     "plz": "1312",
+     "ort": "Eclépens",
+     "lat": 46.652468,
+     "lon": 6.525661
+    },
+    {
+     "name": "Temple d'Orny",
+     "strasse": "Route de la Plaine 1",
+     "plz": "1317",
+     "ort": "Orny",
+     "lat": 46.667533,
+     "lon": 6.526197
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/la-sarraz/accueil"
+  },
+  {
+   "name": "Paroisse de Penthalaz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Route de Daillens 2",
+   "plz": "1305",
+   "ort": "Penthalaz",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.6142,
+   "lon": 6.5293,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/penthalaz/accueil",
+   "email": "penthalaz@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Daillens",
+     "strasse": "Rue du Bourquin 1",
+     "plz": "1306",
+     "ort": "Daillens",
+     "lat": 46.6205,
+     "lon": 6.5493
+    },
+    {
+     "name": "église de Penthalaz",
+     "strasse": "Route de Daillens 2",
+     "plz": "1305",
+     "ort": "Penthalaz",
+     "lat": 46.6142,
+     "lon": 6.5293
+    },
+    {
+     "name": "église de Penthaz",
+     "strasse": "Rue du Four 6",
+     "plz": "1303",
+     "ort": "Penthaz",
+     "lat": 46.6006,
+     "lon": 6.5387
+    },
+    {
+     "name": "Penthaz ( ancienne porcherie)",
+     "strasse": "Rue du Vieux-Collège 9",
+     "plz": "1303",
+     "ort": "Penthaz",
+     "lat": 46.600262,
+     "lon": 6.540222
+    },
+    {
+     "name": "Penthaz, sous la cantine",
+     "strasse": "Rue du Vieux-Collège 7",
+     "plz": "1303",
+     "ort": "Penthaz",
+     "lat": 46.6006,
+     "lon": 6.5398
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/penthalaz/accueil"
+  },
+  {
+   "name": "Paroisse du Plateau du Jorat",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Chemin du Collège 2",
+   "plz": "1063",
+   "ort": "Moudon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/plateau-du-jorat/accueil",
+   "email": "paroisseplateaudujorat@gmail.com",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Boulens",
+     "strasse": "Route du Bordamon 29",
+     "plz": "1063",
+     "ort": "Boulens",
+     "lat": 46.681912,
+     "lon": 6.718559
+    },
+    {
+     "name": "Chapelle-sur-Moudon",
+     "strasse": "Chemin du Collège 2",
+     "plz": "1063",
+     "ort": "Moudon"
+    },
+    {
+     "name": "Correvon",
+     "strasse": "Ruelle de l'Eglise 14-15",
+     "plz": "1410",
+     "ort": "Correvon",
+     "lat": 46.716004,
+     "lon": 6.737328
+    },
+    {
+     "name": "Denezy",
+     "strasse": "Impasse des Bioleyeres 4-6",
+     "plz": "1410",
+     "ort": "Denezy",
+     "lat": 46.719633,
+     "lon": 6.785046
+    },
+    {
+     "name": "Neyruz-sur-Moudon",
+     "strasse": "Ruelle de l'Eglise 1",
+     "plz": "1515",
+     "ort": "Neyruz-sur-Moudon",
+     "lat": 46.697747,
+     "lon": 6.787278
+    },
+    {
+     "name": "Ogens",
+     "strasse": "Chemin de l'Eglise 7",
+     "plz": "1045",
+     "ort": "Ogens",
+     "lat": 46.712242,
+     "lon": 6.723004
+    },
+    {
+     "name": "Peney-le-Jorat",
+     "strasse": "Chemin de l'Eglise 2",
+     "plz": "1059",
+     "ort": "Peney-le-Jorat",
+     "lat": 46.633987,
+     "lon": 6.727588
+    },
+    {
+     "name": "Saint-Cierges",
+     "strasse": "Rue de l'Eglise 9",
+     "plz": "1410",
+     "ort": "Saint-Cierges",
+     "lat": 46.689354,
+     "lon": 6.732493
+    },
+    {
+     "name": "Thierrens",
+     "strasse": "Route de Moudon 17",
+     "plz": "1410",
+     "ort": "Thierrens"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/plateau-du-jorat/accueil"
+  },
+  {
+   "name": "Paroisse de Veyron – Venoge",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Rue de la Gare",
+   "plz": "1148",
+   "ort": "L'Isle",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.617832,
+   "lon": 6.413324,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/region/gros-de-vaud-venoge/veyron-venoge/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Cuarnens",
+     "strasse": "Rue du Temple 6",
+     "plz": "1148",
+     "ort": "Cuarnens",
+     "lat": 46.625383,
+     "lon": 6.438255
+    },
+    {
+     "name": "Eglise de Chavannes-le-Veyron",
+     "plz": "1148",
+     "ort": "Chavannes-le-Veyron",
+     "lat": 46.605752,
+     "lon": 6.451271
+    },
+    {
+     "name": "Mauraz",
+     "strasse": "Chemin du Crêt 1",
+     "plz": "1148",
+     "ort": "Mauraz",
+     "lat": 46.605841,
+     "lon": 6.421283
+    },
+    {
+     "name": "Moiry",
+     "strasse": "Place de l'Eglise 5",
+     "plz": "1148",
+     "ort": "Moiry",
+     "lat": 46.648484,
+     "lon": 6.453623
+    },
+    {
+     "name": "Temple de L'Isle",
+     "strasse": "Rue de la Gare",
+     "plz": "1148",
+     "ort": "L'Isle",
+     "lat": 46.617832,
+     "lon": 6.413324
+    },
+    {
+     "name": "Temple de Montricher",
+     "strasse": "Rue du Bourg 17",
+     "plz": "1147",
+     "ort": "Montricher",
+     "lat": 46.600214,
+     "lon": 6.37651
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/region/gros-de-vaud-venoge/veyron-venoge/accueil"
+  },
+  {
+   "name": "Paroisse de Sauteruz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Chemin de l'Eglise 13",
+   "plz": "1038",
+   "ort": "Bercher",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.698302,
+   "lon": 6.714068,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/sauteruz/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Orzens",
+     "strasse": "Route du Battoir 6",
+     "plz": "1413",
+     "ort": "Orzens",
+     "lat": 46.724016,
+     "lon": 6.683926
+    },
+    {
+     "name": "Église de Bercher",
+     "strasse": "Chemin de l'Eglise 13",
+     "plz": "1038",
+     "ort": "Bercher",
+     "lat": 46.698302,
+     "lon": 6.714068
+    },
+    {
+     "name": "Eglise de Rueyres",
+     "strasse": "Route de Fey 2-8",
+     "plz": "1046",
+     "ort": "Rueyres",
+     "lat": 46.693678,
+     "lon": 6.691998
+    },
+    {
+     "name": "Essertines",
+     "strasse": "Rue de l'Eglise 26",
+     "plz": "1417",
+     "ort": "Essertines-sur-Yverdon",
+     "lat": 46.718433,
+     "lon": 6.637939
+    },
+    {
+     "name": "Fey",
+     "strasse": "Place de l'Eglise",
+     "plz": "1044",
+     "ort": "Fey",
+     "lat": 46.675443,
+     "lon": 6.683806
+    },
+    {
+     "name": "Pailly",
+     "strasse": "Derriére l'Eglise 1",
+     "plz": "1416",
+     "ort": "Pailly",
+     "lat": 46.699296,
+     "lon": 6.672525
+    },
+    {
+     "name": "Vuarrens",
+     "strasse": "Chemin de l'Eglise 4",
+     "plz": "1418",
+     "ort": "Vuarrens",
+     "lat": 46.687279,
+     "lon": 6.64818
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/sauteruz/accueil"
+  },
+  {
+   "name": "Paroisse du Talent",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Route d'Eclagnens",
+   "plz": "1376",
+   "ort": "Goumoens-la-Ville",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.658117,
+   "lon": 6.603135,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/talent/accueil",
+   "email": "paroisse.talent@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Assens",
+     "strasse": "Place de la Fruitière 1",
+     "plz": "1042",
+     "ort": "Assens",
+     "lat": 46.612554,
+     "lon": 6.6227
+    },
+    {
+     "name": "Bettens",
+     "strasse": "Chemin de l'Eglise 1",
+     "plz": "1042",
+     "ort": "Bettens",
+     "lat": 46.625696,
+     "lon": 6.577417
+    },
+    {
+     "name": "Bioley-Orjulaz",
+     "strasse": "Route de Saint-Barthélemy",
+     "plz": "1042",
+     "ort": "Bioley-Orjulaz",
+     "lat": 46.621752,
+     "lon": 6.597351
+    },
+    {
+     "name": "Etagnières",
+     "strasse": "Rue de la Chapelle",
+     "plz": "1037",
+     "ort": "Etagnières",
+     "lat": 46.600099,
+     "lon": 6.611992
+    },
+    {
+     "name": "Goumoens-la-Ville",
+     "strasse": "Route d'Eclagnens",
+     "plz": "1376",
+     "ort": "Goumoens-la-Ville",
+     "lat": 46.658117,
+     "lon": 6.603135
+    },
+    {
+     "name": "Oulens-sous-Echallens",
+     "strasse": "Route du Centre 15",
+     "plz": "1377",
+     "ort": "Oulens-sous-Echallens",
+     "lat": 46.64364,
+     "lon": 6.578346
+    },
+    {
+     "name": "Penthéréaz",
+     "strasse": "Rue de la Pendule",
+     "plz": "1375",
+     "ort": "Penthéréaz",
+     "lat": 46.682018,
+     "lon": 6.603469
+    },
+    {
+     "name": "Saint-Barthélemy",
+     "strasse": "Chemin de la Chapelle 6-10",
+     "plz": "1040",
+     "ort": "Saint-Barthélemy",
+     "lat": 46.634101,
+     "lon": 6.594803
+    },
+    {
+     "name": "Villars-le-Terroir",
+     "strasse": "Chemin du Calvaire 59",
+     "plz": "1040",
+     "ort": "Villars-le-Terroir",
+     "lat": 46.65784,
+     "lon": 6.639103
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/talent/accueil"
+  },
+  {
+   "name": "Paroisse de Vufflens-la-Ville",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Gros-de-Vaud – Venoge",
+   "strasse": "Sentier des Grillons",
+   "plz": "1302",
+   "ort": "Vufflens-la-Ville",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.576923,
+   "lon": 6.53873,
+   "website": "https://www.eerv.ch/region/gros-de-vaud-venoge/vufflens-la-ville/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église de Mex",
+     "strasse": "Rue du Temple 2",
+     "plz": "1031",
+     "ort": "Mex",
+     "lat": 46.577591,
+     "lon": 6.552961
+    },
+    {
+     "name": "Sullens",
+     "strasse": "Rue du Château 8",
+     "plz": "1036",
+     "ort": "Sullens",
+     "lat": 46.594258,
+     "lon": 6.567149
+    },
+    {
+     "name": "Vufflens-la-Ville",
+     "strasse": "Sentier des Grillons",
+     "plz": "1302",
+     "ort": "Vufflens-la-Ville",
+     "lat": 46.576923,
+     "lon": 6.53873
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/gros-de-vaud-venoge/vufflens-la-ville/accueil"
+  },
+  {
+   "name": "Paroisse de Ballaigues – Lignerolle",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Grand-Rue 36-38",
+   "plz": "1338",
+   "ort": "Ballaigues",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.729256,
+   "lon": 6.414702,
+   "website": "https://www.eerv.ch/region/joux-orbe/ballaigues-lignerolle/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Ballaigues",
+     "strasse": "Grand-Rue 36-38",
+     "plz": "1338",
+     "ort": "Ballaigues",
+     "lat": 46.729256,
+     "lon": 6.414702
+    },
+    {
+     "name": "Eglise de L'Abergement",
+     "strasse": "Place du Village",
+     "plz": "1355",
+     "ort": "L'Abergement"
+    },
+    {
+     "name": "Eglise de Lignerolle",
+     "strasse": "Sur la Place 1",
+     "plz": "1357",
+     "ort": "Lignerolle",
+     "lat": 46.740105,
+     "lon": 6.456273
+    },
+    {
+     "name": "Eglise de Montcherand",
+     "strasse": "Rue de l'Eglise 5",
+     "plz": "1354",
+     "ort": "Montcherand",
+     "lat": 46.732584,
+     "lon": 6.510682
+    },
+    {
+     "name": "Temple des Clées",
+     "strasse": "Place de la Ville 1",
+     "plz": "1356",
+     "ort": "Les Clées"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/ballaigues-lignerolle/accueil"
+  },
+  {
+   "name": "Paroisse de Baulmes – Rances",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Rue du Temple",
+   "plz": "1446",
+   "ort": "Baulmes",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.791006,
+   "lon": 6.518227,
+   "website": "https://www.eerv.ch/region/joux-orbe/baulmes-rances/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Rances",
+     "strasse": "Rue du Carre",
+     "plz": "1439",
+     "ort": "Rances",
+     "lat": 46.761252,
+     "lon": 6.530842
+    },
+    {
+     "name": "Eglise de Valeyres-sous-Rances",
+     "strasse": "Chemin du Moty",
+     "plz": "1358",
+     "ort": "Valeyres-sous-Rances",
+     "lat": 46.751863,
+     "lon": 6.519119
+    },
+    {
+     "name": "Eglise de Vuiteboeuf",
+     "plz": "1445",
+     "ort": "Vuiteboeuf",
+     "lat": 46.807157,
+     "lon": 6.549915
+    },
+    {
+     "name": "Temple de Baulmes",
+     "strasse": "Rue du Temple",
+     "plz": "1446",
+     "ort": "Baulmes",
+     "lat": 46.791006,
+     "lon": 6.518227
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/baulmes-rances/accueil"
+  },
+  {
+   "name": "Paroisse de Chavornay",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "En Couvalau",
+   "plz": "1373",
+   "ort": "Chavornay",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.701529,
+   "lon": 6.57042,
+   "website": "https://www.eerv.ch/region/joux-orbe/chavornay/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Essert-Pittet",
+     "strasse": "Chemin de la Côte",
+     "plz": "1435",
+     "ort": "Essert-Pittet",
+     "lat": 46.727825,
+     "lon": 6.583824
+    },
+    {
+     "name": "Eglise de Bavois",
+     "strasse": "Rue du Village",
+     "plz": "1372",
+     "ort": "Bavois",
+     "lat": 46.685389,
+     "lon": 6.565526
+    },
+    {
+     "name": "Eglise de Chavornay",
+     "strasse": "En Couvalau",
+     "plz": "1373",
+     "ort": "Chavornay",
+     "lat": 46.701529,
+     "lon": 6.57042
+    },
+    {
+     "name": "Temple de Corcelles-sur-Chavornay",
+     "strasse": "Le Tilleul",
+     "plz": "1374",
+     "ort": "Corcelles-sur-Chavornay",
+     "lat": 46.703772,
+     "lon": 6.600116
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/chavornay/accueil"
+  },
+  {
+   "name": "Paroisse de La Vallée",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Grande-Rue 42",
+   "plz": "1347",
+   "ort": "Le Sentier",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.608265,
+   "lon": 6.231909,
+   "website": "https://www.eerv.ch/region/joux-orbe/la-vallee/accueil",
+   "email": "paroisse.vallee@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Les Charbonnières",
+     "strasse": "Route de Mouthe 6",
+     "plz": "1343",
+     "ort": "Les Charbonnières"
+    },
+    {
+     "name": "Temple de L'Abbaye",
+     "strasse": "Place de la Tour 4",
+     "plz": "1344",
+     "ort": "L'Abbaye",
+     "lat": 46.649905,
+     "lon": 6.319602
+    },
+    {
+     "name": "Temple des Bioux",
+     "strasse": "Chez Aaron 17",
+     "plz": "1346",
+     "ort": "Les Bioux",
+     "lat": 46.62236,
+     "lon": 6.274256
+    },
+    {
+     "name": "Temple du Brassus",
+     "strasse": "Route de France 2b",
+     "plz": "1348",
+     "ort": "Le Brassus"
+    },
+    {
+     "name": "Temple du Lieu",
+     "strasse": "Grand-Rue 16",
+     "plz": "1345",
+     "ort": "Le Lieu",
+     "lat": 46.647405,
+     "lon": 6.281923
+    },
+    {
+     "name": "Temple du Pont",
+     "strasse": "Rue de la Dent 11",
+     "plz": "1342",
+     "ort": "Le Pont"
+    },
+    {
+     "name": "Temple du Sentier",
+     "strasse": "Grande-Rue 42",
+     "plz": "1347",
+     "ort": "Le Sentier",
+     "lat": 46.608265,
+     "lon": 6.231909
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/la-vallee/accueil"
+  },
+  {
+   "name": "Paroisse d'Orbe – Agiez",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Rue du Château 5-7",
+   "plz": "1350",
+   "ort": "Orbe",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.724624,
+   "lon": 6.53272,
+   "website": "https://www.eerv.ch/region/joux-orbe/orbe-agiez/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Agiez",
+     "strasse": "Rue des Fontaines 22",
+     "plz": "1352",
+     "ort": "Agiez"
+    },
+    {
+     "name": "Eglise d'Arnex-s-orbe",
+     "strasse": "Rue du Vignoble 7",
+     "plz": "1321",
+     "ort": "Arnex-sur-Orbe",
+     "lat": 46.693275,
+     "lon": 6.519035
+    },
+    {
+     "name": "Eglise de Bofflens",
+     "strasse": "Derrière l'Eglise 16",
+     "plz": "1353",
+     "ort": "Bofflens",
+     "lat": 46.703155,
+     "lon": 6.498862
+    },
+    {
+     "name": "Temple d'Orbe",
+     "strasse": "Rue du Château 5-7",
+     "plz": "1350",
+     "ort": "Orbe",
+     "lat": 46.724624,
+     "lon": 6.53272
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/orbe-agiez/accueil"
+  },
+  {
+   "name": "Paroisse de Vallorbe",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Rue de l'Ancienne-Poste 54",
+   "plz": "1337",
+   "ort": "Vallorbe",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.712908,
+   "lon": 6.380135,
+   "website": "https://www.eerv.ch/region/joux-orbe/vallorbe/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Vallorbe",
+     "strasse": "Rue de l'Ancienne-Poste 54",
+     "plz": "1337",
+     "ort": "Vallorbe",
+     "lat": 46.712908,
+     "lon": 6.380135
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/vallorbe/accueil"
+  },
+  {
+   "name": "Paroisse de Vaulion – Romainmôtier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Joux – Orbe",
+   "strasse": "Grand'Rue 6",
+   "plz": "1325",
+   "ort": "Vaulion",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.689181,
+   "lon": 6.390257,
+   "website": "https://www.eerv.ch/region/joux-orbe/vaulion-romainmotier/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Abbatiale de Romainmôtier",
+     "strasse": "Chemin Derrière-l'Eglise 1",
+     "plz": "1323",
+     "ort": "Romainmôtier",
+     "lat": 46.697795,
+     "lon": 6.461277
+    },
+    {
+     "name": "Eglise de Bretonnières",
+     "strasse": "Route d'Agiez 2",
+     "plz": "1329",
+     "ort": "Bretonnières",
+     "lat": 46.712102,
+     "lon": 6.47518
+    },
+    {
+     "name": "Eglise de Juriens",
+     "strasse": "Route de Nidau 1",
+     "plz": "1326",
+     "ort": "Juriens",
+     "lat": 46.69202,
+     "lon": 6.448373
+    },
+    {
+     "name": "Eglise de La Praz",
+     "strasse": "Route de Juriens",
+     "plz": "1148",
+     "ort": "La Praz",
+     "lat": 46.666614,
+     "lon": 6.426422
+    },
+    {
+     "name": "Temple de Vaulion",
+     "strasse": "Grand'Rue 6",
+     "plz": "1325",
+     "ort": "Vaulion",
+     "lat": 46.689181,
+     "lon": 6.390257
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/joux-orbe/vaulion-romainmotier/accueil"
+  },
+  {
+   "name": "Deutschsprachige Kirchgemeinde Broyetal",
+   "art": "kirchgemeinde",
+   "strasse": "Av. Général Jomini 20",
+   "plz": "1530",
+   "ort": "Payerne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/kirchgemeinden/broyetal/willkommen",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Eglise de Payerne PLA",
+     "strasse": "Av. Général Jomini 20",
+     "plz": "1530",
+     "ort": "Payerne"
+    },
+    {
+     "name": "Temple de Donnatyre",
+     "strasse": "Route de Villarepos 10",
+     "plz": "1582",
+     "ort": "Donatyre"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/kirchgemeinden/broyetal/willkommen"
+  },
+  {
+   "name": "Deutschsprachige Kirchgemeinde Morges – La Côte – Nyon",
+   "art": "kirchgemeinde",
+   "strasse": "Rue de Couvaloup 5",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.510481,
+   "lon": 6.499147,
+   "website": "https://www.eerv.ch/region/kirchgemeinden/morges-la-cote-nyon/willkommen",
+   "telefon": "021 331 57 83",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Chapelle de Couvaloup, deutschsprachige Kirche Morges",
+     "strasse": "Rue de Couvaloup 5",
+     "plz": "1110",
+     "ort": "Morges",
+     "lat": 46.510481,
+     "lon": 6.499147
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/kirchgemeinden/morges-la-cote-nyon/willkommen"
+  },
+  {
+   "name": "Deutschsprachige Kirchgemeinde Est Vaudois (Vevey – Montreux – Aigle)",
+   "art": "kirchgemeinde",
+   "strasse": "Avenue Claude Nobs 4",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.439172,
+   "lon": 6.905932,
+   "website": "https://www.eerv.ch/region/kirchgemeinden/vevey-montreux-aigle/willkommen",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Temple de Farel",
+     "strasse": "Rue du Midi 8",
+     "plz": "1860",
+     "ort": "Aigle",
+     "lat": 46.317465,
+     "lon": 6.968497
+    },
+    {
+     "name": "Eglise de langue allemande de Montreux",
+     "strasse": "Avenue Claude Nobs 4",
+     "plz": "1820",
+     "ort": "Montreux",
+     "lat": 46.439172,
+     "lon": 6.905932
+    },
+    {
+     "name": "Eglise de langue allemande de Vevey",
+     "strasse": "Rue du Panorama 8",
+     "plz": "1800",
+     "ort": "Vevey",
+     "lat": 46.459696,
+     "lon": 6.846896
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/kirchgemeinden/vevey-montreux-aigle/willkommen"
+  },
+  {
+   "name": "Deutschsprachige Kirchgemeinde Villamont",
+   "art": "kirchgemeinde",
+   "strasse": "av. Villamont 13",
+   "plz": "1005",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.5186,
+   "lon": 6.639,
+   "website": "https://www.eerv.ch/region/kirchgemeinden/villamont/willkommen",
+   "email": "kirchgemeinde.villamont@eerv.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Eglise de Villamont, deutschsprachige Kirche",
+     "strasse": "av. Villamont 13",
+     "plz": "1005",
+     "ort": "Lausanne",
+     "lat": 46.5186,
+     "lon": 6.639
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/kirchgemeinden/villamont/willkommen"
+  },
+  {
+   "name": "Deutschsprachige Kirchgemeinde Yverdon – Nord vaudois",
+   "art": "kirchgemeinde",
+   "strasse": "Rue de la Plaine 48",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.777304,
+   "lon": 6.644458,
+   "website": "https://www.eerv.ch/region/kirchgemeinden/yverdon-nord-vaudois/willkommen",
+   "email": "kirchgemeinde.yverdon@gmx.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Yverdon, deutschsprachige Kirche",
+     "strasse": "Rue de la Plaine 48",
+     "plz": "1400",
+     "ort": "Yverdon-les-Bains",
+     "lat": 46.777304,
+     "lon": 6.644458
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/kirchgemeinden/yverdon-nord-vaudois/willkommen"
+  },
+  {
+   "name": "Paroisse de Curtilles – Lucens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Route de Lucens 24",
+   "plz": "1521",
+   "ort": "Curtilles",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.702669,
+   "lon": 6.847521,
+   "website": "https://www.eerv.ch/region/la-broye/curtilles-lucens/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle du château de Lucens (Chapelle Sainte Agnès)",
+     "strasse": "Rue du Château",
+     "plz": "1522",
+     "ort": "Lucens"
+    },
+    {
+     "name": "Eglise de Brenles",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1683",
+     "ort": "Brenles"
+    },
+    {
+     "name": "Eglise de Curtilles",
+     "strasse": "Route de Lucens 24",
+     "plz": "1521",
+     "ort": "Curtilles",
+     "lat": 46.702669,
+     "lon": 6.847521
+    },
+    {
+     "name": "Eglise de Forel-sur-Lucens",
+     "strasse": "Dessous-Village",
+     "plz": "1526",
+     "ort": "Forel-sur-Lucens"
+    },
+    {
+     "name": "Eglise de Lovatens",
+     "strasse": "Route de la Forneyre 17",
+     "plz": "1682",
+     "ort": "Lovatens"
+    },
+    {
+     "name": "Eglise de Villars-le-Comte",
+     "strasse": "Grand-Rue 8",
+     "plz": "1515",
+     "ort": "Villars-le-Comte"
+    },
+    {
+     "name": "Lucens, centre oecuménique",
+     "strasse": "chemin des Maisons-Neuves 7",
+     "plz": "1522",
+     "ort": "Lucens",
+     "lat": 46.709191,
+     "lon": 6.836152
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/curtilles-lucens/accueil"
+  },
+  {
+   "name": "Paroisse de Granges et environs",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Chemin de l'Eglise 32",
+   "plz": "1523",
+   "ort": "Granges",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.75997,
+   "lon": 6.8894,
+   "website": "https://www.eerv.ch/region/la-broye/granges-et-environs/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Sassel",
+     "strasse": "Route du Quartier de Morat",
+     "plz": "1534",
+     "ort": "Sassel"
+    },
+    {
+     "name": "Eglise de Treytorrens",
+     "strasse": "Rue du Château 2",
+     "plz": "1536",
+     "ort": "Treytorrens"
+    },
+    {
+     "name": "Eglise de Villarzel",
+     "strasse": "Impasse en La Ville",
+     "plz": "1555",
+     "ort": "Villarzel"
+    },
+    {
+     "name": "Temple d'Henniez",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1525",
+     "ort": "Henniez"
+    },
+    {
+     "name": "Temple de Champtauroz",
+     "strasse": "Au Village",
+     "plz": "1537",
+     "ort": "Champtauroz"
+    },
+    {
+     "name": "Temple de Combremont-le-Grand",
+     "strasse": "Route du Village 2-6",
+     "plz": "1535",
+     "ort": "Combremont-le-Grand",
+     "lat": 46.762486,
+     "lon": 6.817922
+    },
+    {
+     "name": "Temple de Combremont-le-Petit",
+     "strasse": "Rue du Temple",
+     "plz": "1536",
+     "ort": "Combremont-le-Petit"
+    },
+    {
+     "name": "Temple de Dompierre",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1682",
+     "ort": "Dompierre"
+    },
+    {
+     "name": "Temple de Granges-Marnand",
+     "strasse": "Chemin de l'Eglise 32",
+     "plz": "1523",
+     "ort": "Granges",
+     "lat": 46.75997,
+     "lon": 6.8894
+    },
+    {
+     "name": "Temple de Trey",
+     "strasse": "Route de Payerne",
+     "plz": "1552",
+     "ort": "Trey"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/granges-et-environs/accueil"
+  },
+  {
+   "name": "Paroisse du Jorat",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Route d'Oron",
+   "plz": "1083",
+   "ort": "Mézières",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.595186,
+   "lon": 6.771315,
+   "website": "https://www.eerv.ch/region/la-broye/jorat/accueil",
+   "email": "cpjorat@gmail.com",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Carrouge",
+     "strasse": "Chemin de la Chapelle",
+     "plz": "1084",
+     "ort": "Carrouge"
+    },
+    {
+     "name": "Chapelle de Ropraz",
+     "strasse": "Place du Village",
+     "plz": "1088",
+     "ort": "Ropraz"
+    },
+    {
+     "name": "Chapelle de Servion",
+     "strasse": "Chemin de la Chapelle",
+     "plz": "1077",
+     "ort": "Servion",
+     "lat": 46.5781,
+     "lon": 6.7854
+    },
+    {
+     "name": "Chapelle de Vucherens",
+     "strasse": "Sarandin",
+     "plz": "1509",
+     "ort": "Vucherens",
+     "lat": 46.622505,
+     "lon": 6.773882
+    },
+    {
+     "name": "Chapelle de Vulliens",
+     "strasse": "Chemin Bourg-Dessus",
+     "plz": "1085",
+     "ort": "Vulliens",
+     "lat": 46.622246,
+     "lon": 6.792062
+    },
+    {
+     "name": "Église de Corcelles",
+     "strasse": "Rte du Village",
+     "plz": "1082",
+     "ort": "Corcelles-le-Jorat",
+     "lat": 46.607429,
+     "lon": 6.742464
+    },
+    {
+     "name": "Eglise de Mézières",
+     "strasse": "Route d'Oron",
+     "plz": "1083",
+     "ort": "Mézières",
+     "lat": 46.595186,
+     "lon": 6.771315
+    },
+    {
+     "name": "Église de Montpreveyres",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1081",
+     "ort": "Montpreveyres"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/jorat/accueil"
+  },
+  {
+   "name": "Paroisse de Moudon – Syens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Place Saint-Etienne 3",
+   "plz": "1510",
+   "ort": "Moudon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.668134,
+   "lon": 6.799148,
+   "website": "https://www.eerv.ch/region/la-broye/moudon-syens/accueil",
+   "email": "pmoudonsyens@gmail.com",
+   "telefon": "021 905 12 35",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Bussy",
+     "strasse": "Bat.communal, Chemin de la Laiterie 1",
+     "plz": "1514",
+     "ort": "Bussy-sur-Moudon"
+    },
+    {
+     "name": "Eglise de Chavannes",
+     "strasse": "Ruelle de l'église",
+     "plz": "1512",
+     "ort": "Chavannes-sur-Moudon"
+    },
+    {
+     "name": "Eglise de Saint-Etienne, Moudon",
+     "strasse": "Place Saint-Etienne 3",
+     "plz": "1510",
+     "ort": "Moudon",
+     "lat": 46.668134,
+     "lon": 6.799148
+    },
+    {
+     "name": "Eglise de Syens",
+     "strasse": "Rue du Village 18",
+     "plz": "1510",
+     "ort": "Syens",
+     "lat": 46.646076,
+     "lon": 6.778783
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/moudon-syens/accueil"
+  },
+  {
+   "name": "Paroisse d'Oron – Palézieux",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Place de Foire",
+   "plz": "1610",
+   "ort": "Oron-la-Ville",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.571722,
+   "lon": 6.826114,
+   "website": "https://www.eerv.ch/region/la-broye/oron-palezieux/accueil",
+   "email": "paroisse.oronpalezieux@bluewin.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Châtillens",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1610",
+     "ort": "Châtillens"
+    },
+    {
+     "name": "Temple d'Oron",
+     "strasse": "Place de Foire",
+     "plz": "1610",
+     "ort": "Oron-la-Ville",
+     "lat": 46.571722,
+     "lon": 6.826114
+    },
+    {
+     "name": "Temple de Maracon",
+     "strasse": "Rte du Village 15",
+     "plz": "1613",
+     "ort": "Maracon"
+    },
+    {
+     "name": "Temple de Palézieux",
+     "strasse": "Grand-Rue 1",
+     "plz": "1607",
+     "ort": "Paléieux-Village",
+     "lat": 46.554759,
+     "lon": 6.829825
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/oron-palezieux/accueil"
+  },
+  {
+   "name": "Paroisse de Payerne – Corcelles – Ressudens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Place du Tribunal",
+   "plz": "1530",
+   "ort": "Payerne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/la-broye/payerne-corcelles-ressudens/accueil",
+   "email": "pacore.eerv@bluewin.ch",
+   "telefon": "026 660 15 30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle",
+     "strasse": "Au Village",
+     "plz": "1551",
+     "ort": "Vers-chez-Perrin",
+     "lat": 46.796544,
+     "lon": 6.942819
+    },
+    {
+     "name": "Eglise de Chevroux",
+     "strasse": "Chevroux-Dessous",
+     "plz": "1545",
+     "ort": "Chevroux",
+     "lat": 46.887565,
+     "lon": 6.907235
+    },
+    {
+     "name": "Temple de Corcelles-près-Payerne",
+     "strasse": "Rue Vers l'Eglise",
+     "plz": "1562",
+     "ort": "Corcelles-près-Payerne",
+     "lat": 46.831632,
+     "lon": 6.961068
+    },
+    {
+     "name": "Grandcour",
+     "strasse": "Rue de l'Hôtel-de-Ville 5",
+     "plz": "1543",
+     "ort": "Grandcour",
+     "lat": 46.871854,
+     "lon": 6.93051
+    },
+    {
+     "name": "Payerne, église paroissiale",
+     "strasse": "Place du marché",
+     "plz": "1530",
+     "ort": "Payerne",
+     "lat": 46.820845,
+     "lon": 6.938351
+    },
+    {
+     "name": "Temple de Grandcour",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1543",
+     "ort": "Grandcour"
+    },
+    {
+     "name": "Temple de Missy",
+     "strasse": "Route principale",
+     "plz": "1565",
+     "ort": "Missy",
+     "lat": 46.879658,
+     "lon": 6.969155
+    },
+    {
+     "name": "Temple de Ressudens",
+     "strasse": "Ressudens",
+     "plz": "1543",
+     "ort": "Grandcour",
+     "lat": 46.871028,
+     "lon": 6.947855
+    },
+    {
+     "name": "Temple paroissial de Payerne",
+     "strasse": "Place du Tribunal",
+     "plz": "1530",
+     "ort": "Payerne"
+    },
+    {
+     "name": "Vers-chez-Perrin, Chapelle",
+     "strasse": "Au Village 14",
+     "plz": "1551",
+     "ort": "Vers-chez-Perrin",
+     "lat": 46.797191,
+     "lon": 6.941953
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/payerne-corcelles-ressudens/accueil"
+  },
+  {
+   "name": "Paroisse de Vully – Avenches",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Broye",
+   "strasse": "Place de l’Eglise",
+   "plz": "1580",
+   "ort": "Avenches",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.8829,
+   "lon": 7.0391,
+   "website": "https://www.eerv.ch/region/la-broye/vully-avenches/accueil",
+   "email": "vully.avenches@bluewin.ch",
+   "telefon": "026 675 32 12",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Avenches",
+     "strasse": "Place de l’Eglise",
+     "plz": "1580",
+     "ort": "Avenches",
+     "lat": 46.8829,
+     "lon": 7.0391
+    },
+    {
+     "name": "Eglise d'Oleyres",
+     "strasse": "Rue du Collège",
+     "plz": "1580",
+     "ort": "Oleyres"
+    },
+    {
+     "name": "Eglise de Constantine",
+     "strasse": "Route du Village",
+     "plz": "1587",
+     "ort": "Constantine",
+     "lat": 46.918843,
+     "lon": 7.012046
+    },
+    {
+     "name": "Eglise de Cotterd",
+     "strasse": "Chemin de Vignes (Chemin de l’Eglise)",
+     "plz": "1585",
+     "ort": "Cotterd Bellerive"
+    },
+    {
+     "name": "Eglise de Faoug",
+     "strasse": "Rte de Salavaux",
+     "plz": "1595",
+     "ort": "Faoug"
+    },
+    {
+     "name": "Eglise de Montet",
+     "strasse": "Chemin Derrière les Vignes",
+     "plz": "1588",
+     "ort": "Cudrefin",
+     "lat": 46.949498,
+     "lon": 7.027738
+    },
+    {
+     "name": "Eglise de Vallamand",
+     "strasse": "Rue de la Chapelle",
+     "plz": "1586",
+     "ort": "Vallamand"
+    },
+    {
+     "name": "Eglise de Villars-le-Grand",
+     "strasse": "Rue du Temple 5",
+     "plz": "1584",
+     "ort": "Villars-le-Grand"
+    },
+    {
+     "name": "Temple de Donatyre",
+     "strasse": "Rte de Villarepos 10",
+     "plz": "1582",
+     "ort": "Donatyre"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-broye/vully-avenches/accueil"
+  },
+  {
+   "name": "Paroisse de Begnins – Burtigny",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Rue de l'Eglise 4",
+   "plz": "1268",
+   "ort": "Begnins",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.440834,
+   "lon": 6.251373,
+   "website": "https://www.eerv.ch/region/la-cote/begnins-burtigny/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Burtigny",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1268",
+     "ort": "Burtigny",
+     "lat": 46.464961,
+     "lon": 6.259102
+    },
+    {
+     "name": "Eglise de Bassins",
+     "strasse": "Rue de l'Eglise 9",
+     "plz": "1269",
+     "ort": "Bassins",
+     "lat": 46.462091,
+     "lon": 6.231411
+    },
+    {
+     "name": "Le Vaud",
+     "strasse": "Grand Rue 2",
+     "plz": "1261",
+     "ort": "Le Vaud"
+    },
+    {
+     "name": "Temple de Begnins",
+     "strasse": "Rue de l'Eglise 4",
+     "plz": "1268",
+     "ort": "Begnins",
+     "lat": 46.440834,
+     "lon": 6.251373
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/begnins-burtigny/accueil"
+  },
+  {
+   "name": "Paroisse du Cœur de la Côte",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Rte des Quatre-Communes",
+   "plz": "1180",
+   "ort": "Rolle",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.458553,
+   "lon": 6.336296,
+   "website": "https://www.eerv.ch/region/la-cote/coeur-de-la-cote/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Bursinel",
+     "strasse": "Route du Village 30",
+     "plz": "1195",
+     "ort": "Bursinel",
+     "lat": 46.438338,
+     "lon": 6.304104
+    },
+    {
+     "name": "Bursins",
+     "strasse": "Place des Tilleuls 1",
+     "plz": "1183",
+     "ort": "Bursins",
+     "lat": 46.453117,
+     "lon": 6.289805
+    },
+    {
+     "name": "Gilly",
+     "strasse": "Rue des Creuses 12",
+     "plz": "1182",
+     "ort": "Gilly",
+     "lat": 46.459271,
+     "lon": 6.300295
+    },
+    {
+     "name": "Luins",
+     "strasse": "Chemin de L'Eglise 2",
+     "plz": "1184",
+     "ort": "Luins",
+     "lat": 46.446489,
+     "lon": 6.272639
+    },
+    {
+     "name": "Mont-sur-Rolle",
+     "strasse": "Rue de Mont-le-Grand 1",
+     "plz": "1185",
+     "ort": "Mont-sur-Rolle",
+     "lat": 46.470943,
+     "lon": 6.336998
+    },
+    {
+     "name": "Perroy",
+     "strasse": "Le Prieuré 3",
+     "plz": "1166",
+     "ort": "Perroy",
+     "lat": 46.467543,
+     "lon": 6.365591
+    },
+    {
+     "name": "Rolle",
+     "strasse": "Rte des Quatre-Communes",
+     "plz": "1180",
+     "ort": "Rolle",
+     "lat": 46.458553,
+     "lon": 6.336296
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/coeur-de-la-cote/accueil"
+  },
+  {
+   "name": "Paroisse de Genolier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Place du Village",
+   "plz": "1272",
+   "ort": "Genolier",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.434688,
+   "lon": 6.217911,
+   "website": "https://www.eerv.ch/region/la-cote/genolier/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Duillier",
+     "strasse": "Rue du Château 5",
+     "plz": "1266",
+     "ort": "Duillier",
+     "lat": 46.408992,
+     "lon": 6.233008
+    },
+    {
+     "name": "Église de Genolier",
+     "strasse": "Place du Village",
+     "plz": "1272",
+     "ort": "Genolier",
+     "lat": 46.434688,
+     "lon": 6.217911
+    },
+    {
+     "name": "Givrins",
+     "strasse": "Route de Trélex 11",
+     "plz": "1271",
+     "ort": "Givrins",
+     "lat": 46.427052,
+     "lon": 6.203855
+    },
+    {
+     "name": "Trélex",
+     "strasse": "Route de l'Eglise 19",
+     "plz": "1270",
+     "ort": "Trélex",
+     "lat": 46.413182,
+     "lon": 6.203892
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/genolier/accueil"
+  },
+  {
+   "name": "Paroisse de Gland",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Angle rue de la Gare / Grand-Rue",
+   "plz": "1196",
+   "ort": "Gland",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.423594,
+   "lon": 6.265305,
+   "website": "https://www.eerv.ch/region/la-cote/gland/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Gland",
+     "strasse": "Angle rue de la Gare / Grand-Rue",
+     "plz": "1196",
+     "ort": "Gland",
+     "lat": 46.423594,
+     "lon": 6.265305
+    },
+    {
+     "name": "Temple de Vich",
+     "strasse": "Place de l'Eglise 1",
+     "plz": "1267",
+     "ort": "Vich",
+     "lat": 46.42926,
+     "lon": 6.249664
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/gland/accueil"
+  },
+  {
+   "name": "Paroisse de La Dôle",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Route de Genève 2",
+   "plz": "1263",
+   "ort": "Crassier",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.374143,
+   "lon": 6.163696,
+   "website": "https://www.eerv.ch/region/la-cote/la-dole/accueil",
+   "email": "paroisseladole@bluewin.ch",
+   "telefon": "022 367 23 50",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Signy",
+     "strasse": "Rue des Fontaines 7",
+     "plz": "1274",
+     "ort": "Signy-Avenex"
+    },
+    {
+     "name": "Eglise d'Eysins",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1262",
+     "ort": "Eysins",
+     "lat": 46.3801,
+     "lon": 6.204
+    },
+    {
+     "name": "Eglise de Crassier",
+     "strasse": "Route de Genève 2",
+     "plz": "1263",
+     "ort": "Crassier",
+     "lat": 46.374143,
+     "lon": 6.163696
+    },
+    {
+     "name": "Eglise de Gingins",
+     "strasse": "Rue de l'Eglise 11",
+     "plz": "1276",
+     "ort": "Gingins",
+     "lat": 46.409509,
+     "lon": 6.179755
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/la-dole/accueil"
+  },
+  {
+   "name": "Paroisse de Nyon",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Rue du Temple 2",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.3808,
+   "lon": 6.2378,
+   "website": "https://www.eerv.ch/region/la-cote/nyon/accueil",
+   "email": "paroisse.nyon@eerv.ch",
+   "telefon": "022 361 78 20",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Signy",
+     "strasse": "Rue des Fontaines 7",
+     "plz": "1274",
+     "ort": "Signy-Avenex",
+     "lat": 46.391546,
+     "lon": 6.203331
+    },
+    {
+     "name": "Crans-près-Céligny",
+     "strasse": "Rue de l'Eglise 9",
+     "plz": "1299",
+     "ort": "Crans-près-Céligny",
+     "lat": 46.35585,
+     "lon": 6.206363
+    },
+    {
+     "name": "Nyon, Temple",
+     "strasse": "Rue du Temple 2",
+     "plz": "1260",
+     "ort": "Nyon",
+     "lat": 46.3808,
+     "lon": 6.2378
+    },
+    {
+     "name": "Prangins",
+     "strasse": "Avenue Général Guiger 4",
+     "plz": "1197",
+     "ort": "Prangins",
+     "lat": 46.394554,
+     "lon": 6.249853
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/nyon/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-Cergue",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "Chemin du Carroz d'Amont 20",
+   "plz": "1264",
+   "ort": "Saint-Cergue",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.447974,
+   "lon": 6.158849,
+   "website": "https://www.eerv.ch/region/la-cote/saint-cergue/accueil",
+   "email": "secretariat.stcergue@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Arzier",
+     "strasse": "Rue de l'Eglise 1",
+     "plz": "1273",
+     "ort": "Arzier-Le Muids",
+     "lat": 46.4601,
+     "lon": 6.1791
+    },
+    {
+     "name": "Temple de Saint-Cergue",
+     "strasse": "Chemin du Carroz d'Amont 20",
+     "plz": "1264",
+     "ort": "Saint-Cergue",
+     "lat": 46.447974,
+     "lon": 6.158849
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/saint-cergue/accueil"
+  },
+  {
+   "name": "Paroisse de Terre Sainte – Céligny",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région La Côte",
+   "strasse": "route de l'Eglise",
+   "plz": "1291",
+   "ort": "Commugny",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.320234,
+   "lon": 6.180308,
+   "website": "https://www.eerv.ch/region/la-cote/terre-sainte/accueil",
+   "email": "paroissets@bluewin.ch",
+   "telefon": "022 776 11 64",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Bonmont, abbatiale",
+     "strasse": "Abbaye de Bonmont",
+     "plz": "1275",
+     "ort": "Chéserex",
+     "lat": 46.402911,
+     "lon": 6.149132
+    },
+    {
+     "name": "Céligny",
+     "strasse": "Route de Céligny 67",
+     "plz": "1298",
+     "ort": "Céligny"
+    },
+    {
+     "name": "Eglise de Bogis-Chavannes",
+     "strasse": "Chem. du collège",
+     "plz": "1279",
+     "ort": "Chavannes-de-Bogis",
+     "lat": 46.34847,
+     "lon": 6.16519
+    },
+    {
+     "name": "Temple de Commugny",
+     "strasse": "route de l'Eglise",
+     "plz": "1291",
+     "ort": "Commugny",
+     "lat": 46.320234,
+     "lon": 6.180308
+    },
+    {
+     "name": "Temple de Coppet",
+     "strasse": "Grand'Rue",
+     "plz": "1296",
+     "ort": "Coppet",
+     "lat": 46.315871,
+     "lon": 6.193042
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/la-cote/terre-sainte/accueil"
+  },
+  {
+   "name": "Paroisse de Bellevaux – Saint-Luc",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Route Aloys-Faulquez 21",
+   "plz": "1018",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.5331,
+   "lon": 6.6323,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/bellevaux-saint-luc/accueil",
+   "email": "secretariat.bellevaux-st-luc@eerv.ch",
+   "telefon": "021 647 55 41",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Centre oecuménique de Bois-Gentil",
+     "strasse": "Chemin du Bois-Gentil 9",
+     "plz": "1018",
+     "ort": "Lausanne",
+     "lat": 46.5382,
+     "lon": 6.6243
+    },
+    {
+     "name": "Temple de Bellevaux",
+     "strasse": "Route Aloys-Faulquez 21",
+     "plz": "1018",
+     "ort": "Lausanne",
+     "lat": 46.5331,
+     "lon": 6.6323
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/bellevaux-saint-luc/accueil"
+  },
+  {
+   "name": "Paroisse de Chailly – La Cathédrale",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Avenue du Temple 2 bis",
+   "plz": "1012",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/chailly-la-cathedrale/accueil",
+   "email": "chacat@bluewin.ch",
+   "telefon": "021 652 43 48",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "La Cathédrale",
+     "strasse": "Pl. de la Cathédrale 1",
+     "plz": "1005",
+     "ort": "Lausanne",
+     "lat": 46.522636,
+     "lon": 6.635798
+    },
+    {
+     "name": "Chapelle de Béthusy",
+     "plz": "1005",
+     "ort": "Lausanne",
+     "lat": 46.5206,
+     "lon": 6.6439
+    },
+    {
+     "name": "Temple de Chailly",
+     "strasse": "Avenue du Temple 2 bis",
+     "plz": "1012",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/chailly-la-cathedrale/accueil"
+  },
+  {
+   "name": "Paroisse de La Sallaz – Les Croisettes",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Route de Berne 97",
+   "plz": "1010",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.5363,
+   "lon": 6.6477,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/la-sallaz-les-croisettes/accueil",
+   "email": "secretariat@lasallazlescroisettes.ch",
+   "telefon": "021 784 08 76",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle Vers-chez-les-Blanc",
+     "strasse": "Route du Jorat 76",
+     "plz": "1000",
+     "ort": "Vers-chez-les-Blanc",
+     "lat": 46.556456,
+     "lon": 6.696307
+    },
+    {
+     "name": "Eglise Epalinges",
+     "strasse": "Chemin de Sylvana",
+     "plz": "1066",
+     "ort": "Epalinges",
+     "lat": 46.546,
+     "lon": 6.6738
+    },
+    {
+     "name": "Eglise La Sallaz - Espace 4C",
+     "strasse": "Route de Berne 97",
+     "plz": "1010",
+     "ort": "Lausanne",
+     "lat": 46.5363,
+     "lon": 6.6477
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/la-sallaz-les-croisettes/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-François – Saint-Jacques",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Place Saint-François",
+   "plz": "1003",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.5197,
+   "lon": 6.6333,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/saint-francois-saint-jacques/accueil",
+   "email": "stfrancois.stjacques@bluewin.ch",
+   "telefon": "021 729 80 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise Saint-François",
+     "strasse": "Place Saint-François",
+     "plz": "1003",
+     "ort": "Lausanne",
+     "lat": 46.5197,
+     "lon": 6.6333
+    },
+    {
+     "name": "Temple de Saint-Jacques",
+     "strasse": "av. du Léman 26",
+     "plz": "1005",
+     "ort": "Lausanne",
+     "lat": 46.5155,
+     "lon": 6.6476
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/saint-francois-saint-jacques/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-Jean",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Avenue de Cour 139",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.517695,
+   "lon": 6.610144,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/saint-jean/accueil",
+   "email": "paroisse.saint-jean@eerv.ch",
+   "telefon": "021 616 33 41",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de la Croix d’Ouchy",
+     "strasse": "av. d'Ouchy 43",
+     "plz": "1006",
+     "ort": "Lausanne",
+     "lat": 46.5112,
+     "lon": 6.6298
+    },
+    {
+     "name": "Eglise de Montriond",
+     "strasse": "Avenue de la Harpe 2 bis",
+     "plz": "1007",
+     "ort": "Lausanne",
+     "lat": 46.513364,
+     "lon": 6.625433
+    },
+    {
+     "name": "Eglise de Saint-Jean à Cour",
+     "strasse": "Avenue de Cour 139",
+     "plz": "1007",
+     "ort": "Lausanne",
+     "lat": 46.517695,
+     "lon": 6.610144
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/saint-jean/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-Laurent – Les Bergières",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "Rue Saint-Laurent",
+   "plz": "1003",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.522348,
+   "lon": 6.630649,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/saint-laurent-les-bergieres/accueil",
+   "email": "stlaurent.bergieres@sunrise.ch",
+   "telefon": "021 625 62 48",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Saint-Laurent",
+     "strasse": "Rue Saint-Laurent",
+     "plz": "1003",
+     "ort": "Lausanne",
+     "lat": 46.522348,
+     "lon": 6.630649
+    },
+    {
+     "name": "Eglise de Saint-Matthieu",
+     "strasse": "Chemin de Pierrefleur 20",
+     "plz": "1004",
+     "ort": "Lausanne",
+     "lat": 46.5345,
+     "lon": 6.6179
+    },
+    {
+     "name": "Eglise de Saint-Paul",
+     "strasse": "av. de France 41",
+     "plz": "1004",
+     "ort": "Lausanne",
+     "lat": 46.5273,
+     "lon": 6.6191
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/saint-laurent-les-bergieres/accueil"
+  },
+  {
+   "name": "Paroisse du Sud-Ouest lausannois",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lausanne – Epalinges",
+   "strasse": "av. de Sévery 1",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.52749,
+   "lon": 6.611965,
+   "website": "https://www.eerv.ch/region/lausanne-epalinges/sud-ouest-lausannois/accueil",
+   "email": "paroisse.du.sol@bluewin.ch",
+   "telefon": "021 625 00 81",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Malley",
+     "strasse": "Chemin de Rionza 2",
+     "plz": "1020",
+     "ort": "Renens",
+     "lat": 46.5247,
+     "lon": 6.6012
+    },
+    {
+     "name": "Temple de Sévelin",
+     "strasse": "Avenue de Tivoli 74",
+     "plz": "1007",
+     "ort": "Lausanne",
+     "lat": 46.5213,
+     "lon": 6.6139
+    },
+    {
+     "name": "Temple de Saint-Marc",
+     "strasse": "av. de Sévery 1",
+     "plz": "1004",
+     "ort": "Lausanne",
+     "lat": 46.52749,
+     "lon": 6.611965
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lausanne-epalinges/sud-ouest-lausannois/accueil"
+  },
+  {
+   "name": "Paroisse de Belmont – Lutry",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lavaux",
+   "strasse": "Ch. de la Cure 14",
+   "plz": "1092",
+   "ort": "Belmont-sur-Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.521378,
+   "lon": 6.684738,
+   "website": "https://www.eerv.ch/region/lavaux/belmont-lutry/accueil",
+   "email": "paroisse.protestante@vtxnet.ch",
+   "telefon": "021 792 11 57",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Corsy, Lutry",
+     "strasse": "Chemin de la Pépinière",
+     "plz": "1095",
+     "ort": "Lutry"
+    },
+    {
+     "name": "Temple de Belmont",
+     "strasse": "Ch. de la Cure 14",
+     "plz": "1092",
+     "ort": "Belmont-sur-Lausanne",
+     "lat": 46.521378,
+     "lon": 6.684738
+    },
+    {
+     "name": "Temple de Lutry",
+     "strasse": "Place du Temple",
+     "plz": "1095",
+     "ort": "Lutry",
+     "lat": 46.502559,
+     "lon": 6.686405
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lavaux/belmont-lutry/accueil"
+  },
+  {
+   "name": "Paroisse de Bourg-en-Lavaux",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lavaux",
+   "strasse": "Place du temple 2",
+   "plz": "1096",
+   "ort": "Cully",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.488701,
+   "lon": 6.729415,
+   "website": "https://www.eerv.ch/region/lavaux/bourg-en-lavaux/accueil",
+   "email": "paroisse.bourgenlavaux@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Villette",
+     "strasse": "Chemin de la Comète 7",
+     "plz": "1096",
+     "ort": "Villette (Lavaux)",
+     "lat": 46.4937,
+     "lon": 6.710418
+    },
+    {
+     "name": "Temple de Cully",
+     "strasse": "Place du temple 2",
+     "plz": "1096",
+     "ort": "Cully",
+     "lat": 46.488701,
+     "lon": 6.729415
+    },
+    {
+     "name": "Temple de Grandvaux",
+     "strasse": "Grand-rue",
+     "plz": "1096",
+     "ort": "Grandvaux",
+     "lat": 46.49328,
+     "lon": 6.716667
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lavaux/bourg-en-lavaux/accueil"
+  },
+  {
+   "name": "Paroisse de Pully – Paudex",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lavaux",
+   "strasse": "av. du Prieuré 2b",
+   "plz": "1009",
+   "ort": "Pully",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.5092,
+   "lon": 6.6619,
+   "website": "https://www.eerv.ch/region/lavaux/pully-paudex/accueil",
+   "email": "paroisse.pully@bluewin.ch",
+   "telefon": "021 728 04 65",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Chamblandes",
+     "strasse": "av. C.-F. Ramuz 63",
+     "plz": "1009",
+     "ort": "Pully",
+     "lat": 46.5094,
+     "lon": 6.6473
+    },
+    {
+     "name": "Eglise de Chantemerle-La Rosiaz",
+     "strasse": "av. de Belmont 2",
+     "plz": "1009",
+     "ort": "Pully",
+     "lat": 46.517,
+     "lon": 6.6616
+    },
+    {
+     "name": "Eglise du Prieuré, Pully",
+     "strasse": "av. du Prieuré 2b",
+     "plz": "1009",
+     "ort": "Pully",
+     "lat": 46.5092,
+     "lon": 6.6619
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lavaux/pully-paudex/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-Saphorin",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lavaux",
+   "strasse": "Chemin du Mont",
+   "plz": "1071",
+   "ort": "Saint-Saphorin",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.473432,
+   "lon": 6.796128,
+   "website": "https://www.eerv.ch/region/lavaux/saint-saphorin/accueil",
+   "email": "secretariat.saint-saphorin@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Lignières",
+     "strasse": "Chemin de la Chapelle de Lignières",
+     "plz": "1071",
+     "ort": "St-Saphorin"
+    },
+    {
+     "name": "Chapelle de Puidoux",
+     "strasse": "chemin de la Chapelle 9",
+     "plz": "1070",
+     "ort": "Puidoux",
+     "lat": 46.497668,
+     "lon": 6.783067
+    },
+    {
+     "name": "Chapelle de Rivaz",
+     "strasse": "Place du Collège",
+     "plz": "1071",
+     "ort": "Rivaz",
+     "lat": 46.476467,
+     "lon": 6.778907
+    },
+    {
+     "name": "Eglise de Saint-Saphorin en Lavaux",
+     "strasse": "Chemin du Mont",
+     "plz": "1071",
+     "ort": "Saint-Saphorin",
+     "lat": 46.473432,
+     "lon": 6.796128
+    },
+    {
+     "name": "Temple de Chexbres",
+     "strasse": "Place de l'Eglise",
+     "plz": "1071",
+     "ort": "Chexbres",
+     "lat": 46.482273,
+     "lon": 6.777653
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lavaux/saint-saphorin/accueil"
+  },
+  {
+   "name": "Paroisse de Savigny – Forel",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Lavaux",
+   "strasse": "Chemin de l'église",
+   "plz": "1073",
+   "ort": "Savigny",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.53764,
+   "lon": 6.73313,
+   "website": "https://www.eerv.ch/region/lavaux/savigny-forel/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Forel",
+     "strasse": "Route de Vevey 1",
+     "plz": "1072",
+     "ort": "Forel"
+    },
+    {
+     "name": "Temple de Savigny",
+     "strasse": "Chemin de l'église",
+     "plz": "1073",
+     "ort": "Savigny",
+     "lat": 46.53764,
+     "lon": 6.73313
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/lavaux/savigny-forel/accueil"
+  },
+  {
+   "name": "Paroisse de Bussigny – Villars-Sainte-Croix",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Rue du Temple 14",
+   "plz": "1030",
+   "ort": "Bussigny-près-Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.55143,
+   "lon": 6.553637,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/bussigny-villars-sainte-croix/accueil",
+   "email": "secretariat.bussignyvsc@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Villars-Sainte-Croix",
+     "strasse": "L'Hôpital",
+     "plz": "1029",
+     "ort": "Villars-Sainte-Croix",
+     "lat": 46.566581,
+     "lon": 6.560749
+    },
+    {
+     "name": "Temple de Bussigny",
+     "strasse": "Rue du Temple 14",
+     "plz": "1030",
+     "ort": "Bussigny-près-Lausanne",
+     "lat": 46.55143,
+     "lon": 6.553637
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/bussigny-villars-sainte-croix/accueil"
+  },
+  {
+   "name": "Paroisse de Chavannes – Epenex",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Chemin des Glycines 3",
+   "plz": "1022",
+   "ort": "Chavannes-près-Renens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.535576,
+   "lon": 6.576104,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/chavannes-epenex/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Chavannes-près-Renens",
+     "strasse": "Chemin des Glycines 3",
+     "plz": "1022",
+     "ort": "Chavannes-près-Renens",
+     "lat": 46.535576,
+     "lon": 6.576104
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/chavannes-epenex/accueil"
+  },
+  {
+   "name": "Paroisse de Cheseaux – Romanel",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Ruelle du Temple 2",
+   "plz": "1033",
+   "ort": "Cheseaux-sur-Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.584813,
+   "lon": 6.605144,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/cheseaux-romanel/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Cheseaux",
+     "strasse": "Ruelle du Temple 2",
+     "plz": "1033",
+     "ort": "Cheseaux-sur-Lausanne",
+     "lat": 46.584813,
+     "lon": 6.605144
+    },
+    {
+     "name": "Temple de Romanel",
+     "strasse": "Chemin du Village 18",
+     "plz": "1032",
+     "ort": "Romanel-sur-Lausanne",
+     "lat": 46.563191,
+     "lon": 6.606266
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/cheseaux-romanel/accueil"
+  },
+  {
+   "name": "Paroisse de Crissier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Chemin du Casard 1",
+   "plz": "1023",
+   "ort": "Crissier",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.556204,
+   "lon": 6.578569,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/crissier/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Crissier, Centre œcuménique de Pré-Fontaine",
+     "strasse": "Quartier Pré-Fontaine 58",
+     "plz": "1023",
+     "ort": "Crissier",
+     "lat": 46.545269,
+     "lon": 6.576638
+    },
+    {
+     "name": "Temple de Crissier",
+     "strasse": "Chemin du Casard 1",
+     "plz": "1023",
+     "ort": "Crissier",
+     "lat": 46.556204,
+     "lon": 6.578569
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/crissier/accueil"
+  },
+  {
+   "name": "Paroisse d'Ecublens – Saint-Sulpice",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Place du Motty 1",
+   "plz": "1024",
+   "ort": "Ecublens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.526137,
+   "lon": 6.561983,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/ecublens-saint-sulpice/accueil",
+   "email": "ecublenssaintsulpice@eerv.ch",
+   "telefon": "021 691 72 82",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise romane de Saint-Sulpice",
+     "strasse": "Chemin du Crêt 10",
+     "plz": "1025",
+     "ort": "Saint-Sulpice",
+     "lat": 46.509044,
+     "lon": 6.559933
+    },
+    {
+     "name": "Temple d'Ecublens",
+     "strasse": "Place du Motty 1",
+     "plz": "1024",
+     "ort": "Ecublens",
+     "lat": 46.526137,
+     "lon": 6.561983
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/ecublens-saint-sulpice/accueil"
+  },
+  {
+   "name": "Paroisse du Haut-Talent",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Place du Village",
+   "plz": "1054",
+   "ort": "Morrens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.591134,
+   "lon": 6.626695,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/le-haut-talent/accueil",
+   "email": "secretariat.lehauttalent@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Abbaye de Montheron",
+     "strasse": "Route de l'Abbaye 2",
+     "plz": "1053",
+     "ort": "Cugy",
+     "lat": 46.590112,
+     "lon": 6.664014
+    },
+    {
+     "name": "Centre œcuménique de Cugy",
+     "strasse": "Chemin de la Cavenettaz 37",
+     "plz": "1053",
+     "ort": "Cugy",
+     "lat": 46.58194,
+     "lon": 6.639503
+    },
+    {
+     "name": "Centre œcuménique de Froideville",
+     "strasse": "Rue du Bas de la Fin",
+     "plz": "1055",
+     "ort": "Froideville",
+     "lat": 46.601893,
+     "lon": 6.680884
+    },
+    {
+     "name": "Temple de Morrens",
+     "strasse": "Place du Village",
+     "plz": "1054",
+     "ort": "Morrens",
+     "lat": 46.591134,
+     "lon": 6.626695
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/le-haut-talent/accueil"
+  },
+  {
+   "name": "Paroisse du Mont-sur-Lausanne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Route de Lausanne 13",
+   "plz": "1052",
+   "ort": "Le Mont-sur-Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/le-mont-sur-lausanne/accueil",
+   "email": "paroisselemont@eerv.ch",
+   "telefon": "021 652 92 80",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Le Mont",
+     "strasse": "Route de Coppoz 10",
+     "plz": "1052",
+     "ort": "Le Mont-sur-Lausanne",
+     "lat": 46.556867,
+     "lon": 6.63605
+    },
+    {
+     "name": "Temple du Mont-sur-Lausanne",
+     "strasse": "Route de Lausanne 13",
+     "plz": "1052",
+     "ort": "Le Mont-sur-Lausanne"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/le-mont-sur-lausanne/accueil"
+  },
+  {
+   "name": "Paroisse de Prilly – Jouxtens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Chemin du Vieux Collège 3",
+   "plz": "1008",
+   "ort": "Prilly",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/prilly-jouxtens/accueil",
+   "email": "prilly.paroisse@bluewin.ch",
+   "telefon": "021 624 96 17",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Broye",
+     "strasse": "Chemin des Planches",
+     "plz": "1008",
+     "ort": "Prilly",
+     "lat": 46.53861,
+     "lon": 6.598557
+    },
+    {
+     "name": "Temple de Jouxtens",
+     "strasse": "Chemin de Beau-Cèdre",
+     "plz": "1008",
+     "ort": "Jouxtens-Mézery",
+     "lat": 46.552873,
+     "lon": 6.59763
+    },
+    {
+     "name": "Temple de Prilly",
+     "strasse": "Chemin du Vieux Collège 3",
+     "plz": "1008",
+     "ort": "Prilly"
+    },
+    {
+     "name": "Temple Saint-Etienne, Prilly",
+     "strasse": "Chemin du Vieux-Collège 3",
+     "plz": "1008",
+     "ort": "Prilly",
+     "lat": 46.534342,
+     "lon": 6.607448
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/prilly-jouxtens/accueil"
+  },
+  {
+   "name": "Paroisse de Renens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Les Chamberonnes",
+   "strasse": "Avenue du Temple",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.536803,
+   "lon": 6.590515,
+   "website": "https://www.eerv.ch/region/les-chamberonnes/renens/accueil",
+   "telefon": "021 635 64 81",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Renens",
+     "strasse": "Avenue du Temple",
+     "plz": "1020",
+     "ort": "Renens",
+     "lat": 46.536803,
+     "lon": 6.590515
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/les-chamberonnes/renens/accueil"
+  },
+  {
+   "name": "Paroisse de Gimel – Longirod",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Place de l'Eglise 1",
+   "plz": "1188",
+   "ort": "Gimel",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.515188,
+   "lon": 6.315504,
+   "website": "https://www.eerv.ch/region/morges-aubonne/gimel-longirod/accueil",
+   "email": "paroisse.gimel-longirod@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Essertines-sur-Rolle",
+     "strasse": "Place de l'Eglise 2",
+     "plz": "1186",
+     "ort": "Essertines-sur-Rolle",
+     "lat": 46.4929,
+     "lon": 6.3183
+    },
+    {
+     "name": "Église de St-George",
+     "strasse": "Chemin de l'Église 10",
+     "plz": "1188",
+     "ort": "St-George"
+    },
+    {
+     "name": "Marchissy",
+     "strasse": "Place du tilleul",
+     "plz": "1261",
+     "ort": "Marchissy",
+     "lat": 46.487139,
+     "lon": 6.247253
+    },
+    {
+     "name": "Saubraz",
+     "strasse": "Place du village 2",
+     "plz": "1189",
+     "ort": "Saubraz"
+    },
+    {
+     "name": "Temple de Gimel",
+     "strasse": "Place de l'Eglise 1",
+     "plz": "1188",
+     "ort": "Gimel",
+     "lat": 46.515188,
+     "lon": 6.315504
+    },
+    {
+     "name": "Temple de Longirod",
+     "strasse": "Rue de la Forge 1",
+     "plz": "1261",
+     "ort": "Longirod",
+     "lat": 46.494826,
+     "lon": 6.258313
+    },
+    {
+     "name": "Temple de St-Oyens",
+     "strasse": "Place de l'Église 2",
+     "plz": "1187",
+     "ort": "St-Oyens"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/gimel-longirod/accueil"
+  },
+  {
+   "name": "Paroisse de L'Aubonne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Pl. du Temple 20",
+   "plz": "1170",
+   "ort": "Aubonne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.4941,
+   "lon": 6.3958,
+   "website": "https://www.eerv.ch/region/morges-aubonne/laubonne/accueil",
+   "email": "p.delaubonne@bluewin.ch",
+   "telefon": "021 808 51 18",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Aubonne, chapelle Saint-Etienne",
+     "strasse": "Place du Temple 20",
+     "plz": "1170",
+     "ort": "Aubonne",
+     "lat": 46.4967,
+     "lon": 6.392
+    },
+    {
+     "name": "Chapelle de Buchillon",
+     "strasse": "Rue Roger de Lessert 10",
+     "plz": "1164",
+     "ort": "Buchillon",
+     "lat": 46.470302,
+     "lon": 6.421257
+    },
+    {
+     "name": "Chapelle de Trévelin, Aubonne",
+     "strasse": "Rue de Trévelin 11",
+     "plz": "1170",
+     "ort": "Aubonne",
+     "lat": 46.494575,
+     "lon": 6.391435
+    },
+    {
+     "name": "Eglise de Allaman",
+     "strasse": "Place de l' Eglise 2",
+     "plz": "1165",
+     "ort": "Allaman",
+     "lat": 46.507547,
+     "lon": 6.386857
+    },
+    {
+     "name": "Eglise de Bougy-Villars",
+     "strasse": "Grand rue - face 21",
+     "plz": "1172",
+     "ort": "Bougy-Villars"
+    },
+    {
+     "name": "Eglise de Féchy",
+     "strasse": "Chemin de la Crausaz",
+     "plz": "1173",
+     "ort": "Féchy",
+     "lat": 46.481156,
+     "lon": 6.369959
+    },
+    {
+     "name": "Eglise de Lavigny",
+     "strasse": "Rue de l'Eglise 8",
+     "plz": "1175",
+     "ort": "Lavigny",
+     "lat": 46.500689,
+     "lon": 6.404952
+    },
+    {
+     "name": "Temple d'Etoy",
+     "strasse": "Le Prieuré 15",
+     "plz": "1163",
+     "ort": "Etoy",
+     "lat": 46.486305,
+     "lon": 6.420699
+    },
+    {
+     "name": "Féchy, cave La Crausaz",
+     "strasse": "Chemin de la Crausaz 9",
+     "plz": "1173",
+     "ort": "Féchy",
+     "lat": 46.4799,
+     "lon": 6.3708
+    },
+    {
+     "name": "Temple d'Aubonne",
+     "strasse": "Pl. du Temple 20",
+     "plz": "1170",
+     "ort": "Aubonne",
+     "lat": 46.4941,
+     "lon": 6.3958
+    },
+    {
+     "name": "Temple de Montherod",
+     "strasse": "Place du Village 2",
+     "plz": "1174",
+     "ort": "Montherod",
+     "lat": 46.498894,
+     "lon": 6.365853
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/laubonne/accueil"
+  },
+  {
+   "name": "Paroisse de Lonay – Préverenges – Vullierens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Place de l'église",
+   "plz": "1027",
+   "ort": "Lonay",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.526447,
+   "lon": 6.520917,
+   "website": "https://www.eerv.ch/region/morges-aubonne/lonay-preverenges-vullierens/accueil",
+   "email": "paroisselpv@bluewin.ch",
+   "telefon": "021 803 63 23",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Aclens",
+     "strasse": "Derrière l'Eglise 2",
+     "plz": "1123",
+     "ort": "Aclens",
+     "lat": 46.56767,
+     "lon": 6.509842
+    },
+    {
+     "name": "Bremblens",
+     "strasse": "Rue de l'Eglise 1",
+     "plz": "1121",
+     "ort": "Bremblens",
+     "lat": 46.546752,
+     "lon": 6.51777
+    },
+    {
+     "name": "Echandens",
+     "strasse": "Chemin des Utins 2B",
+     "plz": "1026",
+     "ort": "Echandens",
+     "lat": 46.532786,
+     "lon": 6.542511
+    },
+    {
+     "name": "Eglise de Denges",
+     "strasse": "Chem. de l'Eglise 6",
+     "plz": "1026",
+     "ort": "Denges",
+     "lat": 46.523352,
+     "lon": 6.538862
+    },
+    {
+     "name": "Eglise de Préverenges",
+     "strasse": "Rue de Lausanne 2-4",
+     "plz": "1028",
+     "ort": "Préverenges",
+     "lat": 46.518366,
+     "lon": 6.526812
+    },
+    {
+     "name": "Romanel-sur-Morges",
+     "strasse": "Chemin de la Vignette 21",
+     "plz": "1122",
+     "ort": "Romanel-sur-Morges",
+     "lat": 46.555613,
+     "lon": 6.511652
+    },
+    {
+     "name": "Temple de Lonay",
+     "strasse": "Place de l'église",
+     "plz": "1027",
+     "ort": "Lonay",
+     "lat": 46.526447,
+     "lon": 6.520917
+    },
+    {
+     "name": "Vullierens",
+     "strasse": "Rue de l'Eglise 32",
+     "plz": "1115",
+     "ort": "Vullierens",
+     "lat": 46.574278,
+     "lon": 6.481237
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/lonay-preverenges-vullierens/accueil"
+  },
+  {
+   "name": "Paroisse de Morges – Echichens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Place de l'Eglise 1",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.510761,
+   "lon": 6.500261,
+   "website": "https://www.eerv.ch/region/morges-aubonne/morges-echichens/accueil",
+   "email": "secretariat.morgesechichens@eerv.ch",
+   "telefon": "021 801 15 02",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Colombier",
+     "strasse": "Route de l'Affiaz 3",
+     "plz": "1114",
+     "ort": "Colombier",
+     "lat": 46.556559,
+     "lon": 6.475335
+    },
+    {
+     "name": "Echichens",
+     "strasse": "Route du Village 32",
+     "plz": "1112",
+     "ort": "Echichens",
+     "lat": 46.526007,
+     "lon": 6.498568
+    },
+    {
+     "name": "Monnaz",
+     "strasse": "Rue du Village 18-22",
+     "plz": "1125",
+     "ort": "Monnaz",
+     "lat": 46.528543,
+     "lon": 6.479068
+    },
+    {
+     "name": "Morges Les Charpentiers",
+     "strasse": "rue des Charpentiers 11",
+     "plz": "1110",
+     "ort": "Morges",
+     "lat": 46.5097,
+     "lon": 6.4968
+    },
+    {
+     "name": "Saint-Saphorin-sur-Morges",
+     "strasse": "Le Pavé 2",
+     "plz": "1113",
+     "ort": "Saint-Saphorin-sur-Morges",
+     "lat": 46.545608,
+     "lon": 6.487553
+    },
+    {
+     "name": "Temple de Morges",
+     "strasse": "Place de l'Eglise 1",
+     "plz": "1110",
+     "ort": "Morges",
+     "lat": 46.510761,
+     "lon": 6.500261
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/morges-echichens/accueil"
+  },
+  {
+   "name": "Paroisse du Pied du Jura",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Ruelle de l'Eglise 4",
+   "plz": "1143",
+   "ort": "Apples",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.552206,
+   "lon": 6.428613,
+   "website": "https://www.eerv.ch/region/morges-aubonne/pied-du-jura/accueil",
+   "email": "secretariat.pieddujura@eerv.ch",
+   "telefon": "021 800 33 08",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Apples",
+     "strasse": "Ruelle de l'Eglise 4",
+     "plz": "1143",
+     "ort": "Apples",
+     "lat": 46.552206,
+     "lon": 6.428613
+    },
+    {
+     "name": "Ballens",
+     "strasse": "Place du Village 5",
+     "plz": "1144",
+     "ort": "Ballens",
+     "lat": 46.554718,
+     "lon": 6.374133
+    },
+    {
+     "name": "Berolle",
+     "strasse": "Route de Bière 2",
+     "plz": "1149",
+     "ort": "Berolle",
+     "lat": 46.557884,
+     "lon": 6.336397
+    },
+    {
+     "name": "Bière",
+     "strasse": "Rue de la Confrérie 2-6",
+     "plz": "1145",
+     "ort": "Bière",
+     "lat": 46.538213,
+     "lon": 6.333428
+    },
+    {
+     "name": "Bussy-Chardonney",
+     "strasse": "Place de l'Eglise 3",
+     "plz": "1136",
+     "ort": "Bussy-Chardonney"
+    },
+    {
+     "name": "Clarmont",
+     "strasse": "Route de Cottens 9",
+     "plz": "1127",
+     "ort": "Clarmont"
+    },
+    {
+     "name": "Cottens",
+     "strasse": "Route de Grancy 2",
+     "plz": "1116",
+     "ort": "Cottens"
+    },
+    {
+     "name": "Mollens",
+     "strasse": "Route du Pressoir 8",
+     "plz": "1146",
+     "ort": "Mollens",
+     "lat": 46.5782,
+     "lon": 6.3633
+    },
+    {
+     "name": "Pampigny",
+     "strasse": "Crêt de l'Eglise 2",
+     "plz": "1142",
+     "ort": "Pampigny",
+     "lat": 46.581725,
+     "lon": 6.429034
+    },
+    {
+     "name": "Reverolle",
+     "strasse": "Rue de l'Eglise 17",
+     "plz": "1128",
+     "ort": "Reverolle",
+     "lat": 46.5397,
+     "lon": 6.4457
+    },
+    {
+     "name": "Sévery",
+     "strasse": "Route de Pampigny 2",
+     "plz": "1141",
+     "ort": "Sévery"
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/pied-du-jura/accueil"
+  },
+  {
+   "name": "Paroisse de Saint-Prex – Lussy – Vufflens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Morges – Aubonne",
+   "strasse": "Rue du Motty 1A",
+   "plz": "1162",
+   "ort": "Saint-Prex",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.481434,
+   "lon": 6.458342,
+   "website": "https://www.eerv.ch/region/morges-aubonne/saint-prex-lussy-vufflens/accueil",
+   "email": "secretariat.slv@eerv.ch",
+   "telefon": "021 802 33 39",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Denens",
+     "strasse": "Rue de la Cité 13",
+     "plz": "1135",
+     "ort": "Denens",
+     "lat": 46.51904,
+     "lon": 6.456856
+    },
+    {
+     "name": "Eglise de Lussy-sur-Morges",
+     "strasse": "Place de l'Eglise 1",
+     "plz": "1167",
+     "ort": "Lussy-sur-Morges",
+     "lat": 46.503778,
+     "lon": 6.45068
+    },
+    {
+     "name": "Lully",
+     "strasse": "Route de Denens 2",
+     "plz": "1132",
+     "ort": "Lully",
+     "lat": 46.505997,
+     "lon": 6.465362
+    },
+    {
+     "name": "Temple de St-Prex",
+     "strasse": "Rue du Motty 1A",
+     "plz": "1162",
+     "ort": "Saint-Prex",
+     "lat": 46.481434,
+     "lon": 6.458342
+    },
+    {
+     "name": "Temple de Tolochenaz",
+     "strasse": "Chemin du Collège 3",
+     "plz": "1131",
+     "ort": "Tolochenaz",
+     "lat": 46.505629,
+     "lon": 6.474379
+    },
+    {
+     "name": "Temple de Vufflens-le-Château",
+     "strasse": "Route du Village 13",
+     "plz": "1134",
+     "ort": "Vufflens-le-Château",
+     "lat": 46.526888,
+     "lon": 6.471153
+    },
+    {
+     "name": "Vaux-sur-Morges",
+     "strasse": "Chemin du Village 4",
+     "plz": "1126",
+     "ort": "Vaux-sur-Morges"
+    },
+    {
+     "name": "Villars-sous-Yens",
+     "strasse": "Au Village",
+     "plz": "1168",
+     "ort": "Villars-sous-Yens"
+    },
+    {
+     "name": "Vufflens-le-Château, cave du Plessis",
+     "strasse": "Salle communale, Route du VIllage 2",
+     "plz": "1134",
+     "ort": "Vufflens-le-Château",
+     "lat": 46.5257,
+     "lon": 6.4737
+    },
+    {
+     "name": "Yens",
+     "strasse": "Place de la Cité 1",
+     "plz": "1169",
+     "ort": "Yens",
+     "lat": 46.518615,
+     "lon": 6.417272
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/morges-aubonne/saint-prex-lussy-vufflens/accueil"
+  },
+  {
+   "name": "Paroisse du Balcon du Jura",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Place du Temple",
+   "plz": "1450",
+   "ort": "Sainte-Croix",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.823159,
+   "lon": 6.503053,
+   "website": "https://www.eerv.ch/region/nord-vaudois/balcon-du-jura/accueil",
+   "email": "paroisse_balcon@outlook.com",
+   "telefon": "024 454 50 02",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Mauborget",
+     "strasse": "Route du Village",
+     "plz": "1453",
+     "ort": "Mauborget",
+     "lat": 46.855807,
+     "lon": 6.615092
+    },
+    {
+     "name": "La Chaux de Sainte-Croix",
+     "strasse": "Rue du Franc-Castel 8",
+     "plz": "1308",
+     "ort": "La Chaux",
+     "lat": 46.6158,
+     "lon": 6.4721
+    },
+    {
+     "name": "Temple de Bullet",
+     "strasse": "Route du Château 5",
+     "plz": "1452",
+     "ort": "Bullet",
+     "lat": 46.830425,
+     "lon": 6.554838
+    },
+    {
+     "name": "Temple de l'Auberson",
+     "strasse": "Grand Rue 126",
+     "plz": "1454",
+     "ort": "L'Auberson",
+     "lat": 46.817962,
+     "lon": 6.462905
+    },
+    {
+     "name": "Temple de Sainte-Croix",
+     "strasse": "Place du Temple",
+     "plz": "1450",
+     "ort": "Sainte-Croix",
+     "lat": 46.823159,
+     "lon": 6.503053
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/balcon-du-jura/accueil"
+  },
+  {
+   "name": "Paroisse de Grandson",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Rue Haute 23",
+   "plz": "1422",
+   "ort": "Grandson",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.808389,
+   "lon": 6.64362,
+   "website": "https://www.eerv.ch/region/nord-vaudois/grandson/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Giez",
+     "strasse": "Route en Pierre 7",
+     "plz": "1429",
+     "ort": "Giez"
+    },
+    {
+     "name": "Orges",
+     "strasse": "En Arzillier",
+     "plz": "1430",
+     "ort": "Orges"
+    },
+    {
+     "name": "Temple de Grandson",
+     "strasse": "Rue Haute 23",
+     "plz": "1422",
+     "ort": "Grandson",
+     "lat": 46.808389,
+     "lon": 6.64362
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/grandson/accueil"
+  },
+  {
+   "name": "Paroisse de L'Arnon",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Rue de Saint-Maurice 10",
+   "plz": "1424",
+   "ort": "Champagne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.835962,
+   "lon": 6.657493,
+   "website": "https://www.eerv.ch/region/nord-vaudois/larnon/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Champagne",
+     "strasse": "Rue de Saint-Maurice 10",
+     "plz": "1424",
+     "ort": "Champagne",
+     "lat": 46.835962,
+     "lon": 6.657493
+    },
+    {
+     "name": "Eglise de Villars-Burquin",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1423",
+     "ort": "Villars-Burquin",
+     "lat": 46.84594,
+     "lon": 6.626624
+    },
+    {
+     "name": "Temple de Bonvillars",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1427",
+     "ort": "Bonvillars",
+     "lat": 46.839968,
+     "lon": 6.672321
+    },
+    {
+     "name": "Temple de Fiez",
+     "strasse": "Derrière-la-ville",
+     "plz": "1420",
+     "ort": "Fiez",
+     "lat": 46.827013,
+     "lon": 6.623587
+    },
+    {
+     "name": "Temple de Vugelles",
+     "strasse": "Route de Novalles Vugelles-La",
+     "plz": "1431",
+     "ort": "Mothe",
+     "lat": 46.823652,
+     "lon": 6.577661
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/larnon/accueil"
+  },
+  {
+   "name": "Paroisse du Mont-Aubert",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Place de l'Eglise 1",
+   "plz": "1426",
+   "ort": "Concise",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.84992,
+   "lon": 6.719991,
+   "website": "https://www.eerv.ch/region/nord-vaudois/mont-aubert/accueil",
+   "email": "paroisse.montaubert@gmail.com",
+   "telefon": "024 434 12 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Onnens",
+     "strasse": "Chemin de l'église",
+     "plz": "1425",
+     "ort": "Onnens",
+     "lat": 46.838539,
+     "lon": 6.686119
+    },
+    {
+     "name": "Eglise de Concise",
+     "strasse": "Place de l'Eglise 1",
+     "plz": "1426",
+     "ort": "Concise",
+     "lat": 46.84992,
+     "lon": 6.719991
+    },
+    {
+     "name": "Eglise de Provence",
+     "strasse": "Place de l'église 6",
+     "plz": "1428",
+     "ort": "Provence",
+     "lat": 46.890035,
+     "lon": 6.726425
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/mont-aubert/accueil"
+  },
+  {
+   "name": "Paroisse de Montagny – Champvent",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Chemin du Temple",
+   "plz": "1442",
+   "ort": "Montagny-près-Yverdon",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.793075,
+   "lon": 6.612293,
+   "website": "https://www.eerv.ch/region/nord-vaudois/montagny-champvent/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Chamblon",
+     "strasse": "Rue du Village 1",
+     "plz": "1436",
+     "ort": "Chamblon",
+     "lat": 46.77853,
+     "lon": 6.606551
+    },
+    {
+     "name": "Eglise de Champvent",
+     "strasse": "Chemin de l'Eglise 2",
+     "plz": "1443",
+     "ort": "Champvent",
+     "lat": 46.783447,
+     "lon": 6.575284
+    },
+    {
+     "name": "Eglise de Mathod",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1438",
+     "ort": "Mathod",
+     "lat": 46.766839,
+     "lon": 6.567328
+    },
+    {
+     "name": "Eglise de Montagny",
+     "strasse": "Chemin du Temple",
+     "plz": "1442",
+     "ort": "Montagny-près-Yverdon",
+     "lat": 46.793075,
+     "lon": 6.612293
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/montagny-champvent/accueil"
+  },
+  {
+   "name": "Paroisse de Pâquier – Donneloye",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Route de Molondin 5",
+   "plz": "1464",
+   "ort": "Chêne-Pâquier",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.77042,
+   "lon": 6.763778,
+   "website": "https://www.eerv.ch/region/nord-vaudois/paquier-donneloye/accueil",
+   "email": "paroisse.paquierdonneloye@gmail.com",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Molondin",
+     "strasse": "Route de Montanaire",
+     "plz": "1415",
+     "ort": "Molondin",
+     "lat": 46.759695,
+     "lon": 6.748515
+    },
+    {
+     "name": "Eglise de Bioley-Magnoux",
+     "strasse": "Chemin du réservoir 2",
+     "plz": "1407",
+     "ort": "Bioley-Magnoux",
+     "lat": 46.72689,
+     "lon": 6.711887
+    },
+    {
+     "name": "Eglise de Chavannes-le-Chêne",
+     "strasse": "Route d'Yvonand 5",
+     "plz": "1464",
+     "ort": "Chavannes-le-Chêne"
+    },
+    {
+     "name": "Eglise de Démoret",
+     "strasse": "Place de l'église",
+     "plz": "1415",
+     "ort": "Démoret",
+     "lat": 46.747408,
+     "lon": 6.756376
+    },
+    {
+     "name": "Eglise de Donneloye",
+     "strasse": "Rue des Trois Fontaines 18",
+     "plz": "1407",
+     "ort": "Donneloye",
+     "lat": 46.745154,
+     "lon": 6.716214
+    },
+    {
+     "name": "Eglise de Prahins",
+     "strasse": "Rue du village",
+     "plz": "1408",
+     "ort": "Prahins",
+     "lat": 46.73527,
+     "lon": 6.740108
+    },
+    {
+     "name": "Temple de Chêne-Pâquier",
+     "strasse": "Route de Molondin 5",
+     "plz": "1464",
+     "ort": "Chêne-Pâquier",
+     "lat": 46.77042,
+     "lon": 6.763778
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/paquier-donneloye/accueil"
+  },
+  {
+   "name": "Paroisse de Pomy – Gressy – Suchy",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Chemin de l'Eglise",
+   "plz": "1405",
+   "ort": "Pomy",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.759367,
+   "lon": 6.669597,
+   "website": "https://www.eerv.ch/region/nord-vaudois/pomy-gressy-suchy/accueil",
+   "email": "paroisse-pomy-gressy-suchy@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Ependes",
+     "strasse": "Avenue de la Gare",
+     "plz": "1434",
+     "ort": "Ependes",
+     "lat": 46.745076,
+     "lon": 6.608515
+    },
+    {
+     "name": "Eglise d'Ursins",
+     "strasse": "Rue de l'Eglise",
+     "plz": "1412",
+     "ort": "Ursins"
+    },
+    {
+     "name": "Eglise de Cronay",
+     "strasse": "Rue du Crêt",
+     "plz": "1406",
+     "ort": "Cronay",
+     "lat": 46.757153,
+     "lon": 6.6964
+    },
+    {
+     "name": "Eglise de Cuarny",
+     "strasse": "Rue du couchant 1",
+     "plz": "1404",
+     "ort": "Cuarny",
+     "lat": 46.7696,
+     "lon": 6.6875
+    },
+    {
+     "name": "Eglise de Gressy",
+     "strasse": "Chemin de Corneau",
+     "plz": "1432",
+     "ort": "Gressy",
+     "lat": 46.747983,
+     "lon": 6.635634
+    },
+    {
+     "name": "Eglise de Pomy",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1405",
+     "ort": "Pomy",
+     "lat": 46.759367,
+     "lon": 6.669597
+    },
+    {
+     "name": "Temple de Suchy",
+     "strasse": "Route d'Essert",
+     "plz": "1433",
+     "ort": "Suchy",
+     "lat": 46.724444,
+     "lon": 6.598339
+    },
+    {
+     "name": "Valeyres-sous-Ursins",
+     "strasse": "Village",
+     "plz": "1412",
+     "ort": "Valeyres-sous-Ursins",
+     "lat": 46.746424,
+     "lon": 6.655597
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/pomy-gressy-suchy/accueil"
+  },
+  {
+   "name": "Paroisse d'Yverdon-Fontenay – Les Cygnes",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "rue St-Georges 30",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.781442,
+   "lon": 6.628674,
+   "website": "https://www.eerv.ch/region/nord-vaudois/yverdon-fontenay-les-cygnes/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle des Cygnes, Yverdon",
+     "strasse": "Rue du Parc 3",
+     "plz": "1400",
+     "ort": "Yverdon-les-Bains",
+     "lat": 46.786133,
+     "lon": 6.636722
+    },
+    {
+     "name": "Temple de Fontenay",
+     "strasse": "rue St-Georges 30",
+     "plz": "1400",
+     "ort": "Yverdon-les-Bains",
+     "lat": 46.781442,
+     "lon": 6.628674
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/yverdon-fontenay-les-cygnes/accueil"
+  },
+  {
+   "name": "Paroisse d'Yverdon-Temple",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Place Pestalozzi 2",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.778783,
+   "lon": 6.64054,
+   "website": "https://www.eerv.ch/region/nord-vaudois/yverdon-temple/accueil",
+   "email": "secretariat.yverdontemple@eerv.ch",
+   "telefon": "024 425 93 01",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle du Château d'Yverdon",
+     "strasse": "Le Château",
+     "plz": "1400",
+     "ort": "Yverdon-les-Bains",
+     "lat": 46.778211,
+     "lon": 6.641785
+    },
+    {
+     "name": "Temple d'Yverdon",
+     "strasse": "Place Pestalozzi 2",
+     "plz": "1400",
+     "ort": "Yverdon-les-Bains",
+     "lat": 46.778783,
+     "lon": 6.64054
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/yverdon-temple/accueil"
+  },
+  {
+   "name": "Paroisse d'Yvonand",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Nord vaudois",
+   "strasse": "Av. du temple 2",
+   "plz": "1462",
+   "ort": "Yvonand",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.798168,
+   "lon": 6.745135,
+   "website": "https://www.eerv.ch/region/nord-vaudois/yvonand/accueil",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Niédens",
+     "strasse": "Niédens-Dessous",
+     "plz": "1462",
+     "ort": "Yvonand"
+    },
+    {
+     "name": "Rovray",
+     "strasse": "Rue du four",
+     "plz": "1463",
+     "ort": "Rovray"
+    },
+    {
+     "name": "Temple d'Yvonand",
+     "strasse": "Av. du temple 2",
+     "plz": "1462",
+     "ort": "Yvonand",
+     "lat": 46.798168,
+     "lon": 6.745135
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/nord-vaudois/yvonand/accueil"
+  },
+  {
+   "name": "Paroisse de Blonay – Saint-Légier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Chemin de l'Eglise",
+   "plz": "1806",
+   "ort": "Saint-Légier-La Chiésaz",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.471362,
+   "lon": 6.884036,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/blonay-saint-legier/accueil",
+   "telefon": "021 943 12 73",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Blonay",
+     "strasse": "Route du Village 19",
+     "plz": "1807",
+     "ort": "Blonay"
+    },
+    {
+     "name": "Eglise de La Chiésaz",
+     "strasse": "Chemin de l'Eglise",
+     "plz": "1806",
+     "ort": "Saint-Légier-La Chiésaz",
+     "lat": 46.471362,
+     "lon": 6.884036
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/blonay-saint-legier/accueil"
+  },
+  {
+   "name": "Paroisse de Chardonne – Jongny",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Passage du Temple",
+   "plz": "1803",
+   "ort": "Chardonne",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.476877,
+   "lon": 6.827472,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/chardonne-jongny/accueil",
+   "email": "paroisse.chj@eerv.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Paully, Le Mont-Pèlerin",
+     "strasse": "Chemin de Paully 6",
+     "plz": "1801",
+     "ort": "Chardonne",
+     "lat": 46.489456,
+     "lon": 6.813607
+    },
+    {
+     "name": "Chardonne",
+     "strasse": "Rue du Village 45",
+     "plz": "1803",
+     "ort": "Chardonne",
+     "lat": 46.476782,
+     "lon": 6.82689
+    },
+    {
+     "name": "Le Mont-Pèlerin, chapelle de Baumaroche",
+     "strasse": "Chemin du Pèlerin 16B",
+     "plz": "1801",
+     "ort": "Chardonne",
+     "lat": 46.483172,
+     "lon": 6.835251
+    },
+    {
+     "name": "Temple de Chardonne",
+     "strasse": "Passage du Temple",
+     "plz": "1803",
+     "ort": "Chardonne",
+     "lat": 46.476877,
+     "lon": 6.827472
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/chardonne-jongny/accueil"
+  },
+  {
+   "name": "Paroisse de Clarens",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Avenue Eugène-Rambert 30",
+   "plz": "1815",
+   "ort": "Clarens",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.4431,
+   "lon": 6.897621,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/clarens/accueil",
+   "email": "prccb@bluewin.ch",
+   "telefon": "021 964 30 30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle de Brent",
+     "strasse": "Route de la Chapelle",
+     "plz": "1817",
+     "ort": "Brent",
+     "lat": 46.457964,
+     "lon": 6.901063
+    },
+    {
+     "name": "Temple de Clarens",
+     "strasse": "Avenue Eugène-Rambert 30",
+     "plz": "1815",
+     "ort": "Clarens",
+     "lat": 46.4431,
+     "lon": 6.897621
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/clarens/accueil"
+  },
+  {
+   "name": "Paroisse de Corsier – Corseaux",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Route de l'Esplanade 2B",
+   "plz": "1804",
+   "ort": "Corsier-sur-Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.470164,
+   "lon": 6.841651,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/corsier-corseaux/accueil",
+   "email": "paroissecorsier@gmail.com",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle des Monts-de-Corsier",
+     "strasse": "Route de Châtel-Saint-Denis",
+     "plz": "1808",
+     "ort": "Les Monts-de-Corsier",
+     "lat": 46.499444,
+     "lon": 6.876827
+    },
+    {
+     "name": "Temple de Corsier",
+     "strasse": "Route de l'Esplanade 2B",
+     "plz": "1804",
+     "ort": "Corsier-sur-Vevey",
+     "lat": 46.470164,
+     "lon": 6.841651
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/corsier-corseaux/accueil"
+  },
+  {
+   "name": "Paroisse de La Tour-de-Peilz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Place du Temple",
+   "plz": "1814",
+   "ort": "La Tour-de-Peilz",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.45359,
+   "lon": 6.856993,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/la-tour-de-peilz/accueil",
+   "email": "paroissedelatour@bluewin.ch",
+   "telefon": "021 944 56 68",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de La Tour-de-Peilz",
+     "strasse": "Place du Temple",
+     "plz": "1814",
+     "ort": "La Tour-de-Peilz",
+     "lat": 46.45359,
+     "lon": 6.856993
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/la-tour-de-peilz/accueil"
+  },
+  {
+   "name": "Paroisse de Montreux – Veytaux",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Rue du Temple 22",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.431322,
+   "lon": 6.918875,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/montreux-veytaux/accueil",
+   "email": "eerv.montreux@sunrise.ch",
+   "telefon": "021 963 29 02",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle d'Etraz",
+     "strasse": "Rue du Marché 10",
+     "plz": "1820",
+     "ort": "Montreux"
+    },
+    {
+     "name": "Chapelle de Caux",
+     "strasse": "Rue de l'Impératrice 1",
+     "plz": "1824",
+     "ort": "Caux"
+    },
+    {
+     "name": "Chapelle de Chernex",
+     "strasse": "Ch. de Chaméroz 2",
+     "plz": "1822",
+     "ort": "Chernex",
+     "lat": 46.442775,
+     "lon": 6.913413
+    },
+    {
+     "name": "Chapelle de Veytaux",
+     "strasse": "Ch. de la Chapelle",
+     "plz": "1820",
+     "ort": "Veytaux",
+     "lat": 46.421594,
+     "lon": 6.927799
+    },
+    {
+     "name": "Chapelle des Avants",
+     "strasse": "Route des Narcisses 76",
+     "plz": "1833",
+     "ort": "Les Avants",
+     "lat": 46.453459,
+     "lon": 6.943423
+    },
+    {
+     "name": "Temple de Glion",
+     "strasse": "Route de Valmont 16",
+     "plz": "1823",
+     "ort": "Glion",
+     "lat": 46.429863,
+     "lon": 6.927071
+    },
+    {
+     "name": "Temple de Saint-Vincent, Montreux",
+     "strasse": "Rue du Temple 22",
+     "plz": "1820",
+     "ort": "Montreux",
+     "lat": 46.431322,
+     "lon": 6.918875
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/montreux-veytaux/accueil"
+  },
+  {
+   "name": "Paroisse du Pays-d'Enhaut",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Chemin des Ballons 4",
+   "plz": "1660",
+   "ort": "Château-d'Oex",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.472593,
+   "lon": 7.129387,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/pays-denhaut/accueil",
+   "email": "s.paysdenhaut@gmail.com",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise de Château-d'Oex",
+     "strasse": "Chemin des Ballons 4",
+     "plz": "1660",
+     "ort": "Château-d'Oex",
+     "lat": 46.472593,
+     "lon": 7.129387
+    },
+    {
+     "name": "Eglise de L'Etivaz",
+     "strasse": "Route des Blanchettes 37",
+     "plz": "1660",
+     "ort": "L'Etivaz"
+    },
+    {
+     "name": "Eglise de La Lécherette",
+     "strasse": "Chemin de la Chapelle 15",
+     "plz": "1660",
+     "ort": "La Lécherette"
+    },
+    {
+     "name": "Eglise de Rossinière",
+     "strasse": "Chemin des Mélèzes 584",
+     "plz": "1658",
+     "ort": "Rossinière",
+     "lat": 46.468395,
+     "lon": 7.083036
+    },
+    {
+     "name": "Eglise de Rougemont",
+     "strasse": "Route de Flendruz 1",
+     "plz": "1659",
+     "ort": "Rougemont",
+     "lat": 46.487573,
+     "lon": 7.206217
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/pays-denhaut/accueil"
+  },
+  {
+   "name": "Paroisse de Vevey",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Région Riviera – Pays-d'Enhaut",
+   "strasse": "Boulevard Saint-Martin 33",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": true,
+   "lat": 46.46213,
+   "lon": 6.846881,
+   "website": "https://www.eerv.ch/region/riviera-pays-denhaut/vevey/accueil",
+   "email": "paroisse.vevey@bluewin.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Vevey, Saint-Martin",
+     "strasse": "Boulevard Saint-Martin 33",
+     "plz": "1800",
+     "ort": "Vevey",
+     "lat": 46.46213,
+     "lon": 6.846881
+    },
+    {
+     "name": "Vevey, Sainte-Claire",
+     "strasse": "Rue Sainte-Claire 1",
+     "plz": "1800",
+     "ort": "Vevey",
+     "lat": 46.459049,
+     "lon": 6.848133
+    }
+   ],
+   "quelleUrl": "https://www.eerv.ch/region/riviera-pays-denhaut/vevey/accueil"
+  }
+ ]
+}

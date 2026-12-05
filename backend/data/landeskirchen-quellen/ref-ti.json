@@ -1,0 +1,125 @@
+{
+ "verband": {
+  "slug": "ref-ti",
+  "konfession": "ref",
+  "name": "Chiesa evangelica riformata nel Ticino",
+  "kurzname": "Chiesa ev. rif. Ticino (CERT)",
+  "kuerzel": "TI",
+  "website": "https://www.cert-ticino.ch",
+  "farbe": "#1A1A1A",
+  "standortListeUrl": "https://www.cert-ticino.ch/comunit%C3%A0-regionali/",
+  "logoQuelle": "https://image.jimcdn.com/app/cms/image/transf/dimension=278x10000:format=jpg/path/s716a6e1cb58e236a/image/i5454f227f2d7c0e1/version/1500985894/image.jpg",
+  "logoDatei": "logos/ref-ti.png",
+  "bemerkung": "Die CERT besteht laut cert-ticino.ch aus 3 Comunità regionali (CERB, CERL, CERS) – alle erfasst, je mit ihren Predigtorten laut eigener Website (Bellinzona, Biasca, San Nazzaro; Ascona, Muralto; Lugano, Novaggio, Vacallo). Die Kirche Locarno-Monti wurde am 8.11.2026 an die mazedonisch-orthodoxe Kirche übergeben und fehlt deshalb. CERL besteht aus zwei Zweigen: Muralto (Priorität Italienisch) und Ascona (Priorität Deutsch). Logo als JPG publiziert, nach PNG umgewandelt."
+ },
+ "gemeinden": [
+  {
+   "name": "Comunità evangelica riformata di Bellinzona e dintorni (CERB) / Evangelisch-reformierte Kirchgemeinde Bellinzona und Umgebung",
+   "art": "kirchgemeinde",
+   "strasse": "Viale Stefano Franscini 1",
+   "plz": "6500",
+   "ort": "Bellinzona",
+   "kanton": "TI",
+   "adresseIstKirche": true,
+   "website": "https://cerbell.ch/",
+   "email": "cerbell@bluewin.ch",
+   "telefon": "091 825 96 55",
+   "sprache": "it,de",
+   "einzugsgebiet": [
+    "Bellinzonese",
+    "Gambarogno",
+    "Riviera",
+    "Valle Blenio",
+    "Valle Leventina"
+   ],
+   "kirchen": [
+    {
+     "name": "Chiesa evangelica riformata di Bellinzona",
+     "strasse": "Viale Stefano Franscini 1",
+     "plz": "6500",
+     "ort": "Bellinzona"
+    },
+    {
+     "name": "Chiesa evangelica riformata di Biasca",
+     "strasse": "Via Officina",
+     "ort": "Biasca"
+    },
+    {
+     "name": "Chiesa evangelica riformata di San Nazzaro",
+     "strasse": "Via Ronchitt 20",
+     "ort": "San Nazzaro"
+    }
+   ],
+   "quelleUrl": "https://cerbell.ch/contatti/"
+  },
+  {
+   "name": "Chiesa evangelica riformata di Locarno e dintorni (CERL) / Evangelisch-reformierte Kirche Locarno und Umgebung",
+   "art": "kirchgemeinde",
+   "strasse": "Viale Monte Verità 80",
+   "plz": "6612",
+   "ort": "Ascona",
+   "kanton": "TI",
+   "adresseIstKirche": true,
+   "website": "https://cerl.ch/",
+   "telefon": "091 791 21 53",
+   "sprache": "it,de",
+   "einzugsgebiet": [
+    "Locarnese",
+    "Valle Maggia",
+    "Valle Verzasca"
+   ],
+   "kirchen": [
+    {
+     "name": "Chiesa riformata Ascona / Reformierte Kirche Ascona (Casa Olanda)",
+     "strasse": "Viale Monte Verità 80",
+     "plz": "6612",
+     "ort": "Ascona"
+    },
+    {
+     "name": "Centro Evangelico Muralto",
+     "strasse": "Via Sciaroni 8",
+     "plz": "6600",
+     "ort": "Muralto"
+    }
+   ],
+   "quelleUrl": "https://cerl.ch/nuovo/index.php/it/"
+  },
+  {
+   "name": "Chiesa evangelica riformata nel Sottoceneri (CERS) / Evangelisch-reformierte Kirche im Sottoceneri",
+   "art": "kirchgemeinde",
+   "strasse": "Viale Cattaneo 2",
+   "plz": "6900",
+   "ort": "Lugano",
+   "kanton": "TI",
+   "adresseIstKirche": true,
+   "website": "https://www.voceevangelica.ch/sottoceneri",
+   "email": "info@cers.ch",
+   "telefon": "091 923 91 44",
+   "sprache": "it,de",
+   "einzugsgebiet": [
+    "Luganese",
+    "Malcantone",
+    "Mendrisiotto"
+   ],
+   "kirchen": [
+    {
+     "name": "Chiesa evangelica riformata di Lugano",
+     "strasse": "Viale Cattaneo 2",
+     "plz": "6900",
+     "ort": "Lugano"
+    },
+    {
+     "name": "Chiesa evangelica riformata di Novaggio",
+     "strasse": "Via Meguldin",
+     "ort": "Novaggio"
+    },
+    {
+     "name": "Chiesa evangelica riformata di Vacallo",
+     "strasse": "Via al Colle 10",
+     "ort": "Vacallo"
+    }
+   ],
+   "quelleUrl": "https://www.voceevangelica.ch/sottoceneri"
+  }
+ ]
+}

@@ -1,0 +1,2240 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Pfarrei Peter und Paul Aarau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Aarau",
+   "strasse": "Laurenzenvorstadt 80",
+   "plz": "5000",
+   "ort": "Aarau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aarau.ch/aarau/",
+   "email": "pfarramt@pfarrei-aarau.ch",
+   "telefon": "062 832 42 00",
+   "gottesdienste": "Sa 18:00; So 10:00; Di 09:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Peter und Paul",
+     "ort": "Aarau"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-aarau.ch/aarau/glauben-feiern/"
+  },
+  {
+   "name": "Pfarrei Guthirt Aarburg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargau West",
+   "strasse": "Bahnhofstrasse 51",
+   "plz": "4663",
+   "ort": "Aarburg",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-aarburg-rothrist.ch",
+   "email": "info@kath-aaro.ch",
+   "telefon": "062 791 51 82",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. German Abtwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Kirchstrasse 3",
+   "plz": "5643",
+   "ort": "Sins",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "email": "sekretariat@pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 11 41",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Wendelin Aristau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Bremgartenstrasse 27",
+   "plz": "5628",
+   "ort": "Aristau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-aristau@pastoralraum-muri.ch",
+   "telefon": "056 664 81 73",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Auw",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Kirchstrasse 3",
+   "plz": "5643",
+   "ort": "Sins",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "email": "sekretariat@pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 11 41",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Maria Himmelfahrt Baden-Ennetbaden",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Kirchplatz 15",
+   "plz": "5400",
+   "ort": "Baden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/baden/",
+   "email": "pfarramt@pfarreibaden.ch",
+   "telefon": "056 222 57 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Baden-Zentrum",
+    "Ennetbaden",
+    "Kappelerhof"
+   ],
+   "quelleUrl": "https://www.pastoralraum-aargauer-limmattal.ch/baden/"
+  },
+  {
+   "name": "Pfarrei St. Agatha Baldingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zurzach-Studenland",
+   "strasse": "Unterdorfstrasse 4",
+   "plz": "5333",
+   "ort": "Baldingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-zurzach-studenland.ch/baldingen-boebikon/",
+   "email": "sekretariat@kath-zurzach-studenland.ch",
+   "telefon": "056 269 75 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Agatha",
+     "ort": "Baldingen"
+    },
+    {
+     "name": "Kapelle St. Laurentius",
+     "ort": "Böbikon"
+    }
+   ],
+   "quelleUrl": "https://kath-zurzach-studenland.ch/baldingen-boebikon/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei St. Burkard Beinwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Kirchfeld 3",
+   "plz": "5637",
+   "ort": "Beinwil (Freiamt)",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-beinwil@pastoralraum-muri.ch",
+   "telefon": "056 668 11 23",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Josef Bellikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Rohrdorferberg",
+   "strasse": "Dorfstrasse 51",
+   "plz": "5454",
+   "ort": "Bellikon",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathrb.ch/pfarrei-bellikon/",
+   "email": "pfarramt.bellikon@kathrb.ch",
+   "telefon": "056 496 61 33",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Josef",
+     "ort": "Bellikon"
+    }
+   ],
+   "quelleUrl": "https://kathrb.ch/pfarrei-bellikon/gottesdienste/"
+  },
+  {
+   "name": "Pfarrei St. Mauritius Berikon-Friedlisberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Mutschellen",
+   "strasse": "Oberwilerstrasse 5",
+   "plz": "8965",
+   "ort": "Berikon",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathmutschellen.ch/berikon-friedlisberg/",
+   "email": "pfarramt.berikon@kathmutschellen.ch",
+   "telefon": "056 633 88 64",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Berikon",
+    "Friedlisberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Mauritius",
+     "ort": "Berikon"
+    },
+    {
+     "name": "Kapelle St. Josef Friedlisberg",
+     "ort": "Friedlisberg"
+    }
+   ],
+   "quelleUrl": "https://kathmutschellen.ch/angebote/erwachsene/kapellenverein-friedlisberg/"
+  },
+  {
+   "name": "Pfarrei St. Josef Bettwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Erusbach – Hallwilersee",
+   "strasse": "Schulhausstrasse 4",
+   "plz": "5618",
+   "ort": "Bettwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-bettwil.ch/",
+   "email": "sekretariat@kirche-bettwil.ch",
+   "telefon": "056 667 33 87",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Josef",
+     "ort": "Bettwil"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-bettwil.ch/"
+  },
+  {
+   "name": "Pfarrei St. Leodegar Birmenstorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Wasserschloss",
+   "strasse": "Chileweg 1",
+   "plz": "5413",
+   "ort": "Birmenstorf",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://kath-wasserschloss.ch/ueber-uns/birmenstorf",
+   "email": "sekretariat@pfarrei-birmenstorf.ch",
+   "telefon": "056 225 11 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Leodegar",
+     "strasse": "Chileweg 1",
+     "plz": "5413",
+     "ort": "Birmenstorf"
+    }
+   ],
+   "quelleUrl": "https://kath-wasserschloss.ch/raeumlichkeiten/birmenstorf"
+  },
+  {
+   "name": "Pfarrei St. Pankraz Boswil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Kirchweg 3",
+   "plz": "5623",
+   "ort": "Boswil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-boswil@pastoralraum-muri.ch",
+   "telefon": "056 666 12 67",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Bremgarten",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bremgarten-Reusstal",
+   "strasse": "Pfarrgasse 4",
+   "plz": "5620",
+   "ort": "Bremgarten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-bremgarten-reusstal.ch/bremgarten/",
+   "email": "pfarramt@kath-bremgarten.ch",
+   "telefon": "056 631 88 39",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stadtkirche St. Nikolaus",
+     "ort": "Bremgarten"
+    },
+    {
+     "name": "St. Klarakapelle",
+     "ort": "Bremgarten"
+    }
+   ],
+   "quelleUrl": "https://kath-bremgarten-reusstal.ch/bremgarten/kirche-und-gebaeude/"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Brugg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Brugg-Windisch",
+   "strasse": "Bahnhofstrasse 4",
+   "plz": "5200",
+   "ort": "Brugg",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://kathbrugg.ch/ueber-uns/kirchenzentren/st-nikolaus-brugg/",
+   "email": "kirchenzentrum.brugg@kathbrugg.ch",
+   "telefon": "056 462 56 56",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchenzentrum St. Nikolaus",
+     "strasse": "Bahnhofstrasse 4",
+     "plz": "5200",
+     "ort": "Brugg"
+    }
+   ],
+   "quelleUrl": "https://kathbrugg.ch/ueber-uns/kirchenzentren/st-nikolaus-brugg/"
+  },
+  {
+   "name": "Pfarrei St. Johannes Buchs-Rohr",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Aarau",
+   "strasse": "Bühlstrasse 8",
+   "plz": "5033",
+   "ort": "Buchs",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aarau.ch/buchs/",
+   "email": "pfarramt@pfarrei-buchs.ch",
+   "telefon": "062 824 32 53",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchs",
+    "Rohr"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Johannes",
+     "ort": "Buchs"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-aarau.ch/buchs/"
+  },
+  {
+   "name": "Pfarrei St. Georg Bünzen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Chilerain 8",
+   "plz": "5624",
+   "ort": "Bünzen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-buenzen@pastoralraum-muri.ch",
+   "telefon": "056 666 12 09",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Barbara Dietwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Vorderdorfstrasse 4",
+   "plz": "6042",
+   "ort": "Dietwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 33 26",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Johannes der Täufer Dottikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Wohlerstrasse 2",
+   "plz": "5605",
+   "ort": "Dottikon",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-dottikon.ch",
+   "email": "pfarramt_dottikon@bluewin.ch",
+   "telefon": "056 624 18 79",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Johannes Evangelist Döttingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Chilbert 24",
+   "plz": "5312",
+   "ort": "Döttingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-aare-rhein.ch/doettingen.html",
+   "email": "doettingen@kath-aare-rhein.ch",
+   "telefon": "056 245 11 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Johannes",
+     "plz": "5312",
+     "ort": "Döttingen"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte.html"
+  },
+  {
+   "name": "Pfarrei St. Laurentius Eggenwil-Widen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Mutschellen",
+   "strasse": "Dorngasse 8",
+   "plz": "8967",
+   "ort": "Widen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathmutschellen.ch/eggenwil-widen/",
+   "email": "pfarramt.widen@kathmutschellen.ch",
+   "telefon": "056 633 19 92",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Eggenwil",
+    "Widen"
+   ],
+   "quelleUrl": "https://kathmutschellen.ch/eggenwil-widen/"
+  },
+  {
+   "name": "Pfarrei St. Blasius Ehrendingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Surbtal-Würenlingen",
+   "strasse": "Dorfstrasse 23",
+   "plz": "5420",
+   "ort": "Ehrendingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-surbtal-wuerenlingen.ch/ehrendingen/",
+   "email": "sekretariat@pfarreiehrendingen.ch",
+   "telefon": "056 222 49 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Blasius",
+     "ort": "Ehrendingen"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-surbtal-wuerenlingen.ch/ehrendingen/"
+  },
+  {
+   "name": "Pfarrei St. Vinzenz Eiken",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Kirchgasse 4",
+   "plz": "5074",
+   "ort": "Eiken",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "rkpfarramteiken@rkeiken-stein.ch",
+   "telefon": "062 871 14 05",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Martin Entfelden",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Aarau",
+   "strasse": "Erlenweg 5",
+   "plz": "5036",
+   "ort": "Oberentfelden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aarau.ch/entfelden/",
+   "email": "pfarramt@pfarrei-entfelden.ch",
+   "telefon": "062 723 46 53",
+   "gottesdienste": "So 10:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "Oberentfelden"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-aarau.ch/entfelden/"
+  },
+  {
+   "name": "Pfarrei Maria Himmelfahrt Fischbach-Göslikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Mellingerstrasse 20",
+   "plz": "5525",
+   "ort": "Fischbach-Göslikon",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-fischbach-goeslikon.ch/",
+   "email": "sekretariat@kath-fischbach-goeslikon.ch",
+   "telefon": "056 622 19 21",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Maria Himmelfahrt",
+     "ort": "Fischbach-Göslikon"
+    },
+    {
+     "name": "Rochus-Kapelle",
+     "ort": "Fischbach-Göslikon"
+    },
+    {
+     "name": "Banneux-Kapelle",
+     "ort": "Fischbach-Göslikon"
+    }
+   ],
+   "quelleUrl": "https://www.kath-fischbach-goeslikon.ch/"
+  },
+  {
+   "name": "Pfarrei St. Agatha Fislisbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Mellingen",
+   "strasse": "Dorfstrasse 11",
+   "plz": "5442",
+   "ort": "Fislisbach",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-mellingen.ch/fislisbach/",
+   "email": "pfarramt.fislisbach@pastoralraum-mellingen.ch",
+   "telefon": "056 491 00 82",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Agatha",
+     "ort": "Fislisbach"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-mellingen.ch/fislisbach/"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul Frick",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Rampart 1",
+   "plz": "5070",
+   "ort": "Frick",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "pfarramt@kath-frick.ch",
+   "telefon": "062 871 12 67",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Georg Gansingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Pfarrhausweg 9",
+   "plz": "5274",
+   "ort": "Mettau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kirche-mega.ch",
+   "email": "pfarramt-mettau-gansingen@bluewin.ch",
+   "telefon": "062 875 11 16",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Blasius Gebenstorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Wasserschloss",
+   "strasse": "Kinziggrabenstrasse 2",
+   "plz": "5412",
+   "ort": "Gebenstorf",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://kath-wasserschloss.ch/ueber-uns/gebenstorf-turgi",
+   "email": "sekretariat.gebenstorf@kathkirchegetu.ch",
+   "telefon": "056 223 10 16",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Blasius",
+     "strasse": "Kinziggrabenstrasse 2",
+     "plz": "5412",
+     "ort": "Gebenstorf"
+    }
+   ],
+   "quelleUrl": "https://kath-wasserschloss.ch/raeumlichkeiten/gebenstorf"
+  },
+  {
+   "name": "Pfarrei St. Wendelin Gipf-Oberfrick",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Gemeindenplatz 2",
+   "plz": "5073",
+   "ort": "Gipf-Oberfrick",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "pfarramt@kath-gipf-oberfrick.ch",
+   "telefon": "062 871 11 26",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Michael Hägglingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Chilerain 2",
+   "plz": "5607",
+   "ort": "Hägglingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-haegglingen.ch/",
+   "email": "sekretariat@pfarrei-haegglingen.ch",
+   "telefon": "056 624 12 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Michael",
+     "ort": "Hägglingen"
+    },
+    {
+     "name": "Kapelle Bruder Klaus",
+     "ort": "Hägglingen"
+    },
+    {
+     "name": "Marienkapelle Rüti",
+     "ort": "Hägglingen"
+    }
+   ],
+   "quelleUrl": "https://www.pfarrei-haegglingen.ch/kirchen-kapellen/"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Hermetschwil-Staffeln",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bremgarten-Reusstal",
+   "strasse": "Käsereistrasse 5",
+   "plz": "5626",
+   "ort": "Hermetschwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-bremgarten-reusstal.ch/hermetschwil-staffeln/",
+   "email": "pfarramt@kirche-hermetschwil.ch",
+   "telefon": "056 631 13 63",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hermetschwil-Staffeln"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarr- und Klosterkirche St. Martin (Benediktinerinnenabtei)",
+     "plz": "5626",
+     "ort": "Hermetschwil"
+    }
+   ],
+   "quelleUrl": "https://kath-bremgarten-reusstal.ch/hermetschwil-staffeln/kloster-st-martin/"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Herznach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Kirchweg 5",
+   "plz": "5027",
+   "ort": "Herznach",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "herznach@ssvhom.ch",
+   "telefon": "062 878 11 84",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Mauritius Hornussen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Bahnhofstrasse 88",
+   "plz": "5075",
+   "ort": "Hornussen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "hornussen@ssvhom.ch",
+   "telefon": "062 871 24 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Maria Ittenthal",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Lindengasse 1",
+   "plz": "5082",
+   "ort": "Kaisten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kaisten.ch",
+   "email": "pfarramt@kath-kaisten.ch",
+   "telefon": "062 874 24 76",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Franz Xaver Jonen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bremgarten-Reusstal",
+   "strasse": "Weingasse 4",
+   "plz": "8916",
+   "ort": "Jonen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-bremgarten-reusstal.ch/jonen/",
+   "email": "kath-pfarramt@pfarrei-jonen.ch",
+   "telefon": "056 634 11 47",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Franz Xaver",
+     "ort": "Jonen"
+    },
+    {
+     "name": "Wallfahrtskapelle Jonental",
+     "ort": "Jonen"
+    }
+   ],
+   "quelleUrl": "https://kath-bremgarten-reusstal.ch/jonen/kirche-und-gebaeude/"
+  },
+  {
+   "name": "Pfarrei St. Gallus und Othmar Kaiseraugst",
+   "art": "pfarrei",
+   "strasse": "Heidemurweg 30",
+   "plz": "4303",
+   "ort": "Kaiseraugst",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kaiseraugst.com",
+   "email": "kaiseraugst@kath.ch",
+   "telefon": "061 811 10 23",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Katharina Kaiserstuhl",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zurzach-Studenland",
+   "strasse": "Rebenstrasse 153",
+   "plz": "5463",
+   "ort": "Wislikofen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-zurzach-studenland.ch/kaiserstuhl/",
+   "email": "pfarrei.kaiserstuhl-wislikofen@kath-zurzach-studenland.ch",
+   "telefon": "056 243 18 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Katharina",
+     "ort": "Kaiserstuhl"
+    },
+    {
+     "name": "Friedhofskapelle Kaiserstuhl",
+     "ort": "Kaiserstuhl"
+    },
+    {
+     "name": "Kapelle Fisibach",
+     "ort": "Fisibach"
+    }
+   ],
+   "quelleUrl": "https://kath-zurzach-studenland.ch/kaiserstuhl/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei St. Michael Kaisten",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Lindengasse 1",
+   "plz": "5082",
+   "ort": "Kaisten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kaisten.ch",
+   "email": "pfarramt@kath-kaisten.ch",
+   "telefon": "062 874 24 76",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Killwangen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Glärnischstrasse 12",
+   "plz": "5432",
+   "ort": "Neuenhof",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/killwangen",
+   "email": "pfarramt@pfarrei-neuenhof.ch",
+   "telefon": "056 416 00 90",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul Kirchdorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Siggenthal",
+   "strasse": "Brühlstrasse 16",
+   "plz": "5416",
+   "ort": "Kirchdorf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-siggenthal.ch",
+   "email": "sekretariat@pastoralraum-siggenthal.ch",
+   "telefon": "056 296 20 40",
+   "gottesdienste": "So 09:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Peter und Paul",
+     "ort": "Kirchdorf"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-siggenthal.ch/angebote/gottesdienste/sonn-und-feiertage.html"
+  },
+  {
+   "name": "Pfarrei St. Antonius von Padua Kleindöttingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Antoniusweg 16",
+   "plz": "5314",
+   "ort": "Kleindöttingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-aare-rhein.ch/kleindoettingen.html",
+   "email": "kleindoettingen@kath-aare-rhein.ch",
+   "telefon": "056 245 33 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Antonius",
+     "plz": "5314",
+     "ort": "Kleindöttingen"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte-2417.html"
+  },
+  {
+   "name": "Pfarrei St. Katharina Klingnau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Sonnengasse 28",
+   "plz": "5313",
+   "ort": "Klingnau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-aare-rhein.ch/klingnau.html",
+   "email": "klingnau@kath-aare-rhein.ch",
+   "telefon": "056 245 22 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stadtkirche St. Katharina",
+     "plz": "5313",
+     "ort": "Klingnau"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte-2426.html"
+  },
+  {
+   "name": "Pfarrei St. Verena Koblenz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Schulstrasse 9",
+   "plz": "5322",
+   "ort": "Koblenz",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-aare-rhein.ch/koblenz.html",
+   "email": "koblenz@kath-aare-rhein.ch",
+   "telefon": "056 246 16 16",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Verena",
+     "strasse": "Schulstrasse 9",
+     "plz": "5322",
+     "ort": "Koblenz"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte-2432.html"
+  },
+  {
+   "name": "Pfarrei Heilig Kreuz Künten",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Rohrdorferberg",
+   "strasse": "Kirchweg 44",
+   "plz": "5444",
+   "ort": "Künten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathrb.ch/pfarrei-kuenten/",
+   "email": "pfarramt.kuenten@kathrb.ch",
+   "telefon": "056 496 11 74",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Heiligkreuz",
+     "ort": "Künten"
+    }
+   ],
+   "quelleUrl": "https://kathrb.ch/pfarrei-kuenten/gottesdienste/"
+  },
+  {
+   "name": "Pfarrei Johannes der Täufer Laufenburg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Herrengasse 108",
+   "plz": "5080",
+   "ort": "Laufenburg",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-laufenburg.ch",
+   "email": "kathpfarramt.laufenburg@bluewin.ch",
+   "telefon": "062 874 31 48",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Fridolin Leibstadt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Kirchweg 221",
+   "plz": "5325",
+   "ort": "Leibstadt",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://www.kath-aare-rhein.ch/leibstadt.html",
+   "email": "leibstadt@kath-aare-rhein.ch",
+   "telefon": "056 247 11 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Fridolinskirche",
+     "strasse": "Kirchweg 221",
+     "plz": "5325",
+     "ort": "Leibstadt"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte-2442.html"
+  },
+  {
+   "name": "Pfarrei St. Martin Lengnau-Freienwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Surbtal-Würenlingen",
+   "strasse": "Kirchweg 6",
+   "plz": "5426",
+   "ort": "Lengnau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-surbtal-wuerenlingen.ch/lengnau/",
+   "email": "sekretariat@pfarrei-lengnau-freienwil.ch",
+   "telefon": "056 241 14 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lengnau",
+    "Freienwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "Lengnau"
+    },
+    {
+     "name": "Kapelle Freienwil",
+     "ort": "Freienwil"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-surbtal-wuerenlingen.ch/lengnau/"
+  },
+  {
+   "name": "Pfarrei Herz Jesu Lenzburg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Lenzburg",
+   "strasse": "Bahnhofstrasse 23",
+   "plz": "5600",
+   "ort": "Lenzburg",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://pastoralraum-lenzburg.ch/kirchen-zentren/",
+   "email": "sekretariatlenzburg@kathlenzburg.ch",
+   "telefon": "062 885 05 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Herz Jesu Kirche",
+     "strasse": "Bahnhofstrasse 23",
+     "plz": "5600",
+     "ort": "Lenzburg"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-lenzburg.ch/kirchen-zentren/"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul Leuggern",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Kirchplatz 7",
+   "plz": "5316",
+   "ort": "Leuggern",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-aare-rhein.ch/leuggern.html",
+   "email": "leuggern@kath-aare-rhein.ch",
+   "telefon": "056 245 24 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Peter und Paul",
+     "plz": "5316",
+     "ort": "Leuggern"
+    },
+    {
+     "name": "Kapelle Full",
+     "ort": "Full-Reuenthal"
+    },
+    {
+     "name": "Kapelle Reuenthal",
+     "ort": "Full-Reuenthal"
+    },
+    {
+     "name": "Kapelle Gippingen",
+     "ort": "Leuggern"
+    },
+    {
+     "name": "Kapelle Hettenschwil",
+     "ort": "Leuggern"
+    }
+   ],
+   "quelleUrl": "https://www.kath-aare-rhein.ch/besondere-orte-2448.html"
+  },
+  {
+   "name": "Pfarrei St. Leodegar Lunkhofen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bremgarten-Reusstal",
+   "strasse": "Chileweg 3",
+   "plz": "8917",
+   "ort": "Oberlunkhofen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-bremgarten-reusstal.ch/lunkhofen/",
+   "email": "kath.pfarramt.lunkhofen@bluewin.ch",
+   "telefon": "056 634 11 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberlunkhofen",
+    "Unterlunkhofen",
+    "Arni",
+    "Islisberg",
+    "Rottenschwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Leodegar",
+     "ort": "Oberlunkhofen"
+    },
+    {
+     "name": "Ökumenische Kirche Arni",
+     "ort": "Arni"
+    },
+    {
+     "name": "Kapelle Islisberg",
+     "ort": "Islisberg"
+    },
+    {
+     "name": "Kapelle Rottenschwil",
+     "ort": "Rottenschwil"
+    }
+   ],
+   "quelleUrl": "https://kath-bremgarten-reusstal.ch/lunkhofen/"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Meisterschwanden-Fahrwangen-Seengen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Erusbach – Hallwilersee",
+   "strasse": "Flurengasse 6",
+   "plz": "5616",
+   "ort": "Meisterschwanden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreibruderklaus.ch/",
+   "email": "sekretariat@pfarreibruderklaus.ch",
+   "telefon": "056 667 14 86",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Meisterschwanden",
+    "Fahrwangen",
+    "Seengen"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Bruder Klaus",
+     "ort": "Meisterschwanden"
+    },
+    {
+     "name": "Kapelle Bruder Klaus",
+     "ort": "Seengen"
+    }
+   ],
+   "quelleUrl": "https://www.pfarreibruderklaus.ch/pfarrei/pfarrkirche"
+  },
+  {
+   "name": "Pfarrei St. Johannes der Täufer Mellingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Mellingen",
+   "strasse": "Kleine Kirchgasse 28",
+   "plz": "5507",
+   "ort": "Mellingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-mellingen.ch/mellingen/",
+   "email": "pfarramt.mellingen@pastoralraum-mellingen.ch",
+   "telefon": "056 491 00 82",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stadtpfarrkirche St. Johannes",
+     "ort": "Mellingen"
+    },
+    {
+     "name": "Antoniuskapelle",
+     "ort": "Mellingen"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-mellingen.ch/mellingen/"
+  },
+  {
+   "name": "Pfarrei St. Anna Menziken",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargau Süd",
+   "strasse": "Mühlebühlstrasse 5",
+   "plz": "5737",
+   "ort": "Menziken",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-menziken.ch",
+   "email": "st.anna@kath-menziken.ch",
+   "telefon": "062 765 48 00",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Vitus Merenschwand",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Bachweg 3",
+   "plz": "5634",
+   "ort": "Merenschwand",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-merenschwand@pastoralraum-muri.ch",
+   "telefon": "056 664 12 64",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Remigius Mettau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Pfarrhausweg 9",
+   "plz": "5274",
+   "ort": "Mettau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-kirche-mega.ch",
+   "email": "pfarramt-mettau-gansingen@bluewin.ch",
+   "telefon": "062 875 11 16",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Leodegar Möhlin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Möhlinbach",
+   "strasse": "Eihornstrasse 3",
+   "plz": "4313",
+   "ort": "Möhlin",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.moehlinbach.ch",
+   "email": "pfarramt.moehlin@moehlinbach.ch",
+   "telefon": "061 851 10 54",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Anna Mühlau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Kirchstrasse 3",
+   "plz": "5643",
+   "ort": "Sins",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "email": "sekretariat@pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 11 41",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Martin Mumpf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Hauptstrasse 16",
+   "plz": "4322",
+   "ort": "Mumpf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "pfarramt.mumpf@ssvf.ch",
+   "telefon": "062 873 16 50",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Goar Muri",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Muri AG und Umgebung",
+   "strasse": "Kirchbühlstrasse 10",
+   "plz": "5630",
+   "ort": "Muri",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-muri.ch",
+   "email": "pfarrei-muri@pastoralraum-muri.ch",
+   "telefon": "056 675 40 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Josef Neuenhof",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Glärnischstrasse 12",
+   "plz": "5432",
+   "ort": "Neuenhof",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/neuenhof",
+   "email": "pfarramt@pfarrei-neuenhof.ch",
+   "telefon": "056 416 00 90",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Martin Niederwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Schulweg 3",
+   "plz": "5524",
+   "ort": "Niederwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-niederwil.ch/",
+   "email": "pfarramt-niederwil@bluewin.ch",
+   "telefon": "056 622 10 81",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "Niederwil"
+    },
+    {
+     "name": "Kapelle Maria-Hilf",
+     "ort": "Niederwil"
+    },
+    {
+     "name": "Kapelle Heilig Kreuz",
+     "ort": "Niederwil"
+    }
+   ],
+   "quelleUrl": "https://www.kath-niederwil.ch/testverzeichnis/kirchen-und-kapellen"
+  },
+  {
+   "name": "Pfarrei Liebfrauen Nussbaumen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Siggenthal",
+   "strasse": "Birkenstrasse 2",
+   "plz": "5415",
+   "ort": "Nussbaumen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-siggenthal.ch",
+   "email": "sekretariat@pastoralraum-siggenthal.ch",
+   "telefon": "056 290 11 55",
+   "gottesdienste": "So 10:45",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Liebfrauenkirche",
+     "ort": "Nussbaumen"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-siggenthal.ch/angebote/gottesdienste/sonn-und-feiertage.html"
+  },
+  {
+   "name": "Pfarrei Peter und Paul Obermumpf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Rank 5",
+   "plz": "4324",
+   "ort": "Obermumpf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "pfarramt.obermumpf@ssvf.ch",
+   "telefon": "062 873 33 66",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Rupert Oberrüti",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Kleinmatt 2",
+   "plz": "5647",
+   "ort": "Oberrüti",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 12 05",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Michael Oberwil-Lieli",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Mutschellen",
+   "strasse": "Kirchweg 41",
+   "plz": "8966",
+   "ort": "Oberwil-Lieli",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathmutschellen.ch/oberwil-lieli/",
+   "email": "pfarramt.oberwil-lieli@kathmutschellen.ch",
+   "telefon": "056 633 14 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberwil",
+    "Lieli"
+   ],
+   "kirchen": [
+    {
+     "name": "Michaelskirche",
+     "ort": "Oberwil-Lieli"
+    }
+   ],
+   "quelleUrl": "https://kathmutschellen.ch/oberwil-lieli/"
+  },
+  {
+   "name": "Pfarrei Kosmas und Damian Oeschgen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Mitteldorfstrasse 86",
+   "plz": "5072",
+   "ort": "Oeschgen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "pfarramt@kath-oeschgen.ch",
+   "telefon": "062 871 11 42",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Josef Rheinfelden",
+   "art": "pfarrei",
+   "strasse": "Hermann-Keller-Strasse 10",
+   "plz": "4310",
+   "ort": "Rheinfelden",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-rheinfelden.ch",
+   "email": "sekretariat@pfarrei-rheinfelden.ch",
+   "telefon": "061 836 95 55",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Martin Rohrdorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Rohrdorferberg",
+   "strasse": "Ringstrasse 14",
+   "plz": "5452",
+   "ort": "Oberrohrdorf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathrb.ch/pfarrei-rohrdorf/",
+   "email": "pfarramt.rohrdorf@kathrb.ch",
+   "telefon": "056 496 65 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin",
+     "ort": "Oberrohrdorf"
+    },
+    {
+     "name": "Kirche Gut Hirt",
+     "ort": "Niederrohrdorf"
+    }
+   ],
+   "quelleUrl": "https://kathrb.ch/pfarrei-rohrdorf/gottesdienste/"
+  },
+  {
+   "name": "Pfarrei St. Paul Rothrist",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargau West",
+   "strasse": "Bahnhofstrasse 51",
+   "plz": "4663",
+   "ort": "Aarburg",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-aarburg-rothrist.ch",
+   "email": "info@kath-aaro.ch",
+   "telefon": "062 791 51 82",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Christkönig Rudolfstetten-Bergdietikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Mutschellen",
+   "strasse": "Alte Bremgartenstrasse 14",
+   "plz": "8964",
+   "ort": "Rudolfstetten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathmutschellen.ch/rudolfstetten/",
+   "email": "pfarramt.berikon@kathmutschellen.ch",
+   "telefon": "056 536 59 90",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rudolfstetten (ohne Friedlisberg)",
+    "Bergdietikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Christkönig",
+     "ort": "Rudolfstetten"
+    },
+    {
+     "name": "Pfarreizentrum Bergli (mit Kapelle)",
+     "strasse": "Im Schlittental 2",
+     "plz": "8962",
+     "ort": "Bergdietikon"
+    }
+   ],
+   "quelleUrl": "https://kathmutschellen.ch/rudolfstetten/"
+  },
+  {
+   "name": "Pfarrei Heilig Kreuz Sarmenstorf",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Erusbach – Hallwilersee",
+   "strasse": "Büttikerstrasse 1",
+   "plz": "5614",
+   "ort": "Sarmenstorf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-sarmenstorf.ch",
+   "email": "pfarramt.sun@bluewin.ch",
+   "telefon": "056 667 20 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Schneisingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zurzach-Studenland",
+   "strasse": "Rindelstrasse 5",
+   "plz": "5425",
+   "ort": "Schneisingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-zurzach-studenland.ch/schneisingen/",
+   "email": "pfarrei.schneisingen-siglistorf@kath-zurzach-studenland.ch",
+   "telefon": "056 241 10 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schneisingen",
+    "Siglistorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Nikolaus",
+     "ort": "Schneisingen"
+    },
+    {
+     "name": "Kapelle St. Antonius",
+     "ort": "Schneisingen"
+    },
+    {
+     "name": "Kapelle St. Fridolin",
+     "ort": "Siglistorf"
+    }
+   ],
+   "quelleUrl": "https://kath-zurzach-studenland.ch/schneisingen/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei Heilige Familie Schöftland",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Aarau",
+   "strasse": "Birkenweg 8",
+   "plz": "5040",
+   "ort": "Schöftland",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aarau.ch/schoeftland/",
+   "email": "pfarramt@pfarrei-schoeftland.ch",
+   "telefon": "062 721 12 13",
+   "gottesdienste": "So 10:00; Sa 18:30 (Kölliken)",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Heilige Familie",
+     "ort": "Schöftland"
+    },
+    {
+     "name": "Kirche Mutter Gottes",
+     "ort": "Kölliken"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-aarau.ch/schoeftland/"
+  },
+  {
+   "name": "Pfarrei St. Leodegar Schupfart",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Kirchgasse 20",
+   "plz": "4325",
+   "ort": "Schupfart",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "pfarramt.schupfart@ssvf.ch",
+   "telefon": "062 871 14 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Antonius von Padua Schwaderloch",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aare-Rhein",
+   "strasse": "Kirchweg 221",
+   "plz": "5325",
+   "ort": "Leibstadt",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-aare-rhein.ch/schwaderloch.html",
+   "email": "schwaderloch@kath-aare-rhein.ch",
+   "telefon": "056 247 11 30",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Theresia Seon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Lenzburg",
+   "strasse": "Birchmattstrasse 22",
+   "plz": "5703",
+   "ort": "Seon",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://pastoralraum-lenzburg.ch/kirchen-zentren/",
+   "email": "sekretariatseon@kathlenzburg.ch",
+   "telefon": "062 885 05 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Theresia Kirche",
+     "strasse": "Birchmattstrasse 22",
+     "plz": "5703",
+     "ort": "Seon"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-lenzburg.ch/kirchen-zentren/"
+  },
+  {
+   "name": "Pfarrei Mariä Geburt Sins",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Freiamt",
+   "strasse": "Kirchstrasse 3",
+   "plz": "5643",
+   "ort": "Sins",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-oberesfreiamt.ch",
+   "email": "sekretariat@pastoralraum-oberesfreiamt.ch",
+   "telefon": "041 787 11 41",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Kosmas und Damian Spreitenbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Ratzengasse 3",
+   "plz": "8957",
+   "ort": "Spreitenbach",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/spreitenbach",
+   "email": "info@kathspreitenbach.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Stein",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Schulstrasse 5",
+   "plz": "4332",
+   "ort": "Stein",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "rkpfarramtstein@rkeiken-stein.ch",
+   "telefon": "062 873 16 52",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Vinzenz Stetten",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Am Rohrdorferberg",
+   "strasse": "Unterdorfstrasse 7",
+   "plz": "5608",
+   "ort": "Stetten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kathrb.ch/pfarrei-stetten/",
+   "email": "pfarramt.stetten@kathrb.ch",
+   "telefon": "056 496 13 84",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Vinzenz",
+     "ort": "Stetten"
+    }
+   ],
+   "quelleUrl": "https://kathrb.ch/pfarrei-stetten/gottesdienste/"
+  },
+  {
+   "name": "Pfarrei St. Maria Strengelbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargau West",
+   "strasse": "Mühlethalstrasse 13",
+   "plz": "4800",
+   "ort": "Zofingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathzofingen.ch",
+   "email": "info@kathzofingen.ch",
+   "telefon": "062 746 20 60",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Heilig Geist Suhr-Gränichen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Aarau",
+   "strasse": "Tramstrasse 38",
+   "plz": "5034",
+   "ort": "Suhr",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aarau.ch/suhr/",
+   "email": "pfarramt@pfarrei-suhr.ch",
+   "telefon": "062 842 90 79",
+   "gottesdienste": "So 10:00; Sa 18:15 (Töndler Gränichen)",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Suhr",
+    "Gränichen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Heilig Geist",
+     "ort": "Suhr"
+    },
+    {
+     "name": "Töndler",
+     "ort": "Gränichen"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-aarau.ch/suhr/"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul Sulz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Laufenburg",
+   "strasse": "Chilegass 7",
+   "plz": "5085",
+   "ort": "Sulz",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathkirche-sulz.ch",
+   "email": "pfarramtsulz@bluewin.ch",
+   "telefon": "062 875 12 28",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Wendelin Tägerig",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Mellingen",
+   "strasse": "Alte Poststrasse 6",
+   "plz": "5522",
+   "ort": "Tägerig",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-mellingen.ch/taegerig/",
+   "email": "pfarramt.taegerig@pastoralraum-mellingen.ch",
+   "telefon": "056 491 00 82",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tägerig"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Wendelin",
+     "ort": "Tägerig"
+    },
+    {
+     "name": "Lourdes-Kapelle",
+     "ort": "Tägerig"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-mellingen.ch/taegerig/"
+  },
+  {
+   "name": "Pfarrei Christ König Turgi",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Wasserschloss",
+   "strasse": "Kinziggrabenstrasse 2",
+   "plz": "5412",
+   "ort": "Gebenstorf",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-wasserschloss.ch/ueber-uns/gebenstorf-turgi",
+   "email": "sekretariat.gebenstorf@kathkirchegetu.ch",
+   "telefon": "056 223 10 16",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Christkönigkirche",
+     "ort": "Turgi"
+    }
+   ],
+   "quelleUrl": "https://kath-wasserschloss.ch/raeumlichkeiten/turgi"
+  },
+  {
+   "name": "Pfarrei St. Georg Unterendingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Surbtal-Würenlingen",
+   "strasse": "Alte Surbtalstrasse 26",
+   "plz": "5305",
+   "ort": "Unterendingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-surbtal-wuerenlingen.ch/unterendingen/",
+   "email": "sekretariat@pfarrei-unterendingen.ch",
+   "telefon": "056 242 11 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Georg",
+     "ort": "Unterendingen"
+    },
+    {
+     "name": "Kapelle Tegerfelden",
+     "ort": "Tegerfelden"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-surbtal-wuerenlingen.ch/unterendingen/"
+  },
+  {
+   "name": "Pfarrei Herz Jesu Untersiggenthal",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Siggenthal",
+   "strasse": "Rebbergstrasse 21",
+   "plz": "5417",
+   "ort": "Untersiggenthal",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-siggenthal.ch",
+   "email": "sekretariat@pastoralraum-siggenthal.ch",
+   "telefon": "056 288 17 62",
+   "gottesdienste": "Sa 18:00; So 10:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Herz Jesu",
+     "ort": "Untersiggenthal"
+    }
+   ],
+   "quelleUrl": "https://www.pastoralraum-siggenthal.ch/angebote/gottesdienste/sonn-und-feiertage.html"
+  },
+  {
+   "name": "Pfarrei St. Peter und Paul Villmergen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Erusbach – Hallwilersee",
+   "strasse": "Kirchgasse 5",
+   "plz": "5612",
+   "ort": "Villmergen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-villmergen.ch/",
+   "email": "pfarramt@pfarrei-villmergen.ch",
+   "telefon": "056 622 16 79",
+   "gottesdienste": "So 10:00; So 19:00; Mo 19:00; Mi 09:00; Fr 19:00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Villmergen",
+    "Hilfikon",
+    "Büttikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Peter und Paul",
+     "ort": "Villmergen"
+    },
+    {
+     "name": "Nothelferkapelle",
+     "ort": "Villmergen"
+    },
+    {
+     "name": "Kapelle Büttikon",
+     "ort": "Büttikon"
+    },
+    {
+     "name": "Kapelle Hilfikon",
+     "ort": "Hilfikon"
+    }
+   ],
+   "quelleUrl": "https://www.pfarrei-villmergen.ch/gottesdienstordnung"
+  },
+  {
+   "name": "Pfarrei St. Sebastian Wallbach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Mittleres Fricktal",
+   "strasse": "Kirchstrasse 17",
+   "plz": "4323",
+   "ort": "Wallbach",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-mittleresfricktal.ch",
+   "email": "pfarramt.wallbach@ssvf.ch",
+   "telefon": "061 861 11 19",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Nikolaus Waltenschwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Schulhausstrasse",
+   "plz": "5622",
+   "ort": "Waltenschwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-waltenschwil.ch/",
+   "email": "kath.pfarramt-waltenschwil@bluewin.ch",
+   "telefon": "056 622 35 42",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Niklaus",
+     "ort": "Waltenschwil"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-waltenschwil.ch/"
+  },
+  {
+   "name": "Pfarrei St. Michael Wegenstetten",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Möhlinbach",
+   "strasse": "Kirchrain 9",
+   "plz": "4317",
+   "ort": "Wegenstetten",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.moehlinbach.ch",
+   "email": "pfarramt.wegenstetten@moehlinbach.ch",
+   "telefon": "061 871 04 10",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Antonius von Padua Wettingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Antoniusstrasse 12",
+   "plz": "5430",
+   "ort": "Wettingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/kath-wettingen",
+   "email": "st.anton@kath-wettingen.ch",
+   "telefon": "056 437 08 47",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Sebastian Wettingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Schartenstrasse 155",
+   "plz": "5430",
+   "ort": "Wettingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/kath-wettingen",
+   "email": "st.sebastian@kath-wettingen.ch",
+   "telefon": "056 437 08 57",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Antonius von Padua Wildegg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Lenzburg",
+   "strasse": "Strohegg 2",
+   "plz": "5103",
+   "ort": "Wildegg",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://pastoralraum-lenzburg.ch/kirchen-zentren/",
+   "email": "sekretariatwildegg@kathlenzburg.ch",
+   "telefon": "062 885 05 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "St. Antonius Kirche",
+     "strasse": "Strohegg 2",
+     "plz": "5103",
+     "ort": "Wildegg"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-lenzburg.ch/kirchen-zentren/"
+  },
+  {
+   "name": "Pfarrei St. Maria Königin Windisch",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Brugg-Windisch",
+   "strasse": "Hauserstrasse 18",
+   "plz": "5210",
+   "ort": "Windisch",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://kathbrugg.ch/ueber-uns/kirchenzentren/st-maria-koenigin-windisch/",
+   "email": "kirchenzentrum.windisch@kathbrugg.ch",
+   "telefon": "056 460 00 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchenzentrum St. Maria Königin",
+     "strasse": "Hauserstrasse 18",
+     "plz": "5210",
+     "ort": "Windisch"
+    }
+   ],
+   "quelleUrl": "https://kathbrugg.ch/ueber-uns/kirchenzentren/st-maria-koenigin-windisch/"
+  },
+  {
+   "name": "Pfarrei St. Oswald Wislikofen-Rümikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zurzach-Studenland",
+   "strasse": "Rebenstrasse 153",
+   "plz": "5463",
+   "ort": "Wislikofen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-zurzach-studenland.ch/wislikofen/",
+   "email": "pfarrei.kaiserstuhl-wislikofen@kath-zurzach-studenland.ch",
+   "telefon": "056 243 18 70",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wislikofen",
+    "Rümikon",
+    "Mellstorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Oswald (Propstei Wislikofen)",
+     "ort": "Wislikofen"
+    },
+    {
+     "name": "Kapelle St. Anna",
+     "ort": "Rümikon"
+    }
+   ],
+   "quelleUrl": "https://kath-zurzach-studenland.ch/wislikofen/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei St. Martin Wittnau",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Hauptstrasse 56",
+   "plz": "5064",
+   "ort": "Wittnau",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "pfarrei.wittnau@yetnet.ch",
+   "telefon": "062 871 41 10",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Leonhard Wohlen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Unteres Freiamt",
+   "strasse": "Chilegässli 2",
+   "plz": "5610",
+   "ort": "Wohlen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarreiwohlen.ch/",
+   "email": "sekretariat@pfarreiwohlen.ch",
+   "telefon": "056 619 16 61",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Leonhard",
+     "ort": "Wohlen"
+    },
+    {
+     "name": "St. Anna-Kapelle",
+     "ort": "Wohlen"
+    },
+    {
+     "name": "Kapelle Anglikon",
+     "ort": "Wohlen"
+    },
+    {
+     "name": "Friedhofkirche",
+     "ort": "Wohlen"
+    }
+   ],
+   "quelleUrl": "https://www.pfarreiwohlen.ch/kirchengebaeude"
+  },
+  {
+   "name": "Pfarrei St. Leodegar Wohlenschwil-Mägenwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Mellingen",
+   "strasse": "Vogelsangstrasse 2",
+   "plz": "5512",
+   "ort": "Wohlenschwil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-mellingen.ch/wohlenschwil-maegenwil/",
+   "email": "pfarramt.wohlenschwil@pastoralraum-mellingen.ch",
+   "telefon": "056 491 00 82",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wohlenschwil",
+    "Mägenwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Leodegar",
+     "ort": "Wohlenschwil"
+    },
+    {
+     "name": "Loretokapelle",
+     "ort": "Mägenwil"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-mellingen.ch/wohlenschwil-maegenwil/"
+  },
+  {
+   "name": "Pfarrei St. Mauritius Wölflinswil-Oberhof",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Stöckli 29",
+   "plz": "5063",
+   "ort": "Wölflinswil",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "telefon": "062 877 14 24",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Michael Würenlingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Surbtal-Würenlingen",
+   "strasse": "Kirchweg 10",
+   "plz": "5303",
+   "ort": "Würenlingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-surbtal-wuerenlingen.ch/wuerenlingen/",
+   "email": "sekretariat@pfarrei-wuerenlingen.ch",
+   "telefon": "056 281 11 28",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Michael",
+     "ort": "Würenlingen"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-surbtal-wuerenlingen.ch/wuerenlingen/"
+  },
+  {
+   "name": "Pfarrei St. Maria Würenlos",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargauer Limmattal",
+   "strasse": "Schulstrasse 21",
+   "plz": "5436",
+   "ort": "Würenlos",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.pastoralraum-aargauer-limmattal.ch/wuerenlos",
+   "email": "sekretariat@kath-wuerenlos.ch",
+   "telefon": "056 424 20 20",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Karl Borromäus Zeihen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberes Fricktal",
+   "strasse": "Kirchweg 1",
+   "plz": "5079",
+   "ort": "Zeihen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-oberesfricktal.ch",
+   "email": "zeihen@ssvhom.ch",
+   "telefon": "062 876 11 45",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Agatha Zeiningen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Möhlinbach",
+   "strasse": "Kirchweg 1",
+   "plz": "4314",
+   "ort": "Zeiningen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.moehlinbach.ch",
+   "email": "pfarramt.zeiningen@moehlinbach.ch",
+   "telefon": "061 851 11 17",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei Christkönig Zofingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Aargau West",
+   "strasse": "Mühlethalstrasse 13",
+   "plz": "4800",
+   "ort": "Zofingen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.kathzofingen.ch",
+   "email": "info@kathzofingen.ch",
+   "telefon": "062 746 20 60",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  },
+  {
+   "name": "Pfarrei St. Martin Zufikon",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bremgarten-Reusstal",
+   "strasse": "Bachstrasse 20",
+   "plz": "5621",
+   "ort": "Zufikon",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-bremgarten-reusstal.ch/zufikon/",
+   "email": "sekretariat@pfarreizufikon.ch",
+   "telefon": "056 633 14 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Martin",
+     "ort": "Zufikon"
+    },
+    {
+     "name": "Emauskapelle",
+     "ort": "Zufikon"
+    }
+   ],
+   "quelleUrl": "https://kath-bremgarten-reusstal.ch/zufikon/kirche-und-gebaeude/"
+  },
+  {
+   "name": "Pfarrei St. Verena Zurzach",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zurzach-Studenland",
+   "strasse": "Hauptstrasse 42",
+   "plz": "5330",
+   "ort": "Bad Zurzach",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://kath-zurzach-studenland.ch/bad-zurzach/",
+   "email": "sekretariat@kath-zurzach-studenland.ch",
+   "telefon": "056 269 75 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bad Zurzach",
+    "Rietheim",
+    "Rekingen",
+    "Mellikon"
+   ],
+   "kirchen": [
+    {
+     "name": "Verenamünster",
+     "ort": "Bad Zurzach"
+    },
+    {
+     "name": "Obere Kirche",
+     "ort": "Bad Zurzach"
+    },
+    {
+     "name": "Schlosskapelle Mellikon",
+     "ort": "Mellikon"
+    },
+    {
+     "name": "Ökumenisches Zentrum Trotte",
+     "ort": "Rekingen"
+    }
+   ],
+   "quelleUrl": "https://kath-zurzach-studenland.ch/bad-zurzach/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei St. Georg Zuzgen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Möhlinbach",
+   "strasse": "Kirchgasse 2",
+   "plz": "4315",
+   "ort": "Zuzgen",
+   "kanton": "AG",
+   "adresseIstKirche": false,
+   "website": "https://www.moehlinbach.ch",
+   "email": "pfarramt.zuzgen@moehlinbach.ch",
+   "telefon": "061 871 17 71",
+   "sprache": "de",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien-1"
+  }
+ ]
+}

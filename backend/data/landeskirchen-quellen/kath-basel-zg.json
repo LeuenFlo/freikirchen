@@ -1,0 +1,578 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Pfarrei St. Wendelin Allenwinden",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Lorze",
+   "strasse": "Dorfstrasse 12",
+   "plz": "6319",
+   "ort": "Allenwinden",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-allenwinden.ch",
+   "email": "sekretariat@pfarrei-allenwinden.ch",
+   "telefon": "041 711 16 05",
+   "gottesdienste": "So 09:00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Wendelin",
+     "ort": "Allenwinden"
+    }
+   ],
+   "quelleUrl": "https://pfarrei-allenwinden.ch/gottesdienste/"
+  },
+  {
+   "name": "Pfarrei St. Martin Baar",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Lorze",
+   "strasse": "Kirchgasse 1",
+   "plz": "6340",
+   "ort": "Baar",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "lat": 47.193167,
+   "lon": 8.522528,
+   "website": "https://www.pfarrei-baar.ch",
+   "email": "sekretariat@pfarrei-baar.ch",
+   "telefon": "041 769 71 40",
+   "gottesdienste": "Sa 18:00; So 10:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Martin",
+     "strasse": "Kirchgasse 1",
+     "plz": "6340",
+     "ort": "Baar",
+     "lat": 47.193167,
+     "lon": 8.522528,
+     "gottesdienste": "Sa 18:00; So 10:30"
+    },
+    {
+     "name": "Kirche St. Thomas",
+     "strasse": "Talacherstrasse 19",
+     "plz": "6340",
+     "ort": "Baar",
+     "lat": 47.181844,
+     "lon": 8.535411,
+     "gottesdienste": "So 09:00 (2. und 4. Sonntag)"
+    },
+    {
+     "name": "Kirche St. Maria Walterswil",
+     "ort": "Baar",
+     "lat": 47.210133,
+     "lon": 8.557331,
+     "gottesdienste": "So 09:30"
+    },
+    {
+     "name": "Kapelle St. Anna",
+     "ort": "Baar",
+     "lat": 47.192931,
+     "lon": 8.522311,
+     "gottesdienste": "Mi 09:00"
+    }
+   ],
+   "quelleUrl": "https://www.pfarrei-baar.ch/kirchen-und-kapellen/"
+  },
+  {
+   "name": "Pfarrei St. Jakob Cham",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Lorze",
+   "strasse": "Kirchbühl 10",
+   "plz": "6330",
+   "ort": "Cham",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-cham.ch",
+   "email": "pfarramt@pfarrei-cham.ch",
+   "telefon": "041 780 38 38",
+   "gottesdienste": "Sa 18:00; So 09:00; So 10:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Jakob",
+     "strasse": "Kirchbühl",
+     "plz": "6330",
+     "ort": "Cham",
+     "gottesdienste": "Sa 18:00; So 09:00; So 10:30"
+    },
+    {
+     "name": "Kirche St. Mauritius Niederwil",
+     "ort": "Cham"
+    }
+   ],
+   "quelleUrl": "https://pfarrei-cham.ch/kirchen/"
+  },
+  {
+   "name": "Pfarrei Heilig Geist Hünenberg",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Lorze",
+   "strasse": "Maihölzli 3a",
+   "plz": "6331",
+   "ort": "Hünenberg",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-huenenberg.ch",
+   "email": "sekretariat@pfarrei-huenenberg.ch",
+   "telefon": "041 784 22 88",
+   "gottesdienste": "Sa 17:00; So 09:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Heilig Geist",
+     "ort": "Hünenberg",
+     "gottesdienste": "Sa 17:00; So 09:30"
+    },
+    {
+     "name": "Kirche St. Wolfgang",
+     "ort": "Hünenberg"
+    },
+    {
+     "name": "Weinrebenkapelle",
+     "ort": "Hünenberg",
+     "gottesdienste": "Di 09:00"
+    }
+   ],
+   "quelleUrl": "https://www.pfarrei-huenenberg.ch/wer-wir-sind/ueber-uns/kirchen-und-kapellen"
+  },
+  {
+   "name": "Pfarrei Johannes der Täufer Menzingen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Berg",
+   "strasse": "Holzhäusernstrasse 1",
+   "plz": "6313",
+   "ort": "Menzingen",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-menzingen.ch",
+   "email": "pfarramt@pfarrei-menzingen.ch",
+   "telefon": "041 757 00 80",
+   "gottesdienste": "So 10:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Johannes der Täufer",
+     "ort": "Menzingen",
+     "gottesdienste": "So 10:15"
+    },
+    {
+     "name": "Kirche St. Karl Borromäus Finstersee",
+     "ort": "Finstersee"
+    },
+    {
+     "name": "Kapelle St. Anna",
+     "ort": "Menzingen"
+    }
+   ],
+   "quelleUrl": "https://pfarrei-menzingen.ch/organisation/gebaeude/"
+  },
+  {
+   "name": "Pfarrei Maria Geburt Neuheim",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Berg",
+   "strasse": "Dorfplatz 13",
+   "plz": "6345",
+   "ort": "Neuheim",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-neuheim.ch",
+   "email": "pfarramt@pfarrei-neuheim.ch",
+   "telefon": "041 755 25 15",
+   "gottesdienste": "So 09:00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Maria Geburt",
+     "ort": "Neuheim",
+     "gottesdienste": "So 09:00"
+    }
+   ],
+   "quelleUrl": "https://pfarrei-neuheim.ch/gottesdienste-feiern/"
+  },
+  {
+   "name": "Pfarrei Peter und Paul Oberägeri",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Berg",
+   "strasse": "Bachweg 13",
+   "plz": "6315",
+   "ort": "Oberägeri",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-oberaegeri.ch",
+   "email": "pfarramt@pfarrei-oberaegeri.ch",
+   "telefon": "041 750 30 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberägeri",
+    "Morgarten",
+    "St. Jost",
+    "Alosen"
+   ],
+   "quelleUrl": "https://www.pastoralraum-zug-berg.ch/pfarreien"
+  },
+  {
+   "name": "Pfarrei Bruder Klaus Oberwil bei Zug",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Walchwil",
+   "strasse": "Bruder-Klausen-Weg 2",
+   "plz": "6317",
+   "ort": "Oberwil bei Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/bruder-klaus-oberwil-bei-zug",
+   "email": "pfarramt.bruderklaus@kath-zug.ch",
+   "telefon": "041 726 60 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Bruder Klaus",
+     "strasse": "Bruder-Klausen-Weg",
+     "plz": "6317",
+     "ort": "Oberwil bei Zug"
+    }
+   ],
+   "quelleUrl": "https://katholisch-zug-walchwil.ch/meine-kirche/kirchgemeinde-zug/liegenschaften"
+  },
+  {
+   "name": "Pfarrei St. Verena Risch",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zugersee Südwest",
+   "strasse": "Rischerstrasse 23",
+   "plz": "6343",
+   "ort": "Risch",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://pastoralraum-zugersee.ch/pfarrei-risch/",
+   "email": "pfarramt.risch@pastoralraum-zugersee.ch",
+   "telefon": "041 790 11 52",
+   "gottesdienste": "So 10:30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberrisch",
+    "Stockeri",
+    "Risch",
+    "Buonas",
+    "Dersbach",
+    "Holzhäusern",
+    "Rotkreuz (Ortsteile am Zugersee)"
+   ],
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Verena",
+     "strasse": "Rischerstrasse 23",
+     "plz": "6343",
+     "ort": "Risch",
+     "gottesdienste": "So 10:30"
+    },
+    {
+     "name": "Kapelle St. Wendelin Holzhäusern",
+     "ort": "Holzhäusern",
+     "gottesdienste": "Sa 17:00"
+    },
+    {
+     "name": "Kapelle St. German Buonas",
+     "ort": "Buonas"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-zugersee.ch/gottesdienste-im-pastoralraum/"
+  },
+  {
+   "name": "Pfarrei Unsere Liebe Frau vom Rosenkranz Rotkreuz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zugersee Südwest",
+   "strasse": "Kirchweg 5",
+   "plz": "6343",
+   "ort": "Rotkreuz",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pastoralraum-zugersee.ch/pfarrei-rotkreuz/",
+   "email": "pfarramt.rotkreuz@pastoralraum-zugersee.ch",
+   "telefon": "041 790 13 83",
+   "gottesdienste": "So 10:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Unsere Liebe Frau vom Rosenkranz",
+     "ort": "Rotkreuz",
+     "gottesdienste": "So 10:15; Mi 09:00"
+    }
+   ],
+   "quelleUrl": "https://pastoralraum-zugersee.ch/gottesdienste-im-pastoralraum/"
+  },
+  {
+   "name": "Pfarrei St. Matthias Steinhausen",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Lorze",
+   "strasse": "Dorfplatz 1",
+   "plz": "6312",
+   "ort": "Steinhausen",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-steinhausen.ch",
+   "email": "kath.pfarramt@pfarrei-steinhausen.ch",
+   "telefon": "041 741 84 54",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Matthias",
+     "ort": "Steinhausen"
+    },
+    {
+     "name": "Don Bosco Kirche (Zentrum Chilematt)",
+     "ort": "Steinhausen"
+    }
+   ],
+   "quelleUrl": "https://pfarrei-steinhausen.ch/raeumlichkeiten/"
+  },
+  {
+   "name": "Pfarrei Heilige Familie Unterägeri",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Berg",
+   "strasse": "Alte Landstrasse 102",
+   "plz": "6314",
+   "ort": "Unterägeri",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://kath-unteraegeri.ch",
+   "email": "pfarramt@pfarrei-unteraegeri.ch",
+   "telefon": "041 754 57 77",
+   "gottesdienste": "Sa 18:15; So 10:15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche Heilige Familie",
+     "ort": "Unterägeri",
+     "gottesdienste": "So 10:15"
+    },
+    {
+     "name": "Marienkirche",
+     "ort": "Unterägeri",
+     "gottesdienste": "Sa 18:15; Mi 09:15"
+    },
+    {
+     "name": "Chlösterli",
+     "ort": "Unterägeri",
+     "gottesdienste": "Fr 10:15"
+    }
+   ],
+   "quelleUrl": "https://kath-unteraegeri.ch/gottesdienstordnung/"
+  },
+  {
+   "name": "Pfarrei St. Johannes der Täufer Walchwil",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Walchwil",
+   "strasse": "Kirchgasse 8",
+   "plz": "6318",
+   "ort": "Walchwil",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/st-johannes-der-taeufer-walchwil",
+   "email": "sekretariat@pfarrei-walchwil.ch",
+   "telefon": "041 758 11 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Johannes der Täufer",
+     "ort": "Walchwil"
+    },
+    {
+     "name": "Antoniuskapelle",
+     "ort": "Walchwil"
+    }
+   ],
+   "quelleUrl": "https://katholisch-zug-walchwil.ch/meine-kirche/kirchgemeinde-walchwil/liegenschaften"
+  },
+  {
+   "name": "Pfarrei Gut Hirt Zug",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Walchwil",
+   "strasse": "Baarerstrasse 62",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/gut-hirt-zug",
+   "email": "pfarramt.gut-hirt@kath-zug.ch",
+   "telefon": "041 728 80 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Gut Hirt",
+     "strasse": "Baarerstrasse 62",
+     "plz": "6300",
+     "ort": "Zug"
+    }
+   ],
+   "quelleUrl": "https://katholisch-zug-walchwil.ch/meine-kirche/kirchgemeinde-zug/liegenschaften"
+  },
+  {
+   "name": "Pfarrei St. Johannes der Täufer Zug",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Walchwil",
+   "strasse": "St. Johannes-Strasse 9",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/st-johannes-der-taeufer-zug",
+   "email": "pfarramt.stjohannes@kath-zug.ch",
+   "telefon": "041 741 50 55",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Johannes der Täufer",
+     "strasse": "St. Johannes-Strasse 9",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Ammannsmattkapelle",
+     "strasse": "Zanggenrütiweg",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Schutzengelkapelle",
+     "strasse": "Allmendstrasse",
+     "plz": "6300",
+     "ort": "Zug",
+     "gottesdienste": "Mi 19:00"
+    }
+   ],
+   "quelleUrl": "https://katholisch-zug-walchwil.ch/meine-kirche/kirchgemeinde-zug/liegenschaften"
+  },
+  {
+   "name": "Pfarrei St. Michael Zug",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Zug Walchwil",
+   "strasse": "Kirchenstrasse 17",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/st-michael",
+   "email": "pfarramt.stmichael@kath-zug.ch",
+   "telefon": "041 725 47 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrkirche St. Michael",
+     "ort": "Zug"
+    },
+    {
+     "name": "Kirche St. Oswald",
+     "strasse": "St.-Oswalds-Gasse",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Mariahilfkapelle (bei St. Oswald)",
+     "strasse": "St.-Oswalds-Gasse",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Liebfrauenkapelle",
+     "strasse": "Untere Altstadt 34",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Loretokapelle",
+     "strasse": "Löberenstrasse",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "St. Verenakapelle",
+     "strasse": "Blasenbergstrasse",
+     "plz": "6300",
+     "ort": "Zug"
+    }
+   ],
+   "quelleUrl": "https://katholisch-zug-walchwil.ch/meine-kirche/pfarreien/st-michael/wissenswertes"
+  },
+  {
+   "name": "Kloster Heiligkreuz (Olivetaner-Benediktinerinnen)",
+   "art": "gottesdienstort",
+   "strasse": "Heiligkreuzstrasse 1",
+   "plz": "6330",
+   "ort": "Cham",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-heiligkreuz.ch",
+   "email": "info@kloster-heiligkreuz.ch",
+   "telefon": "041 785 02 00",
+   "gottesdienste": "So 09:00; Fr 19:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche und Kreuzkapelle Heiligkreuz",
+     "strasse": "Heiligkreuzstrasse 1",
+     "plz": "6330",
+     "ort": "Cham"
+    }
+   ],
+   "quelleUrl": "https://www.kloster-heiligkreuz.ch/fileadmin/files/60-Downloads/Agenda-Gottesdienste-Kloster-Heiligkreuz-261116.pdf"
+  },
+  {
+   "name": "Kloster Maria Hilf Gubel (Wallfahrtskirche, Kapuzinerinnen)",
+   "art": "gottesdienstort",
+   "strasse": "Gubel 5",
+   "plz": "6313",
+   "ort": "Menzingen",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-gubel.ch",
+   "email": "info@kloster-gubel.ch",
+   "telefon": "041 757 10 30",
+   "gottesdienste": "So 09:00; Sa 09:00; Di 17:00; Mi 17:00; Do 17:00; Fr 17:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.kloster-gubel.ch/"
+  },
+  {
+   "name": "Mutterhauskirche Institut Menzingen (Schwestern vom Heiligen Kreuz)",
+   "art": "gottesdienstort",
+   "strasse": "Hauptstrasse 11",
+   "plz": "6313",
+   "ort": "Menzingen",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.kloster-menzingen.ch",
+   "telefon": "041 757 41 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kloster-menzingen.ch/angebote/gottesdienste"
+  },
+  {
+   "name": "Klosterkirche St. Anna (Kapuzinerkloster Zug, Gemeinschaft der Seligpreisungen)",
+   "art": "gottesdienstort",
+   "strasse": "Kapuzinergässli 1",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.seligpreisungen.ch",
+   "email": "info@seligpreisungen.ch",
+   "telefon": "041 710 26 22",
+   "gottesdienste": "So 08:00; So 10:30; Di 18:00; Mi 11:30; Do 19:30; Fr 11:30; Sa 11:30",
+   "sprache": "de",
+   "quelleUrl": "https://www.seligpreisungen.ch/gebetszeiten/"
+  },
+  {
+   "name": "Kloster Maria Opferung (Klosterkirche)",
+   "art": "gottesdienstort",
+   "strasse": "Klosterstrasse 2",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.maria-opferung.ch",
+   "email": "pforte@kloster-maria-opferung.ch",
+   "telefon": "041 525 19 19",
+   "gottesdienste": "Mi 07:00",
+   "sprache": "de",
+   "quelleUrl": "https://www.maria-opferung.ch/klosterleben/gottesdienste/"
+  }
+ ]
+}

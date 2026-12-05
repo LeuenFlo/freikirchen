@@ -11,7 +11,7 @@ test('Kategorien der Religionslandkarte → Konfession', () => {
   assert.equal(konfessionAusKategorie('mennonitisch ', 'Mennoniten'), 'frei');
   assert.equal(konfessionAusKategorie('evangelische Migrationskirche', 'El Shalom'), 'frei');
   assert.equal(konfessionAusKategorie('orientalisch-orthodox', 'Koptisch'), 'orth');
-  assert.equal(konfessionAusKategorie('christkatholisch', 'Christkath.'), 'weitere');
+  assert.equal(konfessionAusKategorie('christkatholisch', 'Christkath.'), 'christkath');
   assert.equal(konfessionAusKategorie('christlich, weitere', 'Neuapostolische Kirche Thun'), 'weitere');
   assert.equal(konfessionAusKategorie('christlich, weitere', 'Adventgemeinde Bern'), 'frei');
   assert.equal(konfessionAusKategorie('christlich, weitere', 'Christliche Wissenschaft'), null);

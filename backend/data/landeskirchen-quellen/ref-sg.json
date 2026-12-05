@@ -1,0 +1,970 @@
+{
+ "verband": {
+  "slug": "ref-sg",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Kirche des Kantons St. Gallen",
+  "kurzname": "Ref. Kirche Kanton St. Gallen",
+  "kuerzel": "SG",
+  "website": "https://www.ref-sg.ch",
+  "farbe": "#6DB354",
+  "standortListeUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+  "logoQuelle": "https://www.ref-sg.ch/files/content/bilder-logos/Logo_2025_rgb_vektor.svg",
+  "logoDatei": "logos/ref-sg.svg",
+  "bemerkung": "Erfasst aus dem Verzeichnis der Kirchgemeinden von A–Z (https://www.ref-sg.ch/kirchgemeinden-von-a-z.html, Abruf Dezember 2026): 46 Einträge, davon Mehrfacheinträge Au und Heerbrugg (= Berneck-Au-Heerbrugg), Diepoldsau, Kriessern und Widnau (= Diepoldsau-Widnau-Kriessern), Marbach (= Rebstein-Marbach) sowie ein veralteter Eintrag «Lütisburg» (= Unteres Toggenburg; die dort verlinkte Website ref-unterestoggenburg.ch gehört nicht mehr der Kirchgemeinde). Ergibt 39 Kirchgemeinden = offizielle Zahl «neununddreissig Kirchgemeinden» (https://www.ref-sg.ch/Kirchgemeinden.html) und die 39 Kirchgemeinden der Karte (https://www.ref-sg.ch/karte-der-kirchgemeinden.html). Zusätzlich erfasst: Eglise française de Saint-Gall (französischsprachige kirchliche Vereinigung innerhalb der Kantonalkirche, keine Kirchgemeinde; Gottesdienste in St. Gallen, Rorschach und Rapperswil). Sekretariatsadressen und -kontakte ergänzt aus dem Adressverzeichnis («Pfarrkalender», Stand Dezember 2025) und den Websites der Kirchgemeinden; persönliche E-Mail-Adressen und Mobilnummern weggelassen. Adressen = Sekretariat/Pfarramt, ausser wo adresseIstKirche=true. Kirchen nur dort, wo die Website der Kirchgemeinde sie nennt. Die Kirchgemeinde Thal-Lutzenberg umfasst auch Lutzenberg (AR), Wil auch Rickenbach und Wilen (TG). Nicht erfasst: Chiesa Evangelica di lingua italiana (im Adressverzeichnis nur mit Kontaktperson in Basel, kein Gottesdienstort gefunden), Evangelische Kirche im Fürstentum Liechtenstein (unter dem Patronat der St. Galler Kirche, aber ausserhalb der Schweiz), Gehörlosenpfarramt sowie Spital-, Gefängnis- und Schulseelsorge."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Altstätten",
+   "art": "kirchgemeinde",
+   "strasse": "Heidenerstrasse 7",
+   "plz": "9450",
+   "ort": "Altstätten",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-altstaetten.ch",
+   "email": "info@ref-altstaetten.ch",
+   "telefon": "071 757 83 83",
+   "sprache": "de",
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Bad Ragaz-Pfäfers",
+   "art": "kirchgemeinde",
+   "strasse": "Maienfelderstrasse 13",
+   "plz": "7310",
+   "ort": "Bad Ragaz",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-badragaz.ch",
+   "email": "sekretariat@ref-badragaz.ch",
+   "telefon": "081 302 13 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bad Ragaz",
+    "Pfäfers"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Balgach",
+   "art": "kirchgemeinde",
+   "strasse": "Breitestrasse 6",
+   "plz": "9436",
+   "ort": "Balgach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://refbalgach.ch",
+   "email": "ref-balgach@bluewin.ch",
+   "telefon": "071 722 41 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Balgach"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Balgach",
+     "ort": "Balgach"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Berneck-Au-Heerbrugg",
+   "art": "kirchgemeinde",
+   "strasse": "Gutenbergstrasse 1a",
+   "plz": "9435",
+   "ort": "Heerbrugg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://refbah.ch",
+   "email": "sekretariat.bah@ref-mittelrheintal.ch",
+   "telefon": "071 722 20 28",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Berneck",
+    "Au",
+    "Heerbrugg"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Berneck",
+     "ort": "Berneck"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Buchs",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 1",
+   "plz": "9470",
+   "ort": "Buchs",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.evangkirchebuchs.ch",
+   "email": "info@evangkirchebuchs.ch",
+   "telefon": "081 756 22 93",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchs"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Degersheim",
+   "art": "kirchgemeinde",
+   "strasse": "Steineggstrasse 12",
+   "plz": "9113",
+   "ort": "Degersheim",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-degersheim.ch",
+   "email": "info@ref-degersheim.ch",
+   "telefon": "071 370 07 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Degersheim"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Diepoldsau-Widnau-Kriessern",
+   "art": "kirchgemeinde",
+   "strasse": "Vordere Kirchstrasse 12",
+   "plz": "9444",
+   "ort": "Diepoldsau",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.refdwk.ch",
+   "telefon": "071 733 11 32",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Diepoldsau",
+    "Widnau",
+    "Kriessern"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Diepoldsau",
+     "strasse": "Vordere Kirchstrasse 12",
+     "plz": "9444",
+     "ort": "Diepoldsau"
+    },
+    {
+     "name": "Evangelische Kapelle / Kirchgemeindehaus Widnau",
+     "strasse": "Neugasse 6a",
+     "plz": "9443",
+     "ort": "Widnau"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Ebnat-Kappel",
+   "art": "kirchgemeinde",
+   "strasse": "Steinfelsstrasse 2",
+   "plz": "9642",
+   "ort": "Ebnat-Kappel",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://ref-ebnat-kappel.ch",
+   "email": "kirche@ref-ebnat-kappel.ch",
+   "telefon": "071 990 01 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ebnat-Kappel"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Eichberg-Oberriet",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 16",
+   "plz": "9453",
+   "ort": "Eichberg",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-eichberg-oberriet.ch",
+   "telefon": "071 755 14 86",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Eichberg",
+    "Oberriet"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Eichberg",
+     "strasse": "Kirchweg 16",
+     "plz": "9453",
+     "ort": "Eichberg"
+    },
+    {
+     "name": "Kirchgemeindehaus Oberriet",
+     "strasse": "Bahnhofstrasse 3",
+     "plz": "9463",
+     "ort": "Oberriet"
+    }
+   ],
+   "quelleUrl": "https://www.ref-eichberg-oberriet.ch/index.php/kontakte/wo-wir-sind"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Flawil",
+   "art": "kirchgemeinde",
+   "strasse": "Lindenstrasse 6a",
+   "plz": "9230",
+   "ort": "Flawil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-flawil.ch",
+   "email": "sekretariat@ref-flawil.ch",
+   "telefon": "071 394 90 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Flawil",
+    "Niederwil"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Gaiserwald",
+   "art": "kirchgemeinde",
+   "strasse": "Schönbüelstrasse 4",
+   "plz": "9032",
+   "ort": "Engelburg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gaiserwald.ch",
+   "email": "sekretariat@ref-gaiserwald.ch",
+   "telefon": "071 277 92 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Abtwil",
+    "Engelburg"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Goldach Mörschwil-Steinach-Tübach-Untereggen",
+   "art": "kirchgemeinde",
+   "strasse": "Schulstrasse 20",
+   "plz": "9403",
+   "ort": "Goldach",
+   "kanton": "SG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-goldach.ch",
+   "email": "sekretariat@ref-goldach.ch",
+   "telefon": "071 846 89 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Goldach",
+    "Mörschwil",
+    "Steinach",
+    "Tübach",
+    "Untereggen"
+   ],
+   "quelleUrl": "https://www.ref-goldach.ch/standorte"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Gossau",
+   "art": "kirchgemeinde",
+   "strasse": "Hochstrasse 4a",
+   "plz": "9200",
+   "ort": "Gossau",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gossau.ch",
+   "email": "sekretariat.gossau@ref-gossau.ch",
+   "telefon": "071 577 09 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gossau",
+    "Andwil",
+    "Arnegg"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Gossau (Haldenbüel)",
+     "ort": "Gossau"
+    }
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Grabs-Gams",
+   "art": "kirchgemeinde",
+   "strasse": "Wassergasse 6",
+   "plz": "9472",
+   "ort": "Grabs",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ekgg.ch",
+   "email": "sekretariat@ekgg.ch",
+   "telefon": "081 750 30 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grabs",
+    "Gams"
+   ],
+   "quelleUrl": "https://www.ekgg.ch/kontakte",
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Grabs",
+     "ort": "Grabs"
+    },
+    {
+     "name": "Kapelle Aggerbach",
+     "ort": "Grabs"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Kirchberg",
+   "art": "kirchgemeinde",
+   "strasse": "Rätenbergstrasse 12",
+   "plz": "9533",
+   "ort": "Kirchberg",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.refkirchberg.ch",
+   "email": "sekretariat@refkirchberg.ch",
+   "telefon": "071 931 11 14",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kirchberg",
+    "Bazenheid"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Mittleres Toggenburg",
+   "art": "kirchgemeinde",
+   "strasse": "Wilerstrasse 17",
+   "plz": "9630",
+   "ort": "Wattwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-mtg.ch",
+   "email": "info@ref-mtg.ch",
+   "telefon": "071 988 47 77",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wattwil",
+    "Lichtensteig",
+    "Krinau"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Nesslau",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchplatz 1904",
+   "plz": "9650",
+   "ort": "Nesslau",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-nesslau.ch",
+   "email": "sekretariat@ref-nesslau.ch",
+   "telefon": "071 994 30 41",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Nesslau",
+    "Krummenau",
+    "Neu St. Johann",
+    "Ennetbühl",
+    "Stein"
+   ],
+   "quelleUrl": "https://www.ref-nesslau.ch/de/Kontakte.3.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Niederuzwil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 1",
+   "plz": "9244",
+   "ort": "Niederuzwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-uzwil.ch",
+   "email": "sekretariat@ref-uzwil.ch",
+   "telefon": "071 955 77 22",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uzwil"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Oberer Necker",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 40",
+   "plz": "9127",
+   "ort": "St. Peterzell",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-oberernecker.ch",
+   "email": "sekretariat@ref-oberernecker.ch",
+   "telefon": "071 377 11 08",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Peterzell",
+    "Hemberg"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Oberuzwil-Jonschwil",
+   "art": "kirchgemeinde",
+   "strasse": "Wilerstrasse 20",
+   "plz": "9242",
+   "ort": "Oberuzwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-oberuzwil.ch",
+   "telefon": "071 951 53 71",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Oberuzwil",
+    "Jonschwil"
+   ],
+   "quelleUrl": "https://www.ref-oberuzwil.ch/sekretariat"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Rapperswil-Jona",
+   "art": "kirchgemeinde",
+   "strasse": "Zürcherstrasse 14",
+   "plz": "8640",
+   "ort": "Rapperswil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://ref-rajo.ch",
+   "email": "sekretariat@ref-rajo.ch",
+   "telefon": "055 220 52 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rapperswil",
+    "Jona"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Evangelisch-reformierte Kirche Rapperswil (KIRA)",
+     "ort": "Rapperswil"
+    },
+    {
+     "name": "Evangelisch-reformiertes Kirchenzentrum Jona (EZJ)",
+     "ort": "Jona"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Rebstein-Marbach",
+   "art": "kirchgemeinde",
+   "strasse": "Bergstrasse 14",
+   "plz": "9437",
+   "ort": "Marbach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-rebstein-marbach.ch",
+   "email": "sekretariat@ref-rebstein-marbach.ch",
+   "telefon": "071 508 52 63",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rebstein",
+    "Marbach"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-kantonalkirche-adressen.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Rorschach",
+   "art": "kirchgemeinde",
+   "strasse": "Signalstrasse 34",
+   "plz": "9400",
+   "ort": "Rorschach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-rorschach.ch",
+   "email": "sekretariat@ref-rorschach.ch",
+   "telefon": "071 844 54 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rorschach",
+    "Rorschacherberg"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Sargans-Mels-Vilters-Wangs",
+   "art": "kirchgemeinde",
+   "strasse": "Zürcherstrasse 82a",
+   "plz": "7320",
+   "ort": "Sargans",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sargans.ch",
+   "email": "sekr@ref-sargans.ch",
+   "telefon": "081 710 43 01",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sargans",
+    "Mels",
+    "Vilters",
+    "Wangs"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Sennwald",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgass 11",
+   "plz": "9468",
+   "ort": "Sax",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://ref-sennwald.ch",
+   "email": "info@ref-sennwald.ch",
+   "telefon": "081 740 42 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sennwald",
+    "Salez",
+    "Haag",
+    "Sax",
+    "Frümsen"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Sevelen",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrgass 478",
+   "plz": "9475",
+   "ort": "Sevelen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://ref-sevelen.ch",
+   "telefon": "081 785 27 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sevelen"
+   ],
+   "quelleUrl": "https://ref-sevelen.ch/kontakt/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde St.Gallen C",
+   "art": "kirchgemeinde",
+   "strasse": "Magnihalden 15",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-sgc.ch",
+   "email": "sekretariat@ref-sgc.ch",
+   "telefon": "071 242 70 60",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Gallen (Centrum, St. Georgen, Linsebühl, Riethüsli-Hofstetten)"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Laurenzenkirche",
+     "strasse": "Marktgasse 25",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "St. Mangenkirche",
+     "strasse": "Kirchgasse 17",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Linsebühlkirche",
+     "strasse": "Flurhofstrasse 1",
+     "plz": "9000",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Riethüslikirche",
+     "strasse": "Gerhardtstrasse 11",
+     "plz": "9012",
+     "ort": "St. Gallen"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Straubenzell St.Gallen West",
+   "art": "kirchgemeinde",
+   "strasse": "Zürcherstrasse 217",
+   "plz": "9014",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://straubenzell.ch",
+   "email": "info@straubenzell.ch",
+   "telefon": "071 272 60 72",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Gallen West (Straubenzell)"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Kirche Bruggen",
+     "ort": "St. Gallen"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Tablat-St.Gallen",
+   "art": "kirchgemeinde",
+   "strasse": "Falkensteinstrasse 40",
+   "plz": "9000",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.tablat.ch",
+   "email": "info@tablat.ch",
+   "telefon": "071 244 81 21",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Gallen Ost (Grossacker, Halden, Heiligkreuz, Stephanshorn, Rotmonten)",
+    "Wittenbach",
+    "Bernhardzell"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Kirche Grossacker",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Kirche Rotmonten",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Kirche Vogelherd",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Kirche Wittenbach",
+     "ort": "Wittenbach"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Thal-Lutzenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Tobelmülistrasse 9",
+   "plz": "9425",
+   "ort": "Thal",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.evang-thal-lutzenberg.ch",
+   "email": "sekretariat@evang-thal-lutzenberg.ch",
+   "telefon": "071 886 45 45",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thal",
+    "Buechen",
+    "Lutzenberg (AR)"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Kirche Thal (paritätisch)",
+     "strasse": "Kirchplatz",
+     "plz": "9425",
+     "ort": "Thal"
+    },
+    {
+     "name": "Kirche Buechen",
+     "strasse": "Thalerstrasse 38a",
+     "plz": "9422",
+     "ort": "Staad"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Unteres Neckertal",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 20",
+   "plz": "9125",
+   "ort": "Brunnadern",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-unteresneckertal.ch",
+   "email": "sekretariat@ref-unteresneckertal.ch",
+   "telefon": "071 374 23 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Brunnadern",
+    "Mogelsberg",
+    "Oberhelfenschwil"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Unteres Rheintal",
+   "art": "kirchgemeinde",
+   "strasse": "Schutzmühlestrasse 3",
+   "plz": "9430",
+   "ort": "St. Margrethen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-unteresrheintal.ch",
+   "email": "sekretariat@ref-urt.ch",
+   "telefon": "071 744 03 75",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "St. Margrethen",
+    "Rheineck"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Unteres Toggenburg",
+   "art": "kirchgemeinde",
+   "strasse": "Innerfeld 64",
+   "plz": "9606",
+   "ort": "Bütschwil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-utg.ch",
+   "email": "info@ref-utg.ch",
+   "telefon": "071 983 10 89",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bütschwil-Ganterschwil",
+    "Mosnang",
+    "Lütisburg"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Evang. Kirche Bütschwil",
+     "ort": "Bütschwil"
+    },
+    {
+     "name": "Evang. Kirche Ganterschwil",
+     "ort": "Ganterschwil"
+    },
+    {
+     "name": "Evang. Kirche Lütisburg",
+     "ort": "Lütisburg"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Uznach und Umgebung",
+   "art": "kirchgemeinde",
+   "strasse": "Zürcherstrasse 18",
+   "plz": "8730",
+   "ort": "Uznach",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://evang-uznach.ch",
+   "email": "sekretariat@evang-uznach.ch",
+   "telefon": "055 285 15 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Uznach",
+    "Schmerikon",
+    "Kaltbrunn",
+    "Benken",
+    "Gommiswald",
+    "Eschenbach"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Kirche Uznach",
+     "ort": "Uznach"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Walenstadt-Flums-Quarten",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 8",
+   "plz": "8880",
+   "ort": "Walenstadt",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-walenstadt.ch",
+   "email": "pfarramt@ref-walenstadt.ch",
+   "telefon": "081 735 28 06",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Walenstadt",
+    "Flums",
+    "Quarten"
+   ],
+   "quelleUrl": "https://www.ref-walenstadt.ch",
+   "kirchen": [
+    {
+     "name": "Kirche Walenstadt",
+     "strasse": "Bahnhofstrasse 30",
+     "plz": "8880",
+     "ort": "Walenstadt"
+    },
+    {
+     "name": "Kirchgemeindehaus Flums",
+     "strasse": "Bahnhofstrasse 46",
+     "plz": "8890",
+     "ort": "Flums"
+    },
+    {
+     "name": "Kath. Kirche Murg (Gastrecht)",
+     "strasse": "Alte Staatsstrasse 5",
+     "plz": "8877",
+     "ort": "Murg"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wartau",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgass 3",
+   "plz": "9478",
+   "ort": "Azmoos",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wartau.ch",
+   "email": "sekretariat@ref-wartau.ch",
+   "telefon": "081 740 25 53",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Azmoos",
+    "Trübbach",
+    "Wartau"
+   ],
+   "quelleUrl": "https://www.ref-wartau.ch/Kontakt"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Weesen-Amden",
+   "art": "kirchgemeinde",
+   "strasse": "Büelstrasse 2",
+   "plz": "8872",
+   "ort": "Weesen",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.evang-weesen-amden.ch",
+   "email": "pfarramt@evang-weesen-amden.ch",
+   "telefon": "055 616 16 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Weesen",
+    "Amden"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wil",
+   "art": "kirchgemeinde",
+   "strasse": "Toggenburgerstrasse 50",
+   "plz": "9500",
+   "ort": "Wil",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wil.ch",
+   "email": "sekretariat@ref-wil.ch",
+   "telefon": "071 555 58 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wil",
+    "Bronschhofen",
+    "Rossrüti",
+    "Rickenbach (TG)",
+    "Wilen (TG)",
+    "Zuzwil",
+    "Züberwangen",
+    "Weieren"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Kirchgemeindehaus Wil",
+     "strasse": "Toggenburgerstrasse 50",
+     "plz": "9500",
+     "ort": "Wil"
+    },
+    {
+     "name": "Triangel Zuzwil",
+     "strasse": "Unterdorfstrasse 7",
+     "plz": "9524",
+     "ort": "Zuzwil"
+    },
+    {
+     "name": "Kirchenzentrum Wilen",
+     "strasse": "Freudenbergstrasse 9",
+     "plz": "9535",
+     "ort": "Wilen"
+    },
+    {
+     "name": "Kath. Pfarreiheim Bronschhofen",
+     "strasse": "Bahnhofstrasse 7",
+     "plz": "9552",
+     "ort": "Bronschhofen"
+    }
+   ]
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wildhaus-Alt St. Johann",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 39",
+   "plz": "9656",
+   "ort": "Alt St. Johann",
+   "kanton": "SG",
+   "adresseIstKirche": false,
+   "website": "https://ref-whasj.ch",
+   "email": "sekretariat@ref-whasj.ch",
+   "telefon": "071 999 16 53",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wildhaus",
+    "Alt St. Johann"
+   ],
+   "quelleUrl": "https://www.ref-sg.ch/kirchgemeinden-von-a-z.html",
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Wildhaus",
+     "ort": "Wildhaus"
+    },
+    {
+     "name": "Ref. Kirche Alt St. Johann",
+     "ort": "Alt St. Johann"
+    }
+   ]
+  },
+  {
+   "name": "Eglise française de Saint-Gall",
+   "art": "kirchgemeinde",
+   "ort": "St. Gallen",
+   "kanton": "SG",
+   "website": "https://eglisefrancaise.ch",
+   "email": "contact@eglisefrancaise.ch",
+   "telefon": "071 801 96 02",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Ostschweiz (SG, AR, AI, östlicher Thurgau, GL)"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Mangen",
+     "ort": "St. Gallen"
+    },
+    {
+     "name": "Salle paroissiale (Kirchgemeindesaal)",
+     "strasse": "Signalstrasse 34",
+     "plz": "9400",
+     "ort": "Rorschach"
+    },
+    {
+     "name": "Centre paroissial (Kirchgemeindezentrum) Rapperswil",
+     "ort": "Rapperswil"
+    }
+   ],
+   "quelleUrl": "https://eglisefrancaise.ch/contacts/"
+  }
+ ]
+}

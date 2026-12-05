@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit",
     "import:be": "tsx scripts/import-religionslandkarte.ts",
     "verzeichnis": "tsx scripts/baue-verzeichnis.ts",
+    "landeskirchen": "tsx scripts/baue-landeskirchen.ts",
     "statisch": "tsx scripts/baue-statisch.ts"
   },
   "dependencies": {

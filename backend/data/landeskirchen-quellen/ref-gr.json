@@ -1,0 +1,1673 @@
+{
+ "verband": {
+  "slug": "ref-gr",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Landeskirche Graubünden",
+  "kurzname": "Ref. Landeskirche Graubünden",
+  "kuerzel": "GR",
+  "website": "https://gr-ref.ch",
+  "farbe": "#004C88",
+  "standortListeUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/",
+  "logoQuelle": "https://gr-ref.ch/_assets/abf6c3ed5f03dd3388155fa1715a5a1b/Images/logo-gr-ref.svg",
+  "logoDatei": "logos/ref-gr.svg",
+  "bemerkung": "72 Kirchgemeinden erfasst = offizielle Zahl «Anzahl Kirchgemeinden 72» (Stand 31.12.2025) im Amtsbericht 2025 (https://gr-ref.ch/fileadmin/user_upload/gr-ref/Web/Downloads/Evangelischer_Grosser_Rat/GR-reformiert_Amtsbericht-2025.pdf, Kennzahlen und Liste der Kirchgemeinden nach Kirchenregionen). 2025 fusionierten Chur, Haldenstein und Maladers zu Chur sowie Churwalden, Parpan und Malix zu Churwalden (2024: 76). Quelle der Liste: Suche «Gemeinde finden» der Landeskirche, für alle 303 dort hinterlegten Ortschaften einzeln abgefragt (ergibt Einzugsgebiet je Kirchgemeinde; Pigniu lieferte einen Fehler). uebergeordnet = Kirchenregion bzw. Pastorationsgemeinschaft laut Amtsbericht. Die Quelle nennt nur Präsidium und Pfarramt mit Personennamen: Adressen/Telefon = Pfarramt oder Sekretariat laut Website der Kirchgemeinde bzw. Gemeinde-finden (nur wenn im Gebiet der Kirchgemeinde), sonst nur PLZ/Ort des Hauptorts; keine Personennamen, keine persönlichen E-Mails, keine Mobilnummern. Kirchen nur, wo die Website der Kirchgemeinde sie aufzählt. Sprache nach Region und Sprache der Website (de/rm/it). Die Gehörlosenseelsorge und die Spital-/Gefängnisseelsorge sind nicht erfasst."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Andeer (Clugin/Pignia)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schams-Avers-Rheinwald-Moesa",
+   "strasse": "Veia Gazeta 10",
+   "plz": "7440",
+   "ort": "Andeer",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://andeer-reformiert.ch",
+   "telefon": "081 661 11 28",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Andeer",
+    "Clugin",
+    "Pignia"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Ardez-Ftan-Guarda",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "strasse": "Arfusch 166",
+   "plz": "7546",
+   "ort": "Ardez",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://ardez-reformiert.ch",
+   "email": "info@ardez-reformiert.ch",
+   "telefon": "081 862 23 61",
+   "sprache": "rm",
+   "einzugsgebiet": [
+    "Ardez",
+    "Ftan",
+    "Guarda"
+   ],
+   "kirchen": [
+    {
+     "name": "Baselgia refuormada d'Ardez",
+     "ort": "Ardez"
+    },
+    {
+     "name": "Baselgia refuormada da Ftan",
+     "ort": "Ftan"
+    },
+    {
+     "name": "Baselgia refuormada da Guarda",
+     "ort": "Guarda"
+    },
+    {
+     "name": "Reformierte Kirche Giarsun",
+     "ort": "Giarsun"
+    },
+    {
+     "name": "Reformierte Kirche Sur En",
+     "ort": "Sur En"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Arosa",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schanfigg-Churwalden",
+   "strasse": "Poststrasse 165",
+   "plz": "7050",
+   "ort": "Arosa",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://arosa-reformiert.ch",
+   "email": "arosa@gr-ref.ch",
+   "telefon": "081 377 14 22",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Arosa"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Ausserdomleschg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Heinzenberg-Domleschg",
+   "strasse": "Dorfstrasse 1",
+   "plz": "7416",
+   "ort": "Almens",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.ekga.ch",
+   "email": "info@ekga.ch",
+   "telefon": "081 655 11 42",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Almens",
+    "Feldis",
+    "Paspels",
+    "Pratval",
+    "Rodels",
+    "Rothenbrunnen",
+    "Scheid",
+    "Tomils",
+    "Trans"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Ausserheinzenberg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Ausserheinzenberg-Cazis-Oberheinzenberg (Kirchenregion Heinzenberg-Domleschg)",
+   "plz": "7424",
+   "ort": "Präz",
+   "kanton": "GR",
+   "website": "https://heinzenberg-reformiert.ch",
+   "email": "pfarramt@heinzenberg-reformiert.ch",
+   "telefon": "081 651 25 88",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Dalin",
+    "Portein",
+    "Präz",
+    "Sarn",
+    "Tartar"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Avers/Ferrera",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schams-Avers-Rheinwald-Moesa",
+   "strasse": "Kirchenweg 18",
+   "plz": "7447",
+   "ort": "Avers",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://aversferrera-reformiert.ch",
+   "email": "pfarramt@aversferrera-reformiert.ch",
+   "telefon": "081 667 11 48",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ausserferrera",
+    "Avers Cresta",
+    "Ferrera",
+    "Fex",
+    "Innerferrera",
+    "Juf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Ausserferrera",
+     "ort": "Ausserferrera"
+    },
+    {
+     "name": "Kirche Avers",
+     "ort": "Avers"
+    },
+    {
+     "name": "Kirche Cresta-Ferrera",
+     "ort": "Ferrera"
+    },
+    {
+     "name": "Kirche Innerferrera",
+     "ort": "Innerferrera"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Bivio/Sursès",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Ela",
+   "strasse": "Vea Ierts 5",
+   "plz": "7457",
+   "ort": "Bivio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://bivio-surses-reformiert.ch",
+   "email": "info@bivio-surses-reformiert.ch",
+   "telefon": "081 684 51 88",
+   "sprache": "de,it,rm",
+   "einzugsgebiet": [
+    "Bivio",
+    "Cunter",
+    "Marmorera",
+    "Mulegns",
+    "Parsonz",
+    "Riom",
+    "Rona",
+    "Salouf",
+    "Savognin",
+    "Sur",
+    "Tinizong"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bivio",
+     "ort": "Bivio"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Brusio",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Poschiavo-Brusio (Kirchenregion Bernina-Maloja)",
+   "plz": "7743",
+   "ort": "Brusio",
+   "kanton": "GR",
+   "website": "https://riformati-valposchiavo.ch",
+   "email": "info@riformati-valposchiavo.ch",
+   "sprache": "it",
+   "einzugsgebiet": [
+    "Brusio",
+    "Campascio",
+    "Campocologno",
+    "Cavajone",
+    "Miralago",
+    "Viano",
+    "Zalende"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Cadi",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "strasse": "Via Raveras 25",
+   "plz": "7180",
+   "ort": "Disentis/Mustér",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.auaviva-cadi.ch",
+   "telefon": "081 947 44 10",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Breil/Brigels",
+    "Cadi",
+    "Camischolas",
+    "Cumpadials",
+    "Curaglia",
+    "Danis",
+    "Dardin",
+    "Disentis/Mustér",
+    "Mumpé/Medel",
+    "Platta",
+    "Rabius",
+    "Rueras",
+    "Schlans",
+    "Sedrun",
+    "Sumvitg",
+    "Surrein",
+    "Tavanasa",
+    "Trun",
+    "Zignau"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Castrisch/Riein/Sevgein",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Castrisch/Riein/Sevgein-Waltensburg/Vuorz (Kirchenregion Surselva)",
+   "plz": "7126",
+   "ort": "Castrisch",
+   "kanton": "GR",
+   "website": "https://www.pleivs-foppa.ch",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Castrisch",
+    "Riein",
+    "Sevgein"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Cazis",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Ausserheinzenberg-Cazis-Oberheinzenberg (Kirchenregion Heinzenberg-Domleschg)",
+   "strasse": "Pitgongas 3",
+   "plz": "7408",
+   "ort": "Cazis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://steinkirche-cazis.ch",
+   "email": "pfarramt@heinzenberg-reformiert.ch",
+   "telefon": "081 651 25 88",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Cazis",
+    "Summaprada"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Chiesa evangelica riformata di Bregaglia",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Bernina-Maloja",
+   "strasse": "Plazza 2",
+   "plz": "7603",
+   "ort": "Vicosoprano",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.voceevangelica.ch/voceevangelica/comunita.html?cid=5dc4f4dd-0271-4e7a-a16c-5bb8bdaff867",
+   "telefon": "081 822 17 23",
+   "sprache": "it",
+   "einzugsgebiet": [
+    "Bondo",
+    "Borgonovo",
+    "Casaccia",
+    "Castasegna",
+    "Maloja",
+    "Promontogno",
+    "Soglio",
+    "Stampa",
+    "Vicosoprano"
+   ],
+   "kirchen": [
+    {
+     "name": "Sala di culto (Strada cantonale 140, culti invernali)",
+     "strasse": "Strada cantonale 140",
+     "plz": "7605",
+     "ort": "Stampa"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Chur",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Sassal-Chur",
+   "strasse": "Sennensteinstrasse 28",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://chur-reformiert.ch",
+   "email": "info@chur-reformiert.ch",
+   "telefon": "081 252 22 92",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Chur",
+    "Haldenstein",
+    "Maladers"
+   ],
+   "kirchen": [
+    {
+     "name": "Martinskirche",
+     "strasse": "St. Martinsplatz 10",
+     "plz": "7000",
+     "ort": "Chur"
+    },
+    {
+     "name": "Regulakirche",
+     "ort": "Chur"
+    },
+    {
+     "name": "Comanderkirche (Comanderzentrum)",
+     "ort": "Chur"
+    },
+    {
+     "name": "Kirche Masans",
+     "ort": "Chur"
+    },
+    {
+     "name": "Kirche Haldenstein",
+     "ort": "Haldenstein"
+    },
+    {
+     "name": "Kirche Maladers",
+     "ort": "Maladers"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Churwalden",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schanfigg-Churwalden",
+   "strasse": "Aegertawäg 7",
+   "plz": "7075",
+   "ort": "Churwalden",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.chref.ch",
+   "email": "sekretariat@chref.ch",
+   "telefon": "081 382 11 95",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Churwalden",
+    "Malix",
+    "Parpan"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Comunità evangelica-riformata Mesolcina/Calanca",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schams-Avers-Rheinwald-Moesa",
+   "strasse": "Via alle scuole 20",
+   "plz": "6537",
+   "ort": "Grono",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://moesano-ref.ch",
+   "telefon": "091 827 10 71",
+   "sprache": "it",
+   "einzugsgebiet": [
+    "Arvigo",
+    "Augio",
+    "Bodio",
+    "Braggio",
+    "Buseno",
+    "Cabbiolo",
+    "Calanca",
+    "Cama",
+    "Castaneda",
+    "Cauco",
+    "Grono",
+    "Landarenca",
+    "Laura",
+    "Leggia",
+    "Lostallo",
+    "Mesocco",
+    "Molina",
+    "Pian San Giacomo",
+    "Rossa",
+    "Roveredo",
+    "San Bernardino",
+    "San Vittore",
+    "Selma",
+    "Soazza",
+    "Sta. Domenica",
+    "Sta. Maria/Calanca",
+    "Verdabbio"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Conters",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Küblis-Conters (Kirchenregion Prättigau)",
+   "plz": "7241",
+   "ort": "Conters im Prättigau",
+   "kanton": "GR",
+   "website": "https://kueblis-reformiert.ch",
+   "email": "info@kueblis-reformiert.ch",
+   "telefon": "081 332 14 55",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Conters"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Corporaziun evangelica Scuol-Tarasp",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "strasse": "Somvi 353",
+   "plz": "7550",
+   "ort": "Scuol",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.scuol-ref.ch",
+   "email": "info@scuol-reformiert.ch",
+   "telefon": "081 864 12 03",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Scuol",
+    "Tarasp",
+    "Vulpera"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Corporaziun evangelica Sent",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "strasse": "Avant Baselgia 80",
+   "plz": "7554",
+   "ort": "Sent",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://sent-reformiert.ch",
+   "email": "info@sent-reformiert.ch",
+   "telefon": "081 864 03 84",
+   "sprache": "rm",
+   "einzugsgebiet": [
+    "Crusch",
+    "Sent"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Corporaziun evangelica Valsot",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "strasse": "Porta Nova 8",
+   "plz": "7559",
+   "ort": "Tschlin",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://valsot-ref.ch",
+   "email": "info@valsot-ref.ch",
+   "telefon": "081 866 32 63",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Martina",
+    "Ramosch",
+    "Samnaun",
+    "Strada",
+    "Tschlin",
+    "Vnà"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Sonch Flurin",
+     "ort": "Ramosch"
+    },
+    {
+     "name": "Kirche San Plasch",
+     "ort": "Tschlin"
+    },
+    {
+     "name": "Kirche Vnà",
+     "ort": "Vnà"
+    },
+    {
+     "name": "Kirche Strada",
+     "ort": "Strada"
+    },
+    {
+     "name": "Reformierte Kirche Martina",
+     "ort": "Martina"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Davos Altein",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Davos",
+   "strasse": "Hauptstrasse 32",
+   "plz": "7278",
+   "ort": "Davos Monstein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.davosreformiert.ch",
+   "telefon": "081 257 11 08",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Davos Frauenkirch",
+    "Davos Glaris",
+    "Davos Monstein",
+    "Davos Wiesen"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Davos Dorf/Laret",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Davos",
+   "strasse": "Salzgäbastrasse 10",
+   "plz": "7260",
+   "ort": "Davos Dorf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.davosreformiert.ch",
+   "telefon": "081 416 15 32",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Davos Dorf",
+    "Davos Laret",
+    "Davos Wolfgang"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Davos Platz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Davos",
+   "strasse": "Rathausstutz 2",
+   "plz": "7270",
+   "ort": "Davos Platz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.davosreformiert.ch",
+   "telefon": "081 414 00 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Davos Clavadel",
+    "Davos Platz"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Domat/Ems",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Am Rhein",
+   "plz": "7013",
+   "ort": "Domat/Ems",
+   "kanton": "GR",
+   "website": "https://kirche-ems.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Domat/Ems"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Duvin",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luven-Flond-Pitasch-Duvin (Kirchenregion Surselva)",
+   "plz": "7112",
+   "ort": "Duvin",
+   "kanton": "GR",
+   "website": "https://pastoraziun.ch",
+   "telefon": "081 925 34 26",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Camuns",
+    "Duvin",
+    "Peiden",
+    "St. Martin",
+    "Suraua",
+    "Surcasti",
+    "Tersnaus",
+    "Uors",
+    "Vals"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evang.-ref. Kirchgemeinde Jenaz/Buchen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Brüel 1",
+   "plz": "7233",
+   "ort": "Jenaz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-jenaz.ch",
+   "telefon": "081 332 16 49",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buchen",
+    "Jenaz",
+    "Pragg"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evang.-Ref. Kirchgemeinde Klosters-Serneus",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Kirchgasse 9",
+   "plz": "7250",
+   "ort": "Klosters",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.klosters-reformiert.ch",
+   "telefon": "081 422 36 72",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Klosters",
+    "Serneus"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Klosters",
+     "ort": "Klosters"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Vaz/Obervaz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schanfigg-Churwalden",
+   "strasse": "Voa Baselgia 2",
+   "plz": "7078",
+   "ort": "Lenzerheide/Lai",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.evang-kirche-lenzerheide.ch",
+   "email": "sekretariat@evang-kirche-lenzerheide.ch",
+   "telefon": "081 384 46 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lantsch",
+    "Lenzerheide/Lai",
+    "Obervaz",
+    "Valbella",
+    "Vaz"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Felsberg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Am Rhein",
+   "strasse": "Obere Gasse 3",
+   "plz": "7012",
+   "ort": "Felsberg",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kirchefelsberg.ch",
+   "email": "pfarramt@kirchefelsberg.ch",
+   "telefon": "081 252 13 32",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Felsberg"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Fideris",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Fideris-Furna (Kirchenregion Prättigau)",
+   "plz": "7235",
+   "ort": "Fideris",
+   "kanton": "GR",
+   "website": "https://fideris-reformiert.ch",
+   "email": "info@fideris-reformiert.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fideris"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Flims",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "strasse": "Vitg Pign 19",
+   "plz": "7017",
+   "ort": "Flims Dorf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://flims-reformiert.ch",
+   "email": "info@flims-reformiert.ch",
+   "telefon": "081 530 08 78",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fidaz",
+    "Flims"
+   ],
+   "kirchen": [
+    {
+     "name": "Evangelische Kirche Flims",
+     "strasse": "Davont Esch 1",
+     "plz": "7017",
+     "ort": "Flims"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Flond",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luven-Flond-Pitasch-Duvin (Kirchenregion Surselva)",
+   "plz": "7137",
+   "ort": "Flond",
+   "kanton": "GR",
+   "website": "https://pastoraziun.ch",
+   "telefon": "081 925 34 26",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Flond",
+    "Obersaxen",
+    "Surcuolm"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Fläsch",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Patschär 4",
+   "plz": "7306",
+   "ort": "Fläsch",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://flaesch-reformiert.ch",
+   "telefon": "081 302 75 05",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fläsch"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Furna",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Fideris-Furna (Kirchenregion Prättigau)",
+   "plz": "7232",
+   "ort": "Furna",
+   "kanton": "GR",
+   "website": "https://furna.ch/kirchgemeinde/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Furna"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Grüsch/Fanas/Valzeina",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Aräljawäg 6",
+   "plz": "7214",
+   "ort": "Grüsch",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://gruesch-fanas-valzeina-ref.ch",
+   "telefon": "081 325 12 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fanas",
+    "Grüsch",
+    "Valzeina"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Ilanz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "strasse": "Städtlistrasse 16",
+   "plz": "7130",
+   "ort": "Ilanz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://ilanz-reformiert.ch",
+   "email": "info@ilanz-reformiert.ch",
+   "telefon": "081 925 14 33",
+   "sprache": "de,rm",
+   "einzugsgebiet": [
+    "Ilanz",
+    "Ladir",
+    "Ruschein",
+    "Schluein"
+   ],
+   "kirchen": [
+    {
+     "name": "St. Margarethenkirche",
+     "ort": "Ilanz"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Jenins",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "plz": "7307",
+   "ort": "Jenins",
+   "kanton": "GR",
+   "website": "https://www.jenins-kirche.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Jenins"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Küblis",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Küblis-Conters (Kirchenregion Prättigau)",
+   "strasse": "Dorfstrasse 25",
+   "plz": "7240",
+   "ort": "Küblis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kueblis-reformiert.ch",
+   "email": "info@kueblis-reformiert.ch",
+   "telefon": "081 332 14 55",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Küblis"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Landquart",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Unterdorfstrasse 31",
+   "plz": "7206",
+   "ort": "Igis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://landquart-ref.ch",
+   "telefon": "081 330 81 34",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Igis",
+    "Landquart",
+    "Mastrils"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Langwies",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schanfigg-Churwalden",
+   "plz": "7057",
+   "ort": "Langwies",
+   "kanton": "GR",
+   "website": "http://www.kirchgemeinde-langwies.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Langwies",
+    "Litzirüti"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Luven",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luven-Flond-Pitasch-Duvin (Kirchenregion Surselva)",
+   "strasse": "Via Sumvitg 19",
+   "plz": "7141",
+   "ort": "Luven",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://pastoraziun.ch",
+   "telefon": "081 925 34 26",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Cumbel",
+    "Degen",
+    "Lumbrein",
+    "Luven",
+    "Morissen",
+    "Surin",
+    "Vattiz",
+    "Vella",
+    "Vignon",
+    "Vrin"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Luzein/Pany",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luzein/Pany/St. Antönien (Kirchenregion Prättigau)",
+   "plz": "7242",
+   "ort": "Luzein",
+   "kanton": "GR",
+   "website": "https://www.luzein.ch/de/kirchen",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gadenstätt",
+    "Luzein",
+    "Pany",
+    "Putz"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Maienfeld",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Unter der Linde 10",
+   "plz": "7304",
+   "ort": "Maienfeld",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.maienfeld-reformiert.ch",
+   "telefon": "081 330 74 74",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Maienfeld"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Malans",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Heerengasse 8",
+   "plz": "7208",
+   "ort": "Malans",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://mref.ch",
+   "email": "pfarramt@malans-ref.ch",
+   "telefon": "081 322 14 08",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Malans GR"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Malans",
+     "ort": "Malans"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Mittelschanfigg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schanfigg-Churwalden",
+   "plz": "7028",
+   "ort": "St. Peter",
+   "kanton": "GR",
+   "website": "https://www.mittelschanfigg-reformiert.ch",
+   "telefon": "081 374 11 55",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Calfreisen",
+    "Castiel",
+    "Lüen",
+    "Molinis",
+    "Pagig",
+    "Peist",
+    "St. Peter"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Mutten",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Sils i.D.-Mutten (Kirchenregion Heinzenberg-Domleschg)",
+   "plz": "7431",
+   "ort": "Mutten",
+   "kanton": "GR",
+   "website": "https://www.kirche-sils.ch",
+   "telefon": "081 651 12 49",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Mutten",
+    "Obermutten"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Oberengadin «refurmo»",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Bernina-Maloja",
+   "strasse": "Ritscha 61",
+   "plz": "7524",
+   "ort": "Zuoz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://refurmo.ch",
+   "email": "info@refurmo.ch",
+   "telefon": "081 836 22 23",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Bever",
+    "Celerina",
+    "Champfèr",
+    "Cinuos-chel",
+    "La Punt Chamues-ch",
+    "Madulain",
+    "Pontresina",
+    "S-chanf",
+    "Samedan",
+    "Sils im Engadin",
+    "Silvaplana",
+    "St. Moritz",
+    "Zuoz"
+   ],
+   "kirchen": [
+    {
+     "name": "San Michael",
+     "ort": "Sils Maria"
+    },
+    {
+     "name": "San Lurench",
+     "ort": "Sils Baselgia"
+    },
+    {
+     "name": "San Rochus",
+     "ort": "Champfèr"
+    },
+    {
+     "name": "Eglise au Bois",
+     "ort": "St. Moritz"
+    },
+    {
+     "name": "Badkirche",
+     "ort": "St. Moritz Bad"
+    },
+    {
+     "name": "Dorfkirche",
+     "ort": "St. Moritz Dorf"
+    },
+    {
+     "name": "San Gian",
+     "ort": "Celerina"
+    },
+    {
+     "name": "San Niculò",
+     "ort": "Pontresina"
+    },
+    {
+     "name": "San Peter",
+     "ort": "Samedan"
+    },
+    {
+     "name": "San Giachem",
+     "ort": "Bever"
+    },
+    {
+     "name": "San Andrea",
+     "ort": "La Punt Chamues-ch"
+    },
+    {
+     "name": "San Batrumieu",
+     "ort": "Madulain"
+    },
+    {
+     "name": "San Luzi",
+     "ort": "Zuoz"
+    },
+    {
+     "name": "Kirche Cinuos-chel",
+     "ort": "Cinuos-chel"
+    },
+    {
+     "name": "Kirche Susauna",
+     "ort": "Susauna"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Oberheinzenberg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Ausserheinzenberg-Cazis-Oberheinzenberg (Kirchenregion Heinzenberg-Domleschg)",
+   "plz": "7426",
+   "ort": "Flerden",
+   "kanton": "GR",
+   "website": "https://heinzenberg-reformiert.ch",
+   "email": "pfarramt@heinzenberg-reformiert.ch",
+   "telefon": "081 651 25 88",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Flerden",
+    "Glaspass",
+    "Tschappina",
+    "Urmein"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Pitasch",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luven-Flond-Pitasch-Duvin (Kirchenregion Surselva)",
+   "plz": "7111",
+   "ort": "Pitasch",
+   "kanton": "GR",
+   "website": "https://pastoraziun.ch",
+   "telefon": "081 925 34 26",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Pitasch"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Pleiv evangelica Schnaus",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "plz": "7130",
+   "ort": "Schnaus",
+   "kanton": "GR",
+   "website": "https://www.pleiv-evangelica-schnaus.ch",
+   "sprache": "rm",
+   "einzugsgebiet": [
+    "Schnaus"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Poschiavo",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Poschiavo-Brusio (Kirchenregion Bernina-Maloja)",
+   "strasse": "Via da Mezz 47",
+   "plz": "7742",
+   "ort": "Poschiavo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://riformati-valposchiavo.ch",
+   "email": "info@riformati-valposchiavo.ch",
+   "sprache": "it",
+   "einzugsgebiet": [
+    "La Rösa",
+    "Le Prese",
+    "Li Curt",
+    "Poschiavo",
+    "Prada",
+    "San Carlo",
+    "Sant'Antonio"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Pravenda evangelica Val Müstair",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "strasse": "Via Pass Umbrail 7",
+   "plz": "7536",
+   "ort": "Sta. Maria Val Müstair",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://revm.ch",
+   "telefon": "081 858 51 55",
+   "sprache": "rm",
+   "einzugsgebiet": [
+    "Fuldera",
+    "Lü",
+    "Müstair",
+    "Sta Maria",
+    "Tschierv",
+    "Valchava"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Steinbach",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Sassal-Chur",
+   "strasse": "Gassa 5",
+   "plz": "7064",
+   "ort": "Tschiertschen",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.steinbach-reformiert.ch",
+   "telefon": "081 373 11 81",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Araschgen",
+    "Passugg",
+    "Praden",
+    "Tschiertschen"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Rheinwald",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schams-Avers-Rheinwald-Moesa",
+   "plz": "7435",
+   "ort": "Splügen",
+   "kanton": "GR",
+   "website": "https://www.kirche-rheinwald.ch",
+   "telefon": "081 664 11 16",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hinterrhein",
+    "Medels",
+    "Nufenen",
+    "Splügen",
+    "Sufers"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Hinterrhein",
+     "ort": "Hinterrhein"
+    },
+    {
+     "name": "Kirche Nufenen",
+     "ort": "Nufenen"
+    },
+    {
+     "name": "Kirche Medels",
+     "ort": "Medels im Rheinwald"
+    },
+    {
+     "name": "Kirche Splügen",
+     "ort": "Splügen"
+    },
+    {
+     "name": "Kirche Sufers",
+     "ort": "Sufers"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Saas",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Hauptstrasse 55",
+   "plz": "7247",
+   "ort": "Saas im Prättigau",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.saas-reformiert.ch",
+   "telefon": "081 332 14 62",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Saas im Prättigau"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Safiental",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "strasse": "Winkel 20",
+   "plz": "7122",
+   "ort": "Valendas",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-safiental.ch",
+   "telefon": "081 921 60 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Carrera",
+    "Safien",
+    "Tenna",
+    "Thalkirch",
+    "Valendas",
+    "Versam"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Sagogn/Laax/Falera",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "plz": "7152",
+   "ort": "Sagogn",
+   "kanton": "GR",
+   "website": "https://ref-sagogn-laax-falera.ch",
+   "sprache": "de,rm",
+   "einzugsgebiet": [
+    "Falera",
+    "Laax",
+    "Sagogn"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Scharans/Fürstenau",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Heinzenberg-Domleschg",
+   "plz": "7412",
+   "ort": "Scharans",
+   "kanton": "GR",
+   "website": "https://www.scharans-reformiert.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Fürstenau",
+    "Scharans"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Schiers",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Schuderserstrasse 16",
+   "plz": "7220",
+   "ort": "Schiers",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-kirche-schiers.ch",
+   "telefon": "081 328 11 48",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Pusserein",
+    "Schiers",
+    "Stels"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Schuders",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "plz": "7228",
+   "ort": "Schuders",
+   "kanton": "GR",
+   "website": "https://kirchgemeindeschuders.github.io/kg/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schuders"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Seewis",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Prättigau",
+   "strasse": "Parschientschstrasse 6",
+   "plz": "7212",
+   "ort": "Seewis Dorf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-seewis-ref.ch",
+   "telefon": "081 325 11 45",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Seewis"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Sils im Domleschg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Sils i.D.-Mutten (Kirchenregion Heinzenberg-Domleschg)",
+   "strasse": "Aussendorf 9",
+   "plz": "7411",
+   "ort": "Sils im Domleschg",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-sils.ch",
+   "telefon": "081 651 12 49",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sils im Domleschg"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde St. Antönien",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Luzein/Pany/St. Antönien (Kirchenregion Prättigau)",
+   "plz": "7246",
+   "ort": "St. Antönien",
+   "kanton": "GR",
+   "website": "https://www.luzein.ch/de/kirchen",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ascharina",
+    "St. Antönien"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Tamins/Bonaduz/Rhäzüns",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Am Rhein",
+   "strasse": "Porta Ginellas 10",
+   "plz": "7402",
+   "ort": "Bonaduz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-tamins.ch",
+   "telefon": "081 641 11 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bonaduz",
+    "Rhäzüns",
+    "Tamins"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Thusis-Masein",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Heinzenberg-Domleschg",
+   "strasse": "Kirchenstutz 2",
+   "plz": "7430",
+   "ort": "Thusis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://thusis-masein-reformiert.ch",
+   "telefon": "081 651 21 41",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Masein",
+    "Thusis"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Trimmis/Says",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Chilchgasse 2",
+   "plz": "7203",
+   "ort": "Trimmis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "http://www.ref-kirchetrimmis.ch",
+   "telefon": "081 353 33 37",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Says",
+    "Trimmis"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Trin",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Surselva",
+   "plz": "7014",
+   "ort": "Trin",
+   "kanton": "GR",
+   "website": "https://trin-reformiert.ch",
+   "email": "pfarramt@trin-reformiert.ch",
+   "telefon": "081 635 13 77",
+   "sprache": "de,rm",
+   "einzugsgebiet": [
+    "Trin"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Untervaz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Quadergasse 3",
+   "plz": "7204",
+   "ort": "Untervaz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://untervaz-reformiert.ch",
+   "telefon": "081 322 34 77",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Untervaz"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Val d'Alvra",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Ela",
+   "strasse": "Via Valnava 4",
+   "plz": "7477",
+   "ort": "Filisur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.alvra-reformiert.ch",
+   "email": "praesidium@alvra-reformiert.ch",
+   "telefon": "081 404 12 34",
+   "sprache": "de,rm",
+   "einzugsgebiet": [
+    "Alvaneu",
+    "Alvaschein",
+    "Bergün/Bravuogn",
+    "Brienz",
+    "Filisur",
+    "Latsch",
+    "Mon",
+    "Preda",
+    "Schmitten",
+    "Stierva",
+    "Stuls",
+    "Surava",
+    "Tiefencastel"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Waltensburg/Vuorz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Pastorationsgemeinschaft Castrisch/Riein/Sevgein-Waltensburg/Vuorz (Kirchenregion Surselva)",
+   "plz": "7158",
+   "ort": "Waltensburg/Vuorz",
+   "kanton": "GR",
+   "website": "https://www.pleivs-foppa.ch",
+   "sprache": "rm,de",
+   "einzugsgebiet": [
+    "Andiast",
+    "Rueun",
+    "Siat",
+    "Waltensburg/Vuorz"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Zernez",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Engiadina Bassa-Val Müstair",
+   "plz": "7530",
+   "ort": "Zernez",
+   "kanton": "GR",
+   "website": "https://zernez-ref.ch",
+   "sprache": "rm",
+   "einzugsgebiet": [
+    "Brail",
+    "Lavin",
+    "Susch",
+    "Zernez"
+   ],
+   "kirchen": [
+    {
+     "name": "Baselgia Gronda",
+     "ort": "Zernez"
+    },
+    {
+     "name": "San Bastian",
+     "ort": "Zernez"
+    },
+    {
+     "name": "Baselgia San Tumesch",
+     "ort": "Brail"
+    },
+    {
+     "name": "Baselgia San Jon",
+     "ort": "Susch"
+    },
+    {
+     "name": "Baselgia San Görg",
+     "ort": "Lavin"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Zillis/Schamserberg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Schams-Avers-Rheinwald-Moesa",
+   "strasse": "Stradun 3",
+   "plz": "7432",
+   "ort": "Zillis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://zillis-st-martin.ch",
+   "telefon": "081 661 11 60",
+   "sprache": "de,rm",
+   "einzugsgebiet": [
+    "Casti",
+    "Donat",
+    "Farden",
+    "Lohn",
+    "Mathon",
+    "Pazen",
+    "Reischen",
+    "Rongellen",
+    "Wergenstein",
+    "Zillis"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche St. Martin Zillis",
+     "ort": "Zillis"
+    }
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Zizers",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Kirchenregion Herrschaft-V Dörfer",
+   "strasse": "Vialstrasse 13",
+   "plz": "7205",
+   "ort": "Zizers",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.zizers-reformiert.ch",
+   "telefon": "081 322 33 18",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zizers"
+   ],
+   "quelleUrl": "https://gr-ref.ch/kontakte-service/kontakte/gemeinde-finden/"
+  }
+ ]
+}

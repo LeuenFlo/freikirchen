@@ -1,0 +1,1041 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Paroisse Notre-Dame de l’Assomption – Saignelégier",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Rue Bel-Air 1",
+   "plz": "2350",
+   "ort": "Saignelégier",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/nd-de-lassomption-saignelegier/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Goumois",
+    "Le Bémont",
+    "Les Emibois",
+    "Les Pommerats",
+    "Muriaux",
+    "Saignelégier"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Les Pommerats",
+     "strasse": "Haut du Village 20",
+     "plz": "2353",
+     "ort": "Les Pommerats",
+     "lat": 47.271614,
+     "lon": 6.986669
+    },
+    {
+     "name": "Église de Saignelégier",
+     "strasse": "Place du 23-Juin 5",
+     "plz": "2350",
+     "ort": "Saignelégier",
+     "lat": 47.255662,
+     "lon": 6.995444
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Antoine de Padoue – Saulcy",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Rue de l'Eglise 6",
+   "plz": "2873",
+   "ort": "Saulcy",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.302222,
+   "lon": 7.154187,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/st-antoine-de-padoue-saulcy/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Saulcy"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Saulcy",
+     "strasse": "Rue de l'Eglise 6",
+     "plz": "2873",
+     "ort": "Saulcy",
+     "lat": 47.302222,
+     "lon": 7.154187
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Brice – Saint-Brais",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Route Principale 6",
+   "plz": "2364",
+   "ort": "St-Brais",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.305025,
+   "lon": 7.112435,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/st-brice-saint-brais/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Montfavergier",
+    "St-Brais",
+    "Sceut-Dessus"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de St-Brais",
+     "strasse": "Route Principale 6",
+     "plz": "2364",
+     "ort": "St-Brais",
+     "lat": 47.305025,
+     "lon": 7.112435
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Germain – Vicques",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Vallée de Delémont – Prévôté",
+   "strasse": "Rue de la Pran 2",
+   "plz": "2824",
+   "ort": "Vicques",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/vallee-de-delemont-prevote/paroisses/unite-pastorale-saint-germain/",
+   "email": "upsaintgermain@jurapastoral.ch",
+   "telefon": "032 435 51 75",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Châtillon JU",
+    "Corban",
+    "Courcelon",
+    "Courchapoix",
+    "Courrendlin",
+    "Courroux",
+    "Mervelier",
+    "Montsevelier",
+    "Rebeuvelier",
+    "Rossemaison",
+    "Elay / Seehof",
+    "Vellerat",
+    "Vermes",
+    "Vicques"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Notre-Dame du Rosaire",
+     "strasse": "Route Principale 32",
+     "plz": "2824",
+     "ort": "Vicques",
+     "lat": 47.348373,
+     "lon": 7.415933
+    },
+    {
+     "name": "Église Saint Blaise",
+     "strasse": "Rue de l'Eglise 7",
+     "plz": "2826",
+     "ort": "Corban",
+     "lat": 47.345371,
+     "lon": 7.479865
+    },
+    {
+     "name": "Église Saint-Georges",
+     "strasse": "Les Vies de Büsserach 2",
+     "plz": "2828",
+     "ort": "Montsevelier",
+     "lat": 47.361404,
+     "lon": 7.508741
+    },
+    {
+     "name": "Église Saint-Germain et Saint-Randoald",
+     "strasse": "Rue de l'Eglise 8",
+     "plz": "2830",
+     "ort": "Courrendlin",
+     "lat": 47.340795,
+     "lon": 7.373115
+    },
+    {
+     "name": "Église Saint-Imier",
+     "strasse": "Chemin de l'Eglise 1",
+     "plz": "2825",
+     "ort": "Courchapoix",
+     "lat": 47.347862,
+     "lon": 7.455496
+    },
+    {
+     "name": "Église Saint-Jean et Saint-Paul",
+     "strasse": "Place de la Liberté 1",
+     "plz": "2832",
+     "ort": "Rebeuvelier",
+     "lat": 47.324414,
+     "lon": 7.414539
+    },
+    {
+     "name": "Église Saint-Nicolas",
+     "strasse": "Rue de l'Eglise 4",
+     "plz": "2822",
+     "ort": "Courroux",
+     "lat": 47.362141,
+     "lon": 7.374665
+    },
+    {
+     "name": "Église Saint-Pierre et Saint-Paul",
+     "strasse": "Rue de l'Eglise 10",
+     "plz": "2829",
+     "ort": "Vermes",
+     "lat": 47.329684,
+     "lon": 7.473619
+    },
+    {
+     "name": "Église Saint-Rémy",
+     "strasse": "Rue de l'Eglise 8",
+     "plz": "2827",
+     "ort": "Mervelier",
+     "lat": 47.342543,
+     "lon": 7.499197
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-12-vallee-de-delemont-prevote"
+  },
+  {
+   "name": "Paroisse St-Gilles – Courgenay",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "Rte des Rangiers 3",
+   "plz": "2952",
+   "ort": "Cornol",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-gilles-courgenay/",
+   "email": "saintgilles@jurapastoral.ch",
+   "telefon": "032 462 22 19",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Cornol",
+    "Courgenay",
+    "Courtemautruy"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Cornol",
+     "strasse": "Route des Rangiers 1",
+     "plz": "2952",
+     "ort": "Cornol",
+     "lat": 47.405899,
+     "lon": 7.163754
+    },
+    {
+     "name": "Église de Courgenay",
+     "strasse": "Rue de l'Eglise 2",
+     "plz": "2950",
+     "ort": "Courgenay",
+     "lat": 47.403053,
+     "lon": 7.12658
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse St-Hubert – Le Noirmont",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Rue Saint-Hubert 17",
+   "plz": "2340",
+   "ort": "Le Noirmont",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.227666,
+   "lon": 6.959126,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/st-hubert-le-noirmont/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 953 13 70",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Noirmont"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Le Noirmont",
+     "strasse": "Rue Saint-Hubert 17",
+     "plz": "2340",
+     "ort": "Le Noirmont",
+     "lat": 47.227666,
+     "lon": 6.959126
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Jean – Alle – Baroche – Vendline",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "Rue de l'Eglise 13",
+   "plz": "2942",
+   "ort": "Alle",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-jean-alle-baroche-vendline/",
+   "email": "saintjean@jurapastoral.ch",
+   "telefon": "032 471 27 16",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Alle",
+    "Asuel",
+    "Bonfol",
+    "Charmoille",
+    "Fregiécourt",
+    "Miécourt",
+    "Pleujouse",
+    "Vendlincourt",
+    "La Baroche"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Bonfol",
+     "strasse": "Sous les Chênes 180",
+     "plz": "2944",
+     "ort": "Bonfol",
+     "lat": 47.479419,
+     "lon": 7.147439
+    },
+    {
+     "name": "Église de Charmoille",
+     "strasse": "Bas du Village 94",
+     "plz": "2947",
+     "ort": "Charmoilles",
+     "lat": 47.423424,
+     "lon": 7.204171
+    },
+    {
+     "name": "Église de Miécourt",
+     "strasse": "Rière l'Eglise 87",
+     "plz": "2946",
+     "ort": "Miécourt",
+     "lat": 47.426035,
+     "lon": 7.176349
+    },
+    {
+     "name": "Église de Vendlincourt",
+     "strasse": "Rue de l'Eglise 5",
+     "plz": "2943",
+     "ort": "Vendlincourt",
+     "lat": 47.451199,
+     "lon": 7.146693
+    },
+    {
+     "name": "Église d’Alle",
+     "strasse": "Rue de l'Eglise 23",
+     "plz": "2942",
+     "ort": "Alle",
+     "lat": 47.427254,
+     "lon": 7.128744
+    },
+    {
+     "name": "Église d’Asuel",
+     "strasse": "Le Pécal 73",
+     "plz": "2954",
+     "ort": "Asuel",
+     "lat": 47.401935,
+     "lon": 7.21101
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse St-Jean-Baptiste – Montfaucon",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Place Saint-Jean 29",
+   "plz": "2362",
+   "ort": "Montfaucon",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.282625,
+   "lon": 7.050977,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/st-jean-baptiste-montfaucon/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Les Enfers",
+    "Montfaucon"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Montfaucon",
+     "strasse": "Place Saint-Jean 29",
+     "plz": "2362",
+     "ort": "Montfaucon",
+     "lat": 47.282625,
+     "lon": 7.050977
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Joseph – Les Breuleux",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Rue du Curé Beuret 2",
+   "plz": "2345",
+   "ort": "Les Breuleux",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.212611,
+   "lon": 7.003513,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/st-joseph-les-breuleux/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "La Chaux-des-Breuleux",
+    "Le Cerneux-Veusil",
+    "Le Peuchapatte",
+    "Les Breuleux"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Les Breuleux",
+     "strasse": "Rue du Curé Beuret 2",
+     "plz": "2345",
+     "ort": "Les Breuleux",
+     "lat": 47.212611,
+     "lon": 7.003513
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse St-Martin – Haute-Ajoie",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "La Citadelle 132",
+   "plz": "2906",
+   "ort": "Chevenez",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-martin-haute-ajoie/",
+   "email": "saintmartin@jurapastoral.ch",
+   "telefon": "032 476 61 83",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bure",
+    "Chevenez",
+    "Courtedoux",
+    "Damvant",
+    "Fahy",
+    "Grandfontaine",
+    "Réclère",
+    "Roche-d'Or",
+    "Rocourt"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Bure",
+     "strasse": "Route de Porrentruy 6",
+     "plz": "2915",
+     "ort": "Bure",
+     "lat": 47.440844,
+     "lon": 7.006057
+    },
+    {
+     "name": "Église de Chevenez",
+     "strasse": "Rue de la Citadelle 129",
+     "plz": "2906",
+     "ort": "Chevenez",
+     "lat": 47.39175,
+     "lon": 7.001251
+    },
+    {
+     "name": "Église de Courtedoux",
+     "strasse": "Le Boitchelat 62",
+     "plz": "2905",
+     "ort": "Courtedoux",
+     "lat": 47.408689,
+     "lon": 7.042481
+    },
+    {
+     "name": "Église de Damvant",
+     "strasse": "Route Principale 70",
+     "plz": "2914",
+     "ort": "Damvant",
+     "lat": 47.372638,
+     "lon": 6.897083
+    },
+    {
+     "name": "Église de Fahy",
+     "strasse": "Place de l'Eglise 68",
+     "plz": "2916",
+     "ort": "Fahy",
+     "lat": 47.417912,
+     "lon": 6.949333
+    },
+    {
+     "name": "Église de Grandfontaine",
+     "strasse": "Rue des Lilas 2",
+     "plz": "2908",
+     "ort": "Grandfontaine",
+     "lat": 47.391784,
+     "lon": 6.939628
+    },
+    {
+     "name": "Église de Rocourt",
+     "strasse": "Chemin de l'Eglise 3",
+     "plz": "2907",
+     "ort": "Rocourt",
+     "lat": 47.389336,
+     "lon": 6.956236
+    },
+    {
+     "name": "Église de Réclère",
+     "strasse": "Place Mgr. Eugène Lachat 33",
+     "plz": "2912",
+     "ort": "Réclère",
+     "lat": 47.375709,
+     "lon": 6.923432
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse St-Nicolas de Flüe – Boncourt",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "Rue des Lignières 15",
+   "plz": "2926",
+   "ort": "Boncourt",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-nicolas-de-flue-boncourt/",
+   "email": "saintnicolas@jurapastoral.ch",
+   "telefon": "032 475 56 26",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Beurnevésin",
+    "Boncourt",
+    "Buix",
+    "Coeuve",
+    "Courchavon",
+    "Courtemaîche",
+    "Damphreux",
+    "Lugnez",
+    "Montignez"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Beurnevésin",
+     "strasse": "Eglise 39",
+     "plz": "2935",
+     "ort": "Beurnevésin",
+     "lat": 47.493512,
+     "lon": 7.137024
+    },
+    {
+     "name": "Église de Boncourt",
+     "strasse": "Place de l'Eglise 4",
+     "plz": "2926",
+     "ort": "Boncourt",
+     "lat": 47.496268,
+     "lon": 7.013382
+    },
+    {
+     "name": "Église de Buix",
+     "strasse": "Rue de l'Abbé-Meusy 2",
+     "plz": "2925",
+     "ort": "Buix",
+     "lat": 47.479449,
+     "lon": 7.028694
+    },
+    {
+     "name": "Église de Coeuve",
+     "strasse": "Route du Mont 159",
+     "plz": "2932",
+     "ort": "Coeuve",
+     "lat": 47.454539,
+     "lon": 7.096632
+    },
+    {
+     "name": "Église de Courchavon",
+     "strasse": "Route de Mormont 37",
+     "plz": "2922",
+     "ort": "Courchavon",
+     "lat": 47.440966,
+     "lon": 7.055172
+    },
+    {
+     "name": "Église de Courtemaîche",
+     "strasse": "Vers l'Eglise 1",
+     "plz": "2923",
+     "ort": "Courtemaîche",
+     "lat": 47.458921,
+     "lon": 7.045645
+    },
+    {
+     "name": "Église de Damphreux",
+     "strasse": "Sur la Place 80",
+     "plz": "2933",
+     "ort": "Damphreux",
+     "lat": 47.476853,
+     "lon": 7.102386
+    },
+    {
+     "name": "Église de Montignez",
+     "strasse": "Ruelle de l'Eglise 1",
+     "plz": "2924",
+     "ort": "Montignez",
+     "lat": 47.487059,
+     "lon": 7.059216
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse St-Pierre en Ajoie",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "Rue du Collège 1",
+   "plz": "2900",
+   "ort": "Porrentruy",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-pierre-en-ajoie/",
+   "email": "saintpierre@jurapastoral.ch",
+   "telefon": "032 465 93 50",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bressaucourt",
+    "Fontenais",
+    "Porrentruy",
+    "Villars-sur-Fontenais"
+   ],
+   "kirchen": [
+    {
+     "name": "Ancienne église des Jésuites",
+     "strasse": "Place Blarer de Wartensee 6",
+     "plz": "2900",
+     "ort": "Porrentruy",
+     "lat": 47.414278,
+     "lon": 7.076421
+    },
+    {
+     "name": "Église St-Germain",
+     "strasse": "Route de Courgenay 3",
+     "plz": "2900",
+     "ort": "Porrentruy",
+     "lat": 47.416308,
+     "lon": 7.079148
+    },
+    {
+     "name": "Église St-Pierre",
+     "strasse": "Rue de l'Eglise 15",
+     "plz": "2900",
+     "ort": "Porrentruy",
+     "lat": 47.415772,
+     "lon": 7.076438
+    },
+    {
+     "name": "Église de Bressaucourt",
+     "strasse": "Au Village 42",
+     "plz": "2904",
+     "ort": "Bressaucourt",
+     "lat": 47.387667,
+     "lon": 7.036887
+    },
+    {
+     "name": "Église de Fontenais",
+     "strasse": "En Combas 233",
+     "plz": "2902",
+     "ort": "Fontenais",
+     "lat": 47.403026,
+     "lon": 7.081178
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse St-Ursanne – Clos du Doubs",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Ajoie – Clos du Doubs",
+   "strasse": "Rue de la Tour 7",
+   "plz": "2882",
+   "ort": "Saint-Ursanne",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/ajoie-clos-du-doubs/paroisses/st-ursanne-clos-du-doubs/",
+   "email": "saintursanne@jurapastoral.ch",
+   "telefon": "032 461 31 74",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Epauvillers",
+    "Epiquerez",
+    "Montenol",
+    "Montmelon",
+    "Ocourt",
+    "Seleute",
+    "Soubey",
+    "St-Ursanne"
+   ],
+   "kirchen": [
+    {
+     "name": "Collégiale de Saint-Ursanne",
+     "strasse": "Rue de la Tour 2",
+     "plz": "2882",
+     "ort": "Saint-Ursanne",
+     "lat": 47.364738,
+     "lon": 7.153362
+    },
+    {
+     "name": "Église de Soubey",
+     "strasse": "Au Village 42",
+     "plz": "2887",
+     "ort": "Soubey",
+     "lat": 47.309536,
+     "lon": 7.048543
+    },
+    {
+     "name": "Église d’Epauvillers",
+     "strasse": "Route Principale 31",
+     "plz": "2885",
+     "ort": "Epauvillers",
+     "lat": 47.335395,
+     "lon": 7.115845
+    },
+    {
+     "name": "Église d’Ocourt – La Motte",
+     "strasse": "L'Eglise 10",
+     "plz": "2889",
+     "ort": "Ocourt",
+     "lat": 47.346584,
+     "lon": 7.05973
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-11-ajoie-clos-du-doubs"
+  },
+  {
+   "name": "Paroisse Ste-Foy – Les Bois",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Place du 23-Juin 1",
+   "plz": "2336",
+   "ort": "Les Bois",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.176399,
+   "lon": 6.905021,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/ste-foy-les-bois/",
+   "email": "cure-noirmont@bluewin.ch",
+   "telefon": "032 953 13 70",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "La Ferrière",
+    "Les Bois"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Les Bois",
+     "strasse": "Place du 23-Juin 1",
+     "plz": "2336",
+     "ort": "Les Bois",
+     "lat": 47.176399,
+     "lon": 6.905021
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse Ste-Marie – Lajoux",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Dos la Velle 69",
+   "plz": "2718",
+   "ort": "Lajoux",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.279198,
+   "lon": 7.139381,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/ste-marie-lajoux/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 484 97 77",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Fornet-Dessus",
+    "Lajoux",
+    "Rebévelier",
+    "Fornet-Dessous"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Lajoux",
+     "strasse": "Dos la Velle 69",
+     "plz": "2718",
+     "ort": "Lajoux",
+     "lat": 47.279198,
+     "lon": 7.139381
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse Ste-Marie-Madeleine – Les Genevez",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Franches-Montagnes",
+   "strasse": "Chemin de l'Eglise 10",
+   "plz": "2714",
+   "ort": "Les Genevez",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.259561,
+   "lon": 7.130121,
+   "website": "https://www.jurapastoral.ch/franches-montagnes/paroisses/ste-marie-madeleine-les-genevez/",
+   "email": "franchesmontagnes@jurapastoral.ch",
+   "telefon": "032 951 18 28",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Prédame",
+    "Les Genevez"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Les Genevez",
+     "strasse": "Chemin de l'Eglise 10",
+     "plz": "2714",
+     "ort": "Les Genevez",
+     "lat": 47.259561,
+     "lon": 7.130121
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-06-franches-montagnes"
+  },
+  {
+   "name": "Paroisse Stes-Marie et Colombe – Bassecourt",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Vallée de Delémont – Prévôté",
+   "strasse": "Rue de Prayé 6",
+   "plz": "2854",
+   "ort": "Bassecourt",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/vallee-de-delemont-prevote/paroisses/unite-pastoral-sainte-marie-et-sainte-colombe/",
+   "email": "upsaintecolombe@jurapastoral.ch",
+   "telefon": "032 426 77 20",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bassecourt",
+    "Boécourt",
+    "Châtelat",
+    "Courfaivre",
+    "Courtételle",
+    "Develier",
+    "Fornet-Dessous",
+    "Glovelier",
+    "Les Ecorcheresses",
+    "Monible",
+    "Montavon",
+    "Sceut-Dessous",
+    "Sornetan",
+    "Souboz",
+    "Soulce",
+    "Undervelier",
+    "Berlincourt"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Bassecourt",
+     "strasse": "Rue de l'Eglise 7",
+     "plz": "2854",
+     "ort": "Bassecourt",
+     "lat": 47.336284,
+     "lon": 7.244492
+    },
+    {
+     "name": "Église de Boécourt",
+     "strasse": "Route de Séprais 10",
+     "plz": "2856",
+     "ort": "Boécourt",
+     "lat": 47.348991,
+     "lon": 7.215398
+    },
+    {
+     "name": "Église de Courfaivre",
+     "strasse": "Chemin des Reus 1",
+     "plz": "2853",
+     "ort": "Courfaivre",
+     "lat": 47.334064,
+     "lon": 7.282827
+    },
+    {
+     "name": "Église de Courtételle",
+     "strasse": "Rue de l'Eglise 13",
+     "plz": "2852",
+     "ort": "Courtételle",
+     "lat": 47.340376,
+     "lon": 7.315877
+    },
+    {
+     "name": "Église de Develier",
+     "strasse": "Rue de l'Eglise 10",
+     "plz": "2802",
+     "ort": "Develier",
+     "lat": 47.354669,
+     "lon": 7.291271
+    },
+    {
+     "name": "Église de Glovelier",
+     "strasse": "Au Village 41a",
+     "plz": "2855",
+     "ort": "Glovelier",
+     "lat": 47.332359,
+     "lon": 7.198493
+    },
+    {
+     "name": "Église de Soulce",
+     "strasse": "Sur Ville 80",
+     "plz": "2864",
+     "ort": "Soulce",
+     "lat": 47.305235,
+     "lon": 7.270646
+    },
+    {
+     "name": "Église d’Undervelier",
+     "strasse": "Route du Pichoux 1",
+     "plz": "2863",
+     "ort": "Undervelier",
+     "lat": 47.303421,
+     "lon": 7.22459
+    },
+    {
+     "name": "Monastère du Carmel",
+     "strasse": "Rue du Carmel 40",
+     "plz": "2802",
+     "ort": "Develier",
+     "lat": 47.359519,
+     "lon": 7.288878
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-12-vallee-de-delemont-prevote"
+  },
+  {
+   "name": "Paroisse Sts-Germain et Randoald – Moutier",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Vallée de Delémont – Prévôté",
+   "strasse": "Place du Marché 5",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.278156,
+   "lon": 7.372349,
+   "website": "https://www.jurapastoral.ch/vallee-de-delemont-prevote/paroisses/paroisse-de-moutier/",
+   "email": "secretariat@notredame.ch",
+   "telefon": "032 493 11 63",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Belprahon",
+    "Corcelles BE",
+    "Crémines",
+    "Eschert",
+    "Grandval",
+    "Moutier",
+    "Perrefitte",
+    "Roches BE"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Notre-Dame de la Prévôté",
+     "strasse": "Place du Marché 5",
+     "plz": "2740",
+     "ort": "Moutier",
+     "lat": 47.278156,
+     "lon": 7.372349
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-12-vallee-de-delemont-prevote"
+  },
+  {
+   "name": "Paroisse Sts-Pierre et Paul – Delémont",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Vallée de Delémont – Prévôté",
+   "strasse": "Sur le Grioux 1",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/vallee-de-delemont-prevote/paroisses/unite-pastoral-saints-pierre-et-paul/",
+   "email": "secretariat-cure.delemont@jurapastoral.ch",
+   "telefon": "032 421 48 48",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bourrignon",
+    "Delémont",
+    "Lucelle",
+    "Mettembert",
+    "Movelier",
+    "Pleigne",
+    "Soyhières"
+   ],
+   "kirchen": [
+    {
+     "name": "Église St-Marcel",
+     "strasse": "Place de l'Eglise 3",
+     "plz": "2800",
+     "ort": "Delémont",
+     "lat": 47.364458,
+     "lon": 7.343391
+    },
+    {
+     "name": "Église de Bourrignon",
+     "strasse": "Route Principale 8",
+     "plz": "2803",
+     "ort": "Bourrignon",
+     "lat": 47.397791,
+     "lon": 7.243537
+    },
+    {
+     "name": "Église de Movelier",
+     "strasse": "Route du Câre 10",
+     "plz": "2812",
+     "ort": "Movelier",
+     "lat": 47.410051,
+     "lon": 7.31641
+    },
+    {
+     "name": "Église de Pleigne",
+     "strasse": "Route des Geais 30",
+     "plz": "2807",
+     "ort": "Pleigne",
+     "lat": 47.407648,
+     "lon": 7.294132
+    },
+    {
+     "name": "Église de Soyhières",
+     "strasse": "Route de France 34",
+     "plz": "2805",
+     "ort": "Soyhières",
+     "lat": 47.391539,
+     "lon": 7.369408
+    },
+    {
+     "name": "Chapelle du Vorbourg (lieu de pèlerinage)",
+     "strasse": "Route du Vorbourg 188",
+     "plz": "2800",
+     "ort": "Delémont",
+     "lat": 47.379564,
+     "lon": 7.358102
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/jura/ju-12-vallee-de-delemont-prevote"
+  }
+ ]
+}

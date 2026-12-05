@@ -1,5 +1,6 @@
 import { Component, OnDestroy, computed, effect, inject, input, signal, untracked, viewChild } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
+import { istLandeskirche, link, traegerArt } from '../core/bereich';
 import { KartenStore } from '../core/karte-store';
 import { Api, fehlertext } from '../core/api';
 import { MerklisteStore, Toast, VerbandStore } from '../core/stores';
@@ -9,13 +10,14 @@ import type { Gemeinde } from '../core/models';
 import { KontaktSheet } from '../ui/kontakt-sheet';
 import { ICON } from '../ui/icons';
 import { VerbandLogo } from '../ui/verband-logo';
+import { spracheName } from '../ui/filter';
 
 @Component({
   selector: 'kf-gemeinde',
   imports: [RouterLink, KontaktSheet, VerbandLogo],
   template: `
   <div class="profil-kopf">
-    <a class="ibtn zurueck" routerLink="/" aria-label="Zurück zur Liste" title="Zurück zur Liste">
+    <a class="ibtn zurueck" [routerLink]="lk()" aria-label="Zurück zur Liste" title="Zurück zur Liste">
       <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.back"></path></svg>
     </a>
     <h1 class="profil-name" tabindex="-1">{{ g()?.name ?? (fehler() ? 'Nicht gefunden' : '') }}</h1>
@@ -29,7 +31,7 @@ import { VerbandLogo } from '../ui/verband-logo';
   <section class="profil">
     <div class="profil-wo">
       <kf-logo [slug]="g.verbandSlug" />
-      <p><span class="vb">{{ vb()?.kurzname ?? g.verband ?? 'Freikirche' }}</span>
+      <p><span class="vb">{{ g.traeger && g.traeger.name !== g.name ? g.traeger.name : (vb()?.kurzname ?? g.verband ?? i().einzahl) }}</span>
         @if (adresse() || g.adresse.ort) { <span>{{ adresse() || g.adresse.ort }}</span> }
         @if (km() != null) { <span class="nah">{{ dist(km()) }} von dir · {{ wegText(km()) }}</span> }</p>
     </div>
@@ -45,6 +47,7 @@ import { VerbandLogo } from '../ui/verband-logo';
       <button type="button" class="akt" (click)="teilen(g)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.share"></path></svg>Teilen</button>
     </div>
     @if (g.beschreibung) { <p class="desc">{{ g.beschreibung }}</p> }
+    @if (g.gebaeude === 'kapelle') { <p class="desc muted">Kapelle – hier finden Gottesdienste oft nur selten oder zu besonderen Anlässen statt.</p> }
 
     @if (naechsterGd(); as n) {
       <div class="next">
@@ -60,8 +63,12 @@ import { VerbandLogo } from '../ui/verband-logo';
       <div class="next">
         <span class="l">Gottesdienste</span>
         <span class="d">Noch keine Zeiten erfasst.</span>
-        @if (g.gottesdiensteRoh) { <span class="n">Angabe in OpenStreetMap: {{ g.gottesdiensteRoh }}</span> }
-        <span class="n">Frag am besten direkt bei der Gemeinde nach.</span>
+        @if (g.gottesdiensteRoh) { <span class="n">Angabe {{ g.quelle === 'openstreetmap' ? 'in OpenStreetMap' : 'der Quelle' }}: {{ g.gottesdiensteRoh }}</span> }
+        @if (landeskirche() && g.kontakt.website) {
+          <span class="n">Die aktuellen Gottesdienste stehen auf der <a [href]="g.kontakt.website" target="_blank" rel="noopener">Website {{ g.traeger?.art === 'pfarrei' || (!g.traeger && i().id === 'kath') ? 'der Pfarrei' : g.traeger?.art === 'mission' ? 'der Mission' : 'der Kirchgemeinde' }}</a>.</span>
+        } @else {
+          <span class="n">Frag am besten direkt bei der {{ landeskirche() ? (i().id === 'kath' ? 'Pfarrei' : 'Kirchgemeinde') : 'Gemeinde' }} nach.</span>
+        }
       </div>
     }
 
@@ -79,21 +86,33 @@ import { VerbandLogo } from '../ui/verband-logo';
     }
 
     <dl class="facts">
+      @if (g.traeger; as t) {
+        <div><dt>{{ art() }}</dt><dd>{{ t.name }}@if (t.uebergeordnet) {<br><span class="muted">{{ t.uebergeordnet }}</span>}</dd></div>
+      }
       @if (g.kontakt.telefon) { <div><dt>Telefon</dt><dd><a [href]="'tel:' + tel(g.kontakt.telefon)">{{ g.kontakt.telefon }}</a></dd></div> }
       @if (g.kontakt.email) { <div><dt>E-Mail</dt><dd><a [href]="'mailto:' + g.kontakt.email">{{ g.kontakt.email }}</a></dd></div> }
       @if (adresse()) { <div><dt>Adresse</dt><dd>{{ adresse() }}@if (g.lageUngefaehr) {<br><span class="muted">Auf der Karte nur ungefähr (Ortsmitte) eingetragen.</span>}</dd></div> }
       @if (sprachen()) { <div><dt>Sprache</dt><dd>{{ sprachen() }}</dd></div> }
-      @if (vb(); as v) { <div><dt>Verband</dt><dd>{{ v.name }}<br><a [href]="v.website" target="_blank" rel="noopener">Website des Verbands</a></dd></div> }
+      @if (vb(); as v) { <div><dt>{{ i().verband }}</dt><dd>{{ v.name }}<br><a [href]="v.website" target="_blank" rel="noopener">{{ i().verbandWebsite }}</a></dd></div> }
       @if (g.rollstuhl) { <div><dt>Zugang</dt><dd>{{ g.rollstuhl === 'ja' ? 'Rollstuhlgängig' : g.rollstuhl === 'teilweise' ? 'Teilweise rollstuhlgängig' : 'Nicht rollstuhlgängig' }}</dd></div> }
     </dl>
 
     <p class="trust"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.shield"></path></svg>
-      <span>@if (g.verzeichnis; as vz) { @if (vz.ohneVerband) { Angaben von der Website der Gemeinde (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }geprüft am {{ vz.stand }}). } @else { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). } }
+      <span>@if (landeskirche()) {
+        @if (g.verzeichnis; as vz) { {{ art() }} aus dem Verzeichnis von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). }
+        @else { Keiner {{ i().id === 'kath' ? 'Pfarrei' : 'Kirchgemeinde' }} zugeordnet – Angaben nur aus offenen Daten. }
+        @if (g.quelle === 'religionslandkarte-be') { Kirche: <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a> (Amt für Geoinformation). }
+        @else if (g.quelle === 'openstreetmap') { Kirchengebäude: © OpenStreetMap-Mitwirkende (ODbL){{ g.ergaenztDurch ? ', ergänzt durch die Religionslandkarte Kanton Bern' : '' }}. }
+        @else if (g.quelle === 'landeskirchen' && g.lageUngefaehr) { Die genaue Lage der Kirche ist nicht bekannt. }
+        @if (g.selbstgepflegt) { Ergänzt durch die Gemeinde. }
+      } @else {
+      @if (g.verzeichnis; as vz) { @if (vz.ohneVerband) { Angaben von der Website der Gemeinde (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }geprüft am {{ vz.stand }}). } @else { Standort aus der Gemeindeliste von {{ vz.verband }} (@if (vz.quelleUrl) {<a [href]="vz.quelleUrl" target="_blank" rel="noopener">Quelle</a>, }Stand {{ vz.stand }}). } }
       @if (g.quelle === 'religionslandkarte-be') { Daten: <a href="https://opendata.swiss/de/dataset/religionslandkarte" target="_blank" rel="noopener">Religionslandkarte Kanton Bern</a> (Amt für Geoinformation){{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
       @else if (g.quelle !== 'verzeichnis') { Daten © OpenStreetMap-Mitwirkende (ODbL){{ g.ergaenztDurch ? ', ergänzt durch die Religionslandkarte Kanton Bern' : '' }}{{ g.selbstgepflegt ? ', ergänzt durch die Gemeinde' : '' }}. }
       @if (!g.verzeichnis && g.quelle !== 'testdaten') { Steht in keiner Verbandsliste und ist nicht einzeln geprüft. }
+      }
       @if (g.osmUrl) { <a [href]="g.osmUrl" target="_blank" rel="noopener">Eintrag auf OpenStreetMap ansehen oder verbessern</a> }
-      <br><a routerLink="/kriterien">Warum steht diese Gemeinde hier?</a></span></p>
+      <br><a [routerLink]="lk('kriterien')">{{ landeskirche() ? 'Woher stammen diese Angaben?' : 'Warum steht diese Gemeinde hier?' }}</a></span></p>
   </section>
   <kf-kontakt-sheet [gemeinde]="g" />
   } @else if (fehler()) {
@@ -118,10 +137,13 @@ export class GemeindeSeite implements OnDestroy {
   protected fehler = signal<string | null>(null);
 
   protected vb = computed(() => this.verbaende.finde(this.g()?.verbandSlug));
+  protected i = this.karte.info;
+  protected landeskirche = computed(() => istLandeskirche(this.karte.bereich()));
+  protected art = computed(() => traegerArt(this.g()?.traeger, this.karte.bereich()));
+  protected lk(seite?: string) { return link(this.karte.bereich(), ...(seite ? [seite] : [])); }
   protected sprachen = computed(() => {
     const sp = (this.g()?.sprache ?? '').split(',').map((x) => x.trim()).filter(Boolean);
-    const namen: Record<string, string> = { de: 'Deutsch', fr: 'Französisch', it: 'Italienisch', en: 'Englisch', es: 'Spanisch', pt: 'Portugiesisch' };
-    return sp.length && !(sp.length === 1 && sp[0] === 'de') ? sp.map((x) => namen[x] ?? x).join(', ') : '';
+    return sp.length && !(sp.length === 1 && sp[0] === 'de') ? sp.map(spracheName).join(', ') : '';
   });
   protected naechsterGd = computed(() => naechster(this.g()?.gottesdienste ?? []));
   protected weitere = computed(() => (this.g()?.gottesdienste ?? []).filter((x) => x !== this.naechsterGd()));
@@ -152,7 +174,7 @@ export class GemeindeSeite implements OnDestroy {
     effect(() => {
       if (this.karte.laedt() || this.g() || this.fehler()) return;
       const id = this.id();
-      untracked(() => this.api.gemeinde(id).subscribe({ next: (g) => this.geladen.set(g), error: (e) => this.fehler.set(fehlertext(e)) }));
+      untracked(() => this.api.gemeinde(id, this.karte.bereich()).subscribe({ next: (g) => this.geladen.set(g), error: (e) => this.fehler.set(fehlertext(e)) }));
     });
     // Auf der Karte hervorheben und ins Bild holen (einmal pro Gemeinde)
     let fokussiert: string | null = null;
@@ -170,7 +192,7 @@ export class GemeindeSeite implements OnDestroy {
   }
 
   ngOnDestroy() { this.karte.auswahl.set(null); }
-  protected schliessen() { this.router.navigate(['/']); }
+  protected schliessen() { this.router.navigate(this.lk()); }
 
   protected tagLabel(n: { tag: Parameters<typeof tageBis>[0]['tag']; zeit: string }) { return datumLabel(tageBis(n)); }
   protected tagName = tagName;
@@ -180,11 +202,11 @@ export class GemeindeSeite implements OnDestroy {
   protected tel(t: string) { return t.replace(/[^\d+]/g, ''); }
   /** Teilen-Dialog des Geräts (iPhone: Nachrichten, WhatsApp, …); ohne diesen wird der Link kopiert. */
   protected async teilen(g: Gemeinde) {
-    const daten = { title: g.name, text: `${g.name} – Freikirche finden`, url: location.href };
+    const daten = { title: g.name, text: `${g.name} – ${this.i().titel}`, url: location.href };
     try {
       if (navigator.share) await navigator.share(daten);
       else { await navigator.clipboard.writeText(daten.url); this.toast.zeige('Link kopiert.'); }
     } catch { /* abgebrochen */ }
   }
-  protected merken(g: Gemeinde) { this.toast.zeige(this.m.umschalten(g) ? `Gemerkt: ${g.name}` : `Nicht mehr gemerkt: ${g.name}`); }
+  protected merken(g: Gemeinde) { this.toast.zeige(this.m.umschalten(g, this.karte.bereich()) ? `Gemerkt: ${g.name}` : `Nicht mehr gemerkt: ${g.name}`); }
 }

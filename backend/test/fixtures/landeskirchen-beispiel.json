@@ -1,0 +1,22 @@
+{
+ "stand": "2026-01-02",
+ "verbaende": [
+  { "slug": "ref-test", "konfession": "ref", "name": "Reformierte Landeskirche Testkanton (Testdaten)", "kurzname": "Ref. Kirche Testkanton", "kuerzel": "TK", "website": "https://example.org/ref", "farbe": "#1A4C8B", "standortListeUrl": "https://example.org/ref/kirchgemeinden", "anzahl": 2 },
+  { "slug": "bistum-test", "konfession": "kath", "name": "Bistum Testdorf (Testdaten)", "kurzname": "Bistum Testdorf", "kuerzel": "BT", "website": "https://example.org/bistum", "farbe": "#B5121B", "anzahl": 1 },
+  { "slug": "christkath", "konfession": "christkath", "name": "Christkatholische Kirche der Schweiz (Testdaten)", "kurzname": "Christkatholische Kirche", "kuerzel": "CK", "website": "https://example.org/christkath", "farbe": "#6B2C91", "anzahl": 1 }
+ ],
+ "einheiten": [
+  { "id": "lk-ref-test-0001", "verband": "ref-test", "konfession": "ref", "art": "kirchgemeinde", "name": "Reformierte Kirchgemeinde Testdorf (Testdaten)",
+    "lat": 47.4999, "lon": 8.7285, "lageGenau": true, "adresseIstKirche": false, "strasse": "Pfarrweg 2", "plz": "8400", "ort": "Testdorf",
+    "website": "https://example.org/ref-testdorf", "telefon": "052 000 00 10", "einzugsgebiet": ["Testdorf", "Nord"],
+    "kirchen": [ { "id": "lk-ref-test-0001-k1", "name": "Reformierte Kirche Testdorf", "lat": 47.50051, "lon": 8.72901, "lageGenau": true, "strasse": "Kirchplatz 1", "plz": "8400", "ort": "Testdorf" } ],
+    "quelleUrl": "https://example.org/ref/kirchgemeinden/testdorf" },
+  { "id": "lk-ref-test-0002", "verband": "ref-test", "konfession": "ref", "art": "kirchgemeinde", "name": "Reformierte Kirchgemeinde Weitweg (Testdaten)",
+    "lat": 47.45, "lon": 8.6, "lageGenau": true, "adresseIstKirche": true, "strasse": "Dorfstrasse 1", "plz": "8999", "ort": "Weitweg", "website": "https://example.org/ref-weitweg" },
+  { "id": "lk-bistum-test-0001", "verband": "bistum-test", "konfession": "kath", "art": "pfarrei", "name": "Pfarrei St. Beispiel Testdorf (Testdaten)", "uebergeordnet": "Pastoralraum Testtal",
+    "lat": 47.4982, "lon": 8.7182, "lageGenau": true, "strasse": "Beispielgasse 6", "plz": "8400", "ort": "Testdorf", "website": "https://example.org/st-beispiel", "sprache": "de" },
+  { "id": "lk-christkath-test-0001", "verband": "christkath", "konfession": "christkath", "art": "kirchgemeinde", "name": "Christkatholische Kirchgemeinde Testdorf (Testdaten)",
+    "lat": 47.501, "lon": 8.7205, "lageGenau": true, "adresseIstKirche": false, "plz": "8400", "ort": "Testdorf",
+    "kirchen": [ { "id": "lk-christkath-test-0001-k1", "name": "Christkatholische Kirche Testdorf", "lat": 47.50205, "lon": 8.72005, "lageGenau": true, "ort": "Testdorf" } ] }
+ ]
+}

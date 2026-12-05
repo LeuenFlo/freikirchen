@@ -1,0 +1,228 @@
+{
+ "verband": {
+  "slug": "ref-zg",
+  "konfession": "ref",
+  "name": "Reformierte Kirche Kanton Zug",
+  "kurzname": "Ref. Kirche Kanton Zug",
+  "kuerzel": "ZG",
+  "website": "https://www.ref-zug.ch",
+  "farbe": "#019EE0",
+  "standortListeUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke",
+  "logoQuelle": "https://www.ref-zug.ch/ (Inline-SVG im Seitenkopf, Klasse «kanton-logo»)",
+  "logoDatei": "logos/ref-zg.svg",
+  "bemerkung": "Die Reformierte Kirche Kanton Zug ist eine einzige Kirchgemeinde mit sieben Kirchenbezirken («a single parish consisting of seven districts», ref-zug.ch). Erfasst: 7 Bezirke als Einträge (uebergeordnet = Kantonalkirche) mit ihren Kirchen/Kirchenzentren laut Bezirksseiten (Zug, Menzingen, Walchwil im Bezirk Zug Menzingen Walchwil; in Neuheim, Oberägeri und Allenwinden nennt die Quelle keine eigene reformierte Kirche). «Reformed Church of Zug» ist nur eine englische Informationsseite, keine eigene Gemeinde. Sekretariats-E-Mails sind meist persönlich (vorname.nachname@ref-zug.ch) und wurden weggelassen. Logo: schwarze Wortmarke (Inline-SVG); Farbe = Akzentfarbe der Website."
+ },
+ "gemeinden": [
+  {
+   "name": "Reformierte Kirche Bezirk Ägeri",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Seestrasse 71",
+   "plz": "6314",
+   "ort": "Unterägeri",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/aegeri",
+   "email": "sekretariat.aegeri@ref-zug.ch",
+   "telefon": "041 750 88 73",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Unterägeri",
+    "Oberägeri"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ägeri",
+     "strasse": "Seestrasse 71",
+     "plz": "6314",
+     "ort": "Unterägeri"
+    },
+    {
+     "name": "Reformiertes Kirchenzentrum Ägeri",
+     "strasse": "Seestrasse 71",
+     "plz": "6314",
+     "ort": "Unterägeri"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/aegeri"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Baar Neuheim",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Haldenstrasse 6",
+   "plz": "6340",
+   "ort": "Baar",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/baar-neuheim",
+   "telefon": "041 760 22 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Baar",
+    "Neuheim"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Baar",
+     "strasse": "Haldenstrasse",
+     "plz": "6340",
+     "ort": "Baar"
+    },
+    {
+     "name": "Reformiertes Kirchgemeindehaus Baar",
+     "strasse": "Haldenstrasse 6a",
+     "plz": "6340",
+     "ort": "Baar"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/baar-neuheim"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Cham",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Sinserstrasse 27",
+   "plz": "6330",
+   "ort": "Cham",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/cham",
+   "telefon": "041 780 65 70",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Cham"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Cham",
+     "strasse": "Sinserstrasse",
+     "plz": "6330",
+     "ort": "Cham"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/cham"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Hünenberg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Zentrumstrasse 8",
+   "plz": "6331",
+   "ort": "Hünenberg",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/huenenberg",
+   "telefon": "041 780 89 59",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hünenberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformiertes Kirchenzentrum Hünenberg",
+     "strasse": "Zentrumstrasse 8",
+     "plz": "6331",
+     "ort": "Hünenberg"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/huenenberg"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Rotkreuz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Kirchenstrasse 5",
+   "plz": "6343",
+   "ort": "Rotkreuz",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/rotkreuz",
+   "telefon": "041 790 15 84",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Risch-Rotkreuz"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rotkreuz",
+     "strasse": "Kirchenstrasse 5",
+     "plz": "6343",
+     "ort": "Rotkreuz"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/rotkreuz"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Steinhausen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Zentrum Chilematt 1a",
+   "plz": "6312",
+   "ort": "Steinhausen",
+   "kanton": "ZG",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/steinhausen",
+   "email": "steinhausen@ref-zug.ch",
+   "telefon": "041 740 11 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Steinhausen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Steinhausen (Zentrum Chilematt)",
+     "strasse": "Zentrum Chilematt 1a",
+     "plz": "6312",
+     "ort": "Steinhausen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/steinhausen"
+  },
+  {
+   "name": "Reformierte Kirche Bezirk Zug Menzingen Walchwil",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirche Kanton Zug",
+   "strasse": "Bundesstrasse 15",
+   "plz": "6300",
+   "ort": "Zug",
+   "kanton": "ZG",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/zug-menzingen-walchwil",
+   "telefon": "041 726 47 47",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zug",
+    "Menzingen",
+    "Walchwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Zug",
+     "strasse": "Alpenstrasse",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Reformiertes Kirchenzentrum Zug",
+     "strasse": "Bundesstrasse 15",
+     "plz": "6300",
+     "ort": "Zug"
+    },
+    {
+     "name": "Reformierte Kirche Menzingen",
+     "strasse": "Holzhäusernstrasse 12a",
+     "plz": "6313",
+     "ort": "Menzingen"
+    },
+    {
+     "name": "Reformierte Kirche Walchwil",
+     "strasse": "Waldeggweg",
+     "plz": "6318",
+     "ort": "Walchwil"
+    }
+   ],
+   "quelleUrl": "https://www.ref-zug.ch/unsere-kirche/kirchenbezirke/zug-menzingen-walchwil"
+  }
+ ]
+}

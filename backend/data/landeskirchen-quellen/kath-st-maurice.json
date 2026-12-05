@@ -1,0 +1,169 @@
+{
+ "verband": {
+  "slug": "abbaye-st-maurice",
+  "konfession": "kath",
+  "name": "Abbaye territoriale de Saint-Maurice",
+  "kurzname": "Abtei Saint-Maurice",
+  "kuerzel": "STM",
+  "website": "https://www.abbaye-stmaurice.ch/fr",
+  "farbe": "#BA1B00",
+  "standortListeUrl": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/activites-de-la-communaute-225",
+  "logoQuelle": "https://www.abbaye-stmaurice.ch/_nuxt/73c4ce812233784b05f92cb8fda58452.svg",
+  "logoDatei": "logos/abbaye-st-maurice.svg",
+  "logoHell": true,
+  "bemerkung": "Territorialabtei (gehört zu keinem Bistum). Laut Abtei sind Chorherren als Pfarrer eingesetzt in den Pfarreien des Territoire abbatial: Saint-Maurice (mit Mex und Epinassey), Vernayaz, Salvan und Finhaut – erfasst 4 Pfarreien; offizielle Zahl 4 Pfarreien laut Abtei bzw. 5 «pastoral centres» bei GCatholic/Annuario (Saint-Maurice und Mex dort getrennt gezählt). Dazu 4 Gottesdienstorte: Abteibasilika, Chapelle de Vérolliez, Notre-Dame du Scex (Messen nur Mai–Oktober: So 15:00, Di 08:00) und Kapuzinerkloster. Die übrigen Pfarreien des Secteur de St-Maurice (Evionnaz, Outre-Rhône, Massongex, Vérossaz, Lavey-Morcles) gehören zum Bistum Sitten (kath-sion.json), auch wenn sie von Chorherren betreut werden. Logo: offizielle Stapelversion von der Website (weiss, daher logoHell – auf der Abteifarbe #BA1B00 darstellen); eine schwarze Querversion gibt es unter https://www.abbaye-stmaurice.ch/_nuxt/9df91e1d0ceecbe86f52fa23c56f037f.svg."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse de St-Maurice",
+   "art": "pfarrei",
+   "uebergeordnet": "Secteur de St-Maurice",
+   "strasse": "Avenue de la Gare 10",
+   "plz": "1890",
+   "ort": "St-Maurice",
+   "kanton": "VS",
+   "adresseIstKirche": false,
+   "website": "https://www.secteur-stmaurice.ch/nos-eglises/la-paroisse-de-st-maurice/paroisse-st-maurice",
+   "email": "secretariat@secteur-stmaurice.ch",
+   "telefon": "024 485 10 30",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "St-Maurice",
+    "Mex",
+    "Epinassey"
+   ],
+   "kirchen": [
+    {
+     "name": "Eglise St-Sigismond",
+     "ort": "St-Maurice"
+    },
+    {
+     "name": "Eglise de Mex",
+     "ort": "Mex"
+    },
+    {
+     "name": "Eglise d'Epinassey",
+     "ort": "Epinassey"
+    }
+   ],
+   "quelleUrl": "https://www.secteur-stmaurice.ch/nos-eglises/la-paroisse-de-st-maurice/paroisse-st-maurice"
+  },
+  {
+   "name": "Paroisse de Salvan",
+   "art": "pfarrei",
+   "uebergeordnet": "Secteur de St-Maurice",
+   "plz": "1922",
+   "ort": "Salvan",
+   "kanton": "VS",
+   "website": "https://www.secteur-stmaurice.ch/nos-eglises/la-paroisse-de-salvan/paroisse-salvan",
+   "email": "secretariat@secteur-stmaurice.ch",
+   "telefon": "024 485 10 30",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise Saint-Maurice",
+     "ort": "Salvan",
+     "gottesdienste": "So 10:00"
+    },
+    {
+     "name": "Les Marécottes",
+     "ort": "Les Marécottes",
+     "gottesdienste": "Sa 18:00"
+    }
+   ],
+   "quelleUrl": "https://www.secteur-stmaurice.ch/nos-eglises/la-paroisse-de-salvan/paroisse-salvan"
+  },
+  {
+   "name": "Paroisse de Vernayaz",
+   "art": "pfarrei",
+   "uebergeordnet": "Secteur de St-Maurice",
+   "plz": "1904",
+   "ort": "Vernayaz",
+   "kanton": "VS",
+   "website": "https://www.secteur-stmaurice.ch/nos-eglises/paroisse-vernayaz",
+   "email": "secretariat@secteur-stmaurice.ch",
+   "telefon": "027 764 18 88",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église de Notre-Dame de la Nativité",
+     "ort": "Vernayaz"
+    }
+   ],
+   "quelleUrl": "https://www.secteur-stmaurice.ch/nos-eglises/paroisse-vernayaz"
+  },
+  {
+   "name": "Paroisse de Finhaut",
+   "art": "pfarrei",
+   "strasse": "Place de l'Eglise 5",
+   "plz": "1925",
+   "ort": "Finhaut",
+   "kanton": "VS",
+   "adresseIstKirche": false,
+   "website": "https://diocese-sion.ch/organisation/paroisse-de-finhaut",
+   "email": "paroissefinhaut@netplus.ch",
+   "telefon": "027 768 11 12",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise Notre-Dame de l'Assomption",
+     "ort": "Finhaut"
+    }
+   ],
+   "quelleUrl": "https://diocese-sion.ch/organisation/paroisse-de-finhaut"
+  },
+  {
+   "name": "Basilique de l'Abbaye de Saint-Maurice",
+   "art": "gottesdienstort",
+   "strasse": "Avenue d'Agaune 15",
+   "plz": "1890",
+   "ort": "Saint-Maurice",
+   "kanton": "VS",
+   "website": "https://www.abbaye-stmaurice.ch/fr",
+   "email": "abbaye@stmaurice.ch",
+   "telefon": "024 486 04 04",
+   "gottesdienste": "So 10:00; So 19:30",
+   "sprache": "fr",
+   "quelleUrl": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/offices-343"
+  },
+  {
+   "name": "Chapelle de Vérolliez (Chapelle des Martyrs)",
+   "art": "gottesdienstort",
+   "ort": "Saint-Maurice",
+   "plz": "1890",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/chapelles-223",
+   "gottesdienste": "Mi 06:30; Sa 09:00",
+   "sprache": "fr",
+   "quelleUrl": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/chapelles-223"
+  },
+  {
+   "name": "Chapelle Notre-Dame du Scex",
+   "art": "gottesdienstort",
+   "ort": "Saint-Maurice",
+   "plz": "1890",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/chapelles-223",
+   "sprache": "fr",
+   "quelleUrl": "https://www.abbaye-stmaurice.ch/fr/communaute-des-chanoines/chapelles-223"
+  },
+  {
+   "name": "Couvent des Capucins de Saint-Maurice",
+   "art": "gottesdienstort",
+   "strasse": "Rue St-François 10",
+   "plz": "1890",
+   "ort": "St-Maurice",
+   "kanton": "VS",
+   "adresseIstKirche": true,
+   "website": "https://romandie.capucins.ch/st-maurice/",
+   "email": "st-maurice@capucins.ch",
+   "telefon": "024 486 11 00",
+   "gottesdienste": "Mo-Sa 07:30; So 08:00",
+   "sprache": "fr",
+   "quelleUrl": "https://romandie.capucins.ch/st-maurice/offices-religieux-et-confessions/"
+  }
+ ]
+}

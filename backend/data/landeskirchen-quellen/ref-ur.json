@@ -1,0 +1,52 @@
+{
+ "verband": {
+  "slug": "ref-ur",
+  "konfession": "ref",
+  "name": "Evangelisch-Reformierte Landeskirche Uri",
+  "kurzname": "Ref. Landeskirche Uri",
+  "kuerzel": "UR",
+  "website": "https://ref-uri.ch",
+  "farbe": "#C06B14",
+  "standortListeUrl": "https://ref-uri.ch/gottesdienste-andachten/",
+  "logoQuelle": "https://ref-uri.ch/wp-content/uploads/2026/02/Logo_Landeskirche_Uri-scaled.png",
+  "logoDatei": "logos/ref-ur.png",
+  "bemerkung": "Die Landeskirche Uri tritt als eine einzige Kirchgemeinde für den ganzen Kanton auf (Menü «Kirchgemeinde», ein Kirchenrat, eine Adresse). 1 Eintrag mit den 4 Kirchen laut Seite «Liegenschaften» (Altdorf, Andermatt, Erstfeld, Göschenen). Gottesdienste: sonntags 10 Uhr abwechselnd in Altdorf oder Erstfeld, einmal monatlich So 18 Uhr in Andermatt (daher keine feste Zeit im Feld gottesdienste). Kirchenadressen nennt die Quelle nicht. Logo auf 1024 px Breite verkleinert."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Landeskirche Uri",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 29",
+   "plz": "6460",
+   "ort": "Altdorf",
+   "kanton": "UR",
+   "adresseIstKirche": false,
+   "website": "https://ref-uri.ch/",
+   "email": "info@ref-uri.ch",
+   "telefon": "041 870 86 80",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kanton Uri"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Altdorf",
+     "ort": "Altdorf"
+    },
+    {
+     "name": "Reformierte Kirche Erstfeld",
+     "ort": "Erstfeld"
+    },
+    {
+     "name": "Reformierte Kirche Andermatt",
+     "ort": "Andermatt"
+    },
+    {
+     "name": "Reformierte Kirche Göschenen",
+     "ort": "Göschenen"
+    }
+   ],
+   "quelleUrl": "https://ref-uri.ch/gottesdienste-andachten/"
+  }
+ ]
+}

@@ -12,8 +12,9 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { config } from '../src/config';
-import { distanzKm, trefferPasst } from '../src/geo';
+import { distanzKm } from '../src/geo';
+import { Geokodierer } from './geokodieren';
+import { gottesdiensteNachOsm } from './gottesdienstzeiten';
 import { parseServiceTimes } from '../src/gottesdienste';
 import type { Verband } from '../src/types';
 import type { Verzeichnis, VerzeichnisEintrag } from '../src/verzeichnis';
@@ -35,55 +36,9 @@ interface RohGemeinde {
 const leer = (s: unknown) => (typeof s === 'string' && s.trim() ? s.trim() : undefined);
 const inSchweiz = (lat: number, lon: number) => lat >= 45.7 && lat <= 47.9 && lon >= 5.8 && lon <= 10.6;
 
-/** "So 10:00; Sa 18:00" (deutsch) → "Su 10:00; Sa 18:00" (OSM-Format, das gottesdienste.ts liest). */
-export function gottesdiensteNachOsm(roh: string | undefined): string | undefined {
-  const s = leer(roh);
-  if (!s) return undefined;
-  const tage: Record<string, string> = { Mo: 'Mo', Di: 'Tu', Mi: 'We', Do: 'Th', Fr: 'Fr', Sa: 'Sa', So: 'Su' };
-  const osm = s.replace(/\b(Mo|Di|Mi|Do|Fr|Sa|So)\b/g, (t) => tage[t]).replace(/(\d{1,2})\.(\d{2})/g, '$1:$2');
-  return parseServiceTimes(osm).length ? osm : s;
-}
-
-// --- Geokodierung (geo.admin.ch) ---
-type Treffer = { lat: number; lon: number; genau: boolean } | null;
-const cache: Record<string, Treffer> = existsSync(CACHE_DATEI) ? JSON.parse(readFileSync(CACHE_DATEI, 'utf8')) : {};
-
-async function suche(text: string, origins: string, limit = 3): Promise<{ lat: number; lon: number; origin: string; label: string }[]> {
-  const url = `${config.geoAdminUrl}?type=locations&limit=${limit}&sr=4326&origins=${origins}&searchText=${encodeURIComponent(text)}`;
-  const res = await fetch(url, { headers: { 'User-Agent': config.userAgent } });
-  if (!res.ok) throw new Error(`geo.admin.ch ${res.status}`);
-  const j = (await res.json()) as { results?: { attrs: { lat: number; lon: number; origin: string; label: string } }[] };
-  return (j.results ?? []).map((r) => r.attrs);
-}
-
-async function geokodieren(g: RohGemeinde): Promise<Treffer> {
-  const strasse = leer(g.strasse), plz = leer(g.plz), ort = leer(g.ort);
-  const schluessel = [strasse, plz, ort].join('|');
-  if (schluessel in cache) return cache[schluessel];
-  let t: Treffer = null;
-  if (strasse && (plz || ort)) {
-    // Abgekürzte Strassen («Seminarstr. 37») findet die Suche schlechter; Biel schreibt «Jakob-Strasse» statt «Jakobstrasse».
-    const text = strasse.replace(/str\.(?=\s|\d|$)/i, 'strasse');
-    for (const variante of new Set([text, text.replace(/([a-zäöü])strasse\b/i, '$1-Strasse')])) {
-      // Nur übernehmen, wenn PLZ bzw. Ort passen (sonst ist es oft dieselbe Strasse in einem anderen Ort) und Strasse/Hausnummer stimmen.
-      const treffer = (await suche(`${variante} ${plz ?? ''} ${ort ?? ''}`, 'address', 10)).filter((x) => (plz ? x.label.includes(plz) : !ort || x.label.toLowerCase().includes(ort.toLowerCase())));
-      const r = treffer.find((x) => trefferPasst(variante, x.label)) ?? treffer.find((x) => trefferPasst(variante, x.label, true));
-      if (r) { t = { lat: r.lat, lon: r.lon, genau: true }; break; }
-    }
-  }
-  if (!t && (plz || ort)) {
-    const r = (await suche(`${plz ?? ''} ${ort ?? ''}`.trim(), 'zipcode,gg25'))[0];
-    if (r) t = { lat: r.lat, lon: r.lon, genau: false };
-  }
-  if (!t && ort) {
-    // Weiler ohne eigene PLZ (z. B. Les Ecorcheresses): Ortsnamen im swisstopo-Namenbuch suchen
-    const r = (await suche(ort, 'gazetteer'))[0];
-    if (r) t = { lat: r.lat, lon: r.lon, genau: false };
-  }
-  cache[schluessel] = t;
-  await new Promise((r) => setTimeout(r, 120)); // geo.admin.ch schonen
-  return t;
-}
+// --- Geokodierung (geo.admin.ch, gemeinsam mit dem Landeskirchen-Verzeichnis) ---
+const geo = new Geokodierer(CACHE_DATEI);
+const geokodieren = (g: RohGemeinde) => geo.geokodieren(g);
 
 // --- Aufbau ---
 const id = (slug: string, g: RohGemeinde) =>
@@ -180,7 +135,7 @@ async function main() {
 
   const vz: Verzeichnis = { stand: new Date().toISOString().slice(0, 10), verbaende, gemeinden: final };
   writeFileSync(pfad('../data/freikirchen-schweiz.json'), JSON.stringify(vz, null, 1) + '\n');
-  writeFileSync(CACHE_DATEI, JSON.stringify(cache, null, 1) + '\n');
+  geo.speichern();
 
   const spalten = ['verband', 'name', 'strasse', 'plz', 'ort', 'kanton', 'lat', 'lon', 'lageGenau', 'website', 'email', 'telefon', 'gottesdienste', 'sprache', 'quelleUrl', 'id'] as const;
   const zelle = (x: unknown) => { const s = x == null ? '' : String(x); return /[;"\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };

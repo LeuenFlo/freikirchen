@@ -9,14 +9,15 @@ const c = (t: Record<string, string>) => konfessionAusTags({ religion: 'christia
 test('Konfessionen aus OSM-Tags', () => {
   assert.equal(c({ denomination: 'reformed' }), 'ref');
   assert.equal(c({ denomination: 'roman_catholic' }), 'kath');
-  assert.equal(c({ denomination: 'old_catholic' }), 'weitere');
+  assert.equal(c({ denomination: 'old_catholic' }), 'christkath');
   assert.equal(c({ denomination: 'serbian_orthodox' }), 'orth');
   assert.equal(c({ denomination: 'evangelical' }), 'frei');
   assert.equal(c({ denomination: 'salvation_army' }), 'frei');
   assert.equal(c({ denomination: 'jehovahs_witness' }), null);
   assert.equal(c({ denomination: 'mormon' }), null);
   assert.equal(c({ name: 'Ref. Kirche Oberdorf' }), 'ref');
-  assert.equal(c({ name: 'Christkatholische Kirche' }), 'weitere');
+  assert.equal(c({ name: 'Christkatholische Kirche' }), 'christkath');
+  assert.equal(c({ name: 'Église catholique-chrétienne' }), 'christkath');
   assert.equal(c({ name: 'Kapelle am See' }), 'unbekannt');
   // Johannes der Täufer ist Kirchenpatron, keine Baptistengemeinde
   assert.equal(c({ name: 'Baptistengemeinde Bülach' }), 'frei');

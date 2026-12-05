@@ -1,0 +1,614 @@
+{
+ "verband": {
+  "slug": "ref-bl",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Kirche des Kantons Basel-Landschaft",
+  "kurzname": "Ref. Kirche Baselland",
+  "kuerzel": "BL",
+  "website": "https://refbl.ch",
+  "farbe": "#E73331",
+  "standortListeUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden",
+  "logoQuelle": "https://refbl.ch/de/media/read/964891426d33a83c30d986539be2e1b76eae70d1/easy",
+  "logoDatei": "logos/ref-bl.svg",
+  "bemerkung": "Alle 31 Kirchgemeinden aus dem Verzeichnis «Kirchgemeinden» der Landeskirche (3 Seiten, «31 Einträge wurden gefunden», Stand Dezember 2026). Wikipedia nennt 35 Kirchgemeinden (Stand 2023); die Differenz erklärt sich durch Fusionen per 1.1.2025: Schafmatt-Wisenberg (aus Rothenfluh, Oltingen-Wenslingen-Anwil und Rünenberg-Kilchberg-Zeglingen, Synodebeschluss) und Langenbruck-Waldenburg-St. Peter (aus Langenbruck und Waldenburg-St. Peter) sowie Sissach-Wintersingen (Zusammenschluss nicht separat belegt). Adresse = Sekretariat laut Landeskirche (Postfächer weggelassen); E-Mails im Verzeichnis verschleiert und hier entschlüsselt, persönliche Adressen weggelassen. Eine französisch- oder anderssprachige reformierte Gemeinde der Landeskirche BL gibt es nicht (Église française de Bâle gehört zur ERK BS)."
+ },
+ "gemeinden": [
+  {
+   "name": "Reformierte Kirche Aesch-Pfeffingen",
+   "art": "kirchgemeinde",
+   "strasse": "Herrenweg 14",
+   "plz": "4147",
+   "ort": "Aesch",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.erkap.ch",
+   "email": "sekretariat@erkap.ch",
+   "telefon": "061 751 40 66",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aesch",
+    "Pfeffingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Allschwil-Schönenbuch",
+   "art": "kirchgemeinde",
+   "strasse": "Baslerstrasse 226",
+   "plz": "4123",
+   "ort": "Allschwil",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refallschwil.ch/",
+   "email": "sekretariat@refallschwil.ch",
+   "telefon": "061 481 30 11",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Allschwil",
+    "Schönenbuch"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Arisdorf-Giebenach-Hersberg",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 66",
+   "plz": "4422",
+   "ort": "Arisdorf",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refarisdorf.ch",
+   "email": "info@refarisdorf.ch",
+   "telefon": "079 626 44 22",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Arisdorf",
+    "Giebenach",
+    "Hersberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Arisdorf",
+     "strasse": "Kirchrain 5",
+     "plz": "4422",
+     "ort": "Arisdorf"
+    }
+   ],
+   "quelleUrl": "https://www.refarisdorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirche Arlesheim",
+   "art": "kirchgemeinde",
+   "strasse": "Stollenrain 20a",
+   "plz": "4414",
+   "ort": "Arlesheim",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-kirchearlesheim.ch",
+   "email": "sekretariat@ref-kirchearlesheim.ch",
+   "telefon": "061 701 25 29",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Arlesheim"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Bennwil-Hölstein-Lampenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Bennwilerstrasse 14",
+   "plz": "4434",
+   "ort": "Hölstein",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-behoela.ch",
+   "email": "info@ref-behoela.ch",
+   "telefon": "061 951 20 27",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bennwil",
+    "Hölstein",
+    "Lampenberg"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Biel-Benken",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "4105",
+   "ort": "Biel-Benken",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-bb.ch",
+   "email": "sekretariat@ref-bb.ch",
+   "telefon": "061 723 81 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Biel-Benken"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Binningen-Bottmingen",
+   "art": "kirchgemeinde",
+   "strasse": "Buchenstrasse 7",
+   "plz": "4103",
+   "ort": "Bottmingen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kgbb.ch",
+   "email": "sekretariat@kgbb.ch",
+   "telefon": "061 425 70 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Binningen",
+    "Bottmingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Birsfelden",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 25",
+   "plz": "4127",
+   "ort": "Birsfelden",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://ref-birsfelden.ch",
+   "email": "sekretariat@ref-birsfelden.ch",
+   "telefon": "061 311 47 48",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Birsfelden"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Bretzwil-Lauwil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 5",
+   "plz": "4207",
+   "ort": "Bretzwil",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://kgbretzwillauwil.ch",
+   "email": "pfarramt-bretzwil@bluewin.ch",
+   "telefon": "061 941 14 71",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bretzwil",
+    "Lauwil"
+   ],
+   "quelleUrl": "https://kgbretzwillauwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirche Bubendorf-Ramlinsburg",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 62",
+   "plz": "4416",
+   "ort": "Bubendorf",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-bura.ch",
+   "email": "sekretariat@ref-bura.ch",
+   "telefon": "061 508 35 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bubendorf",
+    "Ramlinsburg"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Buus-Maisprach",
+   "art": "kirchgemeinde",
+   "strasse": "Zuzgerstrasse 10",
+   "plz": "4463",
+   "ort": "Buus",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-buus-maisprach.ch",
+   "email": "sekretariat@ref-buus-maisprach.ch",
+   "telefon": "061 843 71 22",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buus",
+    "Maisprach"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Diegten-Eptingen",
+   "art": "kirchgemeinde",
+   "strasse": "Chilchweg 2",
+   "plz": "4457",
+   "ort": "Diegten",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refdiegteneptingen.ch",
+   "email": "sekretariat@refdiegteneptingen.ch",
+   "telefon": "076 471 22 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Diegten",
+    "Eptingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Frenkendorf-Füllinsdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Mühlerainstrasse 30",
+   "plz": "4414",
+   "ort": "Füllinsdorf",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-fre-fue.ch",
+   "email": "sekretariat@ref-fre-fue.ch",
+   "telefon": "061 903 04 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Frenkendorf",
+    "Füllinsdorf"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Gelterkinden-Rickenbach-Tecknau",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchrain 10",
+   "plz": "4460",
+   "ort": "Gelterkinden",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gelterkinden.ch",
+   "email": "sekretariat.refk@bluewin.ch",
+   "telefon": "061 981 44 33",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gelterkinden",
+    "Rickenbach",
+    "Tecknau"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Langenbruck-Waldenburg-St. Peter",
+   "art": "kirchgemeinde",
+   "strasse": "Winkelweg 2",
+   "plz": "4435",
+   "ort": "Niederdorf",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wb.ch",
+   "email": "sekretariat@ref-wb.ch",
+   "telefon": "077 470 29 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Langenbruck",
+    "Liedertswil",
+    "Niederdorf",
+    "Oberdorf",
+    "Waldenburg"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Läufelfingen",
+   "art": "kirchgemeinde",
+   "ort": "Läufelfingen",
+   "kanton": "BL",
+   "website": "https://www.ref-kirche-laeufelfingen.ch",
+   "telefon": "062 299 12 33",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Läufelfingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Läufelfingen",
+     "ort": "Läufelfingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-kirche-laeufelfingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirche Laufental",
+   "art": "kirchgemeinde",
+   "strasse": "Schutzrain 7",
+   "plz": "4242",
+   "ort": "Laufen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-laufental.ch",
+   "telefon": "061 761 40 43",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Blauen",
+    "Brislach",
+    "Burg i.L.",
+    "Dittingen",
+    "Duggingen",
+    "Grellingen",
+    "Laufen",
+    "Liesberg",
+    "Nenzlingen",
+    "Roggenburg",
+    "Röschenz",
+    "Wahlen",
+    "Zwingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Lausen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 12",
+   "plz": "4415",
+   "ort": "Lausen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://ref-lausen.ch",
+   "email": "sekretariat@ref-lausen.ch",
+   "telefon": "061 508 35 06",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lausen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Liestal-Seltisberg",
+   "art": "kirchgemeinde",
+   "strasse": "Rosengasse 1",
+   "plz": "4410",
+   "ort": "Liestal",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-liestal-seltisberg.ch",
+   "email": "verwaltung@ref-liestal-seltisberg.ch",
+   "telefon": "061 921 22 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Liestal",
+    "Seltisberg"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Münchenstein",
+   "art": "kirchgemeinde",
+   "strasse": "Lärchenstrasse 3",
+   "plz": "4142",
+   "ort": "Münchenstein",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refk-mstein.ch",
+   "email": "sekretariat@refk-mstein.ch",
+   "telefon": "061 411 96 74",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Münchenstein"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Muttenz",
+   "art": "kirchgemeinde",
+   "strasse": "Feldrebenweg 12",
+   "plz": "4132",
+   "ort": "Muttenz",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-muttenz.ch",
+   "email": "sekretariat@ref-muttenz.ch",
+   "telefon": "061 461 44 88",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Muttenz"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Oberwil-Therwil-Ettingen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 47",
+   "plz": "4104",
+   "ort": "Oberwil",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-kirche-ote.ch",
+   "email": "info@ref-kirche-ote.ch",
+   "telefon": "061 401 13 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ettingen",
+    "Oberwil",
+    "Therwil"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Ormalingen-Hemmiken",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 97",
+   "plz": "4466",
+   "ort": "Ormalingen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-ormalingen-hemmiken.ch",
+   "email": "sekretariat@ref-ormalingen-hemmiken.ch",
+   "telefon": "061 983 10 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hemmiken",
+    "Ormalingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Pratteln-Augst",
+   "art": "kirchgemeinde",
+   "strasse": "St. Jakobstrasse 1",
+   "plz": "4133",
+   "ort": "Pratteln",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-pratteln-augst.ch/",
+   "email": "info@ref-pratteln-augst.ch",
+   "telefon": "061 821 79 04",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Augst",
+    "Pratteln"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Reigoldswil-Titterten",
+   "art": "kirchgemeinde",
+   "strasse": "Oberbiel 2",
+   "plz": "4418",
+   "ort": "Reigoldswil",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-reigoldswil.ch",
+   "email": "pfarramt@reigoldswil.ch",
+   "telefon": "061 941 14 17",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Reigoldswil",
+    "Titterten"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Reigoldswil",
+     "ort": "Reigoldswil"
+    }
+   ],
+   "quelleUrl": "https://www.ref-reigoldswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirche Reinach",
+   "art": "kirchgemeinde",
+   "strasse": "Bruderholzstrasse 39",
+   "plz": "4153",
+   "ort": "Reinach",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refk-reinach.ch",
+   "email": "sekretariat@refk-reinach.ch",
+   "telefon": "061 711 44 76",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Reinach"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Rümlingen-Buckten-Häfelfingen-Känerkinden-Wittinsburg-Sommerau",
+   "art": "kirchgemeinde",
+   "strasse": "Häfelfingerstrasse 5",
+   "plz": "4444",
+   "ort": "Rümlingen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-ruemlingen.ch",
+   "telefon": "062 299 12 33",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Buckten",
+    "Häfelfingen",
+    "Känerkinden",
+    "Rümlingen",
+    "Wittinsburg",
+    "Sommerau"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Schafmatt-Wisenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchplatz 1",
+   "plz": "4496",
+   "ort": "Kilchberg",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://schafmatt-wisenberg.ch/",
+   "email": "sekretariat@schafmatt-wisenberg.ch",
+   "telefon": "061 981 21 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Anwil",
+    "Kilchberg",
+    "Oltingen",
+    "Rothenfluh",
+    "Rünenberg",
+    "Wenslingen",
+    "Zeglingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Sissach-Wintersingen",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrgasse 1",
+   "plz": "4450",
+   "ort": "Sissach",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.refsissach.ch",
+   "email": "info@refsissach.ch",
+   "telefon": "061 971 16 16",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Böckten",
+    "Diepflingen",
+    "Itingen",
+    "Nusshof",
+    "Sissach",
+    "Thürnen",
+    "Wintersingen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Tenniken-Zunzgen",
+   "art": "kirchgemeinde",
+   "strasse": "Alte Landstrasse 23",
+   "plz": "4456",
+   "ort": "Tenniken",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-tenniken-zunzgen.ch",
+   "email": "refkirchete@bluewin.ch",
+   "telefon": "061 971 10 31",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Tenniken",
+    "Zunzgen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  },
+  {
+   "name": "Reformierte Kirche Ziefen-Lupsingen-Arboldswil",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 117a",
+   "plz": "4417",
+   "ort": "Ziefen",
+   "kanton": "BL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-zla.ch",
+   "email": "sekretariat@ref-zla.ch",
+   "telefon": "079 200 86 72",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Arboldswil",
+    "Lupsingen",
+    "Ziefen"
+   ],
+   "quelleUrl": "https://refbl.ch/de/kirche/unsere-kirche/kirchgemeinden"
+  }
+ ]
+}

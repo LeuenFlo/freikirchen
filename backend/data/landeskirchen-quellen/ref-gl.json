@@ -1,0 +1,285 @@
+{
+ "verband": {
+  "slug": "ref-gl",
+  "konfession": "ref",
+  "name": "Evangelisch-Reformierte Landeskirche des Kantons Glarus",
+  "kurzname": "Ref. Landeskirche Glarus",
+  "kuerzel": "GL",
+  "website": "https://www.ref-gl.ch",
+  "farbe": "#EA2527",
+  "standortListeUrl": "https://www.ref-gl.ch/kirchgemeinden",
+  "logoQuelle": "https://www.ref-gl.ch/bilder/logo.svg",
+  "logoDatei": "logos/ref-gl.svg",
+  "bemerkung": "Erfasst sind alle 10 Kirchgemeinden gemäss Liste der Landeskirche («Die Glarner Kirche umfasst 10 Kirchgemeinden», ref-gl.ch/kirchgemeinden, Stand Dezember 2026). Matt-Engi und Elm sind zwei Kirchgemeinden mit gemeinsamem Pfarramt, Sekretariat und Website (chlytal.ch). Die Kirchgemeinde Glarus Nord umfasst auch das st.-gallische Schänis. Adressen = Sekretariat bzw. Pfarramt/Pfarrhaus der Kirchgemeinde (adresseIstKirche false), Kirchen als Unterliste soweit die Websites sie nennen. Keine regelmässigen Gottesdienstzeiten übernommen (die Websites nennen Einzeltermine)."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Glarus Nord",
+   "art": "kirchgemeinde",
+   "strasse": "Bahnhofstrasse 5",
+   "plz": "8753",
+   "ort": "Mollis",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-glarusnord.ch",
+   "email": "sekretariat.glarusnord@ref-glarusnord.ch",
+   "telefon": "055 612 40 51",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Mühlehorn",
+    "Obstalden",
+    "Filzbach",
+    "Mollis",
+    "Näfels",
+    "Bilten",
+    "Schänis SG"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Mollis",
+     "strasse": "Vorderdorfstrasse 1",
+     "plz": "8753",
+     "ort": "Mollis"
+    },
+    {
+     "name": "Kirche Bilten",
+     "ort": "Bilten"
+    },
+    {
+     "name": "Kirche Mühlehorn",
+     "ort": "Mühlehorn"
+    },
+    {
+     "name": "Kirche Obstalden",
+     "ort": "Obstalden"
+    }
+   ],
+   "quelleUrl": "https://www.ref-glarusnord.ch/glarusnord-kontakte-sekretariat"
+  },
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Niederurnen",
+   "art": "kirchgemeinde",
+   "strasse": "In der Rüti 9",
+   "plz": "8867",
+   "ort": "Niederurnen",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-niederurnen.ch",
+   "email": "ref.sekretariat.niederurnen@bluewin.ch",
+   "telefon": "055 610 25 85",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Niederurnen",
+    "Oberurnen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Niederurnen",
+     "ort": "Niederurnen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-niederurnen.ch/verwaltung-und-sekretariat"
+  },
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Netstal",
+   "art": "kirchgemeinde",
+   "strasse": "Schlöffeli 6",
+   "plz": "8754",
+   "ort": "Netstal",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.refnetstal.ch",
+   "email": "ref.netstal@bluewin.ch",
+   "telefon": "055 650 17 35",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Netstal"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Netstal",
+     "ort": "Netstal"
+    }
+   ],
+   "quelleUrl": "https://www.refnetstal.ch/"
+  },
+  {
+   "name": "Evangelisch Reformierte Kirchgemeinde Glarus-Riedern",
+   "art": "kirchgemeinde",
+   "strasse": "Zollhausstrasse 1",
+   "plz": "8750",
+   "ort": "Glarus",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.reformiert-glarus.ch",
+   "email": "sekretariat@reformiert-glarus.ch",
+   "telefon": "055 640 53 37",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Glarus",
+    "Riedern"
+   ],
+   "kirchen": [
+    {
+     "name": "Stadtkirche Glarus",
+     "ort": "Glarus"
+    },
+    {
+     "name": "Bergkirche Klöntal",
+     "ort": "Glarus"
+    }
+   ],
+   "quelleUrl": "https://www.reformiert-glarus.ch/glarus-riedern-sekretariat"
+  },
+  {
+   "name": "Evangelische Kirchgemeinde Ennenda",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrgasse 2",
+   "plz": "8755",
+   "ort": "Ennenda",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-ennenda.ch",
+   "email": "ennenda@ref-ennenda.ch",
+   "telefon": "055 640 13 52",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ennenda"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Ennenda",
+     "ort": "Ennenda"
+    }
+   ],
+   "quelleUrl": "https://www.ref-ennenda.ch/impressum"
+  },
+  {
+   "name": "Evangelisch reformierte Kirchgemeinde Mitlödi",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorf 2",
+   "plz": "8756",
+   "ort": "Mitlödi",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-mitloedi.ch",
+   "email": "sekretariat@ref-mitloedi.ch",
+   "telefon": "055 644 12 28",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Mitlödi"
+   ],
+   "kirchen": [
+    {
+     "name": "Ref. Kirche Mitlödi",
+     "ort": "Mitlödi"
+    }
+   ],
+   "quelleUrl": "https://www.ref-mitloedi.ch/kontakt/"
+  },
+  {
+   "name": "Evangelisch Reformierte Kirchgemeinde Schwanden GL",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 37",
+   "plz": "8762",
+   "ort": "Schwanden",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-schwanden.ch",
+   "telefon": "055 644 11 06",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Schwanden",
+    "Schwändi",
+    "Sool",
+    "Nidfurn",
+    "Haslen",
+    "Leuggelbach (teilweise)"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Schwanden",
+     "ort": "Schwanden"
+    }
+   ],
+   "quelleUrl": "https://www.ref-schwanden.ch/"
+  },
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Grosstal",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 24",
+   "plz": "8777",
+   "ort": "Betschwanden",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gl.ch/kg/grosstal/",
+   "email": "sekretariat@grosstal.ch",
+   "telefon": "055 643 13 12",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Leuggelbach (teilweise)",
+    "Luchsingen",
+    "Hätzingen",
+    "Diesbach",
+    "Betschwanden",
+    "Rüti",
+    "Linthal",
+    "Braunwald"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Linthal",
+     "ort": "Linthal"
+    }
+   ],
+   "quelleUrl": "https://www.ref-gl.ch/kg/grosstal/gt_kontakt"
+  },
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Matt-Engi",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 14",
+   "plz": "8766",
+   "ort": "Matt",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.chlytal.ch/matt-engi/",
+   "email": "kirchgemeinden.chlytal@gmail.com",
+   "telefon": "055 505 63 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Matt",
+    "Engi"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Matt",
+     "ort": "Matt"
+    }
+   ],
+   "quelleUrl": "https://www.chlytal.ch/matt-engi/"
+  },
+  {
+   "name": "Evangelisch-Reformierte Kirchgemeinde Elm",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 55",
+   "plz": "8767",
+   "ort": "Elm",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.chlytal.ch/elm/",
+   "email": "kirchgemeinden.chlytal@gmail.com",
+   "telefon": "055 505 63 23",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Elm"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Elm",
+     "ort": "Elm"
+    }
+   ],
+   "quelleUrl": "https://www.chlytal.ch/elm/"
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 # Baut «Freikirche finden» als statische Seite und veröffentlicht sie auf GitHub Pages.
-# Ohne Backend: Alle Freikirchen der Schweiz werden beim Build vorberechnet (eine Overpass-Abfrage pro Build).
+# Ohne Backend: Alle Freikirchen und alle Kirchen der Landeskirchen (reformiert, katholisch, christkatholisch)
+# der Schweiz werden beim Build vorberechnet (eine Overpass-Abfrage pro Build).
 # Einmalig nötig: Repository → Settings → Pages → Source: «GitHub Actions».
 name: GitHub Pages
 
@@ -41,7 +42,7 @@ jobs:
       - name: Backend-Tests
         run: npm --prefix backend test
 
-      - name: Freikirchen der ganzen Schweiz vorberechnen
+      - name: Kirchen der ganzen Schweiz vorberechnen
         run: npm --prefix backend run statisch -- ../frontend/public
         env:
           # Overpass verlangt eine erkennbare Anwendung

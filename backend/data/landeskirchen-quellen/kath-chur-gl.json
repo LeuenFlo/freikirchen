@@ -1,0 +1,140 @@
+{
+ "verband": "bistum-chur",
+ "gemeinden": [
+  {
+   "name": "Glarus, Hl. Fridolin",
+   "art": "pfarrei",
+   "strasse": "Aegidius-Tschudi-Strasse 8",
+   "plz": "8750",
+   "ort": "Glarus",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://sankt-fridolin.ch",
+   "email": "pfarrei@sankt-fridolin.ch",
+   "telefon": "055 640 22 77",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Glarus",
+    "Riedern",
+    "Ennenda"
+   ],
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Linthal, Hl. Hilarius",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Glarus Süd",
+   "strasse": "Rütelistrasse 24",
+   "plz": "8762",
+   "ort": "Schwanden",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathglarussued.ch",
+   "email": "sekretariat@kathglarussued.ch",
+   "telefon": "055 525 30 71",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Hilarius",
+     "ort": "Linthal"
+    }
+   ],
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Luchsingen, Hl. Theresia v. K. J.",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Glarus Süd",
+   "strasse": "Rütelistrasse 24",
+   "plz": "8762",
+   "ort": "Schwanden",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathglarussued.ch",
+   "email": "sekretariat@kathglarussued.ch",
+   "telefon": "055 525 30 71",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Theresia v. K. J.",
+     "ort": "Luchsingen"
+    }
+   ],
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Netstal, Dreikönigen",
+   "art": "pfarrei",
+   "strasse": "Kreuzbühlstrasse 9",
+   "plz": "8754",
+   "ort": "Netstal",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-glarus.ch/blog/categories/netstal",
+   "email": "kath.pfarramt.netstal@bluewin.ch",
+   "telefon": "055 640 17 75",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Niederurnen, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Ziegelbrückstrasse 15",
+   "plz": "8867",
+   "ort": "Niederurnen",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-glarus.ch/blog/categories/niederurnen-bilten",
+   "email": "pfarramt.niederurnen@bluewin.ch",
+   "telefon": "055 610 26 87",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Niederurnen",
+    "Bilten"
+   ],
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Näfels, Hl. Hilarius",
+   "art": "pfarrei",
+   "strasse": "Denkmalweg 1",
+   "plz": "8752",
+   "ort": "Näfels",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-naefels.ch",
+   "email": "pfarramt@kath-naefels.ch",
+   "telefon": "055 618 55 40",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Oberurnen, Hl. Dreifaltigkeit",
+   "art": "pfarrei",
+   "strasse": "Poststrasse 1",
+   "plz": "8868",
+   "ort": "Oberurnen",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://katholisch-oberurnen.com",
+   "telefon": "055 610 17 33",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  },
+  {
+   "name": "Schwanden, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeraum Glarus Süd",
+   "strasse": "Rütelistrasse 24",
+   "plz": "8762",
+   "ort": "Schwanden",
+   "kanton": "GL",
+   "adresseIstKirche": false,
+   "website": "https://www.kathglarussued.ch",
+   "email": "sekretariat@kathglarussued.ch",
+   "telefon": "055 525 30 71",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath-glarus.ch/pfarreien"
+  }
+ ]
+}

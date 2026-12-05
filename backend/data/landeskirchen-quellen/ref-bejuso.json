@@ -1,0 +1,6205 @@
+{
+ "verband": {
+  "slug": "ref-bejuso",
+  "konfession": "ref",
+  "name": "Reformierte Kirchen Bern-Jura-Solothurn",
+  "kurzname": "Ref. Kirchen Bern-Jura-SO",
+  "kuerzel": "BJS",
+  "website": "https://www.refbejuso.ch",
+  "farbe": "#4178BE",
+  "standortListeUrl": "https://www.refbejuso.ch/kirche/kirchgemeinden/uebersicht-kirchgemeinden",
+  "logoQuelle": "https://www.refbejuso.ch/themes/custom/bejuso/logo.svg",
+  "logoDatei": "logos/ref-bejuso.svg",
+  "bemerkung": "Stand Dezember 2026. Offizielle Liste: Datensatz «Administrativer Perimeter der Kirchgemeinden» (Amt für Geoinformation BE, rechtsverbindlich nach LKV, Stand 1.1.2026): 199 ref. Kirchgemeinden im Kanton Bern (177 deutsch-, 22 französischsprachig, inkl. Messen SO, Kerzers FR, Ferenbalm, Bernisch Murten/Münchenwiler, Moutier) + 6 Solothurner Kirchgemeinden der Bezirkssynode Solothurn (Aetingen-Mühledorf, Biberist-Gerlafingen, Grenchen-Bettlach, Lüsslingen, Solothurn, Wasseramt; Messen und Oberwil b. Büren schon in der BE-Liste) + 3 Paroisses der Église réformée évangélique de la République et Canton du Jura (Delémont, Franches-Montagnes, Porrentruy; Moutier ist seit 1.1.2026 jurassisch, Paroisse transfrontalière, nur einmal erfasst) = 208 Kirchgemeinden. Abgleich: Wikipedia-Liste 2016 (215) minus 7 Fusionen bis 1.1.2026 = 208. Erfasst: 215 Einträge, weil Köniz (5 Kirchenkreise), Jegenstorf-Urtenen (2 Kirchenkreise) und Gsteig-Interlaken (3 Pfarrkreise mit eigener Website) in ihre öffentlich auftretenden Einheiten aufgeteilt sind (uebergeordnet = Kirchgemeinde). Gesamtkirchgemeinden Bern, Biel/Bienne und Thun nur als uebergeordnet. Hauptadresse = Hauptkirche aus der Religionslandkarte BE (Koordinaten dort, Quellenangabe nötig), sonst Sekretariat; Kirchen-Unterlisten aus Religionslandkarte bzw. Geodaten Kanton Jura. Beschlossene Fusionen per 1.1.2027 (noch nicht umgesetzt): Thun (5 Kirchgemeinden → Kirchgemeinde Thun), Bern (8 Kirchgemeinden + Église française → Kirchgemeinde Bern; Bethlehem und Paulus bleiben selbständig), Diesse + Nods → Paroisse du Plateau. Nicht aufgenommen: Inselspital-Seelsorge, offene kirche Bern, landeskirchliche Gemeinschaften (EGW, jahu), Verbünde (KIRCHE32, Par8, Erguël) als eigene Einträge."
+ },
+ "gemeinden": [
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Bern-Nord",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Breitenrainstrasse 26",
+   "plz": "3013",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.957683,
+   "lon": 7.450501,
+   "website": "https://johannes-markus.refbern.ch/",
+   "telefon": "031 331 86 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Johanneskirche",
+     "strasse": "Breitenrainstrasse 26",
+     "plz": "3013",
+     "ort": "Bern",
+     "lat": 46.957683,
+     "lon": 7.450501
+    },
+    {
+     "name": "Markuskirche",
+     "strasse": "Tellstrasse 33",
+     "plz": "3014",
+     "ort": "Bern",
+     "lat": 46.962899,
+     "lon": 7.456795
+    }
+   ],
+   "quelleUrl": "https://johannes-markus.refbern.ch/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Matthäus Bern und Bremgarten",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Reichenbachstrasse 114",
+   "plz": "3004",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.975646,
+   "lon": 7.450767,
+   "website": "https://www.matthaeus.refbern.ch/",
+   "telefon": "031 302 90 46",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Matthäuskirche",
+     "strasse": "Reichenbachstrasse 114",
+     "plz": "3004",
+     "ort": "Bern",
+     "lat": 46.975646,
+     "lon": 7.450767
+    },
+    {
+     "name": "Kirche Bremgarten",
+     "strasse": "Kirchweg 7",
+     "plz": "3047",
+     "ort": "Bremgarten b. Bern",
+     "lat": 46.976402,
+     "lon": 7.445064
+    }
+   ],
+   "quelleUrl": "https://www.matthaeus.refbern.ch/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Paulus",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Freiestrasse 8",
+   "plz": "3012",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.952961,
+   "lon": 7.430269,
+   "website": "https://www.paulus.refbern.ch/",
+   "email": "info@pauluskirche.ch",
+   "telefon": "031 309 00 01",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pauluskirche",
+     "strasse": "Freiestrasse 8",
+     "plz": "3012",
+     "ort": "Bern",
+     "lat": 46.952961,
+     "lon": 7.430269
+    }
+   ],
+   "quelleUrl": "https://www.paulus.refbern.ch/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Petrus",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Brunnadernstrasse 40",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.938935,
+   "lon": 7.463629,
+   "website": "https://www.petrus.refbern.ch/",
+   "email": "sekretariat.petrus@refbern.ch",
+   "telefon": "031 350 43 01",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Petruskirche",
+     "strasse": "Brunnadernstrasse 40",
+     "plz": "3006",
+     "ort": "Bern",
+     "lat": 46.938935,
+     "lon": 7.463629
+    }
+   ],
+   "quelleUrl": "https://www.petrus.refbern.ch/"
+  },
+  {
+   "name": "Kirchenkreis Jegenstorf (Reformierte Kirchgemeinde Jegenstorf-Urtenen)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Jegenstorf-Urtenen",
+   "strasse": "Solothurnstrasse 1",
+   "plz": "3303",
+   "ort": "Jegenstorf",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.05034,
+   "lon": 7.50715,
+   "website": "https://www.kirche-jegenstorf.ch/",
+   "telefon": "031 761 39 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Jegenstorf",
+     "strasse": "Solothurnstrasse 1",
+     "plz": "3303",
+     "ort": "Jegenstorf",
+     "lat": 47.05034,
+     "lon": 7.50715
+    }
+   ],
+   "quelleUrl": "https://www.kirche-jegenstorf.ch/"
+  },
+  {
+   "name": "Kirchenkreis Mitte (Kirchgemeinde Köniz)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Köniz",
+   "strasse": "Muhlernstrasse 1",
+   "plz": "3098",
+   "ort": "Köniz",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.921007,
+   "lon": 7.413496,
+   "website": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-mitte/index.php",
+   "telefon": "031 978 31 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Thomaskirche",
+     "strasse": "Buchenweg 21",
+     "plz": "3097",
+     "ort": "Liebefeld",
+     "lat": 46.929931,
+     "lon": 7.415238
+    },
+    {
+     "name": "Kirche St. Peter und Paul",
+     "strasse": "Muhlernstrasse 1",
+     "plz": "3098",
+     "ort": "Köniz",
+     "lat": 46.921007,
+     "lon": 7.413496
+    }
+   ],
+   "quelleUrl": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-mitte/index.php"
+  },
+  {
+   "name": "Kirchenkreis Niederscherli (Kirchgemeinde Köniz)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Köniz",
+   "strasse": "Rifishaltenstrasse 8",
+   "plz": "3145",
+   "ort": "Niederscherli",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.885691,
+   "lon": 7.38558,
+   "website": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-niederscherli/index.php",
+   "telefon": "031 978 32 01",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Niederscherli",
+     "strasse": "Rifishaltenstrasse 8",
+     "plz": "3145",
+     "ort": "Niederscherli",
+     "lat": 46.885691,
+     "lon": 7.38558
+    }
+   ],
+   "quelleUrl": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-niederscherli/index.php"
+  },
+  {
+   "name": "Kirchenkreis Oberwangen (Kirchgemeinde Köniz)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Köniz",
+   "strasse": "Kirchenrain 6",
+   "plz": "3173",
+   "ort": "Oberwangen b. Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.915848,
+   "lon": 7.361198,
+   "website": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-oberwangen/index.php",
+   "telefon": "031 978 32 21",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Oberwangen",
+     "strasse": "Kirchenrain 6",
+     "plz": "3173",
+     "ort": "Oberwangen b. Bern",
+     "lat": 46.915848,
+     "lon": 7.361198
+    }
+   ],
+   "quelleUrl": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-oberwangen/index.php"
+  },
+  {
+   "name": "Kirchenkreis Spiegel (Kirchgemeinde Köniz)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Köniz",
+   "strasse": "Spiegelstrasse 80",
+   "plz": "3095",
+   "ort": "Spiegel b. Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.925364,
+   "lon": 7.432808,
+   "website": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-spiegel/index.php",
+   "telefon": "031 978 32 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stephanuskirche",
+     "strasse": "Spiegelstrasse 80",
+     "plz": "3095",
+     "ort": "Spiegel b. Bern",
+     "lat": 46.925364,
+     "lon": 7.432808
+    }
+   ],
+   "quelleUrl": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-spiegel/index.php"
+  },
+  {
+   "name": "Kirchenkreis Urtenen-Schönbühl (Reformierte Kirchgemeinde Jegenstorf-Urtenen)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Jegenstorf-Urtenen",
+   "strasse": "Friedhofweg 9",
+   "plz": "3322",
+   "ort": "Urtenen-Schönbühl",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.025643,
+   "lon": 7.499831,
+   "website": "https://www.kirche-urtenen.ch/",
+   "telefon": "031 859 46 25",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Urtenen",
+     "strasse": "Friedhofweg 9",
+     "plz": "3322",
+     "ort": "Urtenen-Schönbühl",
+     "lat": 47.025643,
+     "lon": 7.499831
+    }
+   ],
+   "quelleUrl": "https://www.kirche-urtenen.ch/"
+  },
+  {
+   "name": "Kirchenkreis Wabern (Kirchgemeinde Köniz)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Evangelisch-reformierte Kirchgemeinde Köniz",
+   "strasse": "Kirchstrasse 208",
+   "plz": "3084",
+   "ort": "Wabern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.928449,
+   "lon": 7.449404,
+   "website": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-wabern/index.php",
+   "telefon": "031 978 32 61",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wabern",
+     "strasse": "Kirchstrasse 208",
+     "plz": "3084",
+     "ort": "Wabern",
+     "lat": 46.928449,
+     "lon": 7.449404
+    }
+   ],
+   "quelleUrl": "https://www.kg-koeniz.ch/de/meine-kirchgemeinde/kirchenkreise/kirchenkreis-wabern/index.php"
+  },
+  {
+   "name": "Paroisse réformée de Bévilard",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Les Côtes 1",
+   "plz": "2735",
+   "ort": "Bévilard",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.par8.ch/bevilard_portrait",
+   "telefon": "032 492 53 33",
+   "sprache": "fr",
+   "quelleUrl": "https://www.par8.ch/bevilard_portrait"
+  },
+  {
+   "name": "Paroisse réformée de Corgémont-Cortébert",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Chemin du Doyen Morel 2",
+   "plz": "2606",
+   "ort": "Corgémont",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.194226,
+   "lon": 7.140716,
+   "website": "https://www.referguel.ch/paroisses/corgemont-cortebert/",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Corgémont",
+     "strasse": "Chemin du Doyen Morel 2",
+     "plz": "2606",
+     "ort": "Corgémont",
+     "lat": 47.194226,
+     "lon": 7.140716
+    },
+    {
+     "name": "Temple de Cortébert",
+     "strasse": "Crêt de la Chapelle 5",
+     "plz": "2607",
+     "ort": "Cortébert",
+     "lat": 47.191578,
+     "lon": 7.106542
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/corgemont-cortebert/"
+  },
+  {
+   "name": "Paroisse réformée de Court",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Rue du Temple 26a",
+   "plz": "2738",
+   "ort": "Court",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.239922,
+   "lon": 7.332387,
+   "website": "https://www.par8.ch/court",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Court",
+     "strasse": "Rue du Temple 26a",
+     "plz": "2738",
+     "ort": "Court",
+     "lat": 47.239922,
+     "lon": 7.332387
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/court"
+  },
+  {
+   "name": "Paroisse réformée de Courtelary-Cormoret",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue du Temple 12",
+   "plz": "2608",
+   "ort": "Courtelary",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.180266,
+   "lon": 7.069304,
+   "website": "https://www.referguel.ch/paroisses/courtelary-cormoret/#c",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Courtelary",
+     "strasse": "Rue du Temple 12",
+     "plz": "2608",
+     "ort": "Courtelary",
+     "lat": 47.180266,
+     "lon": 7.069304
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/courtelary-cormoret/#c"
+  },
+  {
+   "name": "Paroisse réformée de Diesse",
+   "art": "kirchgemeinde",
+   "strasse": "Route de Prêles 9",
+   "plz": "2517",
+   "ort": "Diesse",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.112165,
+   "lon": 7.117298,
+   "website": "https://parefdiesse.ch/",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Diesse",
+     "strasse": "Route de Prêles 9",
+     "plz": "2517",
+     "ort": "Diesse",
+     "lat": 47.112165,
+     "lon": 7.117298
+    }
+   ],
+   "quelleUrl": "https://parefdiesse.ch/"
+  },
+  {
+   "name": "Paroisse réformée de Grandval",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Rue de l'Eglise 15",
+   "plz": "2745",
+   "ort": "Grandval",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.283226,
+   "lon": 7.429068,
+   "website": "https://www.par8.ch/grandval_portrait",
+   "email": "grandval@par8.ch",
+   "telefon": "032 499 99 56",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Grandval",
+     "strasse": "Rue de l'Eglise 15",
+     "plz": "2745",
+     "ort": "Grandval",
+     "lat": 47.283226,
+     "lon": 7.429068
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/grandval_portrait"
+  },
+  {
+   "name": "Paroisse réformée de Haute-Birse",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Rue du Pasteur Frêne 14",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.223476,
+   "lon": 7.202502,
+   "website": "https://www.par8.ch/haute-birse_portrait",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Tavannes",
+     "strasse": "Rue du Pasteur Frêne 14",
+     "plz": "2710",
+     "ort": "Tavannes",
+     "lat": 47.223476,
+     "lon": 7.202502
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/haute-birse_portrait"
+  },
+  {
+   "name": "Paroisse réformée de La Ferrière",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Vers l'Eglise 9",
+   "plz": "2333",
+   "ort": "La Ferrière",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.141154,
+   "lon": 6.894452,
+   "website": "https://www.referguel.ch/paroisses/la-ferriere/#c",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de La Ferrière",
+     "strasse": "Vers l'Eglise 9",
+     "plz": "2333",
+     "ort": "La Ferrière",
+     "lat": 47.141154,
+     "lon": 6.894452
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/la-ferriere/#c"
+  },
+  {
+   "name": "Paroisse réformée de La Neuveville",
+   "art": "kirchgemeinde",
+   "strasse": "Chemin de la Blanche-Eglise 2",
+   "plz": "2520",
+   "ort": "La Neuveville",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.064361,
+   "lon": 7.09697,
+   "website": "https://paref2520.ch/",
+   "email": "info@paref2520.ch",
+   "telefon": "032 751 10 35",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de La Neuveville",
+     "strasse": "Chemin de la Blanche-Eglise 2",
+     "plz": "2520",
+     "ort": "La Neuveville",
+     "lat": 47.064361,
+     "lon": 7.09697
+    }
+   ],
+   "quelleUrl": "https://paref2520.ch/"
+  },
+  {
+   "name": "Paroisse réformée de Moutier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Église réformée évangélique de la République et Canton du Jura",
+   "strasse": "Rue du Clos 3",
+   "plz": "2740",
+   "ort": "Moutier",
+   "kanton": "JU",
+   "adresseIstKirche": false,
+   "lat": 47.277253,
+   "lon": 7.37106,
+   "website": "https://www.par8.ch/moutier_portrait",
+   "email": "moutier@par8.ch",
+   "telefon": "032 493 41 95",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Moutier",
+     "strasse": "Rue du Clos 3",
+     "plz": "2740",
+     "ort": "Moutier",
+     "lat": 47.277253,
+     "lon": 7.37106
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/moutier_portrait"
+  },
+  {
+   "name": "Paroisse réformée de Nods",
+   "art": "kirchgemeinde",
+   "strasse": "Chemin de l'Eglise 1",
+   "plz": "2518",
+   "ort": "Nods",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.112326,
+   "lon": 7.080405,
+   "website": "https://parefnods.ch/",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Nods",
+     "strasse": "Chemin de l'Eglise 1",
+     "plz": "2518",
+     "ort": "Nods",
+     "lat": 47.112326,
+     "lon": 7.080405
+    }
+   ],
+   "quelleUrl": "https://parefnods.ch/"
+  },
+  {
+   "name": "Paroisse réformée de Renan",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue Samuel-Aubigné 3",
+   "plz": "2616",
+   "ort": "Renan",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.127227,
+   "lon": 6.929189,
+   "website": "https://www.referguel.ch/paroisses/renan/#c",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Renan",
+     "strasse": "Rue Samuel-Aubigné 3",
+     "plz": "2616",
+     "ort": "Renan",
+     "lat": 47.127227,
+     "lon": 6.929189
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/renan/#c"
+  },
+  {
+   "name": "Paroisse réformée de Rondchâtel",
+   "art": "kirchgemeinde",
+   "strasse": "Longchamps 1",
+   "plz": "2534",
+   "ort": "Orvin",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.159137,
+   "lon": 7.216434,
+   "website": "https://www.paroisse-rondchatel.ch/",
+   "telefon": "032 485 11 85",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise d'Orvin (Saint-Pierre)",
+     "strasse": "Longchamps 1",
+     "plz": "2534",
+     "ort": "Orvin",
+     "lat": 47.159137,
+     "lon": 7.216434
+    },
+    {
+     "name": "Eglise de Vauffelin (Saint-Etienne)",
+     "strasse": "Chemin de l'Eglise 10",
+     "plz": "2537",
+     "ort": "Vauffelin",
+     "lat": 47.187048,
+     "lon": 7.303465
+    }
+   ],
+   "quelleUrl": "https://www.paroisse-rondchatel.ch/"
+  },
+  {
+   "name": "Paroisse réformée de Saint-Imier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue de la Cure 1",
+   "plz": "2610",
+   "ort": "Saint-Imier",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.152835,
+   "lon": 6.996273,
+   "website": "https://www.referguel.ch/paroisses/saint-imier/",
+   "email": "st-imier@referguel.ch",
+   "telefon": "032 941 37 58",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Saint-Imier",
+     "strasse": "Rue de la Cure 1",
+     "plz": "2610",
+     "ort": "Saint-Imier",
+     "lat": 47.152835,
+     "lon": 6.996273
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/saint-imier/"
+  },
+  {
+   "name": "Paroisse réformée de Sonceboz-Sombeval",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue du Collège 50",
+   "plz": "2605",
+   "ort": "Sonceboz-Sombeval",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.19857,
+   "lon": 7.162269,
+   "website": "https://www.referguel.ch/paroisses/sonceboz-sombeval/#c",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Sonceboz-Sombeval",
+     "strasse": "Rue du Collège 50",
+     "plz": "2605",
+     "ort": "Sonceboz-Sombeval",
+     "lat": 47.19857,
+     "lon": 7.162269
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/sonceboz-sombeval/#c"
+  },
+  {
+   "name": "Paroisse réformée de Sonvilier",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue de la Cure 6",
+   "plz": "2615",
+   "ort": "Sonvilier",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.140025,
+   "lon": 6.964424,
+   "website": "https://www.referguel.ch/paroisses/sonvilier/#c",
+   "email": "secretariat@referguel.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Sonvilier",
+     "strasse": "Rue de la Cure 6",
+     "plz": "2615",
+     "ort": "Sonvilier",
+     "lat": 47.140025,
+     "lon": 6.964424
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/sonvilier/#c"
+  },
+  {
+   "name": "Paroisse réformée de Sornetan",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Derrière les Maison 8",
+   "plz": "2716",
+   "ort": "Sornetan",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.274058,
+   "lon": 7.214146,
+   "website": "https://www.par8.ch/sornetan_portrait",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Sornetan",
+     "strasse": "Derrière les Maison 8",
+     "plz": "2716",
+     "ort": "Sornetan",
+     "lat": 47.274058,
+     "lon": 7.214146
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/sornetan_portrait"
+  },
+  {
+   "name": "Paroisse réformée de Tramelan",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Par8 (Paroisses réformées de Moutier, Grandval, Court, Bévilard, Haute-Birse, Sornetan, Tramelan)",
+   "strasse": "Grand-Rue 146A",
+   "plz": "2720",
+   "ort": "Tramelan",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.223768,
+   "lon": 7.102619,
+   "website": "https://www.par8.ch/tramelan_portrait",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Tramelan",
+     "strasse": "Grand-Rue 146A",
+     "plz": "2720",
+     "ort": "Tramelan",
+     "lat": 47.223768,
+     "lon": 7.102619
+    }
+   ],
+   "quelleUrl": "https://www.par8.ch/tramelan_portrait"
+  },
+  {
+   "name": "Paroisse réformée de Villeret",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisses réformées de l'Erguël",
+   "strasse": "Rue Principale 35",
+   "plz": "2613",
+   "ort": "Villeret",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.156511,
+   "lon": 7.017275,
+   "website": "https://www.referguel.ch/paroisses/villeret/#c",
+   "email": "secretariat@referguel.ch",
+   "telefon": "032 941 14 58",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Villeret",
+     "strasse": "Rue Principale 35",
+     "plz": "2613",
+     "ort": "Villeret",
+     "lat": 47.156511,
+     "lon": 7.017275
+    }
+   ],
+   "quelleUrl": "https://www.referguel.ch/paroisses/villeret/#c"
+  },
+  {
+   "name": "Paroisse réformée française de Bienne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Biel/Bienne",
+   "strasse": "Crêt-des-Fleurs 24",
+   "plz": "2503",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.132106,
+   "lon": 7.25618,
+   "website": "https://www.ref-bielbienne.ch/fr/",
+   "telefon": "032 322 78 11",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Biel/Bienne",
+     "strasse": "Crêt-des-Fleurs 24",
+     "plz": "2503",
+     "ort": "Biel/Bienne",
+     "lat": 47.132106,
+     "lon": 7.25618
+    }
+   ],
+   "quelleUrl": "https://www.ref-bielbienne.ch/fr/"
+  },
+  {
+   "name": "Paroisse réformée française de Thoune",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Thun",
+   "strasse": "Frutigenstrasse 22",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.753055,
+   "lon": 7.627456,
+   "website": "https://www.paroisse-francaise-thoune.ch/fr/",
+   "email": "paroisse@ref-kirche-thun.ch",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle romande",
+     "strasse": "Frutigenstrasse 22",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.753055,
+     "lon": 7.627456
+    }
+   ],
+   "quelleUrl": "https://www.paroisse-francaise-thoune.ch/fr/"
+  },
+  {
+   "name": "Paroisse réformée évangélique de Delémont",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Église réformée évangélique de la République et Canton du Jura",
+   "strasse": "Rue du Temple 7",
+   "plz": "2800",
+   "ort": "Delémont",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.366809,
+   "lon": 7.345674,
+   "website": "https://www.erej.ch/delemont",
+   "email": "secretariat@paroisseref-delemont.ch",
+   "telefon": "032 422 20 36",
+   "sprache": "fr,de",
+   "einzugsgebiet": [
+    "District de Delémont"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Delémont",
+     "strasse": "Rue du Temple 7",
+     "plz": "2800",
+     "ort": "Delémont",
+     "lat": 47.366809,
+     "lon": 7.345674
+    },
+    {
+     "name": "Temple de Courrendlin",
+     "strasse": "Rue du Temple 16",
+     "plz": "2830",
+     "ort": "Courrendlin",
+     "lat": 47.334627,
+     "lon": 7.376247
+    },
+    {
+     "name": "Temple de Bassecourt",
+     "strasse": "Rue de l'Abbé Monnin 59",
+     "plz": "2854",
+     "ort": "Bassecourt",
+     "lat": 47.337134,
+     "lon": 7.249311
+    }
+   ],
+   "quelleUrl": "https://www.erej.ch/delemont"
+  },
+  {
+   "name": "Paroisse réformée évangélique de Porrentruy",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Église réformée évangélique de la République et Canton du Jura",
+   "strasse": "Rue des Annonciades 14",
+   "plz": "2900",
+   "ort": "Porrentruy",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.415209,
+   "lon": 7.075007,
+   "website": "https://www.erej.ch/porrentruy",
+   "email": "secretariat@paroisseref-porrentruy.ch",
+   "telefon": "032 466 18 91",
+   "sprache": "fr,de",
+   "einzugsgebiet": [
+    "District de Porrentruy"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Porrentruy",
+     "strasse": "Rue des Annonciades 14",
+     "plz": "2900",
+     "ort": "Porrentruy",
+     "lat": 47.415209,
+     "lon": 7.075007
+    },
+    {
+     "name": "Temple de Miécourt",
+     "strasse": "Chemin du Temple 94a",
+     "plz": "2946",
+     "ort": "Miécourt",
+     "lat": 47.424981,
+     "lon": 7.179773
+    },
+    {
+     "name": "Temple de Bonfol",
+     "strasse": "Rue de la Gare 326",
+     "plz": "2944",
+     "ort": "Bonfol",
+     "lat": 47.471915,
+     "lon": 7.155889
+    },
+    {
+     "name": "Salle de paroisse Courgenay",
+     "strasse": "Rue Pierre-Péquignat 14",
+     "plz": "2950",
+     "ort": "Courgenay",
+     "lat": 47.404286,
+     "lon": 7.125936
+    },
+    {
+     "name": "Temple de Boncourt",
+     "strasse": "Route du Jura 55",
+     "plz": "2926",
+     "ort": "Boncourt",
+     "lat": 47.489103,
+     "lon": 7.018445
+    }
+   ],
+   "quelleUrl": "https://www.erej.ch/porrentruy"
+  },
+  {
+   "name": "Paroisse réformée évangélique des Franches-Montagnes",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Église réformée évangélique de la République et Canton du Jura",
+   "strasse": "Rue Bel-Air 12",
+   "plz": "2350",
+   "ort": "Saignelégier",
+   "kanton": "JU",
+   "adresseIstKirche": true,
+   "lat": 47.255161,
+   "lon": 6.993046,
+   "website": "https://www.erej.ch/franches-montagnes",
+   "email": "secretariat@paroisseref-fm.ch",
+   "telefon": "032 951 40 78",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "District des Franches-Montagnes"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Saignelégier",
+     "strasse": "Rue Bel-Air 12",
+     "plz": "2350",
+     "ort": "Saignelégier",
+     "lat": 47.255161,
+     "lon": 6.993046
+    }
+   ],
+   "quelleUrl": "https://www.erej.ch/franches-montagnes"
+  },
+  {
+   "name": "Pfarrkreis Bönigen-Iseltwald (Reformierte Kirchgemeinde Gsteig-Interlaken)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Gsteig-Interlaken",
+   "strasse": "Kirchstrasse 20",
+   "plz": "3806",
+   "ort": "Bönigen b. Interlaken",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.684337,
+   "lon": 7.894903,
+   "website": "http://www.boenigenkirche.ch/",
+   "email": "verwaltung@gsteig-interlaken.ch",
+   "telefon": "033 822 29 81",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bönigen",
+     "strasse": "Kirchstrasse 20",
+     "plz": "3806",
+     "ort": "Bönigen b. Interlaken",
+     "lat": 46.684337,
+     "lon": 7.894903
+    },
+    {
+     "name": "Reformierte Kirche Iseltwald",
+     "strasse": "Feld 91",
+     "plz": "3807",
+     "ort": "Iseltwald",
+     "lat": 46.709629,
+     "lon": 7.96482
+    }
+   ],
+   "quelleUrl": "http://www.boenigenkirche.ch/"
+  },
+  {
+   "name": "Pfarrkreis Gsteig (Reformierte Kirchgemeinde Gsteig-Interlaken)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Gsteig-Interlaken",
+   "strasse": "Gsteig 1",
+   "plz": "3814",
+   "ort": "Gsteigwiler",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.665202,
+   "lon": 7.872331,
+   "website": "https://gsteigkirche.ch/",
+   "email": "pfarramt.gsteig@gsteig-interlaken.ch",
+   "telefon": "033 822 27 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gsteigwiler",
+     "strasse": "Gsteig 1",
+     "plz": "3814",
+     "ort": "Gsteigwiler",
+     "lat": 46.665202,
+     "lon": 7.872331
+    }
+   ],
+   "quelleUrl": "https://gsteigkirche.ch/"
+  },
+  {
+   "name": "Pfarrkreis Interlaken-Matten (Reformierte Kirchgemeinde Gsteig-Interlaken)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Kirchgemeinde Gsteig-Interlaken",
+   "strasse": "Schloss 17",
+   "plz": "3800",
+   "ort": "Interlaken",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.687442,
+   "lon": 7.864301,
+   "website": "http://www.schlosskirche.ch/",
+   "email": "verwaltung@gsteig-interlaken.ch",
+   "telefon": "033 822 52 47",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Schlosskirche Interlaken",
+     "strasse": "Schloss 17",
+     "plz": "3800",
+     "ort": "Interlaken",
+     "lat": 46.687442,
+     "lon": 7.864301
+    }
+   ],
+   "quelleUrl": "http://www.schlosskirche.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Aarberg",
+   "art": "kirchgemeinde",
+   "strasse": "Stadtplatz 43",
+   "plz": "3270",
+   "ort": "Aarberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.043507,
+   "lon": 7.275325,
+   "website": "https://www.kirche-aarberg.ch/",
+   "telefon": "032 392 36 17",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Aarberg",
+     "strasse": "Stadtplatz 43",
+     "plz": "3270",
+     "ort": "Aarberg",
+     "lat": 47.043507,
+     "lon": 7.275325
+    }
+   ],
+   "quelleUrl": "https://www.kirche-aarberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Aarwangen",
+   "art": "kirchgemeinde",
+   "strasse": "Jurastrasse 32",
+   "plz": "4912",
+   "ort": "Aarwangen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.242525,
+   "lon": 7.767272,
+   "website": "https://www.refaarwangen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aarwangen",
+    "Bannwil",
+    "Schwarzhäusern"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Aarwangen",
+     "strasse": "Jurastrasse 32",
+     "plz": "4912",
+     "ort": "Aarwangen",
+     "lat": 47.242525,
+     "lon": 7.767272
+    },
+    {
+     "name": "Kirche Bannwil",
+     "strasse": "Kirchweg 4",
+     "plz": "4913",
+     "ort": "Bannwil",
+     "lat": 47.23708,
+     "lon": 7.731726
+    }
+   ],
+   "quelleUrl": "https://www.refaarwangen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Adelboden",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 18",
+   "plz": "3715",
+   "ort": "Adelboden",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.492888,
+   "lon": 7.55891,
+   "website": "https://www.ref-adelboden.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Adelboden",
+     "strasse": "Dorfstrasse 18",
+     "plz": "3715",
+     "ort": "Adelboden",
+     "lat": 46.492888,
+     "lon": 7.55891
+    }
+   ],
+   "quelleUrl": "https://www.ref-adelboden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Aeschi-Krattigen",
+   "art": "kirchgemeinde",
+   "strasse": "Hondrichstrasse 1a",
+   "plz": "3703",
+   "ort": "Aeschi b. Spiez",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.659947,
+   "lon": 7.694273,
+   "website": "https://www.kg-aeschi-krattigen.ch/",
+   "email": "sekretariat@kg-aeschi-krattigen.ch",
+   "telefon": "033 654 75 13",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aeschi",
+    "Krattigen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Aeschi",
+     "strasse": "Hondrichstrasse 1a",
+     "plz": "3703",
+     "ort": "Aeschi b. Spiez",
+     "lat": 46.659947,
+     "lon": 7.694273
+    },
+    {
+     "name": "Kirche Krattigen",
+     "strasse": "Spiezstrasse 8b",
+     "plz": "3704",
+     "ort": "Krattigen",
+     "lat": 46.658373,
+     "lon": 7.720866
+    }
+   ],
+   "quelleUrl": "https://www.kg-aeschi-krattigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Aetingen-Mühledorf",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "plz": "4587",
+   "ort": "Aetingen",
+   "kanton": "SO",
+   "website": "https://www.aetingen-muehledorf.ch/",
+   "email": "verwaltung@aetingen-muehledorf.ch",
+   "telefon": "032 661 01 18",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aetigkofen",
+    "Brügglen",
+    "Hessigkofen",
+    "Mühledorf",
+    "Tscheppach",
+    "Aetingen",
+    "Brittern",
+    "Küttigkofen",
+    "Kyburg-Buchegg"
+   ],
+   "quelleUrl": "https://www.aetingen-muehledorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Affoltern im Emmental",
+   "art": "kirchgemeinde",
+   "strasse": "Affolternstrasse 43",
+   "plz": "3416",
+   "ort": "Affoltern im Emmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.064461,
+   "lon": 7.734745,
+   "website": "https://www.kircheaffoltern.ch/",
+   "email": "sekretariat@kircheaffoltern.ch",
+   "telefon": "034 435 12 30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Affoltern im Emmental",
+     "strasse": "Affolternstrasse 43",
+     "plz": "3416",
+     "ort": "Affoltern im Emmental",
+     "lat": 47.064461,
+     "lon": 7.734745
+    }
+   ],
+   "quelleUrl": "https://www.kircheaffoltern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Amsoldingen",
+   "art": "kirchgemeinde",
+   "strasse": "Chorherrengasse 4",
+   "plz": "3633",
+   "ort": "Amsoldingen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.727209,
+   "lon": 7.578911,
+   "website": "https://www.kirche-amsoldingen.ch/",
+   "email": "pfarramt@kirche-amsoldingen.ch",
+   "telefon": "033 341 12 35",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Amsoldingen",
+     "strasse": "Chorherrengasse 4",
+     "plz": "3633",
+     "ort": "Amsoldingen",
+     "lat": 46.727209,
+     "lon": 7.578911
+    }
+   ],
+   "quelleUrl": "https://www.kirche-amsoldingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Arch",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorfstrasse 33",
+   "plz": "3296",
+   "ort": "Arch",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.163093,
+   "lon": 7.433349,
+   "website": "https://kirche-arch.ch/de/",
+   "email": "info@kirche-arch.ch",
+   "telefon": "032 679 24 31",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Arch",
+     "strasse": "Oberdorfstrasse 33",
+     "plz": "3296",
+     "ort": "Arch",
+     "lat": 47.163093,
+     "lon": 7.433349
+    }
+   ],
+   "quelleUrl": "https://kirche-arch.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bargen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchrain 9",
+   "plz": "3282",
+   "ort": "Bargen BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.037626,
+   "lon": 7.264646,
+   "website": "https://www.kirche-bargen.ch/",
+   "email": "sekretariat@kirche32.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bargen",
+     "strasse": "Kirchrain 9",
+     "plz": "3282",
+     "ort": "Bargen BE",
+     "lat": 47.037626,
+     "lon": 7.264646
+    }
+   ],
+   "quelleUrl": "https://www.kirche-bargen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Beatenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Spirenwaldstrasse 413",
+   "plz": "3803",
+   "ort": "Beatenberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.695805,
+   "lon": 7.791478,
+   "website": "https://www.kirchebeatenberg.ch/",
+   "email": "info@kirchebeatenberg.ch",
+   "telefon": "033 841 12 23",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Beatenberg",
+     "strasse": "Spirenwaldstrasse 413",
+     "plz": "3803",
+     "ort": "Beatenberg",
+     "lat": 46.695805,
+     "lon": 7.791478
+    }
+   ],
+   "quelleUrl": "https://www.kirchebeatenberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Belp-Belpberg-Toffen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 38",
+   "plz": "3123",
+   "ort": "Belp",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.890805,
+   "lon": 7.500426,
+   "website": "https://www.refbelp.ch/",
+   "email": "mail@refbelp.ch",
+   "telefon": "031 819 43 43",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Belp",
+     "strasse": "Dorfstrasse 38",
+     "plz": "3123",
+     "ort": "Belp",
+     "lat": 46.890805,
+     "lon": 7.500426
+    },
+    {
+     "name": "Kirchliches Zentrum Toffen",
+     "strasse": "Kanalweg 13",
+     "plz": "3125",
+     "ort": "Toffen",
+     "lat": 46.861691,
+     "lon": 7.492602
+    }
+   ],
+   "quelleUrl": "https://www.refbelp.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bern-Bethlehem",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Eymattstrasse 2b",
+   "plz": "3027",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.949705,
+   "lon": 7.393096,
+   "website": "https://www.bethlehem.refbern.ch/",
+   "telefon": "031 996 18 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bethlehem",
+     "strasse": "Eymattstrasse 2b",
+     "plz": "3027",
+     "ort": "Bern",
+     "lat": 46.949705,
+     "lon": 7.393096
+    }
+   ],
+   "quelleUrl": "https://www.bethlehem.refbern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Biberist-Gerlafingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "plz": "4562",
+   "ort": "Biberist",
+   "kanton": "SO",
+   "website": "https://www.ref-biberist-gerlafingen.ch/",
+   "telefon": "032 675 16 76",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lohn-Ammannsegg",
+    "Biberist",
+    "Gerlafingen",
+    "Obergerlafingen"
+   ],
+   "quelleUrl": "https://www.ref-biberist-gerlafingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Biel",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Biel/Bienne",
+   "strasse": "Ring 2",
+   "plz": "2502",
+   "ort": "Biel/Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.141337,
+   "lon": 7.246578,
+   "website": "https://www.ref-biel.ch/",
+   "telefon": "032 322 78 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Stadtkirche",
+     "strasse": "Ring 2",
+     "plz": "2502",
+     "ort": "Biel/Bienne",
+     "lat": 47.141337,
+     "lon": 7.246578
+    },
+    {
+     "name": "Stephanskirche",
+     "strasse": "Gottfried-Ischer-Weg 15",
+     "plz": "2504",
+     "ort": "Biel/Bienne",
+     "lat": 47.147123,
+     "lon": 7.27137
+    },
+    {
+     "name": "Zwinglikirche Bözingen",
+     "strasse": "Rochette 8",
+     "plz": "2504",
+     "ort": "Biel/Bienne",
+     "lat": 47.155223,
+     "lon": 7.268325
+    }
+   ],
+   "quelleUrl": "https://www.ref-biel.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Biglen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 3",
+   "plz": "3507",
+   "ort": "Biglen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.928338,
+   "lon": 7.627559,
+   "website": "https://www.refbi.ch/aktuelles/",
+   "email": "info@refbi.ch",
+   "telefon": "031 701 13 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Landiswil",
+     "strasse": "Dorf 66e",
+     "plz": "3434",
+     "ort": "Landiswil",
+     "lat": 46.957309,
+     "lon": 7.677256
+    },
+    {
+     "name": "Reformierte Kirche Biglen",
+     "strasse": "Kirchweg 3",
+     "plz": "3507",
+     "ort": "Biglen",
+     "lat": 46.928338,
+     "lon": 7.627559
+    }
+   ],
+   "quelleUrl": "https://www.refbi.ch/aktuelles/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bleienbach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 13",
+   "plz": "3368",
+   "ort": "Bleienbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.184401,
+   "lon": 7.757679,
+   "website": "https://www.kirche-bleienbach.ch/",
+   "email": "info@kirche-bleienbach.ch",
+   "telefon": "062 922 23 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bleienbach",
+     "strasse": "Kirchgasse 13",
+     "plz": "3368",
+     "ort": "Bleienbach",
+     "lat": 47.184401,
+     "lon": 7.757679
+    }
+   ],
+   "quelleUrl": "https://www.kirche-bleienbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Blumenstein-Pohlern",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchenstrasse 30",
+   "plz": "3638",
+   "ort": "Blumenstein",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.725768,
+   "lon": 7.513658,
+   "website": "https://kirche-blumenstein-pohlern.ch/",
+   "email": "info@kirche-blumenstein-pohlern.ch",
+   "telefon": "033 356 12 35",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pohlern",
+     "strasse": "Kirchenstrasse 30",
+     "plz": "3638",
+     "ort": "Blumenstein",
+     "lat": 46.725768,
+     "lon": 7.513658
+    }
+   ],
+   "quelleUrl": "https://kirche-blumenstein-pohlern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bolligen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 4",
+   "plz": "3065",
+   "ort": "Bolligen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.97503,
+   "lon": 7.496133,
+   "website": "https://www.kirchebolligen.ch/home",
+   "email": "sekretariat@kirchebolligen.ch",
+   "telefon": "031 921 05 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bolligen",
+     "strasse": "Kirchstrasse 4",
+     "plz": "3065",
+     "ort": "Bolligen",
+     "lat": 46.97503,
+     "lon": 7.496133
+    }
+   ],
+   "quelleUrl": "https://www.kirchebolligen.ch/home"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Boltigen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 233",
+   "plz": "3766",
+   "ort": "Boltigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.630341,
+   "lon": 7.394122,
+   "website": "https://www.kircheboltigen.ch/html/",
+   "email": "sekretariat@kircheboltigen.ch",
+   "telefon": "033 773 60 23",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Boltigen",
+     "strasse": "Dorf 233",
+     "plz": "3766",
+     "ort": "Boltigen",
+     "lat": 46.630341,
+     "lon": 7.394122
+    }
+   ],
+   "quelleUrl": "https://www.kircheboltigen.ch/html/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Brienz",
+   "art": "kirchgemeinde",
+   "strasse": "Chilchgasse 5",
+   "plz": "3855",
+   "ort": "Brienz BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.75613,
+   "lon": 8.023441,
+   "website": "https://www.kirchebrienz.ch/",
+   "email": "sekretariat@kirchebrienz.ch",
+   "telefon": "033 951 29 79",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Brienz",
+    "Brienzwiler",
+    "Hofstetten b. Brienz",
+    "Oberried am Brienzersee",
+    "Schwanden b. Brienz"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Oberried",
+     "strasse": "Grauechstrasse 1",
+     "plz": "3854",
+     "ort": "Oberried am Brienzersee",
+     "lat": 46.738348,
+     "lon": 7.963818
+    },
+    {
+     "name": "Reformierte Kirche Brienz",
+     "strasse": "Chilchgasse 5",
+     "plz": "3855",
+     "ort": "Brienz BE",
+     "lat": 46.75613,
+     "lon": 8.023441
+    },
+    {
+     "name": "Kirche Brienzwiler",
+     "strasse": "Obermoosweg 11",
+     "plz": "3856",
+     "ort": "Brienzwiler",
+     "lat": 46.750141,
+     "lon": 8.098969
+    }
+   ],
+   "quelleUrl": "https://www.kirchebrienz.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Buchen",
+   "art": "kirchgemeinde",
+   "strasse": "Buchen 1a",
+   "plz": "3623",
+   "ort": "Buchen BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.78042,
+   "lon": 7.699925,
+   "website": "https://www.kirchebuchen.ch/",
+   "email": "pfarramt@kirchebuchen.ch",
+   "telefon": "033 442 11 19",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Buchen",
+     "strasse": "Buchen 1a",
+     "plz": "3623",
+     "ort": "Buchen BE",
+     "lat": 46.78042,
+     "lon": 7.699925
+    }
+   ],
+   "quelleUrl": "https://www.kirchebuchen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Buchholterberg",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 26",
+   "plz": "3615",
+   "ort": "Heimenschwand",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.828461,
+   "lon": 7.697511,
+   "website": "https://kirche-heimenschwand.ch/",
+   "email": "sekretariat@kirche-heimenschwand.ch",
+   "telefon": "033 453 13 31",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Heimenschwand"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Heimenschwand",
+     "strasse": "Dorf 26",
+     "plz": "3615",
+     "ort": "Heimenschwand",
+     "lat": 46.828461,
+     "lon": 7.697511
+    }
+   ],
+   "quelleUrl": "https://kirche-heimenschwand.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Burgdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchbühl 24",
+   "plz": "3400",
+   "ort": "Burgdorf",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.056434,
+   "lon": 7.624891,
+   "website": "https://www.ref-kirche-burgdorf.ch/home/",
+   "email": "sekretariat@ref-kirche-burgdorf.ch",
+   "telefon": "034 422 85 47",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchliches Zentrum Neumatt",
+     "strasse": "Willestrasse 6",
+     "plz": "3400",
+     "ort": "Burgdorf",
+     "lat": 47.063128,
+     "lon": 7.61799
+    },
+    {
+     "name": "Bartholomäus Kapelle",
+     "strasse": "Kapellenweg 2",
+     "plz": "3400",
+     "ort": "Burgdorf",
+     "lat": 47.062041,
+     "lon": 7.633611
+    },
+    {
+     "name": "Stadtkirche",
+     "strasse": "Kirchbühl 24",
+     "plz": "3400",
+     "ort": "Burgdorf",
+     "lat": 47.056434,
+     "lon": 7.624891
+    }
+   ],
+   "quelleUrl": "https://www.ref-kirche-burgdorf.ch/home/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bätterkinden",
+   "art": "kirchgemeinde",
+   "strasse": "Bernstrasse 15",
+   "plz": "3315",
+   "ort": "Bätterkinden",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.128976,
+   "lon": 7.540516,
+   "website": "https://www.kg-baetterkinden.ch/",
+   "telefon": "032 665 72 07",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bätterkinden",
+     "strasse": "Bernstrasse 15",
+     "plz": "3315",
+     "ort": "Bätterkinden",
+     "lat": 47.128976,
+     "lon": 7.540516
+    }
+   ],
+   "quelleUrl": "https://www.kg-baetterkinden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bümpliz",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Bernstrasse 85",
+   "plz": "3018",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.940709,
+   "lon": 7.392696,
+   "website": "https://www.buempliz.refbern.ch/",
+   "telefon": "031 996 60 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Bümpliz",
+     "strasse": "Bernstrasse 85",
+     "plz": "3018",
+     "ort": "Bern",
+     "lat": 46.940709,
+     "lon": 7.392696
+    },
+    {
+     "name": "Kirche Oberbottigen",
+     "strasse": "Oberbottigenweg 35",
+     "plz": "3019",
+     "ort": "Bern",
+     "lat": 46.93598,
+     "lon": 7.350558
+    }
+   ],
+   "quelleUrl": "https://www.buempliz.refbern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Büren an der Aare und Meienried",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptgasse 63",
+   "plz": "3294",
+   "ort": "Büren an der Aare",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.139725,
+   "lon": 7.373925,
+   "website": "https://www.kirche-bueren.ch/",
+   "telefon": "032 351 35 59",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Büren an der Aare",
+    "Meienried"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Büren an der Aare",
+     "strasse": "Hauptgasse 63",
+     "plz": "3294",
+     "ort": "Büren an der Aare",
+     "lat": 47.139725,
+     "lon": 7.373925
+    }
+   ],
+   "quelleUrl": "https://www.kirche-bueren.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Bürglen",
+   "art": "kirchgemeinde",
+   "strasse": "Industriestrasse 8",
+   "plz": "2555",
+   "ort": "Brügg BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.123344,
+   "lon": 7.273922,
+   "website": "https://www.buerglen-be.ch/",
+   "telefon": "032 373 41 40",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Aegerten",
+    "Brügg",
+    "Jens",
+    "Merzligen",
+    "Schwadernau",
+    "Studen",
+    "Worben"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Brügg",
+     "strasse": "Industriestrasse 8",
+     "plz": "2555",
+     "ort": "Brügg BE",
+     "lat": 47.123344,
+     "lon": 7.273922
+    },
+    {
+     "name": "Kirche Aegerten",
+     "strasse": "Kirchstrasse 27",
+     "plz": "2558",
+     "ort": "Aegerten",
+     "lat": 47.119591,
+     "lon": 7.285529
+    }
+   ],
+   "quelleUrl": "https://www.buerglen-be.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Diemtigen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 11",
+   "plz": "3754",
+   "ort": "Diemtigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.64935,
+   "lon": 7.565973,
+   "website": "https://www.kirchgemeinde.ch/kg/diemtigen/",
+   "telefon": "033 681 11 90",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Diemtigen",
+     "strasse": "Dorf 11",
+     "plz": "3754",
+     "ort": "Diemtigen",
+     "lat": 46.64935,
+     "lon": 7.565973
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeinde.ch/kg/diemtigen/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Diessbach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgässli 1",
+   "plz": "3264",
+   "ort": "Diessbach b. Büren",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.108343,
+   "lon": 7.36204,
+   "website": "https://www.kirche-diessbach.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Büetigen",
+    "Diessbach",
+    "Dotzigen",
+    "Ortsteil Busswil der Gemeinde Lyss"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Diessbach",
+     "strasse": "Kirchgässli 1",
+     "plz": "3264",
+     "ort": "Diessbach b. Büren",
+     "lat": 47.108343,
+     "lon": 7.36204
+    }
+   ],
+   "quelleUrl": "https://www.kirche-diessbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Därstetten",
+   "art": "kirchgemeinde",
+   "strasse": "Kloster 41",
+   "plz": "3763",
+   "ort": "Därstetten",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.655721,
+   "lon": 7.497126,
+   "website": "https://www.kirchedaerstetten.ch/",
+   "email": "sekretariat@kirchedaerstetten.ch",
+   "telefon": "033 783 07 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Därstetten",
+     "strasse": "Kloster 41",
+     "plz": "3763",
+     "ort": "Därstetten",
+     "lat": 46.655721,
+     "lon": 7.497126
+    }
+   ],
+   "quelleUrl": "https://www.kirchedaerstetten.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Dürrenroth",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 21",
+   "plz": "3465",
+   "ort": "Dürrenroth",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.090504,
+   "lon": 7.791258,
+   "website": "http://www.refroth.ch/",
+   "email": "sekretariat@refroth.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Dürrenroth",
+     "strasse": "Dorfstrasse 21",
+     "plz": "3465",
+     "ort": "Dürrenroth",
+     "lat": 47.090504,
+     "lon": 7.791258
+    }
+   ],
+   "quelleUrl": "http://www.refroth.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Eggiwil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 503",
+   "plz": "3537",
+   "ort": "Eggiwil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.874343,
+   "lon": 7.795771,
+   "website": "https://www.kirche-eggiwil.ch/",
+   "email": "sekretariat@kirche-eggiwil.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Eggiwil",
+     "strasse": "Dorf 503",
+     "plz": "3537",
+     "ort": "Eggiwil",
+     "lat": 46.874343,
+     "lon": 7.795771
+    }
+   ],
+   "quelleUrl": "https://www.kirche-eggiwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Eriswil",
+   "art": "kirchgemeinde",
+   "strasse": "Ahornstrasse 5",
+   "plz": "4952",
+   "ort": "Eriswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.078163,
+   "lon": 7.850601,
+   "website": "https://www.kirche-eriswil.ch/",
+   "email": "sekretariat@kirche-eriswil.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Eriswil",
+     "strasse": "Ahornstrasse 5",
+     "plz": "4952",
+     "ort": "Eriswil",
+     "lat": 47.078163,
+     "lon": 7.850601
+    }
+   ],
+   "quelleUrl": "https://www.kirche-eriswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Erlach-Tschugg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 2",
+   "plz": "3235",
+   "ort": "Erlach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.041922,
+   "lon": 7.095112,
+   "website": "https://kirche-erlach.ch/news.html",
+   "email": "sekretariat@kirche-erlach.ch",
+   "telefon": "032 338 11 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Erlach",
+     "strasse": "Kirchweg 2",
+     "plz": "3235",
+     "ort": "Erlach",
+     "lat": 47.041922,
+     "lon": 7.095112
+    }
+   ],
+   "quelleUrl": "https://kirche-erlach.ch/news.html"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Erlenbach im Simmental",
+   "art": "kirchgemeinde",
+   "strasse": "Kirche 362",
+   "plz": "3762",
+   "ort": "Erlenbach im Simmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.660843,
+   "lon": 7.551915,
+   "website": "https://www.kirchgemeindeerlenbach.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Erlenbach im Simmental",
+     "strasse": "Kirche 362",
+     "plz": "3762",
+     "ort": "Erlenbach im Simmental",
+     "lat": 46.660843,
+     "lon": 7.551915
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeindeerlenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ferenbalm",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "3206",
+   "ort": "Ferenbalm",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.948346,
+   "lon": 7.211329,
+   "website": "https://www.ref-ferenbalm.ch/",
+   "telefon": "031 751 05 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ferenbalm",
+     "strasse": "Kirchgasse 4",
+     "plz": "3206",
+     "ort": "Ferenbalm",
+     "lat": 46.948346,
+     "lon": 7.211329
+    }
+   ],
+   "quelleUrl": "https://www.ref-ferenbalm.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Frauenkappelen",
+   "art": "kirchgemeinde",
+   "strasse": "Murtenstrasse 68",
+   "plz": "3202",
+   "ort": "Frauenkappelen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.955669,
+   "lon": 7.337822,
+   "website": "https://www.kirchenregion-laupen.ch/kg/frauenkappelen/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Frauenkappelen",
+     "strasse": "Murtenstrasse 68",
+     "plz": "3202",
+     "ort": "Frauenkappelen",
+     "lat": 46.955669,
+     "lon": 7.337822
+    }
+   ],
+   "quelleUrl": "https://www.kirchenregion-laupen.ch/kg/frauenkappelen/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Frieden Heiliggeist",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Friedensstrasse 9",
+   "plz": "3007",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.941716,
+   "lon": 7.423179,
+   "website": "https://www.frieden.refbern.ch/",
+   "email": "sekretariat.friedenheiliggeist@refbern.ch",
+   "telefon": "031 371 64 34",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Friedenskirche",
+     "strasse": "Friedensstrasse 9",
+     "plz": "3007",
+     "ort": "Bern",
+     "lat": 46.941716,
+     "lon": 7.423179
+    },
+    {
+     "name": "Heiliggeistkirche",
+     "strasse": "Spitalgasse 44",
+     "plz": "3011",
+     "ort": "Bern",
+     "lat": 46.948032,
+     "lon": 7.440739
+    }
+   ],
+   "quelleUrl": "https://www.frieden.refbern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Frutigen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 18",
+   "plz": "3714",
+   "ort": "Frutigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.587987,
+   "lon": 7.642655,
+   "website": "https://www.ref-frutigen.ch/",
+   "telefon": "033 672 30 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Frutigen",
+     "strasse": "Kirchgasse 18",
+     "plz": "3714",
+     "ort": "Frutigen",
+     "lat": 46.587987,
+     "lon": 7.642655
+    }
+   ],
+   "quelleUrl": "https://www.ref-frutigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gadmen",
+   "art": "kirchgemeinde",
+   "strasse": "Bühl 298",
+   "plz": "3863",
+   "ort": "Gadmen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.738332,
+   "lon": 8.353013,
+   "website": "http://www.kirche-gadmen.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gadmen",
+     "strasse": "Bühl 298",
+     "plz": "3863",
+     "ort": "Gadmen",
+     "lat": 46.738332,
+     "lon": 8.353013
+    }
+   ],
+   "quelleUrl": "http://www.kirche-gadmen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gampelen-Gals",
+   "art": "kirchgemeinde",
+   "strasse": "Insstrasse 6",
+   "plz": "3236",
+   "ort": "Gampelen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.014581,
+   "lon": 7.05933,
+   "website": "https://kirchegampelengals.ch/wpr/",
+   "email": "info@kirchegampelengals.ch",
+   "telefon": "032 313 16 51",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gampelen",
+    "Gals"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gampelen",
+     "strasse": "Insstrasse 6",
+     "plz": "3236",
+     "ort": "Gampelen",
+     "lat": 47.014581,
+     "lon": 7.05933
+    }
+   ],
+   "quelleUrl": "https://kirchegampelengals.ch/wpr/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gerzensee",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 20",
+   "plz": "3115",
+   "ort": "Gerzensee",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.837388,
+   "lon": 7.542416,
+   "website": "https://www.kirchegerzensee.ch/?Lauf-des-Lebens/Willkommen",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gerzensee",
+     "strasse": "Dorfstrasse 20",
+     "plz": "3115",
+     "ort": "Gerzensee",
+     "lat": 46.837388,
+     "lon": 7.542416
+    }
+   ],
+   "quelleUrl": "https://www.kirchegerzensee.ch/?Lauf-des-Lebens/Willkommen"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Goldiwil-Schwendibach",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Thun",
+   "strasse": "Dorfstrasse 63B",
+   "plz": "3624",
+   "ort": "Goldiwil (Thun)",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.763634,
+   "lon": 7.666699,
+   "website": "https://www.kirche-goldiwil-schwendibach.ch/de/",
+   "telefon": "033 821 02 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Goldiwil (Thun)",
+     "strasse": "Dorfstrasse 63B",
+     "plz": "3624",
+     "ort": "Goldiwil (Thun)",
+     "lat": 46.763634,
+     "lon": 7.666699
+    }
+   ],
+   "quelleUrl": "https://www.kirche-goldiwil-schwendibach.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gottstatt",
+   "art": "kirchgemeinde",
+   "strasse": "Gottstattstrasse 29",
+   "plz": "2552",
+   "ort": "Orpund",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.137219,
+   "lon": 7.313319,
+   "website": "https://www.gottstatt.ch/",
+   "email": "info@gottstatt.ch",
+   "telefon": "032 355 30 11",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Orpund"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Orpund",
+     "strasse": "Gottstattstrasse 29",
+     "plz": "2552",
+     "ort": "Orpund",
+     "lat": 47.137219,
+     "lon": 7.313319
+    }
+   ],
+   "quelleUrl": "https://www.gottstatt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grafenried-Limpach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 29",
+   "plz": "3312",
+   "ort": "Fraubrunnen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.084128,
+   "lon": 7.516951,
+   "website": "https://www.hallokirche.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grafenried",
+    "Fraubrunnen",
+    "Limpach"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Grafenried",
+     "strasse": "Kirchgasse 29",
+     "plz": "3312",
+     "ort": "Fraubrunnen",
+     "lat": 47.084128,
+     "lon": 7.516951
+    },
+    {
+     "name": "Reformierte Kirche Limpach",
+     "strasse": "Chilchrain 15",
+     "plz": "3317",
+     "ort": "Limpach",
+     "lat": 47.106718,
+     "lon": 7.494522
+    }
+   ],
+   "quelleUrl": "https://www.hallokirche.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grenchen-Bettlach",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Zwinglistrasse 9",
+   "plz": "2540",
+   "ort": "Grenchen",
+   "kanton": "SO",
+   "website": "https://www.greberef.ch/",
+   "email": "verwaltung@greberef.ch",
+   "telefon": "032 654 10 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grenchen",
+    "Bettlach"
+   ],
+   "kirchen": [
+    {
+     "name": "Zwinglikirche",
+     "plz": "2540",
+     "ort": "Grenchen"
+    },
+    {
+     "name": "Markuskirche",
+     "plz": "2544",
+     "ort": "Bettlach"
+    }
+   ],
+   "quelleUrl": "https://www.greberef.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grindelwald",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 202",
+   "plz": "3818",
+   "ort": "Grindelwald",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.624811,
+   "lon": 8.045719,
+   "website": "https://www.kirchgemeinde-grindelwald.ch/",
+   "telefon": "033 853 20 39",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Grindelwald",
+     "strasse": "Dorfstrasse 202",
+     "plz": "3818",
+     "ort": "Grindelwald",
+     "lat": 46.624811,
+     "lon": 8.045719
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-grindelwald.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grossaffoltern",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 17",
+   "plz": "3257",
+   "ort": "Grossaffoltern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.065741,
+   "lon": 7.359034,
+   "website": "https://www.kirche-grossaffoltern.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ammerzwil",
+    "Grossaffoltern",
+    "Kosthofen",
+    "Ottiswil",
+    "Suberg",
+    "Vorimholz",
+    "Weingarten"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Grossaffoltern",
+     "strasse": "Dorfstrasse 17",
+     "plz": "3257",
+     "ort": "Grossaffoltern",
+     "lat": 47.065741,
+     "lon": 7.359034
+    }
+   ],
+   "quelleUrl": "https://www.kirche-grossaffoltern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Grosshöchstetten",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 9",
+   "plz": "3506",
+   "ort": "Grosshöchstetten",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.907059,
+   "lon": 7.641476,
+   "website": "https://www.kirchgemeinde-grosshoechstetten.ch/",
+   "email": "info@kggrosshoechstetten.ch",
+   "telefon": "031 711 43 93",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Grosshöchstetten",
+    "Mirchel",
+    "Zäziwil",
+    "Oberthal",
+    "Bowil"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Grosshöchstetten",
+     "strasse": "Kirchgasse 9",
+     "plz": "3506",
+     "ort": "Grosshöchstetten",
+     "lat": 46.907059,
+     "lon": 7.641476
+    },
+    {
+     "name": "Kirche Zäziwil",
+     "strasse": "Oberthalstrasse 3",
+     "plz": "3532",
+     "ort": "Zäziwil",
+     "lat": 46.902579,
+     "lon": 7.660831
+    },
+    {
+     "name": "Kirche Bowil",
+     "strasse": "Dorf 117e",
+     "plz": "3533",
+     "ort": "Bowil",
+     "lat": 46.895915,
+     "lon": 7.694423
+    },
+    {
+     "name": "Predigtsaal Oberthal",
+     "strasse": "Oberthalstrasse 3a",
+     "plz": "3532",
+     "ort": "Zäziwil",
+     "lat": 46.902741,
+     "lon": 7.661081
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-grosshoechstetten.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Guggisberg",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 66",
+   "plz": "3158",
+   "ort": "Guggisberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.766561,
+   "lon": 7.32913,
+   "website": "https://www.ref-guggisberg.ch/",
+   "email": "sekretariat@kirche-guggisberg.ch",
+   "telefon": "031 735 51 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Guggisberg",
+     "strasse": "Dorf 66",
+     "plz": "3158",
+     "ort": "Guggisberg",
+     "lat": 46.766561,
+     "lon": 7.32913
+    }
+   ],
+   "quelleUrl": "https://www.ref-guggisberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Gurzelen-Seftigen",
+   "art": "kirchgemeinde",
+   "strasse": "Buchholzstrasse 4",
+   "plz": "3662",
+   "ort": "Seftigen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-gurzelen-seftigen.ch/",
+   "email": "info@kirche-guse.ch",
+   "telefon": "033 345 85 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Gurzelen",
+    "Seftigen"
+   ],
+   "quelleUrl": "https://www.ref-gurzelen-seftigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Guttannen",
+   "art": "kirchgemeinde",
+   "strasse": "Mitteldorf 284",
+   "plz": "3864",
+   "ort": "Guttannen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.654887,
+   "lon": 8.28983,
+   "website": "http://www.kirche-gadmen.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Guttannen",
+     "strasse": "Mitteldorf 284",
+     "plz": "3864",
+     "ort": "Guttannen",
+     "lat": 46.654887,
+     "lon": 8.28983
+    }
+   ],
+   "quelleUrl": "http://www.kirche-gadmen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Habkern",
+   "art": "kirchgemeinde",
+   "strasse": "Kirche 360",
+   "plz": "3804",
+   "ort": "Habkern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.725148,
+   "lon": 7.862832,
+   "website": "https://www.kirche-habkern.ch/",
+   "email": "pfarramt@kirche-habkern.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Habkern",
+     "strasse": "Kirche 360",
+     "plz": "3804",
+     "ort": "Habkern",
+     "lat": 46.725148,
+     "lon": 7.862832
+    }
+   ],
+   "quelleUrl": "https://www.kirche-habkern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hasle bei Burgdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 44",
+   "plz": "3415",
+   "ort": "Hasle b. Burgdorf",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.016485,
+   "lon": 7.646651,
+   "website": "https://www.kirche-hasle.ch/home/",
+   "email": "sekretariat@kirche-hasle.ch",
+   "telefon": "034 461 39 18",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Hasle",
+     "strasse": "Dorfstrasse 44",
+     "plz": "3415",
+     "ort": "Hasle b. Burgdorf",
+     "lat": 47.016485,
+     "lon": 7.646651
+    }
+   ],
+   "quelleUrl": "https://www.kirche-hasle.ch/home/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Heimberg",
+   "art": "kirchgemeinde",
+   "strasse": "Schulstrasse 3",
+   "plz": "3627",
+   "ort": "Heimberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.789616,
+   "lon": 7.601338,
+   "website": "https://kirche-heimberg.ch/",
+   "email": "info@kirche-heimberg.ch",
+   "telefon": "033 437 94 23",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Heimberg",
+     "strasse": "Schulstrasse 3",
+     "plz": "3627",
+     "ort": "Heimberg",
+     "lat": 46.789616,
+     "lon": 7.601338
+    }
+   ],
+   "quelleUrl": "https://kirche-heimberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Heimiswil",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorf 4",
+   "plz": "3412",
+   "ort": "Heimiswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.064817,
+   "lon": 7.660186,
+   "website": "https://www.kircheheimiswil.ch/",
+   "telefon": "034 420 40 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Heimiswil",
+     "strasse": "Oberdorf 4",
+     "plz": "3412",
+     "ort": "Heimiswil",
+     "lat": 47.064817,
+     "lon": 7.660186
+    }
+   ],
+   "quelleUrl": "https://www.kircheheimiswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Herzogenbuchsee",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 19",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.187127,
+   "lon": 7.708152,
+   "website": "https://www.ref-buchsi.ch/",
+   "email": "sekretariat@ref-buchsi.ch",
+   "telefon": "062 961 16 66",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Herzogenbuchsee",
+     "strasse": "Kirchgasse 19",
+     "plz": "3360",
+     "ort": "Herzogenbuchsee",
+     "lat": 47.187127,
+     "lon": 7.708152
+    }
+   ],
+   "quelleUrl": "https://www.ref-buchsi.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hilterfingen",
+   "art": "kirchgemeinde",
+   "strasse": "Schoren 40",
+   "plz": "3653",
+   "ort": "Oberhofen am Thunersee",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.733724,
+   "lon": 7.661928,
+   "website": "https://www.kirche-hilterfingen.ch/de/",
+   "email": "sekretariat@kirche-hilterfingen.ch",
+   "telefon": "033 223 41 11",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Heiligenschwendi",
+    "Hilterfingen",
+    "Oberhofen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Hünibach",
+     "strasse": "Hünibachstrasse 65",
+     "plz": "3626",
+     "ort": "Hünibach",
+     "lat": 46.745078,
+     "lon": 7.651467
+    },
+    {
+     "name": "Kirche Hilterfingen",
+     "strasse": "Schoren 40",
+     "plz": "3653",
+     "ort": "Oberhofen am Thunersee",
+     "lat": 46.733724,
+     "lon": 7.661928
+    }
+   ],
+   "quelleUrl": "https://www.kirche-hilterfingen.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Hindelbank",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 1",
+   "plz": "3324",
+   "ort": "Hindelbank",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.041788,
+   "lon": 7.540193,
+   "website": "https://www.ref-hindelbank.ch/",
+   "email": "sekretariat@ref-hindelbank.ch",
+   "telefon": "034 411 09 03",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Hindelbank",
+    "Mötschwil",
+    "Schleumen",
+    "Bäriswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Hindelbank",
+     "strasse": "Kirchweg 1",
+     "plz": "3324",
+     "ort": "Hindelbank",
+     "lat": 47.041788,
+     "lon": 7.540193
+    }
+   ],
+   "quelleUrl": "https://www.ref-hindelbank.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Huttwil",
+   "art": "kirchgemeinde",
+   "strasse": "Marktgasse 9",
+   "plz": "4950",
+   "ort": "Huttwil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.113777,
+   "lon": 7.8499,
+   "website": "https://www.refkirche-huttwil.ch/",
+   "email": "sekretariat@refkirche-huttwil.ch",
+   "telefon": "062 962 52 29",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Huttwil",
+     "strasse": "Marktgasse 9",
+     "plz": "4950",
+     "ort": "Huttwil",
+     "lat": 47.113777,
+     "lon": 7.8499
+    }
+   ],
+   "quelleUrl": "https://www.refkirche-huttwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Innertkirchen",
+   "art": "kirchgemeinde",
+   "strasse": "Sustenstrasse 4",
+   "plz": "3862",
+   "ort": "Innertkirchen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.706338,
+   "lon": 8.230839,
+   "website": "http://www.kirche-gadmen.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Innertkirchen",
+     "strasse": "Sustenstrasse 4",
+     "plz": "3862",
+     "ort": "Innertkirchen",
+     "lat": 46.706338,
+     "lon": 8.230839
+    }
+   ],
+   "quelleUrl": "http://www.kirche-gadmen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ins",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchrain 20",
+   "plz": "3232",
+   "ort": "Ins",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.009209,
+   "lon": 7.101936,
+   "website": "https://www.ref-kirche-ins.ch/",
+   "email": "info@ref-kirche-ins.ch",
+   "telefon": "032 313 47 55",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ins",
+    "Brüttelen",
+    "Treiten",
+    "Müntschemier"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ins",
+     "strasse": "Kirchrain 20",
+     "plz": "3232",
+     "ort": "Ins",
+     "lat": 47.009209,
+     "lon": 7.101936
+    }
+   ],
+   "quelleUrl": "https://www.ref-kirche-ins.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ittigen",
+   "art": "kirchgemeinde",
+   "strasse": "Rain 13",
+   "plz": "3063",
+   "ort": "Ittigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.976062,
+   "lon": 7.47947,
+   "website": "https://www.refittigen.ch/",
+   "telefon": "031 921 72 91",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ittigen",
+    "Worblaufen"
+   ],
+   "kirchen": [
+    {
+     "name": "Casappella Worblaufen",
+     "strasse": "Längackerweg 14",
+     "plz": "3048",
+     "ort": "Worblaufen",
+     "lat": 46.979917,
+     "lon": 7.461138
+    },
+    {
+     "name": "Reformierte Kirche Ittigen",
+     "strasse": "Rain 13",
+     "plz": "3063",
+     "ort": "Ittigen",
+     "lat": 46.976062,
+     "lon": 7.47947
+    }
+   ],
+   "quelleUrl": "https://www.refittigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kallnach-Niederried",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 7",
+   "plz": "3283",
+   "ort": "Kallnach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.018034,
+   "lon": 7.236444,
+   "website": "https://www.kirchekallnach.ch/",
+   "email": "sekretariat@kirche32.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kallnach",
+     "strasse": "Kirchweg 7",
+     "plz": "3283",
+     "ort": "Kallnach",
+     "lat": 47.018034,
+     "lon": 7.236444
+    }
+   ],
+   "quelleUrl": "https://www.kirchekallnach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kandergrund-Kandersteg",
+   "art": "kirchgemeinde",
+   "strasse": "Bunderbach 88",
+   "plz": "3716",
+   "ort": "Kandergrund",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.545634,
+   "lon": 7.662925,
+   "website": "https://www.kirche-kandergrund-kandersteg.ch/",
+   "email": "info@kirche-kandergrund-kandersteg.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kandergrund",
+    "Kandersteg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kandergrund",
+     "strasse": "Bunderbach 88",
+     "plz": "3716",
+     "ort": "Kandergrund",
+     "lat": 46.545634,
+     "lon": 7.662925
+    },
+    {
+     "name": "Reformierte Kirche Kandersteg",
+     "strasse": "Innere Dorfstrasse 1",
+     "plz": "3718",
+     "ort": "Kandersteg",
+     "lat": 46.494631,
+     "lon": 7.674658
+    }
+   ],
+   "quelleUrl": "https://www.kirche-kandergrund-kandersteg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kappelen-Werdt",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 14",
+   "plz": "3273",
+   "ort": "Kappelen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.059885,
+   "lon": 7.267759,
+   "website": "https://www.kirche-kappelen-werdt.ch",
+   "telefon": "032 392 29 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kappelen",
+     "strasse": "Kirchstrasse 14",
+     "plz": "3273",
+     "ort": "Kappelen",
+     "lat": 47.059885,
+     "lon": 7.267759
+    }
+   ],
+   "quelleUrl": "https://www.kirche-kappelen-werdt.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kehrsatz",
+   "art": "kirchgemeinde",
+   "strasse": "Mättelistrasse 24",
+   "plz": "3122",
+   "ort": "Kehrsatz",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.912531,
+   "lon": 7.473646,
+   "website": "https://www.oeki.ch/de/reformierte-kirchgemeinde.html",
+   "telefon": "031 960 29 29",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kehrsatz",
+     "strasse": "Mättelistrasse 24",
+     "plz": "3122",
+     "ort": "Kehrsatz",
+     "lat": 46.912531,
+     "lon": 7.473646
+    }
+   ],
+   "quelleUrl": "https://www.oeki.ch/de/reformierte-kirchgemeinde.html"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kirchberg",
+   "art": "kirchgemeinde",
+   "strasse": "Chilchweg 13",
+   "plz": "3422",
+   "ort": "Kirchberg BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.083665,
+   "lon": 7.585467,
+   "website": "https://www.kirche-kirchberg.ch",
+   "email": "verwaltung@kirche-kirchberg.ch",
+   "telefon": "034 447 10 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchlein Rüti",
+     "strasse": "Dorfstrasse 33",
+     "plz": "3421",
+     "ort": "Rüti b. Lyssach",
+     "lat": 47.056708,
+     "lon": 7.576917
+    },
+    {
+     "name": "Reformierte Kirche Kirchberg",
+     "strasse": "Chilchweg 13",
+     "plz": "3422",
+     "ort": "Kirchberg BE",
+     "lat": 47.083665,
+     "lon": 7.585467
+    }
+   ],
+   "quelleUrl": "https://www.kirche-kirchberg.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kirchdorf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 14",
+   "plz": "3116",
+   "ort": "Kirchdorf BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.820577,
+   "lon": 7.550626,
+   "website": "https://www.ref-kirchdorf.ch",
+   "email": "verwaltung@ref-kirchdorf.ch",
+   "telefon": "031 782 03 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kirchdorf",
+     "strasse": "Kirchgasse 14",
+     "plz": "3116",
+     "ort": "Kirchdorf BE",
+     "lat": 46.820577,
+     "lon": 7.550626
+    }
+   ],
+   "quelleUrl": "https://www.ref-kirchdorf.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Kirchlindach",
+   "art": "kirchgemeinde",
+   "strasse": "Lindachstrasse 18",
+   "plz": "3038",
+   "ort": "Kirchlindach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.999616,
+   "lon": 7.414314,
+   "website": "https://www.kirchlinda.ch",
+   "email": "sekretariat@kirchgemeinde-kirchlindach.ch",
+   "telefon": "031 829 29 51",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Kirchlindach",
+     "strasse": "Lindachstrasse 18",
+     "plz": "3038",
+     "ort": "Kirchlindach",
+     "lat": 46.999616,
+     "lon": 7.414314
+    }
+   ],
+   "quelleUrl": "https://www.kirchlinda.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Konolfingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 8",
+   "plz": "3510",
+   "ort": "Konolfingen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.87805,
+   "lon": 7.619538,
+   "website": "https://www.konolfingen.org",
+   "email": "sekretariat@konolfingen.org",
+   "telefon": "031 790 00 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Häutligen",
+    "Konolfingen",
+    "Niederhünigen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Konolfingen",
+     "strasse": "Kirchweg 8",
+     "plz": "3510",
+     "ort": "Konolfingen",
+     "lat": 46.87805,
+     "lon": 7.619538
+    }
+   ],
+   "quelleUrl": "https://www.konolfingen.org"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Koppigen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 3",
+   "plz": "3425",
+   "ort": "Koppigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.13395,
+   "lon": 7.602819,
+   "website": "http://www.kirchekoppigen.ch",
+   "email": "sekretariat@kirchekoppigen.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Koppigen",
+    "Alchenstorf",
+    "Hellsau",
+    "Höchstetten",
+    "Willadingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Koppigen",
+     "strasse": "Hauptstrasse 3",
+     "plz": "3425",
+     "ort": "Koppigen",
+     "lat": 47.13395,
+     "lon": 7.602819
+    }
+   ],
+   "quelleUrl": "http://www.kirchekoppigen.ch"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Krauchthal",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorf 7",
+   "plz": "3326",
+   "ort": "Krauchthal",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.008882,
+   "lon": 7.568693,
+   "website": "https://www.kirche-krauchthal.ch/",
+   "email": "sekretariat@kirche-krauchthal.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Krauchthal",
+     "strasse": "Oberdorf 7",
+     "plz": "3326",
+     "ort": "Krauchthal",
+     "lat": 47.008882,
+     "lon": 7.568693
+    }
+   ],
+   "quelleUrl": "https://www.kirche-krauchthal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Langenthal",
+   "art": "kirchgemeinde",
+   "strasse": "Bäreggstrasse 11",
+   "plz": "4900",
+   "ort": "Langenthal",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.220139,
+   "lon": 7.78196,
+   "website": "https://www.kirche-langenthal.ch/",
+   "email": "info@kirche-langenthal.ch",
+   "telefon": "062 916 50 90",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirchliches Zentrum Zwinglihaus",
+     "strasse": "Bäreggstrasse 11",
+     "plz": "4900",
+     "ort": "Langenthal",
+     "lat": 47.220139,
+     "lon": 7.78196
+    }
+   ],
+   "quelleUrl": "https://www.kirche-langenthal.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Langnau im Emmental",
+   "art": "kirchgemeinde",
+   "strasse": "Bärenplatz 5",
+   "plz": "3550",
+   "ort": "Langnau im Emmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.941769,
+   "lon": 7.785095,
+   "website": "https://www.kirchenlangnau.ch/",
+   "email": "info@kirchenlangnau.ch",
+   "telefon": "034 408 00 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Langnau im Emmental",
+     "strasse": "Bärenplatz 5",
+     "plz": "3550",
+     "ort": "Langnau im Emmental",
+     "lat": 46.941769,
+     "lon": 7.785095
+    }
+   ],
+   "quelleUrl": "https://www.kirchenlangnau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lauenen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 20",
+   "plz": "3782",
+   "ort": "Lauenen b. Gstaad",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.424686,
+   "lon": 7.320922,
+   "website": "https://www.kirche-lauenen.ch/",
+   "email": "pfarramt@kirche-lauenen.ch",
+   "telefon": "033 765 30 25",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Lauenen",
+     "strasse": "Kirchstrasse 20",
+     "plz": "3782",
+     "ort": "Lauenen b. Gstaad",
+     "lat": 46.424686,
+     "lon": 7.320922
+    }
+   ],
+   "quelleUrl": "https://www.kirche-lauenen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Laupen",
+   "art": "kirchgemeinde",
+   "strasse": "Läubliplatz 16",
+   "plz": "3177",
+   "ort": "Laupen BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.902948,
+   "lon": 7.240867,
+   "website": "https://www.kirchenregion-laupen.ch/kg/laupen/",
+   "telefon": "031 747 71 28",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Laupen",
+    "Kriechenwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Laupen",
+     "strasse": "Läubliplatz 16",
+     "plz": "3177",
+     "ort": "Laupen BE",
+     "lat": 46.902948,
+     "lon": 7.240867
+    }
+   ],
+   "quelleUrl": "https://www.kirchenregion-laupen.ch/kg/laupen/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lauperswil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 43",
+   "plz": "3438",
+   "ort": "Lauperswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.96627,
+   "lon": 7.741457,
+   "website": "https://www.kirche-lauperswil.ch/",
+   "email": "sekretariat@kirche-lauperswil.ch",
+   "telefon": "034 402 72 86",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Lauperswil",
+     "strasse": "Dorfstrasse 43",
+     "plz": "3438",
+     "ort": "Lauperswil",
+     "lat": 46.96627,
+     "lon": 7.741457
+    }
+   ],
+   "quelleUrl": "https://www.kirche-lauperswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lauterbrunnen",
+   "art": "kirchgemeinde",
+   "strasse": "Chilcheweidli 421a",
+   "plz": "3822",
+   "ort": "Lauterbrunnen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.59267,
+   "lon": 7.908458,
+   "website": "https://www.kg-lauterbrunnen.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lauterbrunnen",
+    "Wengen",
+    "Mürren",
+    "Gimmelwald",
+    "Stechelberg",
+    "Isenfluh"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Lauterbrunnen",
+     "strasse": "Chilcheweidli 421a",
+     "plz": "3822",
+     "ort": "Lauterbrunnen",
+     "lat": 46.59267,
+     "lon": 7.908458
+    },
+    {
+     "name": "Kirche Wengen",
+     "strasse": "Auf dem Bühl 1400b",
+     "plz": "3823",
+     "ort": "Wengen",
+     "lat": 46.60735,
+     "lon": 7.919367
+    },
+    {
+     "name": "Kirche Mürren",
+     "strasse": "Gruebi 1069",
+     "plz": "3825",
+     "ort": "Mürren",
+     "lat": 46.561238,
+     "lon": 7.89526
+    }
+   ],
+   "quelleUrl": "https://www.kg-lauterbrunnen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Leissigen-Därligen",
+   "art": "kirchgemeinde",
+   "strasse": "Läntiweg 2",
+   "plz": "3706",
+   "ort": "Leissigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.654931,
+   "lon": 7.772713,
+   "website": "https://kircheleissigen.ch/",
+   "email": "sekretariat@kircheleissigen.ch",
+   "telefon": "033 847 10 26",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Leissigen",
+    "Därligen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Leissigen",
+     "strasse": "Läntiweg 2",
+     "plz": "3706",
+     "ort": "Leissigen",
+     "lat": 46.654931,
+     "lon": 7.772713
+    }
+   ],
+   "quelleUrl": "https://kircheleissigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lenk",
+   "art": "kirchgemeinde",
+   "strasse": "Rawilstrasse 9",
+   "plz": "3775",
+   "ort": "Lenk im Simmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.456384,
+   "lon": 7.441084,
+   "website": "https://www.kirchelenk.ch/",
+   "email": "info@kirchelenk.ch",
+   "telefon": "033 733 36 56",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Lenk im Simmental",
+     "strasse": "Rawilstrasse 9",
+     "plz": "3775",
+     "ort": "Lenk im Simmental",
+     "lat": 46.456384,
+     "lon": 7.441084
+    }
+   ],
+   "quelleUrl": "https://www.kirchelenk.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Leugene",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 17",
+   "plz": "2542",
+   "ort": "Pieterlen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.176468,
+   "lon": 7.33589,
+   "website": "https://refleugene.ch/",
+   "email": "sekretariat@refleugene.ch",
+   "telefon": "032 652 48 88",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lengnau",
+    "Pieterlen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Pieterlen",
+     "strasse": "Kirchgasse 17",
+     "plz": "2542",
+     "ort": "Pieterlen",
+     "lat": 47.176468,
+     "lon": 7.33589
+    },
+    {
+     "name": "Reformierte Kirche Lengnau",
+     "strasse": "Beundenstrasse 23",
+     "plz": "2543",
+     "ort": "Lengnau BE",
+     "lat": 47.182768,
+     "lon": 7.364559
+    }
+   ],
+   "quelleUrl": "https://refleugene.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Leuzigen",
+   "art": "kirchgemeinde",
+   "strasse": "Bürenstrasse 27",
+   "plz": "3297",
+   "ort": "Leuzigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.174552,
+   "lon": 7.452633,
+   "website": "https://www.kirche-leuzigen.ch/",
+   "telefon": "032 679 24 31",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Leuzigen",
+     "strasse": "Bürenstrasse 27",
+     "plz": "3297",
+     "ort": "Leuzigen",
+     "lat": 47.174552,
+     "lon": 7.452633
+    }
+   ],
+   "quelleUrl": "https://www.kirche-leuzigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Linden",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfplatz 1",
+   "plz": "3673",
+   "ort": "Linden",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.847297,
+   "lon": 7.67724,
+   "website": "https://www.kirche-linden.ch/",
+   "email": "sekretariat@kirche-linden.ch",
+   "telefon": "031 771 01 61",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Linden",
+     "strasse": "Dorfplatz 1",
+     "plz": "3673",
+     "ort": "Linden",
+     "lat": 46.847297,
+     "lon": 7.67724
+    }
+   ],
+   "quelleUrl": "https://www.kirche-linden.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lotzwil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 1",
+   "plz": "4932",
+   "ort": "Lotzwil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.190765,
+   "lon": 7.78994,
+   "website": "https://kirche-lotzwil.ch/",
+   "email": "sekretariat@kirche-lotzwil.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lotzwil",
+    "Obersteckholz",
+    "Rütschelen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Lotzwil",
+     "strasse": "Kirchgasse 1",
+     "plz": "4932",
+     "ort": "Lotzwil",
+     "lat": 47.190765,
+     "lon": 7.78994
+    }
+   ],
+   "quelleUrl": "https://kirche-lotzwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lyss",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 2",
+   "plz": "3250",
+   "ort": "Lyss",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.070551,
+   "lon": 7.307563,
+   "website": "https://www.kirche-lyss.ch/",
+   "telefon": "032 387 17 07",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Lyss",
+     "strasse": "Kirchgasse 2",
+     "plz": "3250",
+     "ort": "Lyss",
+     "lat": 47.070551,
+     "lon": 7.307563
+    }
+   ],
+   "quelleUrl": "https://www.kirche-lyss.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lüsslingen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Dorfstrasse 37",
+   "plz": "4574",
+   "ort": "Lüsslingen",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-luesslingen.ch/",
+   "telefon": "032 622 20 56",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Lüsslingen",
+    "Nennigkofen",
+    "Lüterkofen",
+    "Ichertswil"
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-luesslingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Lützelflüh",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchplatz 3",
+   "plz": "3432",
+   "ort": "Lützelflüh-Goldbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.008183,
+   "lon": 7.686976,
+   "website": "https://www.kirchgemeindeluetzelflueh.ch/",
+   "email": "sekretariat@kirchgemeindeluetzelflueh.ch",
+   "telefon": "034 552 03 10",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Lützelflüh",
+     "strasse": "Kirchplatz 3",
+     "plz": "3432",
+     "ort": "Lützelflüh-Goldbach",
+     "lat": 47.008183,
+     "lon": 7.686976
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeindeluetzelflueh.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Madiswil",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgässli 21",
+   "plz": "4934",
+   "ort": "Madiswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.167467,
+   "lon": 7.799323,
+   "website": "https://kirchemadiswil.ch/",
+   "email": "sekretariat@kirchemadiswil.ch",
+   "telefon": "062 965 12 54",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Madiswil",
+     "strasse": "Kirchgässli 21",
+     "plz": "4934",
+     "ort": "Madiswil",
+     "lat": 47.167467,
+     "lon": 7.799323
+    }
+   ],
+   "quelleUrl": "https://kirchemadiswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Meikirch",
+   "art": "kirchgemeinde",
+   "strasse": "Wahlendorfstrasse 2",
+   "plz": "3045",
+   "ort": "Meikirch",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.009326,
+   "lon": 7.362523,
+   "website": "https://www.kirche-meikirch.ch/",
+   "telefon": "031 829 38 27",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Meikirch",
+     "strasse": "Wahlendorfstrasse 2",
+     "plz": "3045",
+     "ort": "Meikirch",
+     "lat": 47.009326,
+     "lon": 7.362523
+    }
+   ],
+   "quelleUrl": "https://www.kirche-meikirch.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Meiringen",
+   "art": "kirchgemeinde",
+   "strasse": "Bei der Kirche 6",
+   "plz": "3860",
+   "ort": "Meiringen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.729631,
+   "lon": 8.189185,
+   "website": "https://www.refkgm.ch/",
+   "email": "sekretariat@refkgm.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Meiringen",
+     "strasse": "Bei der Kirche 6",
+     "plz": "3860",
+     "ort": "Meiringen",
+     "lat": 46.729631,
+     "lon": 8.189185
+    },
+    {
+     "name": "Reformierte Kirche Hasliberg Hohfluh",
+     "strasse": "Vor der Ey 86 b",
+     "plz": "6083",
+     "ort": "Hasliberg Hohfluh",
+     "lat": 46.750648,
+     "lon": 8.177738
+    }
+   ],
+   "quelleUrl": "https://www.refkgm.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Melchnau",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchfeldstrasse 4",
+   "plz": "4917",
+   "ort": "Melchnau",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.179348,
+   "lon": 7.855364,
+   "website": "https://www.kirche-melchnau.ch/",
+   "email": "sekretariat@kirche-melchnau.ch",
+   "telefon": "062 927 21 02",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Melchnau",
+    "Busswil",
+    "Reisiswil",
+    "Gondiswil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Melchnau",
+     "strasse": "Kirchfeldstrasse 4",
+     "plz": "4917",
+     "ort": "Melchnau",
+     "lat": 47.179348,
+     "lon": 7.855364
+    }
+   ],
+   "quelleUrl": "https://www.kirche-melchnau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Messen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Pfarrweg 7",
+   "plz": "3254",
+   "ort": "Messen",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-messen.ch/",
+   "email": "verwaltung@kirchgemeinde-messen.ch",
+   "telefon": "031 765 58 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Messen",
+    "Balm",
+    "Fraubrunnen",
+    "Oberamsern",
+    "Mülchi",
+    "Brunnenthal",
+    "Etzelkofen",
+    "Ruppoldsried",
+    "Gächliwil"
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-messen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Muri-Gümligen",
+   "art": "kirchgemeinde",
+   "strasse": "Thunstrasse 115",
+   "plz": "3074",
+   "ort": "Muri b. Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.930265,
+   "lon": 7.487681,
+   "website": "https://www.rkmg.ch/",
+   "telefon": "031 950 44 44",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Gümligen",
+     "strasse": "Dorfstrasse 76",
+     "plz": "3073",
+     "ort": "Gümligen",
+     "lat": 46.934534,
+     "lon": 7.511861
+    },
+    {
+     "name": "Reformierte Kirche Muri",
+     "strasse": "Thunstrasse 115",
+     "plz": "3074",
+     "ort": "Muri b. Bern",
+     "lat": 46.930265,
+     "lon": 7.487681
+    }
+   ],
+   "quelleUrl": "https://www.rkmg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Mühleberg",
+   "art": "kirchgemeinde",
+   "strasse": "Buchstrasse 5",
+   "plz": "3203",
+   "ort": "Mühleberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.95376,
+   "lon": 7.26183,
+   "website": "https://www.ref-muehleberg.ch/",
+   "telefon": "031 751 39 03",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Mühleberg",
+     "strasse": "Buchstrasse 5",
+     "plz": "3203",
+     "ort": "Mühleberg",
+     "lat": 46.95376,
+     "lon": 7.26183
+    }
+   ],
+   "quelleUrl": "https://www.ref-muehleberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Münchenbuchsee-Moosseedorf",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorfstrasse 4",
+   "plz": "3053",
+   "ort": "Münchenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.021755,
+   "lon": 7.449107,
+   "website": "https://www.kige.ch/",
+   "telefon": "031 869 59 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Münchenbuchsee",
+     "strasse": "Oberdorfstrasse 4",
+     "plz": "3053",
+     "ort": "Münchenbuchsee",
+     "lat": 47.021755,
+     "lon": 7.449107
+    },
+    {
+     "name": "Reformierte Kirche Moosseedorf",
+     "strasse": "Kirchgasse 12",
+     "plz": "3302",
+     "ort": "Moosseedorf",
+     "lat": 47.017574,
+     "lon": 7.482303
+    }
+   ],
+   "quelleUrl": "https://www.kige.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Münchenwiler, Bernisch Murten",
+   "art": "kirchgemeinde",
+   "strasse": "Salvenachstrasse 9",
+   "plz": "1797",
+   "ort": "Münchenwiler",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchenregion-laupen.ch/kg/muenchenwiler/",
+   "telefon": "026 670 35 38",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Schlosskirche Münchenwiler",
+     "plz": "1797",
+     "ort": "Münchenwiler"
+    }
+   ],
+   "quelleUrl": "https://www.kirchenregion-laupen.ch/kg/muenchenwiler/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Münsingen",
+   "art": "kirchgemeinde",
+   "strasse": "Bernstrasse 23",
+   "plz": "3110",
+   "ort": "Münsingen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.878524,
+   "lon": 7.560376,
+   "website": "https://www.ref-muensingen.ch/",
+   "email": "info@ref-muensingen.ch",
+   "telefon": "031 720 57 57",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Münsingen",
+    "Allmendingen",
+    "Rubigen",
+    "Münsinger Ortsteile Tägertschi und Trimstein"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Münsingen",
+     "strasse": "Bernstrasse 23",
+     "plz": "3110",
+     "ort": "Münsingen",
+     "lat": 46.878524,
+     "lon": 7.560376
+    },
+    {
+     "name": "Kirche Rubigen/Kleinhöchstetten",
+     "strasse": "Kleinhöchstetten 122",
+     "plz": "3113",
+     "ort": "Rubigen",
+     "lat": 46.903324,
+     "lon": 7.531309
+    }
+   ],
+   "quelleUrl": "https://www.ref-muensingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Münster",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Münsterplatz 1",
+   "plz": "3011",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.947239,
+   "lon": 7.451588,
+   "website": "https://www.bernermuenster.ch/",
+   "telefon": "031 312 04 62",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Berner Münster",
+     "strasse": "Münsterplatz 1",
+     "plz": "3011",
+     "ort": "Bern",
+     "lat": 46.947239,
+     "lon": 7.451588
+    }
+   ],
+   "quelleUrl": "https://www.bernermuenster.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Neuenegg",
+   "art": "kirchgemeinde",
+   "strasse": "Hostudenweg 1",
+   "plz": "3176",
+   "ort": "Neuenegg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.897069,
+   "lon": 7.298459,
+   "website": "https://www.neuenegg.org/",
+   "email": "info@neuenegg.org",
+   "telefon": "031 741 22 88",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Neuenegg",
+     "strasse": "Hostudenweg 1",
+     "plz": "3176",
+     "ort": "Neuenegg",
+     "lat": 46.897069,
+     "lon": 7.298459
+    }
+   ],
+   "quelleUrl": "https://www.neuenegg.org/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Nidau",
+   "art": "kirchgemeinde",
+   "strasse": "Mittelstrasse 1",
+   "plz": "2560",
+   "ort": "Nidau",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.12509,
+   "lon": 7.24035,
+   "website": "https://ref-nidau.ch/",
+   "email": "sekretariat@ref-nidau.ch",
+   "telefon": "032 332 20 90",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Nidau",
+    "Port",
+    "Ipsach",
+    "Bellmund"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Nidau",
+     "strasse": "Mittelstrasse 1",
+     "plz": "2560",
+     "ort": "Nidau",
+     "lat": 47.12509,
+     "lon": 7.24035
+    },
+    {
+     "name": "Matthäuszentrum",
+     "strasse": "Lohngasse 4",
+     "plz": "2562",
+     "ort": "Port",
+     "lat": 47.117254,
+     "lon": 7.255532
+    }
+   ],
+   "quelleUrl": "https://ref-nidau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Niederbipp",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 15",
+   "plz": "4704",
+   "ort": "Niederbipp",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.264848,
+   "lon": 7.69319,
+   "website": "https://www.kirche-niederbipp.ch/",
+   "email": "sekretariat@kirche-niederbipp.ch",
+   "telefon": "032 633 10 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Niederbipp",
+     "strasse": "Kirchgasse 15",
+     "plz": "4704",
+     "ort": "Niederbipp",
+     "lat": 47.264848,
+     "lon": 7.69319
+    }
+   ],
+   "quelleUrl": "https://www.kirche-niederbipp.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Nydegg",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Nydeggasse 2",
+   "plz": "3011",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.948804,
+   "lon": 7.457368,
+   "website": "https://www.nydegg.refbern.ch/",
+   "email": "sekretariat.nydegg@refbern.ch",
+   "telefon": "031 352 04 43",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Nydeggkirche",
+     "strasse": "Nydeggasse 2",
+     "plz": "3011",
+     "ort": "Bern",
+     "lat": 46.948804,
+     "lon": 7.457368
+    }
+   ],
+   "quelleUrl": "https://www.nydegg.refbern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberbalm",
+   "art": "kirchgemeinde",
+   "strasse": "Balmbergstrasse 3",
+   "plz": "3096",
+   "ort": "Oberbalm",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.872934,
+   "lon": 7.404467,
+   "website": "https://kirche-oberbalm.ch/",
+   "email": "sekretariat@kirche-oberbalm.ch",
+   "telefon": "031 849 01 55",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberbalm",
+     "strasse": "Balmbergstrasse 3",
+     "plz": "3096",
+     "ort": "Oberbalm",
+     "lat": 46.872934,
+     "lon": 7.404467
+    }
+   ],
+   "quelleUrl": "https://kirche-oberbalm.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberbipp",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 6",
+   "plz": "4538",
+   "ort": "Oberbipp",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.263082,
+   "lon": 7.659766,
+   "website": "https://www.refkirche-oberbipp.ch/de/",
+   "email": "kirchgemeinde@refkirche-oberbipp.ch",
+   "telefon": "032 531 96 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Attiswil",
+     "strasse": "Kirchstrasse 12",
+     "plz": "4536",
+     "ort": "Attiswil",
+     "lat": 47.245179,
+     "lon": 7.615246
+    },
+    {
+     "name": "Kirche Oberbipp",
+     "strasse": "Kirchgasse 6",
+     "plz": "4538",
+     "ort": "Oberbipp",
+     "lat": 47.263082,
+     "lon": 7.659766
+    }
+   ],
+   "quelleUrl": "https://www.refkirche-oberbipp.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberburg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 13",
+   "plz": "3414",
+   "ort": "Oberburg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.03953,
+   "lon": 7.620648,
+   "website": "https://www.kirche-oberburg.ch/",
+   "email": "sekretariat@kirche-oberburg.ch",
+   "telefon": "034 422 40 46",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberburg",
+     "strasse": "Kirchgasse 13",
+     "plz": "3414",
+     "ort": "Oberburg",
+     "lat": 47.03953,
+     "lon": 7.620648
+    }
+   ],
+   "quelleUrl": "https://www.kirche-oberburg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberdiessbach",
+   "art": "kirchgemeinde",
+   "strasse": "Burgdorfstrasse 6a",
+   "plz": "3672",
+   "ort": "Oberdiessbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.840144,
+   "lon": 7.619266,
+   "website": "https://www.kirche-oberdiessbach.ch/",
+   "telefon": "031 771 01 98",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberdiessbach",
+     "strasse": "Burgdorfstrasse 6a",
+     "plz": "3672",
+     "ort": "Oberdiessbach",
+     "lat": 46.840144,
+     "lon": 7.619266
+    }
+   ],
+   "quelleUrl": "https://www.kirche-oberdiessbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberwil bei Büren",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Rütistrasse 3",
+   "plz": "3298",
+   "ort": "Oberwil b. Büren",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.128332,
+   "lon": 7.40445,
+   "website": "https://www.kg-oberwil.ch/",
+   "telefon": "032 351 14 15",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bibern",
+    "Biezwil",
+    "Gossliwil",
+    "Lüterswil",
+    "Oberwil",
+    "Schnottwil"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberwil",
+     "strasse": "Rütistrasse 3",
+     "plz": "3298",
+     "ort": "Oberwil b. Büren",
+     "lat": 47.128332,
+     "lon": 7.40445
+    }
+   ],
+   "quelleUrl": "https://www.kg-oberwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Oberwil im Simmental",
+   "art": "kirchgemeinde",
+   "strasse": "Dörfli 18",
+   "plz": "3765",
+   "ort": "Oberwil im Simmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.657283,
+   "lon": 7.432418,
+   "website": "https://www.kircheoberwil.ch/index.html",
+   "email": "info@kircheoberwil.ch",
+   "telefon": "033 783 07 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Oberwil im Simmental",
+     "strasse": "Dörfli 18",
+     "plz": "3765",
+     "ort": "Oberwil im Simmental",
+     "lat": 46.657283,
+     "lon": 7.432418
+    }
+   ],
+   "quelleUrl": "https://www.kircheoberwil.ch/index.html"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ostermundigen",
+   "art": "kirchgemeinde",
+   "strasse": "Obere Zollgasse 9",
+   "plz": "3072",
+   "ort": "Ostermundigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.956459,
+   "lon": 7.487127,
+   "website": "https://refmundigen.ch/",
+   "email": "info@refmundigen.ch",
+   "telefon": "031 930 86 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ostermundigen",
+     "strasse": "Obere Zollgasse 9",
+     "plz": "3072",
+     "ort": "Ostermundigen",
+     "lat": 46.956459,
+     "lon": 7.487127
+    }
+   ],
+   "quelleUrl": "https://refmundigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Pilgerweg Bielersee",
+   "art": "kirchgemeinde",
+   "strasse": "Chrosweg 2",
+   "plz": "2513",
+   "ort": "Twann",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.095348,
+   "lon": 7.160074,
+   "website": "https://www.kirche-pilgerweg-bielersee.ch/",
+   "email": "verwaltung@kirche-pilgerweg-bielersee.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Twann",
+     "strasse": "Chrosweg 2",
+     "plz": "2513",
+     "ort": "Twann",
+     "lat": 47.095348,
+     "lon": 7.160074
+    },
+    {
+     "name": "Kirche Ligerz",
+     "strasse": "Charrière 12a",
+     "plz": "2514",
+     "ort": "Ligerz",
+     "lat": 47.085796,
+     "lon": 7.135405
+    }
+   ],
+   "quelleUrl": "https://www.kirche-pilgerweg-bielersee.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Radelfingen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 6",
+   "plz": "3271",
+   "ort": "Radelfingen b. Aarberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.021611,
+   "lon": 7.274076,
+   "website": "https://www.kirche-radelfingen.ch/",
+   "telefon": "032 392 13 15",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Radelfingen",
+     "strasse": "Kirchweg 6",
+     "plz": "3271",
+     "ort": "Radelfingen b. Aarberg",
+     "lat": 47.021611,
+     "lon": 7.274076
+    }
+   ],
+   "quelleUrl": "https://www.kirche-radelfingen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rapperswil-Wengi",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 44",
+   "plz": "3255",
+   "ort": "Rapperswil BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.063103,
+   "lon": 7.409796,
+   "website": "https://www.kirche-rapperswil-wengi.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Rapperswil",
+    "Wengi"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wengi",
+     "strasse": "Frauchwilstrasse 12",
+     "plz": "3251",
+     "ort": "Wengi b. Büren",
+     "lat": 47.082232,
+     "lon": 7.400357
+    },
+    {
+     "name": "Reformierte Kirche Rapperswil",
+     "strasse": "Hauptstrasse 44",
+     "plz": "3255",
+     "ort": "Rapperswil BE",
+     "lat": 47.063103,
+     "lon": 7.409796
+    }
+   ],
+   "quelleUrl": "https://www.kirche-rapperswil-wengi.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Reichenbach im Kandertal",
+   "art": "kirchgemeinde",
+   "strasse": "Bälliz 34",
+   "plz": "3713",
+   "ort": "Reichenbach im Kandertal",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.626133,
+   "lon": 7.693956,
+   "website": "https://www.kirche-reichenbach.ch/",
+   "telefon": "033 676 32 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Reichenbach im Kandertal",
+     "strasse": "Bälliz 34",
+     "plz": "3713",
+     "ort": "Reichenbach im Kandertal",
+     "lat": 46.626133,
+     "lon": 7.693956
+    },
+    {
+     "name": "Kapelle Kiental",
+     "strasse": "Rossistrasse 10",
+     "plz": "3723",
+     "ort": "Kiental",
+     "lat": 46.589422,
+     "lon": 7.724369
+    }
+   ],
+   "quelleUrl": "https://www.kirche-reichenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Reutigen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 5",
+   "plz": "3647",
+   "ort": "Reutigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.693122,
+   "lon": 7.619454,
+   "website": "https://www.kirche-reutigen.ch/",
+   "telefon": "033 657 10 08",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Reutigen",
+     "strasse": "Kirchweg 5",
+     "plz": "3647",
+     "ort": "Reutigen",
+     "lat": 46.693122,
+     "lon": 7.619454
+    }
+   ],
+   "quelleUrl": "https://www.kirche-reutigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Riggisberg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 10",
+   "plz": "3132",
+   "ort": "Riggisberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.811603,
+   "lon": 7.476568,
+   "website": "https://kirche-riggisberg.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Riggisberg",
+     "strasse": "Kirchweg 10",
+     "plz": "3132",
+     "ort": "Riggisberg",
+     "lat": 46.811603,
+     "lon": 7.476568
+    }
+   ],
+   "quelleUrl": "https://kirche-riggisberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ringgenberg",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 17",
+   "plz": "3852",
+   "ort": "Ringgenberg BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.700891,
+   "lon": 7.896677,
+   "website": "https://www.kircheringgenberg.ch/",
+   "email": "sekretariat@kircheringgenberg.ch",
+   "telefon": "033 826 58 00",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Ringgenberg",
+    "Goldswil",
+    "Niederried"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ringgenberg",
+     "strasse": "Kirchgasse 17",
+     "plz": "3852",
+     "ort": "Ringgenberg BE",
+     "lat": 46.700891,
+     "lon": 7.896677
+    }
+   ],
+   "quelleUrl": "https://www.kircheringgenberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Roggwil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 12",
+   "plz": "4914",
+   "ort": "Roggwil BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.239811,
+   "lon": 7.821801,
+   "website": "https://www.ref-kirche-roggwil.ch/",
+   "email": "praesidium@ref-kirche-roggwil.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Roggwil",
+     "strasse": "Dorfstrasse 12",
+     "plz": "4914",
+     "ort": "Roggwil BE",
+     "lat": 47.239811,
+     "lon": 7.821801
+    }
+   ],
+   "quelleUrl": "https://www.ref-kirche-roggwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rohrbach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 3",
+   "plz": "4938",
+   "ort": "Rohrbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.136234,
+   "lon": 7.813915,
+   "website": "https://www.kirche-rohrbach.ch/",
+   "email": "info@kirche-rohrbach.ch",
+   "telefon": "062 965 05 83",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rohrbach",
+     "strasse": "Kirchgasse 3",
+     "plz": "4938",
+     "ort": "Rohrbach",
+     "lat": 47.136234,
+     "lon": 7.813915
+    }
+   ],
+   "quelleUrl": "https://www.kirche-rohrbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Röthenbach im Emmental",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 4",
+   "plz": "3538",
+   "ort": "Röthenbach im Emmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.854431,
+   "lon": 7.741392,
+   "website": "https://kirche-roethenbach.ch/",
+   "email": "sekretariat@kirche-roethenbach.ch",
+   "telefon": "034 491 14 13",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Röthenbach im Emmental",
+     "strasse": "Dorf 4",
+     "plz": "3538",
+     "ort": "Röthenbach im Emmental",
+     "lat": 46.854431,
+     "lon": 7.741392
+    },
+    {
+     "name": "Kirche Würzbrunnen",
+     "strasse": "Würzbrunnen 295",
+     "plz": "3538",
+     "ort": "Röthenbach im Emmental",
+     "lat": 46.863456,
+     "lon": 7.737089
+    }
+   ],
+   "quelleUrl": "https://kirche-roethenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüderswil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 106",
+   "plz": "3437",
+   "ort": "Rüderswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.983598,
+   "lon": 7.722746,
+   "website": "https://www.kircheruederswil.ch/",
+   "email": "pfarramt@kircheruederswil.ch",
+   "telefon": "034 496 73 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rüderswil",
+     "strasse": "Dorfstrasse 106",
+     "plz": "3437",
+     "ort": "Rüderswil",
+     "lat": 46.983598,
+     "lon": 7.722746
+    }
+   ],
+   "quelleUrl": "https://www.kircheruederswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüeggisberg",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 8",
+   "plz": "3088",
+   "ort": "Rüeggisberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.821198,
+   "lon": 7.43865,
+   "website": "https://www.kirche-rueeggisberg.ch/die-kirchgemeinde/",
+   "email": "sekretariat@kirche-rueeggisberg.ch",
+   "telefon": "031 809 03 22",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rüeggisberg",
+     "strasse": "Dorfstrasse 8",
+     "plz": "3088",
+     "ort": "Rüeggisberg",
+     "lat": 46.821198,
+     "lon": 7.43865
+    }
+   ],
+   "quelleUrl": "https://www.kirche-rueeggisberg.ch/die-kirchgemeinde/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüegsau",
+   "art": "kirchgemeinde",
+   "strasse": "Oberdorf 4",
+   "plz": "3418",
+   "ort": "Rüegsbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.033908,
+   "lon": 7.691726,
+   "website": "https://www.kirche-ruegsau.ch/de/",
+   "email": "sekretariat@kirche-ruegsau.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Rüegsbach (Pfarramt 1 und Pfarramt 2)",
+     "strasse": "Oberdorf 4",
+     "plz": "3418",
+     "ort": "Rüegsbach",
+     "lat": 47.033908,
+     "lon": 7.691726
+    }
+   ],
+   "quelleUrl": "https://www.kirche-ruegsau.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüschegg",
+   "art": "kirchgemeinde",
+   "strasse": "Rüschegg 337",
+   "plz": "3153",
+   "ort": "Rüschegg Gambach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.779945,
+   "lon": 7.392833,
+   "website": "https://www.kirche-rueschegg.ch/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rüschegg Gambach",
+     "strasse": "Rüschegg 337",
+     "plz": "3153",
+     "ort": "Rüschegg Gambach",
+     "lat": 46.779945,
+     "lon": 7.392833
+    }
+   ],
+   "quelleUrl": "https://www.kirche-rueschegg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Rüti bei Büren",
+   "art": "kirchgemeinde",
+   "strasse": "Herrengasse 4",
+   "plz": "3295",
+   "ort": "Rüti b. Büren",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.151728,
+   "lon": 7.403828,
+   "website": "https://www.kgrueti.ch/",
+   "email": "info@kgrueti.ch",
+   "telefon": "032 351 46 53",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Rüti",
+     "strasse": "Herrengasse 4",
+     "plz": "3295",
+     "ort": "Rüti b. Büren",
+     "lat": 47.151728,
+     "lon": 7.403828
+    }
+   ],
+   "quelleUrl": "https://www.kgrueti.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Saanen-Gsteig",
+   "art": "kirchgemeinde",
+   "strasse": "Chilchgasse 5",
+   "plz": "3792",
+   "ort": "Saanen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.490182,
+   "lon": 7.258354,
+   "website": "https://www.kirche-saanen-gsteig.ch/",
+   "telefon": "033 744 88 48",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sannen",
+    "Gsteig",
+    "Gstaad",
+    "Abläntschen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Gsteig",
+     "strasse": "Pillonstrasse 4",
+     "plz": "3785",
+     "ort": "Gsteig b. Gstaad",
+     "lat": 46.384613,
+     "lon": 7.267089
+    },
+    {
+     "name": "Mauritiuskirche Saanen",
+     "strasse": "Chilchgasse 5",
+     "plz": "3792",
+     "ort": "Saanen",
+     "lat": 46.490182,
+     "lon": 7.258354
+    }
+   ],
+   "quelleUrl": "https://www.kirche-saanen-gsteig.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schangnau",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 24",
+   "plz": "6197",
+   "ort": "Schangnau",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.82818,
+   "lon": 7.863696,
+   "website": "https://www.kirche-schangnau.ch/",
+   "email": "info@kirche-schangnau.ch",
+   "telefon": "034 493 31 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Schangnau",
+     "strasse": "Dorf 24",
+     "plz": "6197",
+     "ort": "Schangnau",
+     "lat": 46.82818,
+     "lon": 7.863696
+    }
+   ],
+   "quelleUrl": "https://www.kirche-schangnau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schlosswil",
+   "art": "kirchgemeinde",
+   "strasse": "Herolfingenstrasse 2",
+   "plz": "3082",
+   "ort": "Schlosswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.909096,
+   "lon": 7.605624,
+   "website": "https://www.kirche-schlosswil.ch/",
+   "email": "sekretariat@kirche-schlosswil.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Schlosswil",
+     "strasse": "Herolfingenstrasse 2",
+     "plz": "3082",
+     "ort": "Schlosswil",
+     "lat": 46.909096,
+     "lon": 7.605624
+    }
+   ],
+   "quelleUrl": "https://www.kirche-schlosswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schwarzenburg",
+   "art": "kirchgemeinde",
+   "strasse": "Wahlernstrasse 60",
+   "plz": "3150",
+   "ort": "Schwarzenburg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.826518,
+   "lon": 7.352035,
+   "website": "https://www.kirche-schwarzenburg.ch/home",
+   "email": "info@kirche-schwarzenburg.ch",
+   "telefon": "031 731 42 11",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Wahlern",
+     "strasse": "Wahlernstrasse 60",
+     "plz": "3150",
+     "ort": "Schwarzenburg",
+     "lat": 46.826518,
+     "lon": 7.352035
+    },
+    {
+     "name": "Kirche Albligen",
+     "strasse": "Götschmannsriedstrasse 2",
+     "plz": "3183",
+     "ort": "Albligen",
+     "lat": 46.851774,
+     "lon": 7.319083
+    },
+    {
+     "name": "Kirche Chäppeli",
+     "strasse": "Käppeligässli 5",
+     "plz": "3150",
+     "ort": "Schwarzenburg",
+     "lat": 46.817028,
+     "lon": 7.341869
+    }
+   ],
+   "quelleUrl": "https://www.kirche-schwarzenburg.ch/home"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schwarzenegg",
+   "art": "kirchgemeinde",
+   "strasse": "Egg 4",
+   "plz": "3616",
+   "ort": "Schwarzenegg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.795848,
+   "lon": 7.714984,
+   "website": "https://www.kirche-schwarzenegg.ch/",
+   "email": "sekretariat@kirche-schwarzenegg.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Schwarzenegg",
+     "strasse": "Egg 4",
+     "plz": "3616",
+     "ort": "Schwarzenegg",
+     "lat": 46.795848,
+     "lon": 7.714984
+    }
+   ],
+   "quelleUrl": "https://www.kirche-schwarzenegg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Schüpfen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 15",
+   "plz": "3054",
+   "ort": "Schüpfen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.038317,
+   "lon": 7.376811,
+   "website": "https://www.kirche-schuepfen.ch/",
+   "email": "kontakt.sekretariat@kirche-schuepfen.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Schüpfen",
+     "strasse": "Dorfstrasse 15",
+     "plz": "3054",
+     "ort": "Schüpfen",
+     "lat": 47.038317,
+     "lon": 7.376811
+    }
+   ],
+   "quelleUrl": "https://www.kirche-schuepfen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Seeberg",
+   "art": "kirchgemeinde",
+   "strasse": "Bergstrasse 11",
+   "plz": "3365",
+   "ort": "Seeberg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.15875,
+   "lon": 7.670043,
+   "website": "https://www.kirche-seeberg.ch/",
+   "email": "sekretariat@kirche-seeberg.ch",
+   "telefon": "062 968 11 54",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Seeberg",
+     "strasse": "Bergstrasse 11",
+     "plz": "3365",
+     "ort": "Seeberg",
+     "lat": 47.15875,
+     "lon": 7.670043
+    }
+   ],
+   "quelleUrl": "https://www.kirche-seeberg.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Seedorf",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 12",
+   "plz": "3267",
+   "ort": "Seedorf BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.034242,
+   "lon": 7.311204,
+   "website": "https://www.kirche-seedorf.ch/",
+   "telefon": "032 392 57 75",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Baggwil",
+    "Frienisberg",
+    "Frieswil",
+    "Lobsigen",
+    "Ruchwil",
+    "Dampfwil",
+    "Seedorf",
+    "Aspi",
+    "Wiler"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Seedorf",
+     "strasse": "Kirchgasse 12",
+     "plz": "3267",
+     "ort": "Seedorf BE",
+     "lat": 47.034242,
+     "lon": 7.311204
+    }
+   ],
+   "quelleUrl": "https://www.kirche-seedorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Signau",
+   "art": "kirchgemeinde",
+   "strasse": "Untere Sonnhalde 11",
+   "plz": "3534",
+   "ort": "Signau",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.920509,
+   "lon": 7.724552,
+   "website": "https://www.kirchgemeinde-signau.ch/startseite/willkommen/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Signau",
+     "strasse": "Untere Sonnhalde 11",
+     "plz": "3534",
+     "ort": "Signau",
+     "lat": 46.920509,
+     "lon": 7.724552
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-signau.ch/startseite/willkommen/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sigriswil",
+   "art": "kirchgemeinde",
+   "strasse": "Vikar-Kuhn-Weg 10",
+   "plz": "3655",
+   "ort": "Sigriswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.716966,
+   "lon": 7.711141,
+   "website": "https://www.kirchgemeindesigriswil.ch/",
+   "telefon": "033 251 38 20",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Sigriswil",
+    "Merligen"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Sigriswil",
+     "strasse": "Vikar-Kuhn-Weg 10",
+     "plz": "3655",
+     "ort": "Sigriswil",
+     "lat": 46.716966,
+     "lon": 7.711141
+    },
+    {
+     "name": "Kirche Merligen",
+     "strasse": "Kirchstrasse 14",
+     "plz": "3658",
+     "ort": "Merligen",
+     "lat": 46.698954,
+     "lon": 7.737618
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeindesigriswil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Siselen-Finsterhennen",
+   "art": "kirchgemeinde",
+   "strasse": "Juchen 7",
+   "plz": "2577",
+   "ort": "Siselen BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.031242,
+   "lon": 7.188192,
+   "website": "https://rksf.ch/",
+   "email": "sekretariat@rksf.ch",
+   "telefon": "032 396 22 25",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Siselen",
+     "strasse": "Juchen 7",
+     "plz": "2577",
+     "ort": "Siselen BE",
+     "lat": 47.031242,
+     "lon": 7.188192
+    }
+   ],
+   "quelleUrl": "https://rksf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Solothurn",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Baselstrasse 12",
+   "plz": "4500",
+   "ort": "Solothurn",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.reformiert-solothurn.ch/",
+   "telefon": "032 626 30 30",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Bellach",
+    "Langendorf",
+    "Oberdorf",
+    "Selzach",
+    "Lommiswil",
+    "Solothurn",
+    "Rüttenen",
+    "Feldbrunnen-St. Niklaus",
+    "Unterer Leberberg"
+   ],
+   "quelleUrl": "https://www.reformiert-solothurn.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Spiez",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 5",
+   "plz": "3700",
+   "ort": "Spiez",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.690812,
+   "lon": 7.677072,
+   "website": "https://www.refkirche-spiez.ch/de/",
+   "email": "sekretariat@refkgspiez.ch",
+   "telefon": "033 654 40 04",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Einigen",
+     "strasse": "Dorfstrasse 40",
+     "plz": "3646",
+     "ort": "Einigen",
+     "lat": 46.709412,
+     "lon": 7.646174
+    },
+    {
+     "name": "Reformierte Kirche Spiez",
+     "strasse": "Kirchgasse 5",
+     "plz": "3700",
+     "ort": "Spiez",
+     "lat": 46.690812,
+     "lon": 7.677072
+    },
+    {
+     "name": "Kirche Faulensee",
+     "strasse": "Kirchweg 1",
+     "plz": "3705",
+     "ort": "Faulensee",
+     "lat": 46.67621,
+     "lon": 7.702479
+    }
+   ],
+   "quelleUrl": "https://www.refkirche-spiez.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde St. Stephan",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 24",
+   "plz": "3772",
+   "ort": "St. Stephan",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.519368,
+   "lon": 7.384101,
+   "website": "https://ref-ststephan.ch/de",
+   "email": "sekretariat@ref-ststephan.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche St. Stephan",
+     "strasse": "Kirchgasse 24",
+     "plz": "3772",
+     "ort": "St. Stephan",
+     "lat": 46.519368,
+     "lon": 7.384101
+    }
+   ],
+   "quelleUrl": "https://ref-ststephan.ch/de"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Steffisburg",
+   "art": "kirchgemeinde",
+   "strasse": "Pfarrhausweg 6",
+   "plz": "3612",
+   "ort": "Steffisburg",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.781803,
+   "lon": 7.63375,
+   "website": "https://www.kirchesteffisburg.ch/de/",
+   "telefon": "033 439 80 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Dorfkirche",
+     "strasse": "Pfarrhausweg 6",
+     "plz": "3612",
+     "ort": "Steffisburg",
+     "lat": 46.781803,
+     "lon": 7.63375
+    },
+    {
+     "name": "Kirche Glockental",
+     "strasse": "Wiesenstrasse 9",
+     "plz": "3612",
+     "ort": "Steffisburg",
+     "lat": 46.77348,
+     "lon": 7.634545
+    },
+    {
+     "name": "Kirche Sonnenfeld",
+     "strasse": "Kirchfeldstrasse 27",
+     "plz": "3613",
+     "ort": "Steffisburg",
+     "lat": 46.766631,
+     "lon": 7.620434
+    },
+    {
+     "name": "Kirche Fahrni",
+     "strasse": "Rachholtern 66f",
+     "plz": "3617",
+     "ort": "Fahrni b. Thun",
+     "lat": 46.793584,
+     "lon": 7.655037
+    }
+   ],
+   "quelleUrl": "https://www.kirchesteffisburg.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Stettlen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "3066",
+   "ort": "Stettlen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.959092,
+   "lon": 7.522747,
+   "website": "https://www.kirchestettlen.ch/de/",
+   "email": "sekretariat@kirchestettlen.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Stettlen",
+     "strasse": "Kirchgasse 4",
+     "plz": "3066",
+     "ort": "Stettlen",
+     "lat": 46.959092,
+     "lon": 7.522747
+    }
+   ],
+   "quelleUrl": "https://www.kirchestettlen.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sumiswald",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4",
+   "plz": "3454",
+   "ort": "Sumiswald",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.027688,
+   "lon": 7.745079,
+   "website": "https://www.kirchesumiswald.ch/",
+   "telefon": "034 431 43 54",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Sumiswald",
+     "strasse": "Kirchgasse 4",
+     "plz": "3454",
+     "ort": "Sumiswald",
+     "lat": 47.027688,
+     "lon": 7.745079
+    }
+   ],
+   "quelleUrl": "https://www.kirchesumiswald.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Sutz-Lattrigen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchrain 2",
+   "plz": "2572",
+   "ort": "Sutz",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.103999,
+   "lon": 7.21686,
+   "website": "https://www.kirche-sutz-lattrigen.ch/",
+   "email": "sekretariat@kirche-sutz-lattrigen.ch",
+   "telefon": "032 397 12 72",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Sutz",
+     "strasse": "Kirchrain 2",
+     "plz": "2572",
+     "ort": "Sutz",
+     "lat": 47.103999,
+     "lon": 7.21686
+    }
+   ],
+   "quelleUrl": "https://www.kirche-sutz-lattrigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thierachern",
+   "art": "kirchgemeinde",
+   "strasse": "Alter Eggstutz 2",
+   "plz": "3634",
+   "ort": "Thierachern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.754076,
+   "lon": 7.573497,
+   "website": "https://www.kirche-thierachern.ch/",
+   "email": "info@kirche-thierachern.ch",
+   "telefon": "033 345 42 94",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thierachern",
+    "Uebeschi",
+    "Uetendorf"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Thierachern",
+     "strasse": "Alter Eggstutz 2",
+     "plz": "3634",
+     "ort": "Thierachern",
+     "lat": 46.754076,
+     "lon": 7.573497
+    },
+    {
+     "name": "Kirche Uetendorf",
+     "strasse": "Buchshaldenstrasse 6",
+     "plz": "3661",
+     "ort": "Uetendorf",
+     "lat": 46.774836,
+     "lon": 7.566911
+    }
+   ],
+   "quelleUrl": "https://www.kirche-thierachern.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thun-Lerchenfeld",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Thun",
+   "strasse": "Elsterweg 36",
+   "plz": "3603",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.765277,
+   "lon": 7.599353,
+   "website": "https://www.kirche-lerchenfeld.ch/",
+   "email": "lerchenfeld@ref-kirche-thun.ch",
+   "telefon": "033 222 61 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Lerchenfeld",
+     "strasse": "Elsterweg 36",
+     "plz": "3603",
+     "ort": "Thun",
+     "lat": 46.765277,
+     "lon": 7.599353
+    }
+   ],
+   "quelleUrl": "https://www.kirche-lerchenfeld.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thun-Stadt",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Thun",
+   "strasse": "Schlossberg 12",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.758796,
+   "lon": 7.63152,
+   "website": "https://www.refkirche-thun-stadt.ch/",
+   "email": "thun.stadt@ref-kirche-thun.ch",
+   "telefon": "033 223 17 66",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Schönau",
+     "strasse": "Bürglenstrasse 15",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.753373,
+     "lon": 7.614133
+    },
+    {
+     "name": "Stadtkirche Thun",
+     "strasse": "Schlossberg 12",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.758796,
+     "lon": 7.63152
+    }
+   ],
+   "quelleUrl": "https://www.refkirche-thun-stadt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thun-Strättligen",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Thun",
+   "strasse": "Seestrasse 41",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.747337,
+   "lon": 7.636282,
+   "website": "https://www.kirchgemeindestraettligen.ch/",
+   "email": "straettligen@ref-kirche-thun.ch",
+   "telefon": "033 334 67 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Scherzligen",
+     "strasse": "Seestrasse 41",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.747337,
+     "lon": 7.636282
+    },
+    {
+     "name": "Kirche Johannes",
+     "strasse": "Waldheimstrasse 33",
+     "plz": "3604",
+     "ort": "Thun",
+     "lat": 46.743358,
+     "lon": 7.621834
+    },
+    {
+     "name": "Kirche Markus",
+     "strasse": "Schulstrasse 45A",
+     "plz": "3604",
+     "ort": "Thun",
+     "lat": 46.739189,
+     "lon": 7.618601
+    },
+    {
+     "name": "Kirche Allmendingen",
+     "strasse": "Im Dorf 2",
+     "plz": "3608",
+     "ort": "Thun",
+     "lat": 46.743028,
+     "lon": 7.595204
+    },
+    {
+     "name": "Kirche Gwatt",
+     "strasse": "Hofackerstrasse 6",
+     "plz": "3645",
+     "ort": "Gwatt (Thun)",
+     "lat": 46.728504,
+     "lon": 7.623262
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeindestraettligen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thunstetten",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 6",
+   "plz": "4922",
+   "ort": "Thunstetten",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.203714,
+   "lon": 7.75402,
+   "website": "https://www.kirche-thunstetten.ch/",
+   "email": "sekretariat@kirche-thunstetten.ch",
+   "telefon": "062 963 33 50",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Thunstetten mit den Ortsteilen Thunstetten und Bützberg"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Thunstetten",
+     "strasse": "Kirchgasse 6",
+     "plz": "4922",
+     "ort": "Thunstetten",
+     "lat": 47.203714,
+     "lon": 7.75402
+    }
+   ],
+   "quelleUrl": "https://www.kirche-thunstetten.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Thurnen",
+   "art": "kirchgemeinde",
+   "strasse": "Bernstrasse 3",
+   "plz": "3128",
+   "ort": "Kirchenthurnen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.824347,
+   "lon": 7.501752,
+   "website": "https://www.kirche-thurnen.ch/",
+   "email": "info@kirche-thurnen.ch",
+   "telefon": "031 802 08 45",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Kaufdorf",
+    "Rümligen (Ortsteil der politischen Gemeinde Riggisberg)",
+    "Kirchenthurnen",
+    "Mühlethurnen",
+    "Lohnstorf (Ortsteile der politischen Gemeinde Thurnen)",
+    "Burgistein"
+   ],
+   "kirchen": [
+    {
+     "name": "Kirche Kirchenthurnen",
+     "strasse": "Bernstrasse 3",
+     "plz": "3128",
+     "ort": "Kirchenthurnen",
+     "lat": 46.824347,
+     "lon": 7.501752
+    },
+    {
+     "name": "Kirche Burgistein",
+     "strasse": "Niederschönegg 85",
+     "plz": "3664",
+     "ort": "Burgistein",
+     "lat": 46.796297,
+     "lon": 7.505177
+    }
+   ],
+   "quelleUrl": "https://www.kirche-thurnen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Trachselwald",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 4",
+   "plz": "3456",
+   "ort": "Trachselwald",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.016518,
+   "lon": 7.737624,
+   "website": "https://www.kirchetrachselwald.ch/",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Trachselwald",
+    "Heimisbach"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Trachselwald",
+     "strasse": "Dorf 4",
+     "plz": "3456",
+     "ort": "Trachselwald",
+     "lat": 47.016518,
+     "lon": 7.737624
+    }
+   ],
+   "quelleUrl": "https://www.kirchetrachselwald.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Trub",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 40",
+   "plz": "3556",
+   "ort": "Trub",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.943198,
+   "lon": 7.87732,
+   "website": "https://www.kirchetrub.ch/home",
+   "email": "pfarramt@kirchetrub.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Trub",
+     "strasse": "Dorfstrasse 40",
+     "plz": "3556",
+     "ort": "Trub",
+     "lat": 46.943198,
+     "lon": 7.87732
+    }
+   ],
+   "quelleUrl": "https://www.kirchetrub.ch/home"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Trubschachen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 6",
+   "plz": "3555",
+   "ort": "Trubschachen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.922949,
+   "lon": 7.845801,
+   "website": "https://www.kirche-trubschachen.ch/de/",
+   "email": "sekretariat@kirche-trubschachen.ch",
+   "telefon": "034 495 51 28",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Trubschachen",
+     "strasse": "Dorfstrasse 6",
+     "plz": "3555",
+     "ort": "Trubschachen",
+     "lat": 46.922949,
+     "lon": 7.845801
+    }
+   ],
+   "quelleUrl": "https://www.kirche-trubschachen.ch/de/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Täuffelen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 100",
+   "plz": "2575",
+   "ort": "Täuffelen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.064987,
+   "lon": 7.198618,
+   "website": "https://www.kg-taeuffelen.ch/",
+   "email": "verwaltung@kg-taeuffelen.ch",
+   "telefon": "032 396 24 04",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Epsach",
+    "Gerolfingen",
+    "Hagneck",
+    "Hermrigen",
+    "Mörigen",
+    "Täuffelen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Täuffelen",
+     "strasse": "Hauptstrasse 100",
+     "plz": "2575",
+     "ort": "Täuffelen",
+     "lat": 47.064987,
+     "lon": 7.198618
+    }
+   ],
+   "quelleUrl": "https://www.kg-taeuffelen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Unterseen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 1",
+   "plz": "3800",
+   "ort": "Unterseen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.687613,
+   "lon": 7.849452,
+   "website": "https://www.kirche-unterseen.ch/",
+   "email": "praesidium@kirche-unterseen.ch",
+   "telefon": "033 822 55 77",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Unterseen",
+     "strasse": "Kirchgasse 1",
+     "plz": "3800",
+     "ort": "Unterseen",
+     "lat": 46.687613,
+     "lon": 7.849452
+    }
+   ],
+   "quelleUrl": "https://www.kirche-unterseen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Ursenbach",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 51",
+   "plz": "4937",
+   "ort": "Ursenbach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.13565,
+   "lon": 7.77289,
+   "website": "https://www.kirche-ursenbach.ch/",
+   "telefon": "062 965 11 76",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Ursenbach",
+     "strasse": "Dorf 51",
+     "plz": "4937",
+     "ort": "Ursenbach",
+     "lat": 47.13565,
+     "lon": 7.77289
+    }
+   ],
+   "quelleUrl": "https://www.kirche-ursenbach.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Utzenstorf",
+   "art": "kirchgemeinde",
+   "strasse": "Gotthelfstrasse 9",
+   "plz": "3427",
+   "ort": "Utzenstorf",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.12672,
+   "lon": 7.557197,
+   "website": "https://www.ref-utzenstorf.ch/",
+   "email": "sekretariat@ref-utzenstorf.ch",
+   "telefon": "032 665 14 10",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Utzenstorf",
+    "Wiler",
+    "Zielebach"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Utzenstorf",
+     "strasse": "Gotthelfstrasse 9",
+     "plz": "3427",
+     "ort": "Utzenstorf",
+     "lat": 47.12672,
+     "lon": 7.557197
+    }
+   ],
+   "quelleUrl": "https://www.ref-utzenstorf.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Vechigen",
+   "art": "kirchgemeinde",
+   "strasse": "Vechigen Dorf 2",
+   "plz": "3067",
+   "ort": "Boll",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.945171,
+   "lon": 7.559436,
+   "website": "https://www.kgvechigen.ch/",
+   "email": "sekretariat@kgvechigen.ch",
+   "telefon": "031 839 64 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Boll",
+     "strasse": "Vechigen Dorf 2",
+     "plz": "3067",
+     "ort": "Boll",
+     "lat": 46.945171,
+     "lon": 7.559436
+    }
+   ],
+   "quelleUrl": "https://www.kgvechigen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Vinelz-Lüscherz",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 13",
+   "plz": "3234",
+   "ort": "Vinelz",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.033783,
+   "lon": 7.111149,
+   "website": "https://www.kirchevinelzluescherz.ch/",
+   "email": "info@kirchevinelzluescherz.ch",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Vinelz",
+    "Lüscherz"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Vinelz",
+     "strasse": "Dorfstrasse 13",
+     "plz": "3234",
+     "ort": "Vinelz",
+     "lat": 47.033783,
+     "lon": 7.111149
+    }
+   ],
+   "quelleUrl": "https://www.kirchevinelzluescherz.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Walkringen",
+   "art": "kirchgemeinde",
+   "strasse": "Hauptstrasse 8",
+   "plz": "3512",
+   "ort": "Walkringen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.947169,
+   "lon": 7.619876,
+   "website": "https://www.kirche-walkringen.ch/",
+   "email": "kirche@kirche-walkringen.ch",
+   "telefon": "031 701 06 79",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Walkringen",
+     "strasse": "Hauptstrasse 8",
+     "plz": "3512",
+     "ort": "Walkringen",
+     "lat": 46.947169,
+     "lon": 7.619876
+    }
+   ],
+   "quelleUrl": "https://www.kirche-walkringen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Walperswil-Bühl",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 5",
+   "plz": "3272",
+   "ort": "Walperswil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.059206,
+   "lon": 7.227365,
+   "website": "https://www.kirche-walperswil-buehl.ch/",
+   "email": "sekretariat@kirche32.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Walperswil",
+     "strasse": "Kirchweg 5",
+     "plz": "3272",
+     "ort": "Walperswil",
+     "lat": 47.059206,
+     "lon": 7.227365
+    }
+   ],
+   "quelleUrl": "https://www.kirche-walperswil-buehl.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Walterswil",
+   "art": "kirchgemeinde",
+   "strasse": "Dorf 71",
+   "plz": "4942",
+   "ort": "Walterswil BE",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.112856,
+   "lon": 7.776477,
+   "website": "https://walterswil-be.ch/kirche/",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Walterswil",
+     "strasse": "Dorf 71",
+     "plz": "4942",
+     "ort": "Walterswil BE",
+     "lat": 47.112856,
+     "lon": 7.776477
+    }
+   ],
+   "quelleUrl": "https://walterswil-be.ch/kirche/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wangen an der Aare",
+   "art": "kirchgemeinde",
+   "strasse": "Weihergasse 8",
+   "plz": "3380",
+   "ort": "Wangen an der Aare",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.235916,
+   "lon": 7.656273,
+   "website": "https://kirchewangen.ch/",
+   "email": "info@kirchewangen.ch",
+   "telefon": "032 631 11 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wangen an der Aare",
+     "strasse": "Weihergasse 8",
+     "plz": "3380",
+     "ort": "Wangen an der Aare",
+     "lat": 47.235916,
+     "lon": 7.656273
+    }
+   ],
+   "quelleUrl": "https://kirchewangen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wasen im Emmental",
+   "art": "kirchgemeinde",
+   "strasse": "Gmündenstrasse 3",
+   "plz": "3457",
+   "ort": "Wasen im Emmental",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.043054,
+   "lon": 7.797249,
+   "website": "https://www.kirchewasen.ch/",
+   "email": "sekretariat@kirchewasen.ch",
+   "telefon": "034 437 15 09",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wasen im Emmental",
+     "strasse": "Gmündenstrasse 3",
+     "plz": "3457",
+     "ort": "Wasen im Emmental",
+     "lat": 47.043054,
+     "lon": 7.797249
+    }
+   ],
+   "quelleUrl": "https://www.kirchewasen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wasseramt",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Reformierte Bezirkssynode Solothurn",
+   "strasse": "Schachenstrasse 4",
+   "plz": "4542",
+   "ort": "Luterbach",
+   "kanton": "SO",
+   "adresseIstKirche": false,
+   "website": "https://www.ref-wasseramt.ch/",
+   "telefon": "032 682 14 61",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Derendingen",
+    "Kriegstetten",
+    "Luterbach",
+    "Deitingen",
+    "Subingen",
+    "Aeschi",
+    "Zuchwil"
+   ],
+   "quelleUrl": "https://www.ref-wasseramt.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wattenwil-Forst",
+   "art": "kirchgemeinde",
+   "strasse": "Grundbachstrasse 5",
+   "plz": "3665",
+   "ort": "Wattenwil",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.770553,
+   "lon": 7.504988,
+   "website": "https://www.kirche-wattenwil.ch/",
+   "email": "info@kgwf.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wattenwil",
+     "strasse": "Grundbachstrasse 5",
+     "plz": "3665",
+     "ort": "Wattenwil",
+     "lat": 46.770553,
+     "lon": 7.504988
+    }
+   ],
+   "quelleUrl": "https://www.kirche-wattenwil.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wichtrach",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 14",
+   "plz": "3114",
+   "ort": "Wichtrach",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.845516,
+   "lon": 7.579298,
+   "website": "https://www.kirche-wichtrach.ch/de/home",
+   "email": "sekretariat@kirche-wichtrach.ch",
+   "telefon": "031 781 38 25",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wichtrach (Süd und Nord)",
+    "Kiesen",
+    "Oppligen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wichtrach",
+     "strasse": "Kirchstrasse 14",
+     "plz": "3114",
+     "ort": "Wichtrach",
+     "lat": 46.845516,
+     "lon": 7.579298
+    }
+   ],
+   "quelleUrl": "https://www.kirche-wichtrach.ch/de/home"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wimmis",
+   "art": "kirchgemeinde",
+   "strasse": "Schlossgasse 2a",
+   "plz": "3752",
+   "ort": "Wimmis",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.672927,
+   "lon": 7.635435,
+   "website": "https://www.wimmis.ch/kirchgemeinde.html/9",
+   "email": "kirchgemeinde@wimmis.ch",
+   "telefon": "033 657 06 59",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wimmis",
+     "strasse": "Schlossgasse 2a",
+     "plz": "3752",
+     "ort": "Wimmis",
+     "lat": 46.672927,
+     "lon": 7.635435
+    }
+   ],
+   "quelleUrl": "https://www.wimmis.ch/kirchgemeinde.html/9"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wohlen bei Bern",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 3",
+   "plz": "3033",
+   "ort": "Wohlen b. Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.970562,
+   "lon": 7.355627,
+   "website": "https://www.kg-wohlenbe.ch/",
+   "email": "info@kg-wohlenbe.ch",
+   "telefon": "031 901 02 12",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wohlen",
+     "strasse": "Kirchgasse 3",
+     "plz": "3033",
+     "ort": "Wohlen b. Bern",
+     "lat": 46.970562,
+     "lon": 7.355627
+    }
+   ],
+   "quelleUrl": "https://www.kg-wohlenbe.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Worb",
+   "art": "kirchgemeinde",
+   "strasse": "Enggisteinstrasse 6",
+   "plz": "3076",
+   "ort": "Worb",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.930206,
+   "lon": 7.56434,
+   "website": "https://www.refkircheworb.ch/",
+   "email": "sekretariat@refkircheworb.ch",
+   "telefon": "031 839 48 67",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Rüfenacht",
+     "strasse": "Sperlisackerstrasse 1",
+     "plz": "3075",
+     "ort": "Rüfenacht BE",
+     "lat": 46.929458,
+     "lon": 7.538523
+    },
+    {
+     "name": "Reformierte Kirche Worb",
+     "strasse": "Enggisteinstrasse 6",
+     "plz": "3076",
+     "ort": "Worb",
+     "lat": 46.930206,
+     "lon": 7.56434
+    }
+   ],
+   "quelleUrl": "https://www.refkircheworb.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wynau",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchweg 10",
+   "plz": "4923",
+   "ort": "Wynau",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.262225,
+   "lon": 7.808392,
+   "website": "https://www.kirchewynau.ch/",
+   "telefon": "062 929 12 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wynau",
+     "strasse": "Kirchweg 10",
+     "plz": "4923",
+     "ort": "Wynau",
+     "lat": 47.262225,
+     "lon": 7.808392
+    }
+   ],
+   "quelleUrl": "https://www.kirchewynau.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wynigen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 10",
+   "plz": "3472",
+   "ort": "Wynigen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.105993,
+   "lon": 7.666667,
+   "website": "https://www.kirchewynigen.ch/index.php",
+   "email": "sekretariat@kirchewynigen.ch",
+   "telefon": "034 415 11 38",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Wynigen",
+    "Rumendingen"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wynigen",
+     "strasse": "Dorfstrasse 10",
+     "plz": "3472",
+     "ort": "Wynigen",
+     "lat": 47.105993,
+     "lon": 7.666667
+    }
+   ],
+   "quelleUrl": "https://www.kirchewynigen.ch/index.php"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Wyssachen",
+   "art": "kirchgemeinde",
+   "strasse": "Dorfstrasse 108d",
+   "plz": "4954",
+   "ort": "Wyssachen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 47.080884,
+   "lon": 7.825906,
+   "website": "https://www.kirche-wyssachen.ch/",
+   "email": "sekretariat@kirche-wyssachen.ch",
+   "telefon": "062 966 12 40",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Wyssachen",
+     "strasse": "Dorfstrasse 108d",
+     "plz": "4954",
+     "ort": "Wyssachen",
+     "lat": 47.080884,
+     "lon": 7.825906
+    }
+   ],
+   "quelleUrl": "https://www.kirche-wyssachen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zimmerwald",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchstrasse 49",
+   "plz": "3086",
+   "ort": "Zimmerwald",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.876434,
+   "lon": 7.470002,
+   "website": "https://kirche-zimmerwald.ch/",
+   "telefon": "031 812 00 82",
+   "sprache": "de",
+   "einzugsgebiet": [
+    "Zimmerwald",
+    "Niedermuhlern",
+    "Wald (BE)"
+   ],
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Zimmerwald",
+     "strasse": "Kirchstrasse 49",
+     "plz": "3086",
+     "ort": "Zimmerwald",
+     "lat": 46.876434,
+     "lon": 7.470002
+    }
+   ],
+   "quelleUrl": "https://kirche-zimmerwald.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zollikofen",
+   "art": "kirchgemeinde",
+   "strasse": "Wahlackerstrasse 27",
+   "plz": "3052",
+   "ort": "Zollikofen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.994824,
+   "lon": 7.452323,
+   "website": "https://www.refzollikofen.ch/",
+   "email": "info@refzollikofen.ch",
+   "telefon": "031 911 35 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Zollikofen",
+     "strasse": "Wahlackerstrasse 27",
+     "plz": "3052",
+     "ort": "Zollikofen",
+     "lat": 46.994824,
+     "lon": 7.452323
+    }
+   ],
+   "quelleUrl": "https://www.refzollikofen.ch/"
+  },
+  {
+   "name": "Reformierte Kirchgemeinde Zweisimmen",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgasse 4c",
+   "plz": "3770",
+   "ort": "Zweisimmen",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.551853,
+   "lon": 7.37172,
+   "website": "https://www.refkirchezweisimmen.ch/",
+   "telefon": "033 722 28 98",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Zweisimmen",
+     "strasse": "Kirchgasse 4c",
+     "plz": "3770",
+     "ort": "Zweisimmen",
+     "lat": 46.551853,
+     "lon": 7.37172
+    }
+   ],
+   "quelleUrl": "https://www.refkirchezweisimmen.ch/"
+  },
+  {
+   "name": "Église française réformée de Berne",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Gesamtkirchgemeinde Bern",
+   "strasse": "Zeughausgasse 8",
+   "plz": "3011",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": true,
+   "lat": 46.949048,
+   "lon": 7.446479,
+   "website": "https://www.egliserefberne.ch",
+   "email": "secretariat@egliserefberne.ch",
+   "telefon": "031 312 39 36",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église française (Französische Kirche)",
+     "strasse": "Zeughausgasse 8",
+     "plz": "3011",
+     "ort": "Bern",
+     "lat": 46.949048,
+     "lon": 7.446479
+    }
+   ],
+   "quelleUrl": "https://www.egliserefberne.ch"
+  }
+ ]
+}

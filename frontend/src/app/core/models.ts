@@ -1,7 +1,17 @@
-export type Konfession = 'ref' | 'kath' | 'frei' | 'orth' | 'weitere' | 'unbekannt';
+export type Konfession = 'ref' | 'kath' | 'christkath' | 'frei' | 'orth' | 'weitere' | 'unbekannt';
+/** Bereiche der App: Freikirchen und die drei Landeskirchen. */
+export type Bereich = 'frei' | 'ref' | 'kath' | 'christkath';
 export type Wochentag = 'Mo' | 'Di' | 'Mi' | 'Do' | 'Fr' | 'Sa' | 'So';
 
 export interface Gottesdienst { tag: Wochentag; zeit: string; hinweis?: string; sprache?: string }
+/** Landeskirchen: Kirchgemeinde, Pfarrei oder Mission, zu der eine Kirche gehört. */
+export interface Traeger {
+  id: string;
+  name: string;
+  art: 'kirchgemeinde' | 'pfarrei' | 'mission' | 'gottesdienstort';
+  uebergeordnet?: string;
+  website?: string;
+}
 export interface Ansprechperson { name: string; rolle: string; nachricht?: string; telefon?: string; nimmtNachrichten: boolean }
 
 export interface Gemeinde {
@@ -23,10 +33,12 @@ export interface Gemeinde {
   verbandSlug?: string;
   sprache?: string;
   lageUngefaehr?: boolean;
-  quelle: 'openstreetmap' | 'religionslandkarte-be' | 'verzeichnis' | 'testdaten';
+  quelle: 'openstreetmap' | 'religionslandkarte-be' | 'verzeichnis' | 'landeskirchen' | 'testdaten';
   ergaenztDurch?: 'religionslandkarte-be';
   verzeichnis?: { verband: string; quelleUrl?: string; stand: string; ohneVerband?: boolean };
   verzeichnisId?: string;
+  traeger?: Traeger;
+  gebaeude?: 'kirche' | 'kapelle';
   selbstgepflegt: boolean;
   distanzKm?: number;
 }
@@ -45,6 +57,8 @@ export interface Ort { label: string; lat: number; lon: number }
 
 export interface Verband {
   slug: string;
+  konfession?: Bereich;       // fehlt bei Freikirchen-Verbänden
+  kuerzel?: string;
   name: string;
   kurzname: string;
   website: string;
@@ -53,4 +67,5 @@ export interface Verband {
   farbe: string;
   standortListeUrl?: string;
   anzahl: number;
+  ohneLage?: number;          // Landeskirchen: Einheiten, deren Standort noch fehlt (nicht auf der Karte)
 }

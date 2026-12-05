@@ -1,6 +1,6 @@
 # Freikirche finden – Prototyp
 
-Eine Web-App, die Freikirchen der Schweiz und ihre Gottesdienste auf einer Karte zeigt. Ablauf: **Karte öffnen → «In meiner Nähe» oder Ort suchen → die nächsten Gemeinden mit Distanz → Gemeindeprofil mit Route.** Gebaut für das Smartphone (iPhone zuerst), funktioniert ebenso auf dem Desktop.
+Eine Web-App, die Freikirchen der Schweiz und ihre Gottesdienste auf einer Karte zeigt – und in eigenen Bereichen die Kirchen der drei Landeskirchen: **reformiert** (`/reformiert`), **römisch-katholisch** (`/katholisch`) und **christkatholisch** (`/christkatholisch`). Ablauf: **Karte öffnen → «In meiner Nähe» oder Ort suchen → die nächsten Gemeinden mit Distanz → Gemeindeprofil mit Route.** Gebaut für das Smartphone (iPhone zuerst), funktioniert ebenso auf dem Desktop.
 
 - **Frontend:** Angular 22 (Standalone-Komponenten, Signals, ohne zone.js), Leaflet-Karte
 - **Backend:** Node.js 22 mit Fastify und TypeScript
@@ -29,6 +29,7 @@ Bitte in `backend/src/config.ts` oder per Umgebungsvariable `USER_AGENT` eine ei
 ## Was die App kann
 
 - Karte aller Freikirchen der Schweiz mit den Logos der Verbände; herausgezoomt zu Gruppen zusammengefasst
+- Dieselbe Karte für die Landeskirchen: alle Kirchgemeinden der reformierten Kantonalkirchen, alle Pfarreien und Missionen der Bistümer und alle christkatholischen Kirchgemeinden, jede Kirche mit ihrer Kirchgemeinde bzw. Pfarrei. Der erste Filter-Chip wechselt den Bereich; Kapellen sind zunächst ausgeblendet
 - **Eigener Standort als Ausgangspunkt:** Knopf «In meiner Nähe» und Ortungs-Knopf auf der Karte. Die Karte zeigt den Standort mit den nächsten Gemeinden rundherum, die Liste ist nach Distanz sortiert. Ist der Standort im Browser schon freigegeben, startet die App direkt dort. Der Standort bleibt auf dem Gerät.
 - Suche nach Ort, PLZ, Adresse oder Kirche; ein gewählter Ort ist Ausgangspunkt wie der eigene Standort
 - Filter nach Verband, Sprache und «mit Gottesdienstzeiten»; Liste oder Gottesdienstplan nach Datum
@@ -46,6 +47,7 @@ Bitte in `backend/src/config.ts` oder per Umgebungsvariable `USER_AGENT` eine ei
 | Name, Lage, Konfession (`denomination`), Adresse, Gottesdienstzeiten (`service_times`), Telefon, Website, Rollstuhlzugang | OpenStreetMap |
 | Verband (z. B. FEG, Viva Kirche) | OSM-Tag `operator` oder aus dem Namen abgeleitet |
 | Kanton Bern: Gemeindename, Konfession, Adresse, Website, offizieller Kontakt; Gemeinden, die in OSM fehlen | [Religionslandkarte](https://opendata.swiss/de/dataset/religionslandkarte), Amt für Geoinformation des Kantons Bern (freie Nutzung, Quellenangabe Pflicht) |
+| Landeskirchen: Kirchgemeinden, Pfarreien, Missionen mit Adresse, Website und Büro-Kontakt; teils ihre Kirchen | Verzeichnisse der Kantonalkirchen, Bistümer und der Christkatholischen Kirche, von deren Websites übernommen (`backend/data/landeskirchen-quellen/`, Herkunft und Vollständigkeit in `QUELLEN.md` dort) |
 | Ansprechperson, Beschreibung, gepflegte Gottesdienstzeiten | Selbstpflege durch die Gemeinden (`backend/data/selbstpflege.json`) |
 | Ortssuche | geo.admin.ch (swisstopo) |
 
@@ -69,6 +71,9 @@ frontend/src/app/
 backend/src/
   quellen.ts         Overpass (mit Ausweichserver) und geo.admin.ch, mit Zwischenspeicher (6 Std.)
   religionslandkarte.ts  Religionslandkarte BE laden und mit OSM zusammenführen
+  verzeichnis.ts     Freikirchen-Verzeichnis (Standortlisten der Verbände) mit OSM zusammenführen
+  landeskirchen.ts   Landeskirchen-Verzeichnis; jede Kirche ihrer Kirchgemeinde/Pfarrei zuordnen
+  pipeline.ts        gemeinsame Verarbeitung für Backend und statischen Build
   normalisieren.ts   OSM-Elemente → Gemeinde, Dubletten entfernen
   konfession.ts      Konfession und Verband aus OSM-Tags
   gottesdienste.ts   service_times lesen, z. B. "Sa 18:00; Su[1,3] 09:30"
@@ -77,8 +82,10 @@ backend/src/
 
 Schnittstelle:
 
-- `GET /api/gemeinden?lat=&lon=&radiusKm=` – Gemeinden im Umkreis, sortiert nach Distanz, mit Anzahl pro Konfession
-- `GET /api/gemeinden/:id` – eine Gemeinde, z. B. `node-123` oder `be-<uuid>` (nur Religionslandkarte)
+- `GET /api/gemeinden?lat=&lon=&radiusKm=&konfession=` – Gemeinden bzw. Kirchen im Umkreis, sortiert nach Distanz, mit Anzahl pro Verband; `konfession` = `frei` (Standard), `ref`, `kath` oder `christkath`
+- `GET /api/verzeichnis?konfession=` – alle Einträge des Verzeichnisses eines Bereichs (Übersichtskarte)
+- `GET /api/verbaende` – Verbände, Kantonalkirchen und Bistümer mit Logo und Farbe
+- `GET /api/gemeinden/:id` – eine Gemeinde, z. B. `node-123`, `be-<uuid>` (Religionslandkarte), `fk-…` (Freikirchen-Verzeichnis) oder `lk-…` (Landeskirchen-Verzeichnis)
 - `GET /api/orte?q=` – Ortssuche in der Schweiz
 - `POST /api/kontaktanfragen` – Nachricht an die Ansprechperson (Einwilligung nötig)
 
@@ -91,8 +98,9 @@ Schnittstelle:
 
 ## Veröffentlichen auf GitHub Pages
 
-Die Seite läuft dort ohne Backend: Beim Build werden alle Freikirchen der Schweiz vorberechnet
-(Verzeichnis + OpenStreetMap + Religionslandkarte Bern), die Ortssuche fragt geo.admin.ch direkt.
+Die Seite läuft dort ohne Backend: Beim Build werden alle Freikirchen und alle Kirchen der Landeskirchen der Schweiz
+vorberechnet (Verzeichnisse + OpenStreetMap + Religionslandkarte Bern, eine Datei pro Bereich), die Ortssuche fragt geo.admin.ch direkt.
+Das Landeskirchen-Verzeichnis neu bauen (nach Änderungen an den Rohdaten): `npm --prefix backend run landeskirchen`.
 
 1. Einmalig: Repository → *Settings → Pages → Source: «GitHub Actions»*.
 2. Jeder Push auf `main` baut und veröffentlicht die Seite (Workflow `.github/workflows/pages.yml`),

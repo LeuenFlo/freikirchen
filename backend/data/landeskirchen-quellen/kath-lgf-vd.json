@@ -1,0 +1,1099 @@
+{
+ "verband": {
+  "slug": "diocese-lgf",
+  "konfession": "kath",
+  "name": "Diocèse de Lausanne, Genève et Fribourg",
+  "kurzname": "Bistum LGF",
+  "kuerzel": "LGF",
+  "website": "https://www.diocese-lgf.ch",
+  "farbe": "#666164",
+  "standortListeUrl": "https://diocese-lgf.ch/annuaire/",
+  "logoQuelle": "https://diocese-lgf.ch/wp-content/uploads/2019/06/diocese-logo.png",
+  "logoDatei": "logos/diocese-lgf.png",
+  "bemerkung": "Erfasst aus dem offiziellen Annuaire des Bistums (diocese-lgf.ch/annuaire, Stand 05.12.2026): alle Institutionen vom Typ «Paroisse» der Bistumsregionen Waadt, Genf, Neuenburg und Freiburg (franz. und dt. Teil), ergänzt um Websites/Gottesdienstorte aus cath-vd.ch, eglisecatholique-ge.ch, cath-ne.ch, cath-fr.ch. Abgleich: FR 105 Pfarreien (opendata Limites des paroisses catholiques fribourgeoises und Steuerfüsse 2026, beide 105), VD 47 (cath-vd.ch ohne Sektor Aigle), GE 44 (Bistumsstatistik 2025: 45, seither Fusion Meyrin), NE 14 (Statistik 2025: 16, seither Saint-Nicolas und Saint-Norbert in Notre-Dame Neuchâtel fusioniert). Dazu 3 deutschsprachige Gemeinschaften (St. Michael Lausanne, St-Boniface Genf, Pfarreiseelsorge Stadt Freiburg) und die maronitische Pfarrei Genf. Einträge: VD 48, GE 46, FR 106, NE 14. Weggelassen: Sektor Aigle und Lavey-Morcles (Bistum Sitten / Abtei Saint-Maurice), fremdsprachige Missionen (anderer Agent), Paroisse du Saint-Esprit Genf (Spitalseelsorge HUG). Adressen sind meist Pfarrhaus/Sekretariat; Privatadressen von Kirchgemeinderäten (im Annuaire häufig in FR) wurden auf PLZ/Ort gekürzt."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse Notre-Dame Immaculée de Nyon",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Nyon - Terre Sainte",
+   "strasse": "Rue de la Colombière 18",
+   "plz": "1260",
+   "ort": "Nyon",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/nyon/",
+   "email": "paroisse.nyon@cath-vd.ch",
+   "telefon": "022 365 45 80",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame-Immaculée",
+     "ort": "Nyon"
+    },
+    {
+     "name": "Saint-Jean-Baptiste",
+     "ort": "Gland"
+    },
+    {
+     "name": "Sainte Madeleine",
+     "ort": "Saint-Cergue"
+    },
+    {
+     "name": "Sainte-Marie-Madeleine",
+     "ort": "Crassier"
+    },
+    {
+     "name": "Saint-Michel",
+     "ort": "Begnins"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=281"
+  },
+  {
+   "name": "Paroisse Notre-Dame de Lavaux de Cully",
+   "art": "pfarrei",
+   "uebergeordnet": "UP L'Orient",
+   "strasse": "Route de la Corniche 18",
+   "plz": "1096",
+   "ort": "Cully-Bourg-en-Lavaux",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/cully-bourg-en-lavaux/",
+   "email": "paroisse.cully@cath-vd.ch",
+   "telefon": "021 791 25 49",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame",
+     "ort": "Cully"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=315"
+  },
+  {
+   "name": "Paroisse Notre-Dame-Immaculée d'Oron-la-Ville",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Chemin du Chaney 3",
+   "plz": "1610",
+   "ort": "Oron-la-Ville",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/oron/",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 909 50 37",
+   "sprache": "fr",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=333"
+  },
+  {
+   "name": "Paroisse Notre-Dame-Immaculée de Payerne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Barnabé",
+   "strasse": "Rue de Guillermaux 17",
+   "plz": "1530",
+   "ort": "Payerne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/payerne/",
+   "email": "up10@bluewin.ch",
+   "telefon": "026 660 10 06",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame-Immaculée",
+     "ort": "Payerne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=328"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-Consolation d'Aubonne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle La Venoge - L'Aubonne",
+   "strasse": "Chemin des Pommiers 50",
+   "plz": "1170",
+   "ort": "Aubonne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/aubonne/",
+   "email": "paroisse.rolle@cath-vd.ch",
+   "telefon": "021 825 15 68",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame-de-Consolation",
+     "ort": "Aubonne"
+    },
+    {
+     "name": "Chapelle de la Rosière",
+     "ort": "Gimel"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=277"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-Grâce d'Orbe",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Dent-de-Vaulion",
+   "strasse": "Chemin de la Dame 1",
+   "plz": "1350",
+   "ort": "Orbe",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/orbe/",
+   "email": "paroisse.orbe@cath-vd.ch",
+   "telefon": "024 441 32 90",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de Grâce",
+     "ort": "Orbe"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=308"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Annonciation de Vevey",
+   "art": "pfarrei",
+   "uebergeordnet": "UPI Grand-Vevey",
+   "strasse": "Rue des Chenevières 6",
+   "plz": "1800",
+   "ort": "Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/vevey-notre-dame/",
+   "email": "paroisse.vevey.notre-dame@cath-vd.ch",
+   "telefon": "021 944 14 14",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de l'Annonciation",
+     "ort": "Vevey"
+    },
+    {
+     "name": "Sainte-Croix",
+     "ort": "Blonay"
+    },
+    {
+     "name": "Vassin",
+     "ort": "La Tour-de-Peilz"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=299"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Assomption de la Vallée-de-Joux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Dent-de-Vaulion",
+   "strasse": "Chemin des Bouleaux 2",
+   "plz": "1347",
+   "ort": "Le Sentier",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/vallee-de-joux/",
+   "email": "paroisse.vallee-de-joux@cath-vd.ch",
+   "telefon": "024 441 32 90",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saints-Pierre & Paul",
+     "ort": "Le Brassus"
+    },
+    {
+     "name": "Sainte-Marie-Madeleine",
+     "ort": "Le Sentier"
+    },
+    {
+     "name": "Notre-Dame de l'Assomption",
+     "ort": "Le Pont"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=309"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l'Immaculée-Conception de Lucens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Rue Champ-Min 1",
+   "plz": "1522",
+   "ort": "Lucens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/lucens/",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 909 50 37",
+   "sprache": "fr",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=331"
+  },
+  {
+   "name": "Paroisse Notre-Dame-de-l’Assomption de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Lausanne",
+   "strasse": "Rue du Valentin 3",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-notre-dame/",
+   "email": "paroisse.lausanne.notre-dame@cath-vd.ch",
+   "telefon": "021 318 82 00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Notre-Dame de l'Assomption",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=296"
+  },
+  {
+   "name": "Paroisse Saint-Amédée de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Lausanne",
+   "strasse": "Route du Pavement 97",
+   "plz": "1018",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-saint-amedee/",
+   "email": "paroisse.lausanne.st-amedee@cath-vd.ch",
+   "telefon": "021 647 22 32",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Amédée",
+     "ort": "Lausanne"
+    },
+    {
+     "name": "Centre œcuménique de Cugy",
+     "ort": "Cugy"
+    },
+    {
+     "name": "Centre œcuménique de Froideville",
+     "ort": "Froideville"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=297"
+  },
+  {
+   "name": "Paroisse Saint-Amédée de Moudon",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Pierre-les-Roches",
+   "strasse": "Avenue de Bussy 3",
+   "plz": "1510",
+   "ort": "Moudon",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/moudon/",
+   "email": "up.st.pierre@bluewin.ch",
+   "telefon": "021 905 12 52",
+   "sprache": "fr",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=334"
+  },
+  {
+   "name": "Paroisse Saint-André de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Lausanne",
+   "strasse": "Chemin du Bois-Gentil 9",
+   "plz": "1018",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-andre/",
+   "email": "info.st-andre@cath-vd.ch",
+   "telefon": "021 318 82 00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-André",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=298"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Bottens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/bottens/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Etienne",
+     "ort": "Bottens"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=288"
+  },
+  {
+   "name": "Paroisse Saint-Etienne de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Lausanne-Nord",
+   "strasse": "Route d'Oron 10",
+   "plz": "1010",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-etienne/",
+   "email": "contact@saint-etienne.ch",
+   "telefon": "021 652 40 69",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Etienne",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=312"
+  },
+  {
+   "name": "Paroisse Saint-François d'Assise de Renens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Renens-Bussigny",
+   "strasse": "Avenue de l'Eglise Catholique 2B",
+   "plz": "1020",
+   "ort": "Renens",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/renens/",
+   "email": "paroisse.renens@cath-vd.ch",
+   "telefon": "021 634 01 44",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-François d'Assise",
+     "ort": "Renens"
+    },
+    {
+     "name": "Sainte-Claire",
+     "ort": "Saint-Sulpice"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=285"
+  },
+  {
+   "name": "Paroisse Saint-François-Xavier de Saint-Barthélemy",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/st-barthelemy/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-François-Xavier",
+     "ort": "Saint-Barthélémy"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=289"
+  },
+  {
+   "name": "Paroisse Saint-François-de-Sales de Morges",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle La Venoge - L'Aubonne",
+   "strasse": "Rue du Ront-Point 2",
+   "plz": "1110",
+   "ort": "Morges",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/morges/",
+   "email": "paroisse.morges@cath-vd.ch",
+   "telefon": "021 811 40 10",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-François de Sales",
+     "ort": "Morges"
+    },
+    {
+     "name": "Ste-Jeanne-de-Chantal",
+     "ort": "Préverenges"
+    },
+    {
+     "name": "Saint Pierre et Saint-Paul",
+     "ort": "Apples"
+    },
+    {
+     "name": "Saint-Benoît",
+     "ort": "Bière"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=278"
+  },
+  {
+   "name": "Paroisse Saint-François-de-Sales de Sainte-Croix",
+   "art": "pfarrei",
+   "uebergeordnet": "UPI Chasseron-Lac",
+   "strasse": "Rue de la Maison Rouge 14",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/sainte-croix/",
+   "email": "paroisse.ste-croix@cath-vd.ch",
+   "telefon": "024 424 20 50",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-François de Sales",
+     "ort": "Sainte-Croix"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=305"
+  },
+  {
+   "name": "Paroisse Saint-Germain d'Assens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/assens/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Laurent",
+     "ort": "Etagnières"
+    },
+    {
+     "name": "Saint-Germain",
+     "ort": "Assens"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=290"
+  },
+  {
+   "name": "Paroisse Saint-Jean-Baptiste de Grandson",
+   "art": "pfarrei",
+   "uebergeordnet": "UPI Chasseron-Lac",
+   "strasse": "Rue de la Maison-Rouge 14",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/grandson/",
+   "email": "paroisse.yverdon@cath-vd.ch",
+   "telefon": "024 424 20 50",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Jean-Baptiste",
+     "ort": "Grandson"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=306"
+  },
+  {
+   "name": "Paroisse Saint-Jean-l'Évangéliste d'Echallens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/echallens/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Jean-Evangéliste",
+     "ort": "Echallens"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=291"
+  },
+  {
+   "name": "Paroisse Saint-Jean-l'Évangéliste de Granges-près-Marnand",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Saint-Barnabé",
+   "strasse": "Route des Vuarennes 11",
+   "plz": "1523",
+   "ort": "Granges-près-Marnand",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/granges-marnand/",
+   "email": "up10@bluewin.ch",
+   "telefon": "026 660 10 06",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Jean-Evangéliste",
+     "ort": "Granges-près-Marnand"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=329"
+  },
+  {
+   "name": "Paroisse Saint-Jean-l'Évangéliste de Vevey",
+   "art": "pfarrei",
+   "uebergeordnet": "UPI Grand-Vevey",
+   "strasse": "Route de l'Esplanade 1",
+   "plz": "1804",
+   "ort": "Corsier-sur-Vevey",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/vevey-st-jean/",
+   "email": "paroisse.vevey.st-jean@cath-vd.ch",
+   "telefon": "021 925 88 10",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Jean-Evangéliste",
+     "ort": "Vevey"
+    },
+    {
+     "name": "Saint-Joseph",
+     "ort": "Le Mont-Pèlerin"
+    },
+    {
+     "name": "Sainte-Thérèse de l'Enfant Jésus",
+     "ort": "Chexbres"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=300"
+  },
+  {
+   "name": "Paroisse Saint-Joseph de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Prilly-Prélaz",
+   "strasse": "Avenue de Morges 66",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-joseph/",
+   "email": "paroisse.lausanne.st-joseph@cath-vd.ch",
+   "telefon": "021 624 45 55",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Joseph",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=284"
+  },
+  {
+   "name": "Paroisse Saint-Joseph de Rolle",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle La Venoge - L'Aubonne",
+   "strasse": "Ruelle des Halles 1",
+   "plz": "1180",
+   "ort": "Rolle",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/rolle/",
+   "email": "paroisse.rolle@cath-vd.ch",
+   "telefon": "021 825 15 68",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Joseph",
+     "ort": "Rolle"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=279"
+  },
+  {
+   "name": "Paroisse Saint-Marius d'Avenches-Vully",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Tours",
+   "strasse": "Avenue Jomini 8",
+   "plz": "1580",
+   "ort": "Avenches",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://upnotredamedetours.ch/",
+   "email": "sec.int.montagny@bluewin.ch",
+   "telefon": "026 675 12 54",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Marius",
+     "ort": "Avenches"
+    },
+    {
+     "name": "Bethléem",
+     "ort": "Cudrefin"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=322"
+  },
+  {
+   "name": "Paroisse Saint-Martin de Lutry",
+   "art": "pfarrei",
+   "uebergeordnet": "UP L'Orient",
+   "strasse": "Route de Lavaux 17",
+   "plz": "1095",
+   "ort": "Lutry",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lutry/",
+   "email": "paroisse.lutry@cath-vd.ch",
+   "telefon": "021 791 25 49",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Martin",
+     "ort": "Lutry"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=316"
+  },
+  {
+   "name": "Paroisse Saint-Maurice de Pully",
+   "art": "pfarrei",
+   "uebergeordnet": "UP L'Orient",
+   "strasse": "Avenue des Collèges 29",
+   "plz": "1009",
+   "ort": "Pully",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/pully/",
+   "email": "paroisse.pully@cath-vd.ch",
+   "telefon": "021 728 15 57",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Maurice",
+     "ort": "Pully"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=317"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas de Myre de Villars-le-Terroir",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/villars-le-terroir/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Nicolas de Myre",
+     "ort": "Villars-le-Terroir"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=292"
+  },
+  {
+   "name": "Paroisse Saint-Nicolas-de-Flue de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Lausanne-Nord",
+   "strasse": "Avenue de Chailly 38",
+   "plz": "1012",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-nicolas/",
+   "email": "paroisse.lausanne.st-nicolas@cath-vd.ch",
+   "telefon": "021 652 37 32",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Augustin",
+     "ort": "Lausanne"
+    },
+    {
+     "name": "Saint-Nicolas de Flüe",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=313"
+  },
+  {
+   "name": "Paroisse Saint-Pierre d'Yverdon-les-Bains",
+   "art": "pfarrei",
+   "uebergeordnet": "UPI Chasseron-Lac",
+   "strasse": "Rue de la Maison-Rouge 14",
+   "plz": "1400",
+   "ort": "Yverdon-les-Bains",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/yverdon-les-bains/",
+   "email": "paroisse.yverdon@cath-vd.ch",
+   "telefon": "024 424 20 50",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Pierre",
+     "ort": "Yverdon-les-Bains"
+    },
+    {
+     "name": "Nativité Vierge-Marie",
+     "ort": "Baulmes"
+    },
+    {
+     "name": "Notre-Dame de Grâce",
+     "ort": "Yvonand"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=307"
+  },
+  {
+   "name": "Paroisse Saint-Pierre de Bussigny",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Renens-Bussigny",
+   "strasse": "Rue du Jura 14",
+   "plz": "1030",
+   "ort": "Bussigny-près-Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/bussigny/",
+   "email": "paroisse.bussigny@cath-vd.ch",
+   "telefon": "021 701 00 70",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Pierre",
+     "ort": "Bussigny"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=286"
+  },
+  {
+   "name": "Paroisse Saint-Prothais de Saint-Prex",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle La Venoge - L'Aubonne",
+   "strasse": "Rue de la Verrerie 4",
+   "plz": "1162",
+   "ort": "Saint-Prex",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/st-prex/",
+   "email": "paroisse.rolle@cath-vd.ch",
+   "telefon": "021 825 15 68",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Prothais",
+     "ort": "Saint-Prex"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=280"
+  },
+  {
+   "name": "Paroisse Saint-Robert de Founex",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Nyon - Terre Sainte",
+   "strasse": "Route Suisse 1",
+   "plz": "1297",
+   "ort": "Founex",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/founex/",
+   "email": "paroisse.founex@cath-vd.ch",
+   "telefon": "022 776 16 08",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Robert",
+     "ort": "Founex"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=282"
+  },
+  {
+   "name": "Paroisse Saint-Romain de Vallorbe",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Dent-de-Vaulion",
+   "strasse": "Rue du Signal 4",
+   "plz": "1337",
+   "ort": "Vallorbe",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/vallorbe/",
+   "email": "paroisse.vallorbe@cath-vd.ch",
+   "telefon": "021 843 10 97",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Romain",
+     "ort": "Vallorbe"
+    },
+    {
+     "name": "Chapelle de Ballaigues",
+     "ort": "Ballaigues"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=310"
+  },
+  {
+   "name": "Paroisse Sainte-Marie-Madeleine de Poliez-Pittet",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Gros-de-Vaud",
+   "strasse": "Rue Saint-Jean 7",
+   "plz": "1040",
+   "ort": "Echallens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/poliez-pittet/",
+   "email": "upgv@cath-vd.ch",
+   "telefon": "021 882 22 52",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sainte-Marie-Madeleine",
+     "ort": "Poliez-Pittet"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=287"
+  },
+  {
+   "name": "Paroisse Sainte-Thérèse de Lisieux de Clarens",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Riviera - Pays-d'Enhaut",
+   "strasse": "Avenue Alexandre Vinet 34",
+   "plz": "1815",
+   "ort": "Clarens",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/clarens/",
+   "email": "paroisse.clarens@cath-vd.ch",
+   "telefon": "021 964 64 77",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sainte-Thérèse",
+     "ort": "Clarens"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=303"
+  },
+  {
+   "name": "Paroisse Sainte-Thérèse-de-l'Enfant-Jésus de Château-d'Œx",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Riviera - Pays-d'Enhaut",
+   "strasse": "Route des Chenolettes 11",
+   "plz": "1660",
+   "ort": "Château-d'Œx",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/chateau-doex/",
+   "email": "paroisse.chateaudoex@cath-vd.ch",
+   "telefon": "026 924 64 44",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sainte-Thérèse de l'Enfant Jésus",
+     "ort": "Château d'Oex"
+    },
+    {
+     "name": "Eglise de Rougemont",
+     "ort": "Rougemont"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=304"
+  },
+  {
+   "name": "Paroisse Sainte-Thérèse-de-l'Enfant-Jésus de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Lausanne-Lac",
+   "strasse": "Chemin du Couchant 15",
+   "plz": "1007",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-ste-therese/",
+   "email": "paroisse.lausanne.ste-therese@cath-vd.ch",
+   "telefon": "021 624 28 28",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sainte-Thérèse de l'Enfant Jésus",
+     "ort": "Lausanne"
+    },
+    {
+     "name": "Bourdonnette",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=294"
+  },
+  {
+   "name": "Paroisse Saints-Pierre-et-Paul de Cossonay",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Dent-de-Vaulion",
+   "strasse": "Chemin du Passoir 5",
+   "plz": "1304",
+   "ort": "Cossonay-Ville",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/cossonay/",
+   "email": "paroisse.cossonay@cath-vd.ch",
+   "telefon": "024 441 32 90",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saints-Pierre & Paul",
+     "ort": "Cossonay"
+    },
+    {
+     "name": "Notre-Dame de Grâce",
+     "ort": "La Sarraz"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=311"
+  },
+  {
+   "name": "Paroisse du Bon-Pasteur de Prilly",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Prilly-Prélaz",
+   "strasse": "Avenue des Cerisiers 2",
+   "plz": "1008",
+   "ort": "Prilly",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/prilly/",
+   "email": "paroisse.prilly@cath-vd.ch",
+   "telefon": "021 634 92 14",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Bon Pasteur",
+     "ort": "Prilly"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=283"
+  },
+  {
+   "name": "Paroisse du Sacré-Coeur de Villeneuve",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Riviera - Pays-d'Enhaut",
+   "strasse": "Avenue de Byron 1",
+   "plz": "1844",
+   "ort": "Villeneuve",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/villeneuve-veytaux/",
+   "email": "paroisse@sacrecoeur.ch",
+   "telefon": "021 963 37 08",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sacré-Coeur",
+     "ort": "Villeneuve"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=302"
+  },
+  {
+   "name": "Paroisse du Sacré-Cœur de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Lausanne-Lac",
+   "strasse": "Chemin de Beau-Rivage 1",
+   "plz": "1006",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-sacre-coeur/",
+   "email": "paroisse@sacrecoeur.ch",
+   "telefon": "021 616 51 43",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sacré-Coeur",
+     "ort": "Lausanne"
+    },
+    {
+     "name": "Mon-Gré",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=293"
+  },
+  {
+   "name": "Paroisse du Sacré-Cœur de Montreux",
+   "art": "pfarrei",
+   "uebergeordnet": "UP interculturelle Riviera - Pays-d'Enhaut",
+   "strasse": "Avenue du Casino 30",
+   "plz": "1820",
+   "ort": "Montreux",
+   "kanton": "VD",
+   "adresseIstKirche": false,
+   "website": "https://www.cath-vd.ch/paroisses/montreux/",
+   "email": "paroisse.montreux@cath-vd.ch",
+   "telefon": "021 963 37 08",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Sacré-Coeur",
+     "ort": "Montreux"
+    },
+    {
+     "name": "Chapelle cath. romaine de Glion",
+     "ort": "Glion"
+    },
+    {
+     "name": "Notre-Dame des Narcisses",
+     "ort": "Les Avants"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=301"
+  },
+  {
+   "name": "Paroisse du Saint-Esprit de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP Notre-Dame de Lausanne",
+   "strasse": "Chemin du Boisy 21",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-esprit/",
+   "email": "paroisse.lausanne.st-esprit@cath-vd.ch",
+   "telefon": "021 646 57 77",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Esprit",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=295"
+  },
+  {
+   "name": "Paroisse du Saint-Rédempteur de Lausanne",
+   "art": "pfarrei",
+   "uebergeordnet": "UP L'Orient",
+   "strasse": "Avenue de Rumine 33",
+   "plz": "1005",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/paroisses/lausanne-st-redempteur/",
+   "email": "paroisse.lausanne.st-redempteur@cath-vd.ch",
+   "telefon": "021 312 29 25",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Saint-Rédempteur",
+     "ort": "Lausanne"
+    }
+   ],
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=314"
+  },
+  {
+   "name": "Deutschsprachige Pfarrei St. Michael im Kanton Waadt (Communauté catholique de langue allemande)",
+   "art": "mission",
+   "strasse": "Avenue Alexandre-Vinet 27",
+   "plz": "1004",
+   "ort": "Lausanne",
+   "kanton": "VD",
+   "website": "https://www.cath-vd.ch/deutsche-sprache-mission/",
+   "email": "mission.allemande@cath-vd.ch",
+   "telefon": "021 648 41 50",
+   "sprache": "de",
+   "quelleUrl": "https://diocese-lgf.ch/annuaire/?institution=263",
+   "kirchen": [
+    {
+     "name": "St. Michael",
+     "ort": "Lausanne"
+    }
+   ],
+   "adresseIstKirche": false
+  }
+ ]
+}

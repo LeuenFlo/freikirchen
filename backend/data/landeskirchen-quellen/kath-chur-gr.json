@@ -1,0 +1,2178 @@
+{
+ "verband": "bistum-chur",
+ "gemeinden": [
+  {
+   "name": "Alvaneu, Nossadonna",
+   "art": "pfarrei",
+   "strasse": "Via Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Nossadonna",
+     "ort": "Alvaneu"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=41"
+  },
+  {
+   "name": "Alvaschein, S. Gisep",
+   "art": "pfarrei",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gisep",
+     "ort": "Alvaschein"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=42"
+  },
+  {
+   "name": "Andeer, U. L. F. von Fatima",
+   "art": "pfarrei",
+   "strasse": "Tramter Flimma 45b",
+   "plz": "7440",
+   "ort": "Andeer",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 661 11 39",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=46"
+  },
+  {
+   "name": "Andiast, S. Giulitta e S. Quiricus",
+   "art": "pfarrei",
+   "strasse": "Via principala 41",
+   "plz": "7165",
+   "ort": "Breil/Brigels",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 941 17 18",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Giulitta e S. Quiricus",
+     "ort": "Andiast"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=48"
+  },
+  {
+   "name": "Ardez, Mariä Empfängnis",
+   "art": "pfarrei",
+   "strasse": "Chantröven 111A",
+   "plz": "7550",
+   "ort": "Scuol",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "prav.cat.scuol@bluewin.ch",
+   "telefon": "081 864 14 64",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Mariä Empfängnis",
+     "ort": "Ardez"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=63"
+  },
+  {
+   "name": "Arosa, Mariä Himmelfahrt",
+   "art": "pfarrei",
+   "plz": "7050",
+   "ort": "Arosa",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://himmelfahrt.ch",
+   "email": "pfarramt@himmelfahrt.ch",
+   "telefon": "081 377 14 41",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=69"
+  },
+  {
+   "name": "Arvigo, S. Lorenzo",
+   "art": "pfarrei",
+   "plz": "6543",
+   "ort": "Arvigo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 828 15 07",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=72"
+  },
+  {
+   "name": "Augio, S. Giuseppe ed Antonio da P.",
+   "art": "pfarrei",
+   "plz": "6547",
+   "ort": "Augio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 828 11 66",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=84"
+  },
+  {
+   "name": "Bergün, Maria Unb. Empf.",
+   "art": "pfarrei",
+   "strasse": "Veia Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Maria Unb. Empf.",
+     "ort": "Bergün"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=154"
+  },
+  {
+   "name": "Bivio, S. Gagl",
+   "art": "pfarrei",
+   "plz": "7457",
+   "ort": "Bivio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 51 29",
+   "sprache": "it,de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=207"
+  },
+  {
+   "name": "Bonaduz, Mariä Himmelfahrt",
+   "art": "pfarrei",
+   "strasse": "Kirchgasse 1",
+   "plz": "7402",
+   "ort": "Bonaduz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-kirche-bonaduz.ch",
+   "email": "sekretariat@kath-kirche-bonaduz.ch",
+   "telefon": "081 325 34 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=216"
+  },
+  {
+   "name": "Braggio, S. Bartolomeo",
+   "art": "pfarrei",
+   "plz": "6537",
+   "ort": "Grono",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 831 20 33",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Bartolomeo",
+     "ort": "Braggio"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=233"
+  },
+  {
+   "name": "Breil/Brigels, Assumziun de Maria",
+   "art": "pfarrei",
+   "strasse": "Via principala 41",
+   "plz": "7165",
+   "ort": "Breil/Brigels",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-breil.ch",
+   "email": "info@pleiv-breil.ch",
+   "telefon": "081 941 17 18",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=238"
+  },
+  {
+   "name": "Brienz, S. Calixt",
+   "art": "pfarrei",
+   "strasse": "Veia Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Calixt",
+     "ort": "Brienz"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=246"
+  },
+  {
+   "name": "Brusio, S. Carlo Borromeo",
+   "art": "pfarrei",
+   "plz": "7743",
+   "ort": "Brusio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 846 51 86",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=263"
+  },
+  {
+   "name": "Buseno, S. Pietro ed Antonio Ab.",
+   "art": "pfarrei",
+   "plz": "6542",
+   "ort": "Buseno",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 827 31 02",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=285"
+  },
+  {
+   "name": "Cama, S. Maurizio",
+   "art": "pfarrei",
+   "strasse": "Alla Chiesa 41",
+   "plz": "6557",
+   "ort": "Cama",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 830 13 03",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=299"
+  },
+  {
+   "name": "Campocologno Sacra Famiglia",
+   "art": "pfarrei",
+   "plz": "7743",
+   "ort": "Brusio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 846 51 86",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Sacra Famiglia",
+     "ort": "Campocologno"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=306"
+  },
+  {
+   "name": "Camuns, S. Gion",
+   "art": "pfarrei",
+   "strasse": "Sassegl 99",
+   "plz": "7148",
+   "ort": "Lumbrein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 63",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gion",
+     "ort": "Camuns"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=307"
+  },
+  {
+   "name": "Castaneda, S. Stefano",
+   "art": "pfarrei",
+   "ort": "Castaneda",
+   "kanton": "GR",
+   "telefon": "091 827 13 55",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=319"
+  },
+  {
+   "name": "Cauco, S. Antonio Ab",
+   "art": "pfarrei",
+   "ort": "Cauco",
+   "kanton": "GR",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=325"
+  },
+  {
+   "name": "Cavardiras, S. Antoni",
+   "art": "pfarrei",
+   "strasse": "Via Sogn Gions 8",
+   "plz": "7180",
+   "ort": "Disentis/Mustér",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 947 52 41",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Antoni",
+     "ort": "Cavardiras"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=327"
+  },
+  {
+   "name": "Cazis, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "plz": "7408",
+   "ort": "Cazis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "pfarramt-cazis@bluewin.ch",
+   "telefon": "081 651 12 65",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=331"
+  },
+  {
+   "name": "Celerina/Schlarigna, Hl. Antonius",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeverband Bernina: Celerina, Samedan und Zuoz",
+   "strasse": "Via da la Staziun 18",
+   "plz": "7505",
+   "ort": "Celerina",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "celerina@gr.kath.ch",
+   "telefon": "081 833 33 86",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=332"
+  },
+  {
+   "name": "Chur, Erlöser",
+   "art": "pfarrei",
+   "strasse": "Tödistrasse 10",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kathkgchur.ch",
+   "email": "erloeserpfarrei@kathkgchur.ch",
+   "telefon": "081 284 21 56",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=366"
+  },
+  {
+   "name": "Chur, Heiligkreuz",
+   "art": "pfarrei",
+   "strasse": "Masanserstrasse 161",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kathkgchur.ch",
+   "email": "heiligkreuzpfarrei@kathkgchur.ch",
+   "telefon": "081 353 23 22",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=367"
+  },
+  {
+   "name": "Chur, Kathedrale Mariä Himmelfahrt",
+   "art": "pfarrei",
+   "strasse": "Hof 14",
+   "plz": "7000",
+   "ort": "Chur",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kathkgchur.ch",
+   "email": "dompfarrei@kathkgchur.ch",
+   "telefon": "081 252 20 76",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=368"
+  },
+  {
+   "name": "Churwalden, Liebfrauen",
+   "art": "pfarrei",
+   "strasse": "Hauptstrasse 2",
+   "plz": "7075",
+   "ort": "Churwalden",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kathkirche-churwalden.ch",
+   "email": "kath.pfar.chw@bluewin.ch",
+   "telefon": "081 382 11 10",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=369"
+  },
+  {
+   "name": "Cologna S. Antonio da P.",
+   "art": "pfarrei",
+   "plz": "7742",
+   "ort": "Poschiavo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 834 63 41",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Antonio da P.",
+     "ort": "Cologna"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=383"
+  },
+  {
+   "name": "Cumbel, S. Stiafen",
+   "art": "pfarrei",
+   "strasse": "Cadruvi 8",
+   "plz": "7142",
+   "ort": "Cumbel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=429"
+  },
+  {
+   "name": "Cunter, S. Carli",
+   "art": "pfarrei",
+   "ort": "Cunter",
+   "kanton": "GR",
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 11 56",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=430"
+  },
+  {
+   "name": "Danis, Ss. Trinitad",
+   "art": "pfarrei",
+   "strasse": "Via principala 41",
+   "plz": "7165",
+   "ort": "Breil/Brigels",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-breil.ch",
+   "email": "info@pleiv-breil.ch",
+   "telefon": "081 941 17 18",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Ss. Trinitad",
+     "ort": "Danis"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=439"
+  },
+  {
+   "name": "Dardin, S. Bistgaun",
+   "art": "pfarrei",
+   "strasse": "Via principala 41",
+   "plz": "7165",
+   "ort": "Breil/Brigels",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-breil.ch",
+   "email": "info@pleiv-breil.ch",
+   "telefon": "081 941 17 18",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Bistgaun",
+     "ort": "Dardin"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=440"
+  },
+  {
+   "name": "Davos Dorf, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "ort": "Davos Dorf",
+   "kanton": "GR",
+   "website": "https://www.davoskath.ch",
+   "email": "info@davoskath.ch",
+   "telefon": "081 410 09 70",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=443"
+  },
+  {
+   "name": "Davos Platz, Mariä Empfängnis",
+   "art": "pfarrei",
+   "strasse": "Obere Strasse 33",
+   "plz": "7270",
+   "ort": "Davos Platz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.davoskath.ch",
+   "email": "info@davoskath.ch",
+   "telefon": "081 410 09 70",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=444"
+  },
+  {
+   "name": "Degen, Assumziun de Maria",
+   "art": "pfarrei",
+   "uebergeordnet": "Pleiv Lumnezia miez",
+   "strasse": "Sutvigt 28C",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-lumnezia.ch/",
+   "email": "info@pleiv-lumnezia.ch",
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Assumziun de Maria",
+     "ort": "Degen"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=445"
+  },
+  {
+   "name": "Disentis/Mustér, S. Gion",
+   "art": "pfarrei",
+   "strasse": "Via Sogn Gions 8",
+   "plz": "7180",
+   "ort": "Disentis/Mustér",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "pleivdisentis@gmail.com",
+   "telefon": "081 947 52 41",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=460"
+  },
+  {
+   "name": "Domat/Ems, Mariä Himmelfahrt",
+   "art": "pfarrei",
+   "strasse": "Via Sogn Pieder 7",
+   "plz": "7013",
+   "ort": "Domat/Ems",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-ems-felsberg.ch",
+   "telefon": "081 633 41 77",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=461"
+  },
+  {
+   "name": "Falera, Ss. Cor da Jesus",
+   "art": "pfarrei",
+   "strasse": "Via principala 39",
+   "plz": "7031",
+   "ort": "Laax",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-laax-falera.ch",
+   "email": "kath.kirche.laax@bluewin.ch",
+   "telefon": "081 921 41 12",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Ss. Cor da Jesus",
+     "ort": "Falera"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=544"
+  },
+  {
+   "name": "Flims, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Via dils Larischs 6b",
+   "plz": "7018",
+   "ort": "Flims Waldhaus",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-flims-trin.ch",
+   "email": "pfarramt@kath-flims-trin.ch",
+   "telefon": "081 911 12 94",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=560"
+  },
+  {
+   "name": "Grono, S. Clemente",
+   "art": "pfarrei",
+   "plz": "6537",
+   "ort": "Grono",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 827 13 22",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=697"
+  },
+  {
+   "name": "Ilanz, Assumziun de Maria",
+   "art": "pfarrei",
+   "strasse": "Glennerstrasse 5",
+   "plz": "7130",
+   "ort": "Ilanz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-ilanz.ch",
+   "email": "kathpfarramtilanz@kns.ch",
+   "telefon": "081 925 14 13",
+   "sprache": "rm,de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=775"
+  },
+  {
+   "name": "Klosters, Hl. Josef",
+   "art": "pfarrei",
+   "strasse": "Landstrasse 128",
+   "plz": "7250",
+   "ort": "Klosters",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "kath.klosters@gmail.com",
+   "telefon": "081 422 11 10",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=823"
+  },
+  {
+   "name": "Laax, S. Gagl e S. Merens",
+   "art": "pfarrei",
+   "strasse": "Via Principala 39",
+   "plz": "7031",
+   "ort": "Laax",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-laax-falera.ch",
+   "email": "kath.kirche.laax@bluewin.ch",
+   "telefon": "081 921 41 12",
+   "sprache": "rm,de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=845"
+  },
+  {
+   "name": "Ladir, S. Sein",
+   "art": "pfarrei",
+   "plz": "7154",
+   "ort": "Ruschein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 925 13 64",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Sein",
+     "ort": "Ladir"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=847"
+  },
+  {
+   "name": "Landarenca, S. Bernardo e Nicolao",
+   "art": "pfarrei",
+   "plz": "6543",
+   "ort": "Arvigo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 828 15 07",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Bernardo e Nicolao",
+     "ort": "Landarenca"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=851"
+  },
+  {
+   "name": "Landquart Hl. Fidelis v. S.",
+   "art": "pfarrei",
+   "strasse": "Kantonsstrasse 20",
+   "plz": "7302",
+   "ort": "Landquart",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-landquart.ch",
+   "email": "sekretariat@kath-landquart.ch",
+   "telefon": "081 322 12 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=853"
+  },
+  {
+   "name": "Lantsch/Lenz, S. Antoni",
+   "art": "pfarrei",
+   "strasse": "Voia pravenda 4",
+   "plz": "7083",
+   "ort": "Lantsch / Lenz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 681 12 18",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=6738"
+  },
+  {
+   "name": "Le Prese, S. Francesco d`Assisi",
+   "art": "pfarrei",
+   "strasse": "Via Vegia 723",
+   "plz": "7746",
+   "ort": "Le Prese",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 844 31 21",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=887"
+  },
+  {
+   "name": "Leggia, S. Bernardo ed Antonio Ab.",
+   "art": "pfarrei",
+   "strasse": "Alla Chiesa 41",
+   "plz": "6557",
+   "ort": "Cama",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 830 13 03",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Bernardo ed Antonio Ab.",
+     "ort": "Leggia"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=889"
+  },
+  {
+   "name": "Lenzerheide/Lai, Hl. Karl Borromäus",
+   "art": "pfarrei",
+   "strasse": "Voa Sporz 6",
+   "plz": "7078",
+   "ort": "Lenzerheide/Lai",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-lenzerheide.ch",
+   "email": "pfarramt@kath-lenzerheide.ch",
+   "telefon": "081 384 11 31",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=897"
+  },
+  {
+   "name": "Lostallo S. Giorgio",
+   "art": "pfarrei",
+   "plz": "6558",
+   "ort": "Lostallo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 830 14 33",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=931"
+  },
+  {
+   "name": "Lumbrein, S. Martin",
+   "art": "pfarrei",
+   "strasse": "Sassegl 99",
+   "plz": "7148",
+   "ort": "Lumbrein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 63",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=950"
+  },
+  {
+   "name": "Maienfeld, Hl. Bruder Klaus",
+   "art": "pfarrei",
+   "strasse": "Kantonsstrasse 128",
+   "plz": "7302",
+   "ort": "Landquart",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-landquart.ch",
+   "email": "sekretariat@kath-landquart.ch",
+   "telefon": "081 322 37 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Bruder Klaus",
+     "ort": "Maienfeld"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=6205"
+  },
+  {
+   "name": "Maladers, Hl. Antonius v. P.",
+   "art": "pfarrei",
+   "plz": "7026",
+   "ort": "Maladers",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=976"
+  },
+  {
+   "name": "Malans, Liebfrauen",
+   "art": "pfarrei",
+   "strasse": "Kantonsstrasse 20",
+   "plz": "7302",
+   "ort": "Landquart",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-landquart.ch",
+   "email": "sekretariat@kath-landquart.ch",
+   "telefon": "081 322 37 48",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Liebfrauen",
+     "ort": "Malans"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=977"
+  },
+  {
+   "name": "Martina, Hl. Florinus",
+   "art": "pfarrei",
+   "plz": "7550",
+   "ort": "Scuol",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "prav.cat.scuol@bluewin.ch",
+   "telefon": "081 864 14 64",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Hl. Florinus",
+     "ort": "Martina"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=993"
+  },
+  {
+   "name": "Mastrils, Hl. Antonius v. P.",
+   "art": "pfarrei",
+   "plz": "7303",
+   "ort": "Mastrils",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 322 11 32",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=999"
+  },
+  {
+   "name": "Medel/Lucmagn, S. Martin",
+   "art": "pfarrei",
+   "plz": "7185",
+   "ort": "Platta",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Martin",
+     "ort": "Medel/Lucmagn"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1003"
+  },
+  {
+   "name": "Mesocco, S. Pietro e Paolo",
+   "art": "pfarrei",
+   "plz": "6563",
+   "ort": "Mesocco",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 831 11 80",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1031"
+  },
+  {
+   "name": "Mon, S. Francestg",
+   "art": "pfarrei",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 12 19",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Francestg",
+     "ort": "Mon"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1049"
+  },
+  {
+   "name": "Morissen S. Giachen e S. Philipp",
+   "art": "pfarrei",
+   "uebergeordnet": "Pleiv Lumnezia miez",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-lumnezia.ch/",
+   "email": "info@pleiv-lumnezia.ch",
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Giachen e S. Philipp",
+     "ort": "Morissen"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1071"
+  },
+  {
+   "name": "Mulegns, S. Francestg",
+   "art": "pfarrei",
+   "strasse": "Veia Principala 28",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Francestg",
+     "ort": "Mulegns"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1086"
+  },
+  {
+   "name": "Müstair, Hl. Johannes d. T.",
+   "art": "pfarrei",
+   "plz": "7537",
+   "ort": "Müstair",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "kath.valmuestair@bluewin.ch",
+   "telefon": "081 850 39 99",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Klosterkirche St. Johann",
+     "ort": "Müstair"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1105"
+  },
+  {
+   "name": "Nossadunna, Caltgadira",
+   "art": "pfarrei",
+   "plz": "7166",
+   "ort": "Trun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 18 24",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Caltgadira",
+     "ort": "Nossadunna"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1147"
+  },
+  {
+   "name": "Obersaxen, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Meierhof 27",
+   "plz": "7134",
+   "ort": "Obersaxen",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-obersaxen-mundaun.ch",
+   "email": "info@pfarramt-obersaxen.ch",
+   "telefon": "081 933 11 27",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1176"
+  },
+  {
+   "name": "Pagnoncini, S. Giovanni B.",
+   "art": "pfarrei",
+   "plz": "7745",
+   "ort": "Li Curt-Prada",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 844 04 58",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Giovanni B.",
+     "ort": "Pagnoncini"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1205"
+  },
+  {
+   "name": "Parsonz, S. Niclo",
+   "art": "pfarrei",
+   "strasse": "Veia Principala 28",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Niclo",
+     "ort": "Parsonz"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1211"
+  },
+  {
+   "name": "Paspels, Hl. Johannes d. T.",
+   "art": "pfarrei",
+   "strasse": "Oberdorf 75",
+   "plz": "7408",
+   "ort": "Cazis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "pfarramt-cazis@bluewin.ch",
+   "telefon": "081 651 12 65",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Hl. Johannes d. T.",
+     "ort": "Paspels"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1212"
+  },
+  {
+   "name": "Peiden, Ss. Trinitad",
+   "art": "pfarrei",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 17",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Ss. Trinitad",
+     "ort": "Peiden"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1216"
+  },
+  {
+   "name": "Pigniu, S. Valentin",
+   "art": "pfarrei",
+   "plz": "7154",
+   "ort": "Ruschein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 925 13 64",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Valentin",
+     "ort": "Pigniu"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1233"
+  },
+  {
+   "name": "Pontresina, San Spiert",
+   "art": "pfarrei",
+   "strasse": "Via Maistra 192",
+   "plz": "7504",
+   "ort": "Pontresina",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://sanspiert.ch",
+   "telefon": "081 842 62 96",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1249"
+  },
+  {
+   "name": "Poschiavo, Collegiata S. Vittore Mauro",
+   "art": "pfarrei",
+   "strasse": "Via dal cunvent 47",
+   "plz": "7742",
+   "ort": "Poschiavo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 844 02 07",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1255"
+  },
+  {
+   "name": "Prada, S. Bernardo",
+   "art": "pfarrei",
+   "plz": "7745",
+   "ort": "Li Curt",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://sanbernardoinprada.ch",
+   "email": "curazia.sanbernardo@hotmail.com",
+   "telefon": "081 844 04 58",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Bernardo",
+     "ort": "Prada"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1256"
+  },
+  {
+   "name": "Promontogno, Immacolata S. Bartolomeo",
+   "art": "pfarrei",
+   "plz": "7603",
+   "ort": "Vicosoprano",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 822 15 69",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Immacolata S. Bartolomeo",
+     "ort": "Promontogno"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1268"
+  },
+  {
+   "name": "Rabius, Nossadunna dil Scap.",
+   "art": "pfarrei",
+   "plz": "7172",
+   "ort": "Rabius",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 936 41 31",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1275"
+  },
+  {
+   "name": "Rhäzüns, Mariä Geburt",
+   "art": "pfarrei",
+   "strasse": "Kirchgasse 1",
+   "plz": "7402",
+   "ort": "Bonaduz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchgemeinde-rhaezuens.ch",
+   "email": "pfarramt.bonaduz@gmail.com",
+   "telefon": "081 641 11 79",
+   "sprache": "de,rm",
+   "kirchen": [
+    {
+     "name": "Mariä Geburt",
+     "ort": "Rhäzüns"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1300"
+  },
+  {
+   "name": "Riom, S. Lurintg",
+   "art": "pfarrei",
+   "strasse": "Veia Principala 28",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Lurintg",
+     "ort": "Riom"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1319"
+  },
+  {
+   "name": "Rona, S. Antieni",
+   "art": "pfarrei",
+   "strasse": "Veia Principala 28",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Antieni",
+     "ort": "Rona"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1335"
+  },
+  {
+   "name": "Rossa, S. Bernardo",
+   "art": "pfarrei",
+   "ort": "Rossa",
+   "kanton": "GR",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1341"
+  },
+  {
+   "name": "Roveredo, S. Giulio",
+   "art": "pfarrei",
+   "plz": "6535",
+   "ort": "Roveredo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "roveredo.parrocchia@guanelliani.it",
+   "telefon": "091 827 11 63",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1348"
+  },
+  {
+   "name": "Rueras, S. Giachen",
+   "art": "pfarrei",
+   "plz": "7188",
+   "ort": "Sedrun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 936 54 31",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Giachen",
+     "ort": "Rueras"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1352"
+  },
+  {
+   "name": "Rueun, S. Andriu",
+   "art": "pfarrei",
+   "strasse": "Via principala 44",
+   "plz": "7154",
+   "ort": "Ruschein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://pleiv-rueun.ch",
+   "telefon": "081 925 12 43",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Andriu",
+     "ort": "Rueun"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1353"
+  },
+  {
+   "name": "Rumein, S. Antoni",
+   "art": "pfarrei",
+   "plz": "7145",
+   "ort": "Rumein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 28",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1355"
+  },
+  {
+   "name": "Ruschein, S. Gieri",
+   "art": "pfarrei",
+   "plz": "7154",
+   "ort": "Ruschein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 925 13 64",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1357"
+  },
+  {
+   "name": "S. Antonio (Poschiavo)",
+   "art": "pfarrei",
+   "strasse": "Via Vegia 723",
+   "plz": "7746",
+   "ort": "Le Prese",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 844 02 07",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1366"
+  },
+  {
+   "name": "S. Bernardino",
+   "art": "pfarrei",
+   "plz": "6563",
+   "ort": "Mesocco",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 831 11 80",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1368"
+  },
+  {
+   "name": "S. Carlo",
+   "art": "pfarrei",
+   "plz": "7741",
+   "ort": "S. Carlo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 844 04 54",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "Chiesa S. Carlo",
+     "ort": "S. Carlo (Poschiavo)"
+    },
+    {
+     "name": "Chiesa Angeli Custodi",
+     "ort": "Angeli Custodi (Poschiavo)"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1369"
+  },
+  {
+   "name": "S. Vittore Collegiata S. Giovanni Batt. e Vittore M.",
+   "art": "pfarrei",
+   "plz": "6534",
+   "ort": "San Vittore",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 827 11 39",
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Giovanni Batt. e Vittore M.",
+     "ort": "S. Vittore Collegiata"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1377"
+  },
+  {
+   "name": "Sagogn, Nossadunna",
+   "art": "pfarrei",
+   "plz": "7152",
+   "ort": "Sagogn",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "kathpfarramtilanz@kns.ch",
+   "telefon": "081 921 68 08",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1386"
+  },
+  {
+   "name": "Salouf, S. Gieri",
+   "art": "pfarrei",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 12 82",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1399"
+  },
+  {
+   "name": "Samedan, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeverband Bernina: Celerina, Samedan und Zuoz",
+   "strasse": "Surtuor 19",
+   "plz": "7503",
+   "ort": "Samedan",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "samedan@gr.kath.ch",
+   "telefon": "081 852 52 21",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1400"
+  },
+  {
+   "name": "Samnaun, Hl. Jakobus d. Ä.",
+   "art": "pfarrei",
+   "strasse": "Urezzastrasse 11",
+   "plz": "7562",
+   "ort": "Samnaun-Compatsch",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 868 51 76",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1401"
+  },
+  {
+   "name": "Savognin, Nossadonna",
+   "art": "pfarrei",
+   "strasse": "Veia Curvanera 15",
+   "plz": "7460",
+   "ort": "Savognin",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 684 11 56",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1412"
+  },
+  {
+   "name": "Schlans, S. Gieri, S. Scholastica",
+   "art": "pfarrei",
+   "plz": "7166",
+   "ort": "Trun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 18 24",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gieri, S. Scholastica",
+     "ort": "Schlans"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1422"
+  },
+  {
+   "name": "Schmitten (Albula), Allerheiligen",
+   "art": "pfarrei",
+   "strasse": "Veia Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Allerheiligen",
+     "ort": "Schmitten (Albula)"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1427"
+  },
+  {
+   "name": "Scuol, Hl. Herz Jesu",
+   "art": "pfarrei",
+   "strasse": "Chantröven 111A",
+   "plz": "7550",
+   "ort": "Scuol",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://pfarrei-scuol.ch",
+   "email": "prav.cat.scuol@bluewin.ch",
+   "telefon": "081 864 14 64",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1446"
+  },
+  {
+   "name": "Seewis-Pardisla, Hl. Josef / Hl. Bruder Klaus",
+   "art": "pfarrei",
+   "strasse": "Kantonsstrasse 15",
+   "plz": "7214",
+   "ort": "Seewis-Pardisla",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-vmp.ch",
+   "email": "pfarramt@kath-vmp.ch",
+   "telefon": "081 325 34 74",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1209"
+  },
+  {
+   "name": "Segnas, S.Bistgaun e S. Roc",
+   "art": "pfarrei",
+   "strasse": "Via Foppas 21",
+   "plz": "7186",
+   "ort": "Segnas",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 947 47 02",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1451"
+  },
+  {
+   "name": "Selma, S. Giacomo e Pietro",
+   "art": "pfarrei",
+   "plz": "6543",
+   "ort": "Arvigo",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "sprache": "it",
+   "kirchen": [
+    {
+     "name": "S. Giacomo e Pietro",
+     "ort": "Selma"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1453"
+  },
+  {
+   "name": "Selva, S. Gion e S. Paul",
+   "art": "pfarrei",
+   "plz": "7188",
+   "ort": "Sedrun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gion e S. Paul",
+     "ort": "Selva"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1454"
+  },
+  {
+   "name": "Sevgein, S. Tumaisch Apiestel",
+   "art": "pfarrei",
+   "strasse": "Glennerstrasse 5",
+   "plz": "7130",
+   "ort": "Ilanz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 925 14 13",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Tumaisch Apiestel",
+     "ort": "Sevgein"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1467"
+  },
+  {
+   "name": "Siat, S. Flurin",
+   "art": "pfarrei",
+   "strasse": "Via Principala 44",
+   "plz": "7154",
+   "ort": "Ruschein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 925 13 64",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Flurin",
+     "ort": "Siat"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1470"
+  },
+  {
+   "name": "Sils Maria, Christkönig",
+   "art": "pfarrei",
+   "strasse": "Via Maistra 43",
+   "plz": "7500",
+   "ort": "St. Moritz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-stmoritz.ch",
+   "telefon": "081 837 51 10",
+   "sprache": "de,it",
+   "kirchen": [
+    {
+     "name": "Christkönig",
+     "ort": "Sils Maria"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1480"
+  },
+  {
+   "name": "Soazza, S. Martino",
+   "art": "pfarrei",
+   "strasse": "Scala Uspizzi 8",
+   "plz": "6562",
+   "ort": "Soazza",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 831 20 33",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1498"
+  },
+  {
+   "name": "Splügen",
+   "art": "pfarrei",
+   "plz": "7440",
+   "ort": "Andeer",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 661 11 39",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1519"
+  },
+  {
+   "name": "St. Moritz - Sils Maria, Hl. Mauritius",
+   "art": "pfarrei",
+   "strasse": "Via Maistra 43",
+   "plz": "7500",
+   "ort": "St. Moritz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-stmoritz.ch",
+   "telefon": "081 837 51 11",
+   "sprache": "de,it",
+   "kirchen": [
+    {
+     "name": "Hl. Mauritius",
+     "ort": "St. Moritz - Sils Maria"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1563"
+  },
+  {
+   "name": "St. Moritz Bad, Hl. Karl Borromäus",
+   "art": "pfarrei",
+   "strasse": "Via Maistra 43",
+   "plz": "7500",
+   "ort": "St. Moritz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pfarrei-stmoritz.ch",
+   "telefon": "081 837 51 11",
+   "sprache": "de,it",
+   "kirchen": [
+    {
+     "name": "Hl. Karl Borromäus",
+     "ort": "St. Moritz Bad"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1564"
+  },
+  {
+   "name": "Sta. Domenica",
+   "art": "pfarrei",
+   "ort": "Sta. Domenica",
+   "kanton": "GR",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1575"
+  },
+  {
+   "name": "Sta. Maria in Calanca, Sta. Maria Assunta",
+   "art": "pfarrei",
+   "plz": "6541",
+   "ort": "Sta. Maria in Calanca",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 827 13 55",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1576"
+  },
+  {
+   "name": "Stierva, S. Maria Madlagna",
+   "art": "pfarrei",
+   "strasse": "Veia Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Maria Madlagna",
+     "ort": "Stierva"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1597"
+  },
+  {
+   "name": "Sumvitg, S. Gion Battesta",
+   "art": "pfarrei",
+   "plz": "7172",
+   "ort": "Rabius",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 41 31",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gion Battesta",
+     "ort": "Sumvitg"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1605"
+  },
+  {
+   "name": "Sur, S. Catregna",
+   "art": "pfarrei",
+   "strasse": "Veia Principala 28",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Catregna",
+     "ort": "Sur"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1606"
+  },
+  {
+   "name": "Surava, S. Gieri",
+   "art": "pfarrei",
+   "strasse": "Veia Baselgia 3",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "rm,de",
+   "kirchen": [
+    {
+     "name": "S. Gieri",
+     "ort": "Surava"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1607"
+  },
+  {
+   "name": "Surcasti, S. Luregn",
+   "art": "pfarrei",
+   "strasse": "Sassegl 99",
+   "plz": "7148",
+   "ort": "Lumbrein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 63",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Luregn",
+     "ort": "Surcasti"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1608"
+  },
+  {
+   "name": "Surcuolm, S. Gieri",
+   "art": "pfarrei",
+   "plz": "7134",
+   "ort": "Obersaxen",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 933 11 27",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Gieri",
+     "ort": "Surcuolm"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1609"
+  },
+  {
+   "name": "Surin, S. Clau",
+   "art": "pfarrei",
+   "strasse": "Casa pervenda 99",
+   "plz": "7148",
+   "ort": "Lumbrein/Surin",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1610"
+  },
+  {
+   "name": "Surrein, S. Placi",
+   "art": "pfarrei",
+   "plz": "7172",
+   "ort": "Rabius",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 41 31",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Placi",
+     "ort": "Surrein"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1612"
+  },
+  {
+   "name": "Susch, Heilige Familie",
+   "art": "pfarrei",
+   "strasse": "Röven 50",
+   "plz": "7530",
+   "ort": "Zernez",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 856 11 37",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Heilige Familie",
+     "ort": "Susch"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1616"
+  },
+  {
+   "name": "Tarasp, Hl. Dreifaltigkeit",
+   "art": "pfarrei",
+   "strasse": "Fontana 17",
+   "plz": "7553",
+   "ort": "Tarasp",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 864 14 49",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1622"
+  },
+  {
+   "name": "Tersnaus, S. Apollinari",
+   "art": "pfarrei",
+   "strasse": "Sassegl 39",
+   "plz": "7148",
+   "ort": "Lumbrein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 63",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Apollinari",
+     "ort": "Tersnaus"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1628"
+  },
+  {
+   "name": "Thusis, Guthirt",
+   "art": "pfarrei",
+   "strasse": "Neue Kirchstrasse 2",
+   "plz": "7430",
+   "ort": "Thusis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://kath-thusis.ch",
+   "telefon": "081 651 12 77",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1639"
+  },
+  {
+   "name": "Tiefencastel, S. Stefan",
+   "art": "pfarrei",
+   "plz": "7450",
+   "ort": "Tiefencastel",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-albula.ch/",
+   "email": "info@kath-albula.ch",
+   "telefon": "081 681 11 72",
+   "sprache": "rm,de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1641"
+  },
+  {
+   "name": "Tinizong, S. Plasch",
+   "art": "pfarrei",
+   "plz": "7462",
+   "ort": "Salouf",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.catolica-surses.ch/",
+   "telefon": "081 684 13 11",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Plasch",
+     "ort": "Tinizong"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1642"
+  },
+  {
+   "name": "Trimmis Hl. Carpophorus",
+   "art": "pfarrei",
+   "strasse": "Churweg 1",
+   "plz": "7203",
+   "ort": "Trimmis",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 353 39 48",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1661"
+  },
+  {
+   "name": "Trun, S. Martin",
+   "art": "pfarrei",
+   "strasse": "Via Principala 88",
+   "plz": "7166",
+   "ort": "Trun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 18 24",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1664"
+  },
+  {
+   "name": "Tujetsch, S. Vigeli",
+   "art": "pfarrei",
+   "strasse": "Cadruvi 4",
+   "plz": "7188",
+   "ort": "Sedrun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 936 54 31",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Vigeli",
+     "ort": "Tujetsch"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1668"
+  },
+  {
+   "name": "Tumegl/Tomils, Mariä Krönung",
+   "art": "pfarrei",
+   "plz": "7418",
+   "ort": "Tumegl/Tomils",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 655 12 29",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1669"
+  },
+  {
+   "name": "Untervaz, Hl. Laurentius",
+   "art": "pfarrei",
+   "strasse": "Kirchgasse 4",
+   "plz": "7204",
+   "ort": "Untervaz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://untervaz-katholisch.ch",
+   "email": "sekretariat@untervaz-katholisch.ch",
+   "telefon": "081 322 14 13",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1689"
+  },
+  {
+   "name": "Uors, S. Carli Borromeo",
+   "art": "pfarrei",
+   "strasse": "Sutvitg 28c",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Carli Borromeo",
+     "ort": "Uors"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1690"
+  },
+  {
+   "name": "Valchava, Mariä Empfängnis",
+   "art": "pfarrei",
+   "strasse": "Plaz Grond 31",
+   "plz": "7537",
+   "ort": "Müstair",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "kath.valmuestair@bluewin.ch",
+   "telefon": "081 850 39 99",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Mariä Empfängnis",
+     "ort": "Valchava"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1703"
+  },
+  {
+   "name": "Vals, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Platz 59",
+   "plz": "7132",
+   "ort": "Vals",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 935 11 07",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1706"
+  },
+  {
+   "name": "Vaz/Obervaz, S. Duno",
+   "art": "pfarrei",
+   "strasse": "Voa Sporz 6",
+   "plz": "7078",
+   "ort": "Lenzerheide/Lai",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-lenzerheide.ch",
+   "email": "sekretariat@kath-lenzerheide.ch",
+   "telefon": "081 384 11 31",
+   "sprache": "rm,de",
+   "kirchen": [
+    {
+     "name": "S. Duno",
+     "ort": "Vaz/Obervaz"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1710"
+  },
+  {
+   "name": "Vella, Pleif S. Vintschegn",
+   "art": "pfarrei",
+   "uebergeordnet": "Pleiv Lumnezia miez",
+   "strasse": "Sutvigt 28C",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-lumnezia.ch/",
+   "email": "info@pleiv-lumnezia.ch",
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1239"
+  },
+  {
+   "name": "Verdabbio S. Pietro",
+   "art": "pfarrei",
+   "plz": "6538",
+   "ort": "Verdabbio",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "091 827 31 02",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1716"
+  },
+  {
+   "name": "Viano S. Maria ed Elisabetta",
+   "art": "pfarrei",
+   "plz": "7747",
+   "ort": "Viano",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 846 51 91",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1737"
+  },
+  {
+   "name": "Vicosoprano S. Gaudenzio",
+   "art": "pfarrei",
+   "plz": "7603",
+   "ort": "Vicosoprano",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "parrococatt.bregagliagr@gmail.com",
+   "telefon": "081 822 15 69",
+   "sprache": "it",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1739"
+  },
+  {
+   "name": "Vignogn, S. Flurin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pleiv Lumnezia miez",
+   "strasse": "Sutvitg 28C",
+   "plz": "7144",
+   "ort": "Vella",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.pleiv-lumnezia.ch/",
+   "email": "info@pleiv-lumnezia.ch",
+   "telefon": "081 931 13 40",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Flurin",
+     "ort": "Vignogn"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1742"
+  },
+  {
+   "name": "Vrin, Nossadunna",
+   "art": "pfarrei",
+   "strasse": "Sassegl 99",
+   "plz": "7148",
+   "ort": "Lumbrein",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 931 11 63",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "Nossadunna",
+     "ort": "Vrin"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1772"
+  },
+  {
+   "name": "Zernez, Hl. Antonius v. P.",
+   "art": "pfarrei",
+   "strasse": "Röven 50",
+   "plz": "7530",
+   "ort": "Zernez",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 856 11 37",
+   "sprache": "rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1863"
+  },
+  {
+   "name": "Zignau, S. Giachen",
+   "art": "pfarrei",
+   "plz": "7166",
+   "ort": "Trun",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "telefon": "081 943 18 24",
+   "sprache": "rm",
+   "kirchen": [
+    {
+     "name": "S. Giachen",
+     "ort": "Zignau"
+    }
+   ],
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1866"
+  },
+  {
+   "name": "Zizers, Hll. Peter und Paul",
+   "art": "pfarrei",
+   "strasse": "Vialstrasse 12",
+   "plz": "7205",
+   "ort": "Zizers",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "website": "https://www.zizers-katholisch.ch",
+   "email": "sekretariat@zizers-katholisch.ch",
+   "telefon": "081 322 12 93",
+   "sprache": "de",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1867"
+  },
+  {
+   "name": "Zuoz, St. Katharina und Barbara",
+   "art": "pfarrei",
+   "uebergeordnet": "Seelsorgeverband Bernina: Celerina, Samedan und Zuoz",
+   "plz": "7524",
+   "ort": "Zuoz",
+   "kanton": "GR",
+   "adresseIstKirche": false,
+   "email": "zuoz@gr.kath.ch",
+   "telefon": "081 854 20 66",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kath.ch/addresses/?instid=1879"
+  },
+  {
+   "name": "Benediktinerkloster Disentis (Klosterkirche)",
+   "art": "gottesdienstort",
+   "uebergeordnet": "Pfarrei Disentis/Mustér, S. Gion",
+   "strasse": "Via Claustra 1",
+   "plz": "7180",
+   "ort": "Disentis/Mustér",
+   "kanton": "GR",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-disentis.ch",
+   "telefon": "081 929 69 00",
+   "gottesdienste": "Mo 07:30; Di 07:30; Mi 07:30; Do 07:30; Fr 07:30; Sa 07:30; So 07:30",
+   "sprache": "de,rm",
+   "quelleUrl": "https://www.kloster-disentis.ch/ora/gottesdienstordnung"
+  }
+ ]
+}

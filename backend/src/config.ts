@@ -18,4 +18,6 @@ export const config = {
   religionslandkarteDatei: process.env.RELIGIONSLANDKARTE_DATEI,
   // Freikirchen-Verzeichnis (erzeugt mit `npm run verzeichnis`); im Testdaten-Modus eine kleine Beispieldatei
   verzeichnisDatei: process.env.VERZEICHNIS_DATEI,
+  // Landeskirchen-Verzeichnis (erzeugt mit `npm run landeskirchen`); im Testdaten-Modus eine kleine Beispieldatei
+  landeskirchenDatei: process.env.LANDESKIRCHEN_DATEI,
 };

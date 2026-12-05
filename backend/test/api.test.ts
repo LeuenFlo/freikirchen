@@ -60,8 +60,10 @@ test('POST /api/kontaktanfragen prüft Einwilligung und Empfänger', async () =>
 
 test('GET /api/verbaende', async () => {
   const body = (await app.inject({ url: '/api/verbaende' })).json();
-  assert.equal(body.verbaende.length, 3);
+  assert.equal(body.verbaende.filter((v: { konfession?: string }) => !v.konfession).length, 3, 'Freikirchen-Verbände');
+  assert.deepEqual(body.verbaende.filter((v: { konfession?: string }) => v.konfession).map((v: { slug: string }) => v.slug), ['ref-test', 'bistum-test', 'christkath']);
   assert.equal(body.stand, '2026-01-01');
+  assert.equal(body.standLandeskirchen, '2026-01-02');
 });
 
 test('GET /api/verzeichnis liefert alle Einträge', async () => {

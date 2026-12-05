@@ -1,0 +1,521 @@
+{
+ "verband": {
+  "slug": "ref-ne",
+  "konfession": "ref",
+  "name": "Église réformée évangélique du canton de Neuchâtel",
+  "kurzname": "Église réformée NE (EREN)",
+  "kuerzel": "NE",
+  "website": "https://www.eren.ch",
+  "farbe": "#2B2B5F",
+  "standortListeUrl": "https://www.eren.ch/paroisses/",
+  "logoQuelle": "https://www.eren.ch/wp-content/uploads/2020/12/logo-eren.jpg",
+  "logoDatei": "logos/ref-ne.png",
+  "bemerkung": "9 Paroisses laut eren.ch («L’EREN est constituée de 9 paroisses»), alle erfasst; dazu die beiden deutschsprachigen Gemeinschaften (seit 2011 Teil der Paroisses Neuchâtel und La Chaux-de-Fonds, eigene Gottesdienste) mit uebergeordnet. Gottesdienstorte (kirchen) aus «Trouver un temple» (60 Gebäude) plus Chapelle allemande (La Chaux-de-Fonds) und Chapelle d’Enges aus der Eigentümerliste = 62; die Quelle nennt nur Ortschaften, keine Strassen. Adresse des Eintrags = Sekretariat. Kontakte nur Sekretariate."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse réformée de La BARC",
+   "art": "kirchgemeinde",
+   "strasse": "Rue du Château 3",
+   "plz": "2013",
+   "ort": "Colombier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/barc/",
+   "email": "labarc@eren.ch",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Auvernier",
+    "Bôle",
+    "Colombier",
+    "Rochefort",
+    "Brot-Dessous",
+    "Chambrelien",
+    "Fretereules",
+    "Les Grattes",
+    "Montézillon"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple d'Auvernier",
+     "ort": "Auvernier"
+    },
+    {
+     "name": "Chapelle de Brot-Dessous",
+     "ort": "Brot-Dessous"
+    },
+    {
+     "name": "Temple de Bôle",
+     "ort": "Bôle"
+    },
+    {
+     "name": "Temple de Colombier",
+     "ort": "Colombier"
+    },
+    {
+     "name": "Temple de Rochefort",
+     "ort": "Rochefort"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/barc/contacts/"
+  },
+  {
+   "name": "Paroisse réformée de La Chaux-de-Fonds",
+   "art": "kirchgemeinde",
+   "strasse": "Rue du Temple-Allemand 25",
+   "plz": "2300",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/cdf/",
+   "email": "erencdf@eren.ch",
+   "telefon": "032 913 52 52",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "La Chaux-de-Fonds",
+    "Les Planchettes",
+    "La Sagne"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple Farel",
+     "ort": "La Chaux-de-Fonds"
+    },
+    {
+     "name": "Grand-Temple",
+     "ort": "La Chaux-de-Fonds"
+    },
+    {
+     "name": "Temple Saint-Jean",
+     "ort": "La Chaux-de-Fonds"
+    },
+    {
+     "name": "Temple des Planchettes",
+     "ort": "Les Planchettes"
+    },
+    {
+     "name": "Temple de La Sagne",
+     "ort": "La Sagne"
+    },
+    {
+     "name": "Chapelle allemande",
+     "ort": "La Chaux-de-Fonds"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/cdf/contacts/"
+  },
+  {
+   "name": "Paroisse réformée de la Côte",
+   "art": "kirchgemeinde",
+   "strasse": "Rue de la Cure 6",
+   "plz": "2035",
+   "ort": "Corcelles",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/cote/",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Peseux",
+    "Corcelles-Cormondrèche"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Corcelles",
+     "ort": "Corcelles"
+    },
+    {
+     "name": "Temple de Peseux",
+     "ort": "Peseux"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/cote/tous-les-contacts/contacts/"
+  },
+  {
+   "name": "Paroisse réformée de l'Entre-deux-Lacs",
+   "art": "kirchgemeinde",
+   "strasse": "Grand'Rue 15",
+   "plz": "2072",
+   "ort": "Saint-Blaise",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.entre2lacs.ch/",
+   "email": "entre2lacs@eren.ch",
+   "telefon": "032 753 03 10",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Enges",
+    "Saint-Blaise",
+    "Hauterive",
+    "Marin-Epagnier",
+    "Thielle-Wavre",
+    "Cornaux",
+    "Cressier",
+    "Le Landeron",
+    "Lignières"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Cornaux",
+     "ort": "Cornaux"
+    },
+    {
+     "name": "Centre paroissial de Cressier",
+     "ort": "Cressier"
+    },
+    {
+     "name": "Chapelle de Hauterive",
+     "ort": "Hauterive"
+    },
+    {
+     "name": "Temple du Landeron",
+     "ort": "Le Landeron"
+    },
+    {
+     "name": "Temple de Lignières",
+     "ort": "Lignières"
+    },
+    {
+     "name": "Temple de Saint-Blaise",
+     "ort": "Saint-Blaise"
+    },
+    {
+     "name": "Communauté de Montmirail",
+     "ort": "Thielle"
+    },
+    {
+     "name": "Chapelle d'Enges",
+     "ort": "Enges"
+    }
+   ],
+   "quelleUrl": "https://www.entre2lacs.ch/"
+  },
+  {
+   "name": "Paroisse réformée des Hautes Joux",
+   "art": "kirchgemeinde",
+   "strasse": "Grande-Rue 9",
+   "plz": "2400",
+   "ort": "Le Locle",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/hautesjoux/",
+   "email": "hautesjoux@eren.ch",
+   "telefon": "032 931 16 66",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Le Locle",
+    "Les Brenets",
+    "La Chaux-du-Milieu",
+    "Le Cerneux-Péquignot",
+    "La Brévine",
+    "Les Ponts-de-Martel",
+    "Brot-Plamboz"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple des Brenets",
+     "ort": "Les Brenets"
+    },
+    {
+     "name": "Chapelle de Bémont",
+     "ort": "Le Brouillet"
+    },
+    {
+     "name": "Temple de La Brévine",
+     "ort": "La Brévine"
+    },
+    {
+     "name": "Temple de La Chaux-du-Milieu",
+     "ort": "La Chaux-du-Milieu"
+    },
+    {
+     "name": "Temple du Locle",
+     "ort": "Le Locle"
+    },
+    {
+     "name": "Temple des Ponts-de-Martel",
+     "ort": "Les Ponts-de-Martel"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/hautesjoux/contacts/"
+  },
+  {
+   "name": "Paroisse réformée du Joran",
+   "art": "kirchgemeinde",
+   "strasse": "Place du Temple 17",
+   "plz": "2016",
+   "ort": "Cortaillod",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/joran/",
+   "email": "joran@eren.ch",
+   "telefon": "032 841 58 24",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Boudry",
+    "Cortaillod",
+    "Bevaix",
+    "Chez-le-Bart",
+    "Fresens",
+    "Gorgier",
+    "Montalchez",
+    "Saint-Aubin-Sauges",
+    "Vaumarcus-Vernéaz"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Bevaix",
+     "ort": "Bevaix"
+    },
+    {
+     "name": "Temple de Boudry",
+     "ort": "Boudry"
+    },
+    {
+     "name": "Temple de Cortaillod",
+     "ort": "Cortaillod"
+    },
+    {
+     "name": "Temple de Saint-Aubin",
+     "ort": "Saint-Aubin"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/joran/contacts/"
+  },
+  {
+   "name": "Paroisse réformée de Neuchâtel",
+   "art": "kirchgemeinde",
+   "strasse": "Faubourg de l'Hôpital 24",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/neuchatel/",
+   "email": "paroisse.ne@eren.ch",
+   "telefon": "032 725 68 20",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Neuchâtel",
+    "Chaumont"
+   ],
+   "kirchen": [
+    {
+     "name": "Chapelle de Chaumont",
+     "ort": "Chaumont"
+    },
+    {
+     "name": "Temple du Bas",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Temple de La Coudre",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Collégiale de Neuchâtel",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Temple des Valangines",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Chapelle de la Maladière",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Chapelle de l’Ermitage",
+     "ort": "Neuchâtel"
+    },
+    {
+     "name": "Temple de Serrières",
+     "ort": "Neuchâtel"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/neuchatel/contacts/"
+  },
+  {
+   "name": "Paroisse réformée Val-de-Ruz",
+   "art": "kirchgemeinde",
+   "strasse": "Rue du Stand 1",
+   "plz": "2053",
+   "ort": "Cernier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/vdr/",
+   "email": "paroisse.vdr@eren.ch",
+   "telefon": "032 853 64 01",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Boudevilliers",
+    "Cernier",
+    "Chézard-Saint-Martin",
+    "Coffrane",
+    "Dombresson",
+    "Engollon",
+    "Fenin-Vilars-Saules",
+    "Fontainemelon",
+    "Fontaines",
+    "Les Geneveys-sur-Coffrane",
+    "Les Hauts-Geneveys",
+    "Montmollin",
+    "Le Pâquier",
+    "Savagnier",
+    "Villiers",
+    "Valangin"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple de Boudevilliers",
+     "ort": "Boudevilliers"
+    },
+    {
+     "name": "Temple de Cernier",
+     "ort": "Cernier"
+    },
+    {
+     "name": "Temple de Chézard-St-Martin",
+     "ort": "Chézard-St-Martin"
+    },
+    {
+     "name": "Temple de Coffrane",
+     "ort": "Coffrane"
+    },
+    {
+     "name": "Temple de Dombresson",
+     "ort": "Dombresson"
+    },
+    {
+     "name": "Temple d'Engollon",
+     "ort": "Engollon"
+    },
+    {
+     "name": "Temple de Fenin",
+     "ort": "Fenin"
+    },
+    {
+     "name": "Temple de Fontainemelon",
+     "ort": "Fontainemelon"
+    },
+    {
+     "name": "Temple de Fontaines",
+     "ort": "Fontaines"
+    },
+    {
+     "name": "Temple de Savagnier",
+     "ort": "Savagnier"
+    },
+    {
+     "name": "Collégiale de Valangin",
+     "ort": "Valangin"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/vdr/contacts/"
+  },
+  {
+   "name": "Paroisse réformée du Val-de-Travers",
+   "art": "kirchgemeinde",
+   "strasse": "Grand-Rue 7",
+   "plz": "2114",
+   "ort": "Fleurier",
+   "kanton": "NE",
+   "adresseIstKirche": false,
+   "website": "https://www.eren.ch/vdt/",
+   "email": "eren.valdetravers@eren.ch",
+   "telefon": "032 863 38 60",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Boveresse",
+    "Buttes",
+    "Couvet",
+    "Fleurier",
+    "Les Bayards",
+    "Môtiers",
+    "Noiraigue",
+    "Saint-Sulpice",
+    "Travers",
+    "La Côte-aux-Fées",
+    "Les Verrières"
+   ],
+   "kirchen": [
+    {
+     "name": "Temple des Bayards",
+     "ort": "Les Bayards"
+    },
+    {
+     "name": "Temple de Boveresse",
+     "ort": "Boveresse"
+    },
+    {
+     "name": "Temple de Buttes",
+     "ort": "Buttes"
+    },
+    {
+     "name": "Temple de Couvet",
+     "ort": "Couvet"
+    },
+    {
+     "name": "Temple de La Côte-aux-Fées",
+     "ort": "La Côte-aux-Fées"
+    },
+    {
+     "name": "Temple de Fleurier",
+     "ort": "Fleurier"
+    },
+    {
+     "name": "Temple de Môtiers",
+     "ort": "Môtiers"
+    },
+    {
+     "name": "Temple de Noiraigue",
+     "ort": "Noiraigue"
+    },
+    {
+     "name": "Temple de Saint-Sulpice",
+     "ort": "Saint-Sulpice"
+    },
+    {
+     "name": "Temple de Travers",
+     "ort": "Travers"
+    },
+    {
+     "name": "Temple des Verrières",
+     "ort": "Les Verrières"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/vdt/contacts/"
+  },
+  {
+   "name": "Deutschsprachige Gemeinschaft Neuenburg (Communauté de langue allemande)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisse réformée de Neuchâtel",
+   "strasse": "Rue des Poudrières 21",
+   "plz": "2000",
+   "ort": "Neuchâtel",
+   "kanton": "NE",
+   "website": "https://www.eren.ch/neuchatel/paroisse/lieux-de-vie/communaute-de-langue-allemande/",
+   "telefon": "032 725 68 20",
+   "email": "paroisse.ne@eren.ch",
+   "sprache": "de",
+   "quelleUrl": "https://www.eren.ch/neuchatel/paroisse/lieux-de-vie/communaute-de-langue-allemande/"
+  },
+  {
+   "name": "Deutschsprachige Gemeinschaft La Chaux-de-Fonds (Communauté de langue allemande)",
+   "art": "kirchgemeinde",
+   "uebergeordnet": "Paroisse réformée de La Chaux-de-Fonds",
+   "ort": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "website": "https://www.eren.ch/cdf/",
+   "telefon": "032 913 52 52",
+   "email": "erencdf@eren.ch",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Chapelle allemande",
+     "ort": "La Chaux-de-Fonds"
+    }
+   ],
+   "quelleUrl": "https://www.eren.ch/neuchatel/paroisse/lieux-de-vie/communaute-de-langue-allemande/"
+  }
+ ]
+}

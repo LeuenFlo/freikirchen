@@ -1,0 +1,1135 @@
+{
+ "verband": "bistum-basel",
+ "gemeinden": [
+  {
+   "name": "Paroisse Berne, paroisse catholique de langue française",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Rainmattstrasse 20",
+   "plz": "3011",
+   "ort": "Berne",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/berne",
+   "email": "cure.francaise@cathberne.ch",
+   "telefon": "031 381 34 16",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Paroisse catholique de langue française de Berne et environs",
+     "strasse": "Rainmattstrasse 20",
+     "plz": "3011",
+     "ort": "Berne",
+     "lat": 46.944209,
+     "lon": 7.438427
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Paroisse Bienne, St-Nicolas de Flüe",
+   "art": "pfarrei",
+   "uebergeordnet": "Unité pastorale Bienne – La Neuveville",
+   "strasse": "Rue Alfred-Aebi 86",
+   "plz": "2503",
+   "ort": "Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.cathberne.ch/upbienne-ln",
+   "email": "admin.bruderklaus@kathbielbienne.ch",
+   "telefon": "032 366 65 99",
+   "sprache": "fr",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-21-bienne-la-neuveville"
+  },
+  {
+   "name": "Paroisse Bienne, Ste-Marie",
+   "art": "pfarrei",
+   "uebergeordnet": "Unité pastorale Bienne – La Neuveville",
+   "strasse": "Faubourg du Jura 47",
+   "plz": "2502",
+   "ort": "Bienne",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.cathberne.ch/upbienne-ln",
+   "email": "cure.stemarie@kathbielbienne.ch",
+   "sprache": "fr",
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-21-bienne-la-neuveville"
+  },
+  {
+   "name": "Paroisse Christ-Roi – Tavannes",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Pierre-Pertuis",
+   "strasse": "Rte de Tramelan 10",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/pierre-pertuis-tavannes-st-imier/paroisses/christ-roi-tavannes/",
+   "email": "eppierrepertuis@jurapastoral.ch",
+   "telefon": "032 481 23 80",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Bellelay",
+    "La Tanne",
+    "Le Fuet",
+    "Loveresse",
+    "Reconvilier",
+    "Saicourt",
+    "Saules BE",
+    "Tavannes"
+   ],
+   "kirchen": [
+    {
+     "name": "Église Christ-Roi de Tavannes",
+     "strasse": "Rue du Général Voirol 7",
+     "plz": "2710",
+     "ort": "Tavannes",
+     "lat": 47.221586,
+     "lon": 7.197387
+    },
+    {
+     "name": "Chapelle de Reconvilier",
+     "strasse": "Rue de la Colline 44",
+     "plz": "2732",
+     "ort": "Reconvilier"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-25-pierre-pertuis"
+  },
+  {
+   "name": "Paroisse La Neuveville, N. D. de l'Assomption",
+   "art": "pfarrei",
+   "uebergeordnet": "Unité pastorale Bienne – La Neuveville",
+   "strasse": "Rue des Mornets 15",
+   "plz": "2520",
+   "ort": "La Neuveville",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.cathberne.ch/upbienne-ln",
+   "email": "laneuveville@cathberne.ch",
+   "telefon": "032 751 28 38",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Eglise catholique Notre Dame de L'Assomption",
+     "strasse": "Rue des Mornets 15",
+     "plz": "2520",
+     "ort": "La Neuveville",
+     "lat": 47.064432,
+     "lon": 7.090506
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-21-bienne-la-neuveville"
+  },
+  {
+   "name": "Paroisse St-Georges – Malleray-Bévilard",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Pierre-Pertuis",
+   "strasse": "Route de Tramelan 10",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/pierre-pertuis-tavannes-st-imier/paroisses/st-georges-malleray-bevilard/",
+   "email": "eppierrepertuis@jurapastoral.ch",
+   "telefon": "032 481 23 80",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Court",
+    "Bévilard",
+    "Champoz",
+    "Malleray",
+    "Pontenet",
+    "Sorvilier"
+   ],
+   "kirchen": [
+    {
+     "name": "Église St-Georges de Malleray-Bévilard",
+     "strasse": "Grand-Rue 20",
+     "plz": "2735",
+     "ort": "Malleray",
+     "lat": 47.238416,
+     "lon": 7.274835
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-25-pierre-pertuis"
+  },
+  {
+   "name": "Paroisse St-Imier – St-Imier",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Pierre-Pertuis",
+   "strasse": "Rue de Beau-Site 6",
+   "plz": "2610",
+   "ort": "St-Imier",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/pierre-pertuis-tavannes-st-imier/paroisses/st-imier-st-imier/",
+   "email": "eppierrepertuis@jurapastoral.ch",
+   "telefon": "032 941 21 39",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Corgémont",
+    "Cormoret",
+    "Cortébert",
+    "Courtelary",
+    "La Cibourg",
+    "Les Pontins",
+    "Mont-Crosin",
+    "Mont-Soleil",
+    "Montagne-de-Courtelary",
+    "Montagne-de-Sonvilier",
+    "Renan BE",
+    "Sonceboz-Sombeval",
+    "Sonvilier",
+    "St-Imier",
+    "Villeret"
+   ],
+   "kirchen": [
+    {
+     "name": "Église de Saint-Imier",
+     "strasse": "Rue Agassiz 23",
+     "plz": "2610",
+     "ort": "Saint-Imier"
+    },
+    {
+     "name": "Église de Corgémont",
+     "strasse": "Grand Rue 11",
+     "plz": "2606",
+     "ort": "Corgémont"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-25-pierre-pertuis"
+  },
+  {
+   "name": "Paroisse St-Michel – Tramelan",
+   "art": "pfarrei",
+   "uebergeordnet": "Espace pastoral Pierre-Pertuis",
+   "strasse": "Route de Tramelan 10",
+   "plz": "2710",
+   "ort": "Tavannes",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.jurapastoral.ch/pierre-pertuis-tavannes-st-imier/paroisses/st-michel-tramelan/",
+   "email": "eppierrepertuis@jurapastoral.ch",
+   "telefon": "032 481 23 80",
+   "sprache": "fr",
+   "einzugsgebiet": [
+    "Les Reussilles",
+    "Mont-Tramelan",
+    "Tramelan"
+   ],
+   "kirchen": [
+    {
+     "name": "Église St-Michel de Tramelan",
+     "strasse": "Grand-Rue 108",
+     "plz": "2720",
+     "ort": "Tramelan"
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-25-pierre-pertuis"
+  },
+  {
+   "name": "Pfarrei Bern, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Segantinistrasse 26a",
+   "plz": "3006",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bruder-klaus",
+   "email": "bruderklaus.bern@kathbern.ch",
+   "telefon": "031 350 14 14",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Bruder Klaus",
+     "strasse": "Ostring 1a",
+     "plz": "3006",
+     "ort": "Bern",
+     "lat": 46.94237,
+     "lon": 7.466363
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Bern, Dreifaltigkeit",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Taubenstrasse 4",
+   "plz": "3011",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/dreifaltigkeit",
+   "email": "info@dreifaltigkeit.ch",
+   "telefon": "031 313 03 03",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Dreifaltigkeit",
+     "strasse": "Taubenstrasse 4",
+     "plz": "3011",
+     "ort": "Bern",
+     "lat": 46.945135,
+     "lon": 7.439333
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Bern, St. Antonius von Padua",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Burgunderstrasse 124",
+   "plz": "3018",
+   "ort": "Bern-Bümpliz",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bern-west",
+   "email": "antonius.bern@kathbern.ch",
+   "telefon": "031 996 10 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Antonius von Padua",
+     "strasse": "Morgenstrasse 65",
+     "plz": "3018",
+     "ort": "Bern",
+     "lat": 46.939739,
+     "lon": 7.395179
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Bern, St. Marien",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Wylerstrasse 24",
+   "plz": "3014",
+   "ort": "Bern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/marien",
+   "email": "marien.bern@kathbern.ch",
+   "telefon": "031 330 89 89",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Marien",
+     "strasse": "Wylerstrasse 26",
+     "plz": "3014",
+     "ort": "Bern",
+     "lat": 46.959644,
+     "lon": 7.449778
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Bern, St. Mauritius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Waldmannstrasse 60",
+   "plz": "3027",
+   "ort": "Bern-Bethlehem",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bern-west",
+   "email": "mauritius.bern@kathbern.ch",
+   "telefon": "031 990 03 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Mauritius",
+     "strasse": "Waldmannstrasse 60",
+     "plz": "3027",
+     "ort": "Bern",
+     "lat": 46.94935,
+     "lon": 7.385031
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Biel, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Biel-Pieterlen",
+   "strasse": "Alfred-Aebi-Strasse 86",
+   "plz": "2503",
+   "ort": "Biel",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bruder-klaus-biel",
+   "email": "pfarrei.bruderklaus@kathbielbienne.ch",
+   "telefon": "032 366 65 99",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Pfarrei Bruder Klaus",
+     "strasse": "Alfred-Aebi-Strasse 86",
+     "plz": "2503",
+     "ort": "Biel/Bienne",
+     "lat": 47.131593,
+     "lon": 7.250962
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-01-biel-pieterlen"
+  },
+  {
+   "name": "Pfarrei Biel, St. Maria",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Biel-Pieterlen",
+   "strasse": "Juravorstadt 47",
+   "plz": "2502",
+   "ort": "Biel",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/maria",
+   "email": "pfarrei.stmaria@kathbielbienne.ch",
+   "telefon": "032 329 56 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Maria",
+     "strasse": "Juravorstadt 47",
+     "plz": "2502",
+     "ort": "Biel/Bienne",
+     "lat": 47.144886,
+     "lon": 7.249835
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-01-biel-pieterlen"
+  },
+  {
+   "name": "Pfarrei Bremgarten bei Bern, Heiligkreuz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Johanniterstrasse 30",
+   "plz": "3047",
+   "ort": "Bremgarten",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/heiligkreuz",
+   "email": "heiligkreuz.bremgarten@kathbern.ch",
+   "telefon": "031 300 70 20",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Heiligkreuz",
+     "strasse": "Johanniterstrasse 30",
+     "plz": "3047",
+     "ort": "Bremgarten b. Bern",
+     "lat": 46.977734,
+     "lon": 7.434234
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Burgdorf, Maria Himmelfahrt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Emmental",
+   "strasse": "Friedeggstrasse 12",
+   "plz": "3400",
+   "ort": "Burgdorf",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-burgdorf.ch",
+   "email": "info@kath-burgdorf.ch",
+   "telefon": "034 422 22 95",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Maria Himmelfahrt",
+     "strasse": "Friedeggstrasse 10",
+     "plz": "3400",
+     "ort": "Burgdorf",
+     "lat": 47.058071,
+     "lon": 7.619329
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-03-emmental"
+  },
+  {
+   "name": "Pfarrei Frutigen, St. Mauritius",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Gufergasse 1",
+   "plz": "3714",
+   "ort": "Frutigen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/frutigen",
+   "email": "sekretariat@kath-frutigen.ch",
+   "telefon": "033 671 01 05",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St. Peter und Paul Adelboden",
+     "strasse": "Haltenstrasse 4",
+     "plz": "3715",
+     "ort": "Adelboden",
+     "lat": 46.494021,
+     "lon": 7.559004
+    },
+    {
+     "name": "Marienkirche Kandersteg",
+     "strasse": "Bundesrat Adolf Ogi-Strasse 14",
+     "plz": "3718",
+     "ort": "Kandersteg",
+     "lat": 46.496301,
+     "lon": 7.676437
+    },
+    {
+     "name": "Römisch-katholische Pfarreikirche St. Mauritius",
+     "strasse": "Gufergasse 3",
+     "plz": "3714",
+     "ort": "Frutigen",
+     "lat": 46.590453,
+     "lon": 7.646983
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Gstaad, St. Josef",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Gschwendmatteweg 23",
+   "plz": "3780",
+   "ort": "Gstaad",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/gstaad",
+   "email": "sekretariat@kath-gstaad.ch",
+   "telefon": "033 744 11 41",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Josef Gstaad",
+     "strasse": "Rialtostrasse 12",
+     "plz": "3780",
+     "ort": "Gstaad",
+     "lat": 46.474858,
+     "lon": 7.286295
+    },
+    {
+     "name": "Kapelle St. Mauritius",
+     "strasse": "Rawilstrasse 54",
+     "plz": "3775",
+     "ort": "Lenk",
+     "lat": 46.453668,
+     "lon": 7.439301
+    },
+    {
+     "name": "Kirche St. Franziskus Zweisimmen",
+     "strasse": "Lenkstrasse 11",
+     "plz": "3770",
+     "ort": "Zweisimmen",
+     "lat": 46.552637,
+     "lon": 7.374118
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Herzogenbuchsee, Herz Jesu",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberaargau",
+   "strasse": "Turmweg 3",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/oberaargau",
+   "email": "pastoralraum@kathlangenthal.ch",
+   "telefon": "062 961 17 37",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Herz Jesu",
+     "strasse": "Turmweg 1",
+     "plz": "3360",
+     "ort": "Herzogenbuchsee",
+     "lat": 47.192707,
+     "lon": 7.706583
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-04-oberaargau"
+  },
+  {
+   "name": "Pfarrei Huttwil, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberaargau",
+   "strasse": "Turmweg 3",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/oberaargau",
+   "email": "pastoralraum@kathlangenthal.ch",
+   "telefon": "062 961 17 37",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Bruder Klaus",
+     "strasse": "Südstrasse 5",
+     "plz": "4950",
+     "ort": "Huttwil",
+     "lat": 47.112168,
+     "lon": 7.846884
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-04-oberaargau"
+  },
+  {
+   "name": "Pfarrei Interlaken, Heiliggeist",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Schlossstrasse 4",
+   "plz": "3800",
+   "ort": "Interlaken",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-interlaken.ch",
+   "email": "pfarrei@kath-interlaken.ch",
+   "telefon": "033 826 10 80",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche St.Beat",
+     "strasse": "Spirenwaldstrasse 416",
+     "plz": "3803",
+     "ort": "Beatenberg",
+     "lat": 46.695934,
+     "lon": 7.790512
+    },
+    {
+     "name": "Bruderklausenkirche Grindelwald",
+     "strasse": "Grossenhausweg 4",
+     "plz": "3818",
+     "ort": "Grindelwald",
+     "lat": 46.624399,
+     "lon": 8.036718
+    },
+    {
+     "name": "Römisch-katholische Pfarrei Heiliggeist",
+     "strasse": "Schlossstrasse 2",
+     "plz": "3800",
+     "ort": "Interlaken",
+     "lat": 46.687982,
+     "lon": 7.8642
+    },
+    {
+     "name": "Marienkapelle Mürren",
+     "strasse": "Lus 1052 b",
+     "plz": "3825",
+     "ort": "Mürren",
+     "lat": 46.56054,
+     "lon": 7.894524
+    },
+    {
+     "name": "Pauluskirche",
+     "strasse": "Wengiboden 1345b",
+     "plz": "3823",
+     "ort": "Wengen",
+     "lat": 46.60529,
+     "lon": 7.923577
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Konolfingen, Auferstehung",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Inselistrasse 11",
+   "plz": "3510",
+   "ort": "Konolfingen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/konolfingen",
+   "email": "auferstehung.konolfingen@kathbern.ch",
+   "telefon": "031 791 05 74",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Auferstehung",
+     "strasse": "Inselistrasse 11",
+     "plz": "3510",
+     "ort": "Konolfingen",
+     "lat": 46.876621,
+     "lon": 7.624295
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Köniz, St. Josef",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Stapfenstrasse 25",
+   "plz": "3098",
+   "ort": "Köniz",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bern-sued",
+   "email": "josef.koeniz@kathbern.ch",
+   "telefon": "031 970 05 70",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Josef",
+     "strasse": "Stapfenstrasse 25",
+     "plz": "3098",
+     "ort": "Köniz",
+     "lat": 46.922105,
+     "lon": 7.416922
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Langenthal, Maria Königin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberaargau",
+   "strasse": "Turmweg 3",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/oberaargau",
+   "email": "pastoralraum@kathlangenthal.ch",
+   "telefon": "062 961 17 37",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Maria Königin",
+     "strasse": "Schulhausstrasse 11",
+     "plz": "4900",
+     "ort": "Langenthal",
+     "lat": 47.211222,
+     "lon": 7.786074
+    },
+    {
+     "name": "Kirche Bruder Klaus",
+     "strasse": "Bahnhofstrasse 73",
+     "plz": "4914",
+     "ort": "Roggwil",
+     "lat": 47.24769,
+     "lon": 7.813641
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-04-oberaargau"
+  },
+  {
+   "name": "Pfarrei Langnau, Heilig Kreuz",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Emmental",
+   "strasse": "Oberfeldstrasse 6",
+   "plz": "3550",
+   "ort": "Langnau im Emmental",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/langnau",
+   "email": "heiligkreuz.langnau@kathbern.ch",
+   "telefon": "034 402 20 82",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Heilig Kreuz",
+     "strasse": "Oberfeldstrasse 3",
+     "plz": "3550",
+     "ort": "Langnau im Emmental",
+     "lat": 46.942222,
+     "lon": 7.786989
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-03-emmental"
+  },
+  {
+   "name": "Pfarrei Lyss-Seeland, Maria Geburt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Seeland",
+   "strasse": "Oberfeldweg 26",
+   "plz": "3250",
+   "ort": "Lyss",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/lyss",
+   "email": "mariageburt.lyss@kathseeland.ch",
+   "telefon": "032 387 24 01",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Maria Geburt Lyss",
+     "strasse": "Oberfeldweg 28",
+     "plz": "3250",
+     "ort": "Lyss",
+     "lat": 47.076188,
+     "lon": 7.312619
+    },
+    {
+     "name": "Römisch-katholische Pfarrei Maria Geburt Lyss, Pfarreizentrum St. Katharina",
+     "strasse": "Solothurnstrasse 40",
+     "plz": "3294",
+     "ort": "Büren an der Aare",
+     "lat": 47.14259,
+     "lon": 7.384086
+    },
+    {
+     "name": "Römisch-katholische Pfarrei Maria Geburt Lyss, Pfarreizentrum St Maria, Ins",
+     "strasse": "Fauggersweg 8",
+     "plz": "3232",
+     "ort": "Ins",
+     "lat": 47.005355,
+     "lon": 7.100672
+    },
+    {
+     "name": "Römisch-katholische Pfarrei Maria Geburt Lyss, Pfarreizentrum Peter & Paul, Täuffelen",
+     "strasse": "Bodenweg 9",
+     "plz": "2575",
+     "ort": "Täuffelen",
+     "lat": 47.067928,
+     "lon": 7.198421
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-02-seeland"
+  },
+  {
+   "name": "Pfarrei Meiringen, Guthirt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Hauptstrasse 26",
+   "plz": "3860",
+   "ort": "Meiringen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/meiringen",
+   "email": "kath.sekr.meiringen@bluewin.ch",
+   "telefon": "033 971 14 55",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Guthirt",
+     "strasse": "Hauptstrasse 26",
+     "plz": "3860",
+     "ort": "Meiringen",
+     "lat": 46.728977,
+     "lon": 8.183263
+    },
+    {
+     "name": "Römisch-katholische Marienkapelle Brienz",
+     "strasse": "Feldstrasse 1",
+     "plz": "3855",
+     "ort": "Brienz BE",
+     "lat": 46.755408,
+     "lon": 8.034401
+    },
+    {
+     "name": "Römisch-katholische Christophoruskapelle Hasliberg Hohfluh",
+     "strasse": "Dorf 42c",
+     "plz": "6083",
+     "ort": "Hasliberg Hohfluh",
+     "lat": 46.75159,
+     "lon": 8.173968
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Münsingen, St. Johannes Evangelist",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Löwenmattweg 10",
+   "plz": "3110",
+   "ort": "Münsingen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/muensingen",
+   "email": "johannes.muensingen@kathbern.ch",
+   "telefon": "031 721 03 73",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Johannes",
+     "strasse": "Löwenmattweg 29",
+     "plz": "3110",
+     "ort": "Münsingen",
+     "lat": 46.881295,
+     "lon": 7.559883
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Ostermundigen, Guthirt",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Obere Zollgasse 31",
+   "plz": "3072",
+   "ort": "Ostermundigen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/guthirt",
+   "email": "guthirt.ostermundigen@kathbern.ch",
+   "telefon": "031 930 87 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Guthirt",
+     "strasse": "Obere Zollgasse 31",
+     "plz": "3072",
+     "ort": "Ostermundigen",
+     "lat": 46.954822,
+     "lon": 7.48685
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Pieterlen, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Biel-Pieterlen",
+   "strasse": "Bassbeltweg 26",
+   "plz": "2542",
+   "ort": "Pieterlen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/pieterlen",
+   "email": "pfarramt@kathpieterlen.ch",
+   "telefon": "032 377 19 55",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Martin",
+     "strasse": "Bassbeltweg 26",
+     "plz": "2542",
+     "ort": "Pieterlen",
+     "lat": 47.174306,
+     "lon": 7.342608
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-01-biel-pieterlen"
+  },
+  {
+   "name": "Pfarrei Spiez, Bruder Klaus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Belvédèrestrasse 6",
+   "plz": "3700",
+   "ort": "Spiez",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/spiez",
+   "email": "bruderklaus.spiez@kathbern.ch",
+   "telefon": "033 654 63 47",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei Bruder Klaus",
+     "strasse": "Belvédèrestrasse 6",
+     "plz": "3700",
+     "ort": "Spiez",
+     "lat": 46.684914,
+     "lon": 7.688104
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Thun, St. Marien",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Kapellenweg 9",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-thun.ch",
+   "email": "st.marien@kath-thun.ch",
+   "telefon": "033 225 03 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Marien",
+     "strasse": "Kapellenweg 7",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.756927,
+     "lon": 7.635506
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Thun, St.Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Bern Oberland",
+   "strasse": "Martinstrasse 7",
+   "plz": "3600",
+   "ort": "Thun",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kath-thun.ch",
+   "email": "st.martin@kath-thun.ch",
+   "telefon": "033 225 03 33",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Martin",
+     "strasse": "Martinstrasse 7",
+     "plz": "3600",
+     "ort": "Thun",
+     "lat": 46.748449,
+     "lon": 7.616054
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-05-bern-oberland"
+  },
+  {
+   "name": "Pfarrei Utzenstorf, Peter und Paul",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Emmental",
+   "strasse": "Landshutstrasse 41",
+   "plz": "3427",
+   "ort": "Utzenstorf",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathutzenstorf.ch",
+   "email": "info@kathutzenstorf.ch",
+   "telefon": "032 665 39 39",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Katholische Kirche, Pfarreizentrum St. Peter und Paul",
+     "strasse": "Landshutstrasse 41",
+     "plz": "3427",
+     "ort": "Utzenstorf",
+     "lat": 47.133366,
+     "lon": 7.549553
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-03-emmental"
+  },
+  {
+   "name": "Pfarrei Wabern, St. Michael",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Gossetstrasse 8",
+   "plz": "3084",
+   "ort": "Wabern",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/bern-sued",
+   "email": "michael.wabern@kathbern.ch",
+   "telefon": "031 960 14 60",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Michael",
+     "strasse": "Gossetstrasse 8a, 8b",
+     "plz": "3084",
+     "ort": "Wabern",
+     "lat": 46.930113,
+     "lon": 7.450508
+    },
+    {
+     "name": "Kath. Zentrum Heiliggeist",
+     "strasse": "Burggässli 6",
+     "plz": "3123",
+     "ort": "Belp",
+     "lat": 46.891334,
+     "lon": 7.503339
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Wangen-Niederbipp, St. Christophorus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Oberaargau",
+   "strasse": "Turmweg 3",
+   "plz": "3360",
+   "ort": "Herzogenbuchsee",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/oberaargau",
+   "email": "pastoralraum@kathlangenthal.ch",
+   "telefon": "062 961 17 37",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Christophorus",
+     "strasse": "Beundenstrasse 13",
+     "plz": "3380",
+     "ort": "Wangen an der Aare",
+     "lat": 47.231292,
+     "lon": 7.652016
+    },
+    {
+     "name": "Kirche Heiligkreuz",
+     "strasse": "Hintergasse 38",
+     "plz": "4704",
+     "ort": "Niederbipp",
+     "lat": 47.268187,
+     "lon": 7.69639
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-04-oberaargau"
+  },
+  {
+   "name": "Pfarrei Worb, St. Martin",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Bernstrasse 16",
+   "plz": "3076",
+   "ort": "Worb",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/region-bern/pfarrei-st-martin-worb",
+   "email": "martin.worb@kathbern.ch",
+   "telefon": "031 839 55 75",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Martin",
+     "strasse": "Bernstrasse 16",
+     "plz": "3076",
+     "ort": "Worb",
+     "lat": 46.928296,
+     "lon": 7.559307
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  },
+  {
+   "name": "Pfarrei Zollikofen, St. Franziskus",
+   "art": "pfarrei",
+   "uebergeordnet": "Pastoralraum Region Bern",
+   "strasse": "Stämpflistrasse 26",
+   "plz": "3052",
+   "ort": "Zollikofen",
+   "kanton": "BE",
+   "adresseIstKirche": false,
+   "website": "https://www.kathbern.ch/franziskus",
+   "email": "franziskus.zollikofen@kathbern.ch",
+   "telefon": "031 910 44 00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Römisch-katholische Pfarrei St. Franziskus",
+     "strasse": "Stämpflistrasse 26",
+     "plz": "3052",
+     "ort": "Zollikofen",
+     "lat": 47.000175,
+     "lon": 7.455717
+    }
+   ],
+   "quelleUrl": "https://www.bistum-basel.ch/ueber-uns/struktur/pfarreien/bern/be-11-region-bern"
+  }
+ ]
+}

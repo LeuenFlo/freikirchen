@@ -1,7 +1,7 @@
 {
   "name": "Freikirche finden",
   "short_name": "Freikirchen",
-  "description": "Freikirchen und Gottesdienste in der Schweiz in deiner Nähe finden.",
+  "description": "Freikirchen sowie reformierte, katholische und christkatholische Kirchen in der Schweiz in deiner Nähe finden.",
   "lang": "de-CH",
   "start_url": "./",
   "scope": "./",

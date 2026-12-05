@@ -4,6 +4,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Router, RouterLink } from '@angular/router';
 import { Subject, catchError, debounceTime, distinctUntilChanged, of, switchMap } from 'rxjs';
 import { Api } from '../core/api';
+import { istProfil, link } from '../core/bereich';
 import { KartenStore } from '../core/karte-store';
 import type { Gemeinde, Ort } from '../core/models';
 import { MerklisteStore } from '../core/stores';
@@ -30,7 +31,7 @@ const normal = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/
            role="combobox" [attr.aria-expanded]="offen()" aria-controls="such-treffer"
            [value]="text()" (input)="tippen($any($event.target).value)" (focus)="offen.set(true)" (keydown.enter)="ersterTreffer()">
     @if (text()) { <button type="button" class="ibtn klein" aria-label="Suche leeren" (click)="leeren()"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button> }
-    <a class="ibtn klein nur-mobil" routerLink="/gemerkt" [attr.aria-label]="'Gemerkt' + (m.eintraege().length ? ', ' + m.eintraege().length : '')">
+    <a class="ibtn klein nur-mobil" [routerLink]="gemerktLink()" [attr.aria-label]="'Gemerkt' + (m.eintraege().length ? ', ' + m.eintraege().length : '')">
       <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path [attr.d]="icon.mark"></path></svg>
       @if (m.eintraege().length) { <span class="count">{{ m.eintraege().length }}</span> }
     </a>
@@ -44,13 +45,13 @@ const normal = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/
     <ul id="such-treffer" class="such-treffer" role="listbox" (mousedown)="$event.preventDefault()">
       @if (naehe()) {
         <li role="option" aria-selected="false"><button type="button" (click)="inDerNaehe()">
-          <span class="logo alle blau"><svg class="i" viewBox="0 0 24 24"><path [attr.d]="icon.locate"></path></svg></span><span class="rm"><span class="rt">In meiner Nähe</span><span class="rs">Freikirchen rund um deinen Standort</span></span>
+          <span class="logo alle blau"><svg class="i" viewBox="0 0 24 24"><path [attr.d]="icon.locate"></path></svg></span><span class="rm"><span class="rt">In meiner Nähe</span><span class="rs">{{ store.info().Plural }} rund um deinen Standort</span></span>
         </button></li>
       }
       @for (o of orteOben(); track $index) { <ng-container [ngTemplateOutlet]="ortZeile" [ngTemplateOutletContext]="{ $implicit: o }" /> }
       @for (g of kirchen(); track g.id) {
         <li role="option" aria-selected="false"><button type="button" (click)="waehleKirche(g)">
-          <kf-logo [slug]="g.verbandSlug" /><span class="rm"><span class="rt">{{ g.name }}</span><span class="rs">{{ g.verband ?? 'Freikirche' }}{{ g.adresse.ort ? ', ' + g.adresse.ort : '' }}</span></span>
+          <kf-logo [slug]="g.verbandSlug" /><span class="rm"><span class="rt">{{ g.name }}</span><span class="rs">{{ g.traeger && g.traeger.name !== g.name ? g.traeger.name : (g.verband ?? store.info().einzahl) }}{{ g.adresse.ort ? ', ' + g.adresse.ort : '' }}</span></span>
         </button></li>
       }
       @for (o of orteUnten(); track $index) { <ng-container [ngTemplateOutlet]="ortZeile" [ngTemplateOutletContext]="{ $implicit: o }" /> }
@@ -73,13 +74,14 @@ export class Suche {
 
   /** Leeres Feld: den Standort als ersten Vorschlag anbieten. */
   protected naehe = computed(() => this.text().trim().length < 2);
+  protected gemerktLink = computed(() => link(this.store.bereich(), 'gemerkt'));
 
   protected kirchen = computed(() => {
     const q = normal(this.text().trim());
     if (q.length < 2) return [];
     const teile = q.split(/\s+/);
     return this.store.alle()
-      .filter((g) => { const t = normal(`${g.name} ${g.verband ?? ''} ${g.adresse.ort ?? ''}`); return teile.every((x) => t.includes(x)); })
+      .filter((g) => { const t = normal(`${g.name} ${g.verband ?? ''} ${g.adresse.ort ?? ''} ${g.traeger?.name ?? ''}`); return teile.every((x) => t.includes(x)); })
       .sort((a, b) => Number(!normal(a.name).startsWith(teile[0])) - Number(!normal(b.name).startsWith(teile[0])) || a.name.localeCompare(b.name, 'de'))
       .slice(0, 5);
   });
@@ -124,12 +126,12 @@ export class Suche {
   protected waehleKirche(g: Gemeinde) {
     this.fertig(g.name);
     this.store.zeige(g.lat, g.lon, 16);
-    this.router.navigate(['/gemeinde', g.id]);
+    this.router.navigate(link(this.store.bereich(), 'gemeinde', g.id));
   }
   protected waehleOrt(o: Ort) {
     this.fertig(o.label);
     this.ortGewaehlt = true;
     this.store.zeigeOrt(o);
-    if (this.router.url.startsWith('/gemeinde')) this.router.navigate(['/']);
+    if (istProfil(this.router.url)) this.router.navigate(link(this.store.bereich()));
   }
 }

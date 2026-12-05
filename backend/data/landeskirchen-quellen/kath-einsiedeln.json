@@ -1,0 +1,65 @@
+{
+ "verband": {
+  "slug": "abtei-einsiedeln",
+  "konfession": "kath",
+  "name": "Territorialabtei Einsiedeln",
+  "kurzname": "Kloster Einsiedeln",
+  "kuerzel": "EIN",
+  "website": "https://www.kloster-einsiedeln.ch",
+  "farbe": "#020203",
+  "standortListeUrl": "https://www.kloster-einsiedeln.ch/kloster/gesamtuebersicht/kirchen-kapellen",
+  "logoQuelle": "https://www.kloster-einsiedeln.ch/typo3conf/ext/tw_website/Resources/Public/Images/logo_kloster_einsiedeln_web.svg",
+  "logoDatei": "logos/abtei-einsiedeln.svg",
+  "bemerkung": "Die Territorialabtei (abbatia nullius, direkt dem Papst unterstellt) umfasst heute nur das Kloster Einsiedeln selbst und das von ihm geleitete Benediktinerinnenkloster Fahr (Doppelkloster). Laut Annuario Pontificio (via catholic-hierarchy.org, Stand 2024) ca. 1 km² und 40 Katholiken (die Mönche), keine eigenen Pfarreien. Die Pfarrei Einsiedeln (Maria Himmelfahrt) mit ihren Filialkirchen in den Vierteln gehört zum Bistum Chur und ist in kath-chur-sz.json erfasst, obwohl sie von Mönchen betreut wird. Erfasst: 2 Gottesdienstorte (Klosterkirche Einsiedeln, Klosterkirche Fahr). Nicht aufgenommen: Propstei St. Gerold (Vorarlberg, Österreich)."
+ },
+ "gemeinden": [
+  {
+   "name": "Kloster Einsiedeln, Klosterkirche und Gnadenkapelle",
+   "art": "gottesdienstort",
+   "plz": "8840",
+   "ort": "Einsiedeln",
+   "kanton": "SZ",
+   "website": "https://www.kloster-einsiedeln.ch",
+   "email": "kloster@kloster-einsiedeln.ch",
+   "telefon": "055 418 61 11",
+   "gottesdienste": "So 08:00, 09:30, 11:00, 17:30; Mo-Sa 06:15, 09:30, 11:15, 17:30",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Einsiedeln",
+     "plz": "8840",
+     "ort": "Einsiedeln"
+    },
+    {
+     "name": "Gnadenkapelle (in der Klosterkirche)",
+     "plz": "8840",
+     "ort": "Einsiedeln"
+    }
+   ],
+   "quelleUrl": "https://www.kloster-einsiedeln.ch/gottesdienst/gottesdienstordunung/eucharistiefeiern"
+  },
+  {
+   "name": "Kloster Fahr (Benediktinerinnen), Klosterkirche",
+   "art": "gottesdienstort",
+   "strasse": "Klosterplatz 2",
+   "plz": "8109",
+   "ort": "Kloster Fahr",
+   "kanton": "AG",
+   "adresseIstKirche": true,
+   "website": "https://www.kloster-fahr.ch",
+   "email": "info@kloster-fahr.ch",
+   "telefon": "043 455 10 40",
+   "gottesdienste": "So 09:30; Di 08:00",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Klosterkirche Fahr",
+     "strasse": "Klosterplatz 2",
+     "plz": "8109",
+     "ort": "Kloster Fahr"
+    }
+   ],
+   "quelleUrl": "https://www.kloster-fahr.ch/feiern-fuehrungen/feiern"
+  }
+ ]
+}

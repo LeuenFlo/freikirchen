@@ -1,0 +1,333 @@
+{
+ "verband": {
+  "slug": "ref-fr",
+  "konfession": "ref",
+  "name": "Evangelisch-reformierte Kirche des Kantons Freiburg / Église évangélique réformée du canton de Fribourg",
+  "kurzname": "Ref. Kirche Freiburg / EERF",
+  "kuerzel": "FR",
+  "website": "https://www.ref-fr.ch",
+  "farbe": "#1D1D1B",
+  "standortListeUrl": "https://www.ref-fr.ch/paroisses",
+  "logoQuelle": "https://www.ref-fr.ch/bilder/logo-with-claim.svg",
+  "logoDatei": "logos/ref-fr.svg",
+  "bemerkung": "16 Kirchgemeinden/Paroisses laut ref-fr.ch («Aperçu des paroisses») – identisch mit den 16 Flächen des offenen Datensatzes «Limites des paroisses réformées fribourgeoises» (maps.fr.ch / opendata.swiss); alle erfasst. Ferenbalm (Kirche im Kanton Bern), Kerzers und Murten umfassen auch Berner Gebiet (Murten mit Münchenwiler). Adresse = Kirche, wo die Quelle sie nennt, sonst Sekretariat. Gottesdienstorte nur, soweit die Websites der Kirchgemeinden sie nennen (meist eine Kirche je Kirchgemeinde). Sprache: Freiburg, Murten, Meyriez und Cordast zweisprachig."
+ },
+ "gemeinden": [
+  {
+   "name": "Paroisse évangélique réformée Bulle-La Gruyère",
+   "art": "kirchgemeinde",
+   "strasse": "Rue de Gruyères 70",
+   "plz": "1630",
+   "ort": "Bulle",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.eglise-bulle.ch/",
+   "telefon": "026 913 00 72",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Bulle",
+     "strasse": "Rue de Gruyères 70",
+     "plz": "1630",
+     "ort": "Bulle"
+    }
+   ],
+   "quelleUrl": "https://eglise-bulle.ch/preparer-ma-visite/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Bösingen",
+   "art": "kirchgemeinde",
+   "strasse": "Fendringenstrasse 2",
+   "plz": "3178",
+   "ort": "Bösingen",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://ref-kirche-boesingen.ch/",
+   "email": "info@ref-kirche-boesingen.ch",
+   "telefon": "031 747 04 62",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Bösingen",
+     "strasse": "Fendringenstrasse 2",
+     "plz": "3178",
+     "ort": "Bösingen"
+    }
+   ],
+   "quelleUrl": "https://ref-kirche-boesingen.ch/anfahrt/"
+  },
+  {
+   "name": "Paroisse évangélique réformée Châtel-St-Denis – La Veveyse",
+   "art": "kirchgemeinde",
+   "strasse": "Le Gottau 9",
+   "plz": "1618",
+   "ort": "Châtel-St-Denis",
+   "kanton": "FR",
+   "website": "https://www.protestant-laveveyse.ch/",
+   "telefon": "021 948 78 24",
+   "gottesdienste": "So 10:00",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple de Châtel-St-Denis",
+     "plz": "1618",
+     "ort": "Châtel-St-Denis"
+    }
+   ],
+   "quelleUrl": "https://www.protestant-laveveyse.ch/calendrier/cultes/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Cordast",
+   "art": "kirchgemeinde",
+   "strasse": "Spielacher 1",
+   "plz": "1792",
+   "ort": "Cordast",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://ref-cordast.ch/",
+   "telefon": "026 684 25 66",
+   "sprache": "de,fr",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Cordast",
+     "strasse": "Spielacher 1",
+     "plz": "1792",
+     "ort": "Cordast"
+    }
+   ],
+   "quelleUrl": "https://ref-cordast.ch/locations/kirche/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Düdingen",
+   "art": "kirchgemeinde",
+   "strasse": "Hasliweg 4",
+   "plz": "3186",
+   "ort": "Düdingen",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.refdue.ch/",
+   "telefon": "026 493 55 85",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Düdingen (Reformiertes Zentrum)",
+     "strasse": "Hasliweg 4",
+     "plz": "3186",
+     "ort": "Düdingen"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/duedingen"
+  },
+  {
+   "name": "Paroisse évangélique réformée Estavayer-le-Lac",
+   "art": "kirchgemeinde",
+   "strasse": "Route d'Yverdon 3",
+   "plz": "1470",
+   "ort": "Estavayer-le-Lac",
+   "kanton": "FR",
+   "website": "https://www.estaparoisse.ch/",
+   "telefon": "026 663 56 36",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Temple d'Estavayer-le-Lac",
+     "plz": "1470",
+     "ort": "Estavayer-le-Lac"
+    }
+   ],
+   "quelleUrl": "https://www.estaparoisse.ch/cultes"
+  },
+  {
+   "name": "Paroisse réformée de Fribourg / Reformierte Kirchgemeinde Freiburg",
+   "art": "kirchgemeinde",
+   "strasse": "Rue du Temple",
+   "plz": "1700",
+   "ort": "Fribourg",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.paroisse-fribourg.ch/",
+   "telefon": "026 309 24 90",
+   "sprache": "fr,de",
+   "kirchen": [
+    {
+     "name": "Temple réformé de Fribourg",
+     "strasse": "Rue du Temple",
+     "plz": "1700",
+     "ort": "Fribourg"
+    }
+   ],
+   "quelleUrl": "https://www.paroisse-fribourg.ch/portrait/lieu-de-culte/"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Kerzers",
+   "art": "kirchgemeinde",
+   "strasse": "Kirchgässli 2",
+   "plz": "3210",
+   "ort": "Kerzers",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirchenregion-laupen.ch/kerzers/",
+   "telefon": "031 755 55 50",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Kirche Kerzers",
+     "plz": "3210",
+     "ort": "Kerzers"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/kerzers"
+  },
+  {
+   "name": "Paroisse évangélique réformée La Glâne-Romont",
+   "art": "kirchgemeinde",
+   "strasse": "Rue des Moines 70",
+   "plz": "1680",
+   "ort": "Romont",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-fr.ch/laglane-romont",
+   "telefon": "026 652 26 06",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Chapelle Le Bon Berger",
+     "strasse": "Rue des Moines 70",
+     "plz": "1680",
+     "ort": "Romont"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/laglane-romont"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Meyriez / Paroisse de Meyriez",
+   "art": "kirchgemeinde",
+   "strasse": "Chemin de l'église 3",
+   "plz": "3280",
+   "ort": "Meyriez",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.kirchgemeinde-meyriez.ch/",
+   "telefon": "026 672 17 28",
+   "sprache": "de,fr",
+   "kirchen": [
+    {
+     "name": "Église de Meyriez",
+     "strasse": "Chemin de l'église 3",
+     "plz": "3280",
+     "ort": "Meyriez"
+    }
+   ],
+   "quelleUrl": "https://www.kirchgemeinde-meyriez.ch/eglise"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Murten / Paroisse de Morat",
+   "art": "kirchgemeinde",
+   "strasse": "Deutsche Kirchgasse 16",
+   "plz": "3280",
+   "ort": "Murten",
+   "kanton": "FR",
+   "adresseIstKirche": false,
+   "website": "https://www.kirche-murten.ch/",
+   "email": "sekretariat@kirche-murten.ch",
+   "telefon": "026 672 37 00",
+   "sprache": "de,fr",
+   "kirchen": [
+    {
+     "name": "Deutsche Kirche Murten",
+     "plz": "3280",
+     "ort": "Murten"
+    },
+    {
+     "name": "Französische Kirche Murten (église française)",
+     "plz": "3280",
+     "ort": "Murten"
+    },
+    {
+     "name": "Schlosskirche Münchenwiler",
+     "ort": "Münchenwiler"
+    }
+   ],
+   "quelleUrl": "https://www.kirche-murten.ch/unsere-kirchen"
+  },
+  {
+   "name": "Paroisse évangélique réformée Môtier-Vully",
+   "art": "kirchgemeinde",
+   "strasse": "Route du Lac 30",
+   "plz": "1787",
+   "ort": "Môtier",
+   "kanton": "FR",
+   "website": "https://www.paroisse-motiervully.ch/",
+   "telefon": "026 673 31 15",
+   "sprache": "fr",
+   "kirchen": [
+    {
+     "name": "Église de Môtier-Vully",
+     "plz": "1787",
+     "ort": "Môtier"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/motier"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde St. Antoni",
+   "art": "kirchgemeinde",
+   "strasse": "Cheerstrasse 22",
+   "plz": "1713",
+   "ort": "St. Antoni",
+   "kanton": "FR",
+   "website": "https://ref-kirche-stantoni.ch/",
+   "email": "ref-kirche-stantoni@bluewin.ch",
+   "telefon": "026 494 36 42",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche St. Antoni",
+     "plz": "1713",
+     "ort": "St. Antoni"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/st-antoni"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Weissenstein/Rechthalten",
+   "art": "kirchgemeinde",
+   "strasse": "Weissenstein 57",
+   "plz": "1718",
+   "ort": "Rechthalten",
+   "kanton": "FR",
+   "adresseIstKirche": true,
+   "website": "https://www.ref-weissenstein.ch/",
+   "telefon": "026 418 39 59",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Reformierte Kirche Weissenstein",
+     "strasse": "Weissenstein 57",
+     "plz": "1718",
+     "ort": "Rechthalten"
+    }
+   ],
+   "quelleUrl": "https://www.ref-fr.ch/weissenstein-rechthalten"
+  },
+  {
+   "name": "Evangelisch-reformierte Kirchgemeinde Wünnewil-Flamatt-Ueberstorf",
+   "art": "kirchgemeinde",
+   "strasse": "Freiburgstrasse 10",
+   "plz": "3175",
+   "ort": "Flamatt",
+   "kanton": "FR",
+   "website": "https://www.wfue.ch/",
+   "telefon": "031 741 14 24",
+   "sprache": "de",
+   "kirchen": [
+    {
+     "name": "Davidkirche Flamatt",
+     "plz": "3175",
+     "ort": "Flamatt"
+    }
+   ],
+   "quelleUrl": "https://www.wfue.ch/davidkirche"
+  }
+ ]
+}
